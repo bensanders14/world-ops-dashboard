@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-13T19:00:22.838Z",
+  "generatedAt": "2026-12-13T19:02:22.837Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -22,18 +22,24 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-13T18:52:24.215Z",
+      "lastPublishedAt": "2026-12-13T19:00:24.282Z",
       "lastError": null
     }
   },
   "watchdog": {
     "startedAt": "2026-12-13T18:50:21.222Z",
-    "lastTickAt": "2026-12-13T19:00:22.387Z",
-    "ticks": 21,
+    "lastTickAt": "2026-12-13T19:02:22.414Z",
+    "ticks": 25,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-13T19:00:24.282Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-13T18:52:24.215Z",
         "level": "info",
@@ -200,7 +206,7 @@
         }
       ],
       "nextResetAt": "2026-12-13T23:58:45Z",
-      "checkedAt": "2026-12-13T18:59:48.986Z",
+      "checkedAt": "2026-12-13T19:01:43.400Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -223,7 +229,7 @@
       "health": "ready",
       "maxUsedPercent": 5.8,
       "headroomPercent": 94.2,
-      "activeRunCount": 1,
+      "activeRunCount": 0,
       "windows": [
         {
           "id": "autoPercentUsed",
@@ -315,12 +321,12 @@
         "title": "Read-only World review (grok-4.7)",
         "providerInstanceId": "cursor",
         "model": "grok-4.7",
-        "status": "running",
+        "status": "completed",
         "runCount": 1,
         "branch": "backup/2026-12-13",
         "worktreePath": null,
         "isSubagent": false,
-        "updatedAt": "2026-12-13T19:00:13.614Z"
+        "updatedAt": "2026-12-13T19:01:27.675Z"
       },
       {
         "threadId": "mcp:launch:8bb75dfb1900bcaec7eb94d6efa6546c97666a4e492b5679e372079eb1b3aaa5",
@@ -431,7 +437,7 @@
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-13T19:00:12.594Z",
+      "fetchedAt": "2026-12-13T19:01:42.663Z",
       "commits": [
         {
           "shortSha": "53c10f7",
