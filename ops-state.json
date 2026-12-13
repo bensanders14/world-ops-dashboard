@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-13T19:14:23.000Z",
+  "generatedAt": "2026-12-13T19:24:23.556Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -22,18 +22,24 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-13T19:12:24.198Z",
+      "lastPublishedAt": "2026-12-13T19:14:24.428Z",
       "lastError": null
     }
   },
   "watchdog": {
     "startedAt": "2026-12-13T18:50:21.222Z",
-    "lastTickAt": "2026-12-13T19:14:22.590Z",
-    "ticks": 49,
+    "lastTickAt": "2026-12-13T19:24:23.166Z",
+    "ticks": 69,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-13T19:14:24.428Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-13T19:12:24.198Z",
         "level": "info",
@@ -230,7 +236,7 @@
         }
       ],
       "nextResetAt": "2026-12-13T23:58:45Z",
-      "checkedAt": "2026-12-13T19:14:02.095Z",
+      "checkedAt": "2026-12-13T19:23:33.637Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -413,7 +419,7 @@
       "id": "task-audit-01",
       "title": "Run independent 4-model architecture & historical coverage audit",
       "role": "lead",
-      "status": "queued",
+      "status": "completed",
       "priority": "high",
       "useWorktree": false,
       "assignedProvider": null,
@@ -424,8 +430,8 @@
       "id": "task-validation-02",
       "title": "Add automated data integrity & build validation test suite",
       "role": "builder",
-      "status": "queued",
-      "priority": "high",
+      "status": "planned",
+      "priority": "medium",
       "useWorktree": true,
       "assignedProvider": null,
       "assignedModel": null,
@@ -435,7 +441,51 @@
       "id": "task-research-03",
       "title": "Research next Bronze Age civilization profile gaps from CIVILIZATION-CHECKLIST.md",
       "role": "research",
-      "status": "queued",
+      "status": "planned",
+      "priority": "medium",
+      "useWorktree": false,
+      "assignedProvider": null,
+      "assignedModel": null,
+      "prompt": "(Prompt text hidden on public GitHub Pages view — open local dashboard or T3 Connect to edit)"
+    },
+    {
+      "id": "task-hygiene-00",
+      "title": "Milestone 0: get World source onto main (normal PR or merge, needs user go-ahead)",
+      "role": "lead",
+      "status": "planned",
+      "priority": "high",
+      "useWorktree": false,
+      "assignedProvider": null,
+      "assignedModel": null,
+      "prompt": "(Prompt text hidden on public GitHub Pages view — open local dashboard or T3 Connect to edit)"
+    },
+    {
+      "id": "task-detail-view-01",
+      "title": "Milestone 1: civilization detail view",
+      "role": "builder",
+      "status": "planned",
+      "priority": "high",
+      "useWorktree": false,
+      "assignedProvider": null,
+      "assignedModel": null,
+      "prompt": "(Prompt text hidden on public GitHub Pages view — open local dashboard or T3 Connect to edit)"
+    },
+    {
+      "id": "task-world-timeline-02",
+      "title": "Priority 2: playthrough and rewind timeline across all civilizations",
+      "role": "builder",
+      "status": "planned",
+      "priority": "high",
+      "useWorktree": false,
+      "assignedProvider": null,
+      "assignedModel": null,
+      "prompt": "(Prompt text hidden on public GitHub Pages view — open local dashboard or T3 Connect to edit)"
+    },
+    {
+      "id": "task-globe-03",
+      "title": "Priority 3: Atlas globe layer using MapLibre built-in globe",
+      "role": "builder",
+      "status": "planned",
       "priority": "medium",
       "useWorktree": false,
       "assignedProvider": null,
@@ -450,7 +500,7 @@
     "previewUrl": "https://github.com/bensanders14/World-preview",
     "previewLiveUrl": "https://bensanders14.github.io/World-preview/",
     "currentBranch": "backup/2026-12-13",
-    "dirtyCount": 2,
+    "dirtyCount": 6,
     "dirtySample": [],
     "worktrees": [
       {
@@ -461,7 +511,7 @@
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-13T19:13:49.629Z",
+      "fetchedAt": "2026-12-13T19:24:20.998Z",
       "commits": [
         {
           "shortSha": "53c10f7",
