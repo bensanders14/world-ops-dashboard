@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-13T19:58:28.747Z",
+  "generatedAt": "2026-12-13T20:00:02.447Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -22,18 +22,24 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-13T19:42:27.552Z",
+      "lastPublishedAt": null,
       "lastError": null
     }
   },
   "watchdog": {
-    "startedAt": "2026-12-13T18:50:21.222Z",
-    "lastTickAt": "2026-12-13T19:58:28.345Z",
-    "ticks": 137,
+    "startedAt": "2026-12-13T20:00:01.582Z",
+    "lastTickAt": "2026-12-13T20:00:02.020Z",
+    "ticks": 1,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-13T19:58:30.568Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-13T19:42:27.554Z",
         "level": "info",
@@ -114,12 +120,6 @@
       },
       {
         "at": "2026-12-13T18:50:17.445Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
-      },
-      {
-        "at": "2026-12-13T18:49:57.848Z",
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
@@ -221,28 +221,9 @@
       "maxUsedPercent": 0,
       "headroomPercent": 100,
       "activeRunCount": 0,
-      "windows": [
-        {
-          "id": "weekly",
-          "kind": "weekly",
-          "label": "Weekly (7d)",
-          "usedPercent": 0,
-          "remainingPercent": 100,
-          "windowDurationMins": 10080,
-          "resetsAt": "2026-12-20T18:58:45Z"
-        },
-        {
-          "id": "five_hour",
-          "kind": "session",
-          "label": "Session (5h)",
-          "usedPercent": 0,
-          "remainingPercent": 100,
-          "windowDurationMins": 300,
-          "resetsAt": "2026-12-13T23:58:45Z"
-        }
-      ],
-      "nextResetAt": "2026-12-13T23:58:45Z",
-      "checkedAt": "2026-12-13T19:57:50.685Z",
+      "windows": [],
+      "nextResetAt": null,
+      "checkedAt": "2026-12-13T18:58:42.979Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -516,30 +497,26 @@
       }
     ],
     "github": {
-      "connected": true,
-      "fetchedAt": "2026-12-13T19:58:11.675Z",
+      "connected": false,
+      "fetchedAt": null,
       "commits": [
+        {
+          "shortSha": "67eddd1",
+          "message": "Backup World atlas, ops dashboard, and tooling (2026-12-13)",
+          "author": "bensanders14",
+          "date": "2026-12-13T12:43:13-06:00",
+          "url": "https://github.com/bensanders14/World/commit/67eddd1e6d32d66faac06a5c5f2e9a4f2f335020"
+        },
         {
           "shortSha": "53c10f7",
           "message": "Initial commit",
           "author": "bensanders14",
-          "date": "2026-11-22T19:21:12Z",
+          "date": "2026-11-22T13:21:12-06:00",
           "url": "https://github.com/bensanders14/World/commit/53c10f71f53f0231aa0bdcf737666ec43829fffa"
         }
       ],
       "pullRequests": [],
-      "branches": [
-        {
-          "name": "backup/2026-12-13",
-          "sha": "67eddd1",
-          "protected": false
-        },
-        {
-          "name": "main",
-          "sha": "53c10f7",
-          "protected": false
-        }
-      ]
+      "branches": []
     }
   }
 }
