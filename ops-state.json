@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-13T18:29:39.723Z",
+  "generatedAt": "2026-12-13T18:44:37.933Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -27,13 +27,19 @@
     }
   },
   "watchdog": {
-    "startedAt": "2026-12-13T18:29:36.462Z",
-    "lastTickAt": null,
-    "ticks": 0,
+    "startedAt": "2026-12-13T18:44:36.914Z",
+    "lastTickAt": "2026-12-13T18:44:37.413Z",
+    "ticks": 1,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-13T18:29:40.897Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-13T18:29:38.701Z",
         "level": "info",
@@ -48,33 +54,14 @@
       "displayName": "Codex (ChatGPT Plus)",
       "planLabel": "ChatGPT Plus Monthly",
       "enabled": true,
-      "status": "ready",
-      "health": "ready",
-      "maxUsedPercent": 13,
-      "headroomPercent": 87,
+      "status": "error",
+      "health": "offline",
+      "maxUsedPercent": 0,
+      "headroomPercent": 100,
       "activeRunCount": 0,
-      "windows": [
-        {
-          "id": "primary",
-          "kind": "session",
-          "label": "Session",
-          "usedPercent": 13,
-          "remainingPercent": 87,
-          "windowDurationMins": 300,
-          "resetsAt": "2026-12-13T22:08:12.000Z"
-        },
-        {
-          "id": "secondary",
-          "kind": "weekly",
-          "label": "Weekly",
-          "usedPercent": 2,
-          "remainingPercent": 98,
-          "windowDurationMins": 10080,
-          "resetsAt": "2026-12-20T17:08:12.000Z"
-        }
-      ],
-      "nextResetAt": "2026-12-13T22:08:12.000Z",
-      "checkedAt": "2026-12-13T18:27:52.691Z",
+      "windows": [],
+      "nextResetAt": null,
+      "checkedAt": "2026-12-13T18:36:43.587Z",
       "allowedModels": [
         "gpt-6.3-astra",
         "gpt-6.2-sol",
@@ -116,7 +103,7 @@
         }
       ],
       "nextResetAt": "2026-12-19T22:00:00.000Z",
-      "checkedAt": "2026-12-13T18:27:54.301Z",
+      "checkedAt": "2026-12-13T18:31:42.316Z",
       "allowedModels": [
         "claude-opus-5-5",
         "claude-sonnet-5-5",
@@ -137,28 +124,9 @@
       "maxUsedPercent": 0,
       "headroomPercent": 100,
       "activeRunCount": 0,
-      "windows": [
-        {
-          "id": "weekly",
-          "kind": "weekly",
-          "label": "Weekly (7d)",
-          "usedPercent": 0,
-          "remainingPercent": 100,
-          "windowDurationMins": 10080,
-          "resetsAt": "2026-12-20T18:29:39Z"
-        },
-        {
-          "id": "five_hour",
-          "kind": "session",
-          "label": "Session (5h)",
-          "usedPercent": 0,
-          "remainingPercent": 100,
-          "windowDurationMins": 300,
-          "resetsAt": "2026-12-13T23:29:39Z"
-        }
-      ],
-      "nextResetAt": "2026-12-13T23:29:39Z",
-      "checkedAt": "2026-12-13T18:29:38.421Z",
+      "windows": [],
+      "nextResetAt": null,
+      "checkedAt": "2026-12-13T18:36:41.268Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -179,16 +147,16 @@
       "enabled": true,
       "status": "ready",
       "health": "ready",
-      "maxUsedPercent": 4.7,
-      "headroomPercent": 95.3,
-      "activeRunCount": 1,
+      "maxUsedPercent": 5.8,
+      "headroomPercent": 94.2,
+      "activeRunCount": 0,
       "windows": [
         {
           "id": "autoPercentUsed",
           "kind": "monthly",
           "label": "Cursor Models",
-          "usedPercent": 4.7,
-          "remainingPercent": 95.3,
+          "usedPercent": 5.8,
+          "remainingPercent": 94.2,
           "windowDurationMins": 10080,
           "resetsAt": "2026-12-20T17:29:29.764Z"
         },
@@ -196,14 +164,14 @@
           "id": "totalPercentUsed",
           "kind": "monthly",
           "label": "Overall",
-          "usedPercent": 4.7,
-          "remainingPercent": 95.3,
+          "usedPercent": 5.8,
+          "remainingPercent": 94.2,
           "windowDurationMins": 10080,
           "resetsAt": "2026-12-20T17:29:29.764Z"
         }
       ],
       "nextResetAt": "2026-12-20T17:29:29.764Z",
-      "checkedAt": "2026-12-13T18:29:26.991Z",
+      "checkedAt": "2026-12-13T18:36:41.660Z",
       "allowedModels": [
         "default",
         "grok-4.7",
@@ -221,12 +189,10 @@
   ],
   "recommendedTargets": {
     "lead": {
-      "provider": "codex",
-      "model": "gpt-6.3-astra",
-      "options": {
-        "reasoningEffort": "medium"
-      },
-      "headroomPercent": 87
+      "provider": "cursor",
+      "model": "grok-4.7",
+      "options": {},
+      "headroomPercent": 94.2
     },
     "builder": {
       "provider": "claudeAgent",
@@ -256,14 +222,14 @@
       "provider": "cursor",
       "model": "grok-4.7",
       "options": {},
-      "headroomPercent": 95.3
+      "headroomPercent": 94.2
     }
   },
   "t3": {
     "server": {
       "online": true,
       "version": "0.1.16",
-      "startedAt": "2026-12-13T17:16:35.922Z"
+      "startedAt": "2026-12-13T18:31:41.840Z"
     },
     "threads": [
       {
@@ -273,12 +239,12 @@
         "title": "Set Up Claude Login for T3",
         "providerInstanceId": "cursor",
         "model": "default",
-        "status": "running",
+        "status": "completed",
         "runCount": 9,
         "branch": "main",
         "worktreePath": null,
         "isSubagent": false,
-        "updatedAt": "2026-12-13T18:29:35.755Z"
+        "updatedAt": "2026-12-13T18:30:47.011Z"
       }
     ],
     "scheduledTasks": [
@@ -335,36 +301,37 @@
     "htmlUrl": "https://github.com/bensanders14/World",
     "previewUrl": "https://github.com/bensanders14/World-preview",
     "previewLiveUrl": "https://bensanders14.github.io/World-preview/",
-    "currentBranch": "main",
-    "dirtyCount": 17,
+    "currentBranch": "backup/2026-12-13",
+    "dirtyCount": 0,
     "dirtySample": [],
     "worktrees": [
       {
-        "branch": "main",
-        "head": "53c10f7",
+        "branch": "backup/2026-12-13",
+        "head": "67eddd1",
         "path": "main checkout"
       }
     ],
     "github": {
-      "connected": true,
-      "fetchedAt": "2026-12-13T18:29:39.310Z",
+      "connected": false,
+      "fetchedAt": null,
       "commits": [
+        {
+          "shortSha": "67eddd1",
+          "message": "Backup World atlas, ops dashboard, and tooling (2026-12-13)",
+          "author": "bensanders14",
+          "date": "2026-12-13T12:43:13-06:00",
+          "url": "https://github.com/bensanders14/World/commit/67eddd1e6d32d66faac06a5c5f2e9a4f2f335020"
+        },
         {
           "shortSha": "53c10f7",
           "message": "Initial commit",
           "author": "bensanders14",
-          "date": "2026-11-22T19:21:12Z",
+          "date": "2026-11-22T13:21:12-06:00",
           "url": "https://github.com/bensanders14/World/commit/53c10f71f53f0231aa0bdcf737666ec43829fffa"
         }
       ],
       "pullRequests": [],
-      "branches": [
-        {
-          "name": "main",
-          "sha": "53c10f7",
-          "protected": false
-        }
-      ]
+      "branches": []
     }
   }
 }
