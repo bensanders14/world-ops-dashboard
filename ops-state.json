@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-13T20:24:22.231Z",
+  "generatedAt": "2026-12-13T20:34:22.377Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -22,18 +22,24 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-13T20:22:23.629Z",
+      "lastPublishedAt": "2026-12-13T20:24:23.876Z",
       "lastError": null
     }
   },
   "watchdog": {
     "startedAt": "2026-12-13T20:12:20.033Z",
-    "lastTickAt": "2026-12-13T20:24:21.386Z",
-    "ticks": 25,
+    "lastTickAt": "2026-12-13T20:34:21.547Z",
+    "ticks": 45,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-13T20:24:23.876Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-13T20:22:23.630Z",
         "level": "info",
@@ -117,12 +123,6 @@
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
-      },
-      {
-        "at": "2026-12-13T19:24:24.748Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
       }
     ]
   },
@@ -134,16 +134,16 @@
       "enabled": true,
       "status": "ready",
       "health": "ready",
-      "maxUsedPercent": 20,
-      "headroomPercent": 80,
-      "activeRunCount": 0,
+      "maxUsedPercent": 23,
+      "headroomPercent": 77,
+      "activeRunCount": 1,
       "windows": [
         {
           "id": "primary",
           "kind": "session",
           "label": "Session",
-          "usedPercent": 20,
-          "remainingPercent": 80,
+          "usedPercent": 23,
+          "remainingPercent": 77,
           "windowDurationMins": 300,
           "resetsAt": "2026-12-13T22:08:12.000Z"
         },
@@ -151,14 +151,14 @@
           "id": "secondary",
           "kind": "weekly",
           "label": "Weekly",
-          "usedPercent": 3,
-          "remainingPercent": 97,
+          "usedPercent": 4,
+          "remainingPercent": 96,
           "windowDurationMins": 10080,
           "resetsAt": "2026-12-20T17:08:12.000Z"
         }
       ],
       "nextResetAt": "2026-12-13T22:08:12.000Z",
-      "checkedAt": "2026-12-13T20:16:05.037Z",
+      "checkedAt": "2026-12-13T20:34:11.187Z",
       "allowedModels": [
         "gpt-6.3-astra",
         "gpt-6.2-sol",
@@ -242,7 +242,7 @@
         }
       ],
       "nextResetAt": "2026-12-13T23:58:45Z",
-      "checkedAt": "2026-12-13T20:23:22.964Z",
+      "checkedAt": "2026-12-13T20:33:23.029Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -310,7 +310,7 @@
       "options": {
         "reasoningEffort": "medium"
       },
-      "headroomPercent": 80
+      "headroomPercent": 77
     },
     "builder": {
       "provider": "claudeAgent",
@@ -350,6 +350,20 @@
       "startedAt": "2026-12-13T18:31:41.840Z"
     },
     "threads": [
+      {
+        "threadId": "mcp:launch:ac47bb84ced39f5b4510a73f87d51685db3d780705f2f3ae00163d79caef0ba5",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:launch:ac47bb84ced39f5b4510a73f87d51685db3d780705f2f3ae00163d79caef0ba5",
+        "projectTitle": "World",
+        "title": "M1 civilization detail view - build (Codex)",
+        "providerInstanceId": "codex",
+        "model": "gpt-6.3-astra",
+        "status": "running",
+        "runCount": 1,
+        "branch": "milestone-1-detail-view",
+        "worktreePath": "isolated",
+        "isSubagent": false,
+        "updatedAt": "2026-12-13T20:34:16.846Z"
+      },
       {
         "threadId": "mcp:96e149f4-05e9-4837-9266-bf8c67d6a48a",
         "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:96e149f4-05e9-4837-9266-bf8c67d6a48a",
@@ -574,11 +588,16 @@
         "branch": "world-import",
         "head": "7527654",
         "path": "worktree #1"
+      },
+      {
+        "branch": "milestone-1-detail-view",
+        "head": "876fc4e",
+        "path": "worktree #2"
       }
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-13T20:22:22.648Z",
+      "fetchedAt": "2026-12-13T20:32:22.848Z",
       "commits": [
         {
           "shortSha": "948a45e",
