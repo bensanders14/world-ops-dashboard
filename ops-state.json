@@ -1,0 +1,338 @@
+{
+  "mode": "pages_snapshot",
+  "generatedAt": "2026-12-13T18:29:37.495Z",
+  "machine": {
+    "hostname": "Home Workstation",
+    "platform": "win32"
+  },
+  "policy": {
+    "strictSubscriptionOnly": true,
+    "thresholds": {
+      "softLimitPercent": 88,
+      "hardLimitPercent": 96,
+      "resetBufferSeconds": 20
+    },
+    "watchdog": {
+      "autoResumeEnabled": false,
+      "autoFailoverEnabled": true,
+      "pollIntervalMs": 30000,
+      "maxConcurrentRuns": 3,
+      "resumeCooldownMinutes": 5
+    },
+    "pagesSync": {
+      "enabled": true,
+      "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
+      "lastPublishedAt": null,
+      "lastError": null
+    }
+  },
+  "watchdog": {
+    "startedAt": "2026-12-13T18:29:36.516Z",
+    "lastTickAt": "2026-12-13T18:29:37.013Z",
+    "ticks": 1,
+    "actionsTaken": 0,
+    "autoResumeEnabled": false,
+    "autoFailoverEnabled": true,
+    "logs": []
+  },
+  "providers": [
+    {
+      "id": "codex",
+      "displayName": "Codex (ChatGPT Plus)",
+      "planLabel": "ChatGPT Plus Monthly",
+      "enabled": true,
+      "status": "ready",
+      "health": "ready",
+      "maxUsedPercent": 13,
+      "headroomPercent": 87,
+      "activeRunCount": 0,
+      "windows": [
+        {
+          "id": "primary",
+          "kind": "session",
+          "label": "Session",
+          "usedPercent": 13,
+          "remainingPercent": 87,
+          "windowDurationMins": 300,
+          "resetsAt": "2026-12-13T22:08:12.000Z"
+        },
+        {
+          "id": "secondary",
+          "kind": "weekly",
+          "label": "Weekly",
+          "usedPercent": 2,
+          "remainingPercent": 98,
+          "windowDurationMins": 10080,
+          "resetsAt": "2026-12-20T17:08:12.000Z"
+        }
+      ],
+      "nextResetAt": "2026-12-13T22:08:12.000Z",
+      "checkedAt": "2026-12-13T18:27:52.691Z",
+      "allowedModels": [
+        "gpt-6.3-astra",
+        "gpt-6.2-sol",
+        "gpt-6.2-astra",
+        "gpt-6.1-terra",
+        "gpt-6.1-sol"
+      ],
+      "blockedModels": [],
+      "billingGuardrail": "Monthly flat plan. Do not set OPENAI_API_KEY."
+    },
+    {
+      "id": "claudeAgent",
+      "displayName": "Claude (Pro)",
+      "planLabel": "Claude Pro Monthly",
+      "enabled": true,
+      "status": "ready",
+      "health": "ready",
+      "maxUsedPercent": 0,
+      "headroomPercent": 100,
+      "activeRunCount": 0,
+      "windows": [
+        {
+          "id": "five_hour",
+          "kind": "session",
+          "label": "Session",
+          "usedPercent": 0,
+          "remainingPercent": 100,
+          "windowDurationMins": 300,
+          "resetsAt": null
+        },
+        {
+          "id": "seven_day",
+          "kind": "weekly",
+          "label": "Weekly",
+          "usedPercent": 0,
+          "remainingPercent": 100,
+          "windowDurationMins": 10080,
+          "resetsAt": "2026-12-19T22:00:00.000Z"
+        }
+      ],
+      "nextResetAt": "2026-12-19T22:00:00.000Z",
+      "checkedAt": "2026-12-13T18:27:54.301Z",
+      "allowedModels": [
+        "claude-opus-5-5",
+        "claude-sonnet-5-5",
+        "claude-haiku-5-5"
+      ],
+      "blockedModels": [
+        "claude-fable-5-2"
+      ],
+      "billingGuardrail": "Keep Extra Usage OFF in claude.ai/settings/billing. Fable 5.2 is blocked (bills extra usage on Pro)."
+    },
+    {
+      "id": "antigravity",
+      "displayName": "Antigravity (Gemini)",
+      "planLabel": "Google Account OAuth",
+      "enabled": true,
+      "status": "ready",
+      "health": "ready",
+      "maxUsedPercent": 0,
+      "headroomPercent": 100,
+      "activeRunCount": 0,
+      "windows": [],
+      "nextResetAt": null,
+      "checkedAt": "2026-12-13T18:29:18.074Z",
+      "allowedModels": [
+        "gemini-4-neon",
+        "gemini-4-carbon",
+        "gemini-4-hydrogen",
+        "gemini-pro-orchestrator-neon",
+        "gemini-pro-orchestrator"
+      ],
+      "blockedModels": [
+        "claude-opus-5-5",
+        "claude-sonnet-5-5"
+      ],
+      "billingGuardrail": "Personal OAuth quota only. Do not attach billed GCP API keys or run Claude/GPT pass-through models here."
+    },
+    {
+      "id": "cursor",
+      "displayName": "Grok Build",
+      "planLabel": "Grok Build Monthly",
+      "enabled": true,
+      "status": "ready",
+      "health": "ready",
+      "maxUsedPercent": 4.7,
+      "headroomPercent": 95.3,
+      "activeRunCount": 1,
+      "windows": [
+        {
+          "id": "autoPercentUsed",
+          "kind": "monthly",
+          "label": "Cursor Models",
+          "usedPercent": 4.7,
+          "remainingPercent": 95.3,
+          "windowDurationMins": 10080,
+          "resetsAt": "2026-12-20T17:29:29.764Z"
+        },
+        {
+          "id": "totalPercentUsed",
+          "kind": "monthly",
+          "label": "Overall",
+          "usedPercent": 4.7,
+          "remainingPercent": 95.3,
+          "windowDurationMins": 10080,
+          "resetsAt": "2026-12-20T17:29:29.764Z"
+        }
+      ],
+      "nextResetAt": "2026-12-20T17:29:29.764Z",
+      "checkedAt": "2026-12-13T18:29:26.991Z",
+      "allowedModels": [
+        "default",
+        "grok-4.7",
+        "grok-4.6",
+        "composer-2.5"
+      ],
+      "blockedModels": [
+        "claude-opus-5-5",
+        "claude-opus-5",
+        "claude-opus-4-8",
+        "gemini-4-neon"
+      ],
+      "billingGuardrail": "Keep On-Demand / Extra Usage OFF in account settings. Use native Grok/Composer models only; route Claude/Gemini through their own subscriptions."
+    }
+  ],
+  "recommendedTargets": {
+    "lead": {
+      "provider": "codex",
+      "model": "gpt-6.3-astra",
+      "options": {
+        "reasoningEffort": "medium"
+      },
+      "headroomPercent": 87
+    },
+    "builder": {
+      "provider": "claudeAgent",
+      "model": "claude-opus-5-5",
+      "options": {
+        "effort": "medium"
+      },
+      "headroomPercent": 100
+    },
+    "fast_builder": {
+      "provider": "claudeAgent",
+      "model": "claude-sonnet-5-5",
+      "options": {
+        "effort": "medium"
+      },
+      "headroomPercent": 100
+    },
+    "research": {
+      "provider": "antigravity",
+      "model": "gemini-4-neon",
+      "options": {
+        "thought_level": "high"
+      },
+      "headroomPercent": 100
+    },
+    "reviewer": {
+      "provider": "cursor",
+      "model": "grok-4.7",
+      "options": {},
+      "headroomPercent": 95.3
+    }
+  },
+  "t3": {
+    "server": {
+      "online": true,
+      "version": "0.1.16",
+      "startedAt": "2026-12-13T17:16:35.922Z"
+    },
+    "threads": [
+      {
+        "threadId": "1c95830a-81f5-432b-aac2-c8d6ab6b54ba",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/1c95830a-81f5-432b-aac2-c8d6ab6b54ba",
+        "projectTitle": "World",
+        "title": "Set Up Claude Login for T3",
+        "providerInstanceId": "cursor",
+        "model": "default",
+        "status": "running",
+        "runCount": 9,
+        "branch": "main",
+        "worktreePath": null,
+        "isSubagent": false,
+        "updatedAt": "2026-12-13T18:29:35.755Z"
+      }
+    ],
+    "scheduledTasks": [
+      {
+        "title": "World — daily agent orchestration research",
+        "enabled": true,
+        "modelSelection": {
+          "instanceId": "codex",
+          "model": "gpt-6.3-astra"
+        },
+        "nextRunAt": "2026-12-14T13:00:00.000Z",
+        "lastRunStatus": "never"
+      }
+    ]
+  },
+  "queue": [
+    {
+      "id": "task-audit-01",
+      "title": "Run independent 4-model architecture & historical coverage audit",
+      "role": "lead",
+      "status": "queued",
+      "priority": "high",
+      "useWorktree": false,
+      "assignedProvider": null,
+      "assignedModel": null,
+      "prompt": "(Prompt text hidden on public GitHub Pages view — open local dashboard or T3 Connect to edit)"
+    },
+    {
+      "id": "task-validation-02",
+      "title": "Add automated data integrity & build validation test suite",
+      "role": "builder",
+      "status": "queued",
+      "priority": "high",
+      "useWorktree": true,
+      "assignedProvider": null,
+      "assignedModel": null,
+      "prompt": "(Prompt text hidden on public GitHub Pages view — open local dashboard or T3 Connect to edit)"
+    },
+    {
+      "id": "task-research-03",
+      "title": "Research next Bronze Age civilization profile gaps from CIVILIZATION-CHECKLIST.md",
+      "role": "research",
+      "status": "queued",
+      "priority": "medium",
+      "useWorktree": false,
+      "assignedProvider": null,
+      "assignedModel": null,
+      "prompt": "(Prompt text hidden on public GitHub Pages view — open local dashboard or T3 Connect to edit)"
+    }
+  ],
+  "git": {
+    "owner": "bensanders14",
+    "repo": "World",
+    "htmlUrl": "https://github.com/bensanders14/World",
+    "previewUrl": "https://github.com/bensanders14/World-preview",
+    "previewLiveUrl": "https://bensanders14.github.io/World-preview/",
+    "currentBranch": "main",
+    "dirtyCount": 17,
+    "dirtySample": [],
+    "worktrees": [
+      {
+        "branch": "main",
+        "head": "53c10f7",
+        "path": "main checkout"
+      }
+    ],
+    "github": {
+      "connected": false,
+      "fetchedAt": null,
+      "commits": [
+        {
+          "shortSha": "53c10f7",
+          "message": "Initial commit",
+          "author": "bensanders14",
+          "date": "2026-11-22T13:21:12-06:00",
+          "url": "https://github.com/bensanders14/World/commit/53c10f71f53f0231aa0bdcf737666ec43829fffa"
+        }
+      ],
+      "pullRequests": [],
+      "branches": []
+    }
+  }
+}
