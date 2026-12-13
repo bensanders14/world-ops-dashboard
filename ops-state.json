@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-13T18:29:37.495Z",
+  "generatedAt": "2026-12-13T18:29:39.723Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -27,13 +27,20 @@
     }
   },
   "watchdog": {
-    "startedAt": "2026-12-13T18:29:36.516Z",
-    "lastTickAt": "2026-12-13T18:29:37.013Z",
-    "ticks": 1,
+    "startedAt": "2026-12-13T18:29:36.462Z",
+    "lastTickAt": null,
+    "ticks": 0,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
-    "logs": []
+    "logs": [
+      {
+        "at": "2026-12-13T18:29:38.701Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      }
+    ]
   },
   "providers": [
     {
@@ -130,9 +137,28 @@
       "maxUsedPercent": 0,
       "headroomPercent": 100,
       "activeRunCount": 0,
-      "windows": [],
-      "nextResetAt": null,
-      "checkedAt": "2026-12-13T18:29:18.074Z",
+      "windows": [
+        {
+          "id": "weekly",
+          "kind": "weekly",
+          "label": "Weekly (7d)",
+          "usedPercent": 0,
+          "remainingPercent": 100,
+          "windowDurationMins": 10080,
+          "resetsAt": "2026-12-20T18:29:39Z"
+        },
+        {
+          "id": "five_hour",
+          "kind": "session",
+          "label": "Session (5h)",
+          "usedPercent": 0,
+          "remainingPercent": 100,
+          "windowDurationMins": 300,
+          "resetsAt": "2026-12-13T23:29:39Z"
+        }
+      ],
+      "nextResetAt": "2026-12-13T23:29:39Z",
+      "checkedAt": "2026-12-13T18:29:38.421Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -320,19 +346,25 @@
       }
     ],
     "github": {
-      "connected": false,
-      "fetchedAt": null,
+      "connected": true,
+      "fetchedAt": "2026-12-13T18:29:39.310Z",
       "commits": [
         {
           "shortSha": "53c10f7",
           "message": "Initial commit",
           "author": "bensanders14",
-          "date": "2026-11-22T13:21:12-06:00",
+          "date": "2026-11-22T19:21:12Z",
           "url": "https://github.com/bensanders14/World/commit/53c10f71f53f0231aa0bdcf737666ec43829fffa"
         }
       ],
       "pullRequests": [],
-      "branches": []
+      "branches": [
+        {
+          "name": "main",
+          "sha": "53c10f7",
+          "protected": false
+        }
+      ]
     }
   }
 }
