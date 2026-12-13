@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-13T20:06:03.360Z",
+  "generatedAt": "2026-12-13T20:12:21.159Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -22,18 +22,24 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-13T20:02:04.896Z",
+      "lastPublishedAt": null,
       "lastError": null
     }
   },
   "watchdog": {
-    "startedAt": "2026-12-13T20:00:01.582Z",
-    "lastTickAt": "2026-12-13T20:06:02.558Z",
-    "ticks": 13,
+    "startedAt": "2026-12-13T20:12:20.033Z",
+    "lastTickAt": "2026-12-13T20:12:20.589Z",
+    "ticks": 1,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-13T20:06:05.551Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-13T20:02:04.897Z",
         "level": "info",
@@ -117,12 +123,6 @@
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
-      },
-      {
-        "at": "2026-12-13T18:52:24.215Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
       }
     ]
   },
@@ -134,16 +134,16 @@
       "enabled": true,
       "status": "ready",
       "health": "ready",
-      "maxUsedPercent": 13,
-      "headroomPercent": 87,
-      "activeRunCount": 0,
+      "maxUsedPercent": 14,
+      "headroomPercent": 86,
+      "activeRunCount": 1,
       "windows": [
         {
           "id": "primary",
           "kind": "session",
           "label": "Session",
-          "usedPercent": 13,
-          "remainingPercent": 87,
+          "usedPercent": 14,
+          "remainingPercent": 86,
           "windowDurationMins": 300,
           "resetsAt": "2026-12-13T22:08:12.000Z"
         },
@@ -158,7 +158,7 @@
         }
       ],
       "nextResetAt": "2026-12-13T22:08:12.000Z",
-      "checkedAt": "2026-12-13T18:50:16.816Z",
+      "checkedAt": "2026-12-13T20:12:07.604Z",
       "allowedModels": [
         "gpt-6.3-astra",
         "gpt-6.2-sol",
@@ -221,28 +221,9 @@
       "maxUsedPercent": 0,
       "headroomPercent": 100,
       "activeRunCount": 0,
-      "windows": [
-        {
-          "id": "weekly",
-          "kind": "weekly",
-          "label": "Weekly (7d)",
-          "usedPercent": 0,
-          "remainingPercent": 100,
-          "windowDurationMins": 10080,
-          "resetsAt": "2026-12-20T18:58:45Z"
-        },
-        {
-          "id": "five_hour",
-          "kind": "session",
-          "label": "Session (5h)",
-          "usedPercent": 0,
-          "remainingPercent": 100,
-          "windowDurationMins": 300,
-          "resetsAt": "2026-12-13T23:58:45Z"
-        }
-      ],
-      "nextResetAt": "2026-12-13T23:58:45Z",
-      "checkedAt": "2026-12-13T20:05:04.173Z",
+      "windows": [],
+      "nextResetAt": null,
+      "checkedAt": "2026-12-13T18:58:42.979Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -310,7 +291,7 @@
       "options": {
         "reasoningEffort": "medium"
       },
-      "headroomPercent": 87
+      "headroomPercent": 86
     },
     "builder": {
       "provider": "claudeAgent",
@@ -350,6 +331,20 @@
       "startedAt": "2026-12-13T18:31:41.840Z"
     },
     "threads": [
+      {
+        "threadId": "mcp:9d362b47-2ba2-4f3e-b91b-e0ee8bed74aa",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:9d362b47-2ba2-4f3e-b91b-e0ee8bed74aa",
+        "projectTitle": "World",
+        "title": "M1 detail view plan - Codex (lead)",
+        "providerInstanceId": "codex",
+        "model": "gpt-6.3-astra",
+        "status": "running",
+        "runCount": 1,
+        "branch": "backup/2026-12-13",
+        "worktreePath": null,
+        "isSubagent": false,
+        "updatedAt": "2026-12-13T20:12:11.346Z"
+      },
       {
         "threadId": "mcp:launch:8bb75dfb1900bcaec7eb94d6efa6546c97666a4e492b5679e372079eb1b3aaa5",
         "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:launch:8bb75dfb1900bcaec7eb94d6efa6546c97666a4e492b5679e372079eb1b3aaa5",
@@ -521,63 +516,26 @@
       }
     ],
     "github": {
-      "connected": true,
-      "fetchedAt": "2026-12-13T20:04:03.814Z",
+      "connected": false,
+      "fetchedAt": null,
       "commits": [
         {
-          "shortSha": "948a45e",
-          "message": "Merge pull request #1 from bensanders14/world-import",
+          "shortSha": "67eddd1",
+          "message": "Backup World atlas, ops dashboard, and tooling (2026-12-13)",
           "author": "bensanders14",
-          "date": "2026-12-13T20:03:51Z",
-          "url": "https://github.com/bensanders14/World/commit/948a45e8dfef68449b36301b532afe537501da98"
-        },
-        {
-          "shortSha": "7527654",
-          "message": "Import World atlas, ops dashboard, and tooling from backup/2026-12-13; store terrain-world.pmtiles in Git LFS",
-          "author": "bensanders14",
-          "date": "2026-12-13T20:02:22Z",
-          "url": "https://github.com/bensanders14/World/commit/752765431bfbbd9126120d1e9d4eb92a92a4b144"
+          "date": "2026-12-13T12:43:13-06:00",
+          "url": "https://github.com/bensanders14/World/commit/67eddd1e6d32d66faac06a5c5f2e9a4f2f335020"
         },
         {
           "shortSha": "53c10f7",
           "message": "Initial commit",
           "author": "bensanders14",
-          "date": "2026-11-22T19:21:12Z",
+          "date": "2026-11-22T13:21:12-06:00",
           "url": "https://github.com/bensanders14/World/commit/53c10f71f53f0231aa0bdcf737666ec43829fffa"
         }
       ],
-      "pullRequests": [
-        {
-          "number": 1,
-          "title": "Import World atlas, ops dashboard, and tooling; terrain file in Git LFS",
-          "state": "merged",
-          "draft": false,
-          "author": "bensanders14",
-          "headRef": "world-import",
-          "baseRef": "main",
-          "createdAt": "2026-12-13T20:03:45Z",
-          "updatedAt": "2026-12-13T20:03:52Z",
-          "mergedAt": "2026-12-13T20:03:52Z",
-          "url": "https://github.com/bensanders14/World/pull/1"
-        }
-      ],
-      "branches": [
-        {
-          "name": "backup/2026-12-13",
-          "sha": "67eddd1",
-          "protected": false
-        },
-        {
-          "name": "main",
-          "sha": "948a45e",
-          "protected": false
-        },
-        {
-          "name": "world-import",
-          "sha": "7527654",
-          "protected": false
-        }
-      ]
+      "pullRequests": [],
+      "branches": []
     }
   }
 }
