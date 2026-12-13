@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-13T20:40:22.472Z",
+  "generatedAt": "2026-12-13T20:42:22.490Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -22,18 +22,24 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-13T20:38:23.938Z",
+      "lastPublishedAt": "2026-12-13T20:40:23.940Z",
       "lastError": null
     }
   },
   "watchdog": {
     "startedAt": "2026-12-13T20:12:20.033Z",
-    "lastTickAt": "2026-12-13T20:40:21.651Z",
-    "ticks": 57,
+    "lastTickAt": "2026-12-13T20:42:21.684Z",
+    "ticks": 61,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-13T20:40:23.941Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-13T20:38:23.939Z",
         "level": "info",
@@ -117,12 +123,6 @@
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
-      },
-      {
-        "at": "2026-12-13T19:42:27.554Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
       }
     ]
   },
@@ -134,16 +134,16 @@
       "enabled": true,
       "status": "ready",
       "health": "ready",
-      "maxUsedPercent": 31,
-      "headroomPercent": 69,
-      "activeRunCount": 1,
+      "maxUsedPercent": 33,
+      "headroomPercent": 67,
+      "activeRunCount": 0,
       "windows": [
         {
           "id": "primary",
           "kind": "session",
           "label": "Session",
-          "usedPercent": 31,
-          "remainingPercent": 69,
+          "usedPercent": 33,
+          "remainingPercent": 67,
           "windowDurationMins": 300,
           "resetsAt": "2026-12-13T22:08:12.000Z"
         },
@@ -158,7 +158,7 @@
         }
       ],
       "nextResetAt": "2026-12-13T22:08:12.000Z",
-      "checkedAt": "2026-12-13T20:40:02.389Z",
+      "checkedAt": "2026-12-13T20:41:28.537Z",
       "allowedModels": [
         "gpt-6.3-astra",
         "gpt-6.2-sol",
@@ -242,7 +242,7 @@
         }
       ],
       "nextResetAt": "2026-12-13T23:58:45Z",
-      "checkedAt": "2026-12-13T20:39:23.021Z",
+      "checkedAt": "2026-12-13T20:41:23.389Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -310,7 +310,7 @@
       "options": {
         "reasoningEffort": "medium"
       },
-      "headroomPercent": 69
+      "headroomPercent": 67
     },
     "builder": {
       "provider": "claudeAgent",
@@ -357,12 +357,12 @@
         "title": "M1 civilization detail view - build (Codex)",
         "providerInstanceId": "codex",
         "model": "gpt-6.3-astra",
-        "status": "running",
+        "status": "completed",
         "runCount": 1,
         "branch": "milestone-1-detail-view",
         "worktreePath": "isolated",
         "isSubagent": false,
-        "updatedAt": "2026-12-13T20:40:20.491Z"
+        "updatedAt": "2026-12-13T20:41:28.668Z"
       },
       {
         "threadId": "mcp:96e149f4-05e9-4837-9266-bf8c67d6a48a",
@@ -591,13 +591,13 @@
       },
       {
         "branch": "milestone-1-detail-view",
-        "head": "6ae3580",
+        "head": "1b8d26b",
         "path": "worktree #2"
       }
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-13T20:38:22.914Z",
+      "fetchedAt": "2026-12-13T20:40:22.980Z",
       "commits": [
         {
           "shortSha": "948a45e",
