@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-13T19:12:22.965Z",
+  "generatedAt": "2026-12-13T19:14:23.000Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -22,18 +22,24 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-13T19:10:24.371Z",
+      "lastPublishedAt": "2026-12-13T19:12:24.198Z",
       "lastError": null
     }
   },
   "watchdog": {
     "startedAt": "2026-12-13T18:50:21.222Z",
-    "lastTickAt": "2026-12-13T19:12:22.570Z",
-    "ticks": 45,
+    "lastTickAt": "2026-12-13T19:14:22.590Z",
+    "ticks": 49,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-13T19:12:24.198Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-13T19:10:24.372Z",
         "level": "info",
@@ -118,7 +124,7 @@
       "health": "ready",
       "maxUsedPercent": 13,
       "headroomPercent": 87,
-      "activeRunCount": 1,
+      "activeRunCount": 0,
       "windows": [
         {
           "id": "primary",
@@ -200,16 +206,16 @@
       "enabled": true,
       "status": "ready",
       "health": "ready",
-      "maxUsedPercent": 0,
-      "headroomPercent": 100,
-      "activeRunCount": 1,
+      "maxUsedPercent": 1,
+      "headroomPercent": 99,
+      "activeRunCount": 0,
       "windows": [
         {
           "id": "weekly",
           "kind": "weekly",
           "label": "Weekly (7d)",
-          "usedPercent": 0,
-          "remainingPercent": 100,
+          "usedPercent": 1,
+          "remainingPercent": 99,
           "windowDurationMins": 10080,
           "resetsAt": "2026-12-20T18:58:45Z"
         },
@@ -217,14 +223,14 @@
           "id": "five_hour",
           "kind": "session",
           "label": "Session (5h)",
-          "usedPercent": 0,
-          "remainingPercent": 100,
+          "usedPercent": 1,
+          "remainingPercent": 99,
           "windowDurationMins": 300,
           "resetsAt": "2026-12-13T23:58:45Z"
         }
       ],
       "nextResetAt": "2026-12-13T23:58:45Z",
-      "checkedAt": "2026-12-13T19:12:07.765Z",
+      "checkedAt": "2026-12-13T19:14:02.095Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -316,7 +322,7 @@
       "options": {
         "thought_level": "high"
       },
-      "headroomPercent": 100
+      "headroomPercent": 99
     },
     "reviewer": {
       "provider": "cursor",
@@ -333,6 +339,34 @@
     },
     "threads": [
       {
+        "threadId": "mcp:launch:8bb75dfb1900bcaec7eb94d6efa6546c97666a4e492b5679e372079eb1b3aaa5",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:launch:8bb75dfb1900bcaec7eb94d6efa6546c97666a4e492b5679e372079eb1b3aaa5",
+        "projectTitle": "World",
+        "title": "Read-only World review (gemini-4-neon)",
+        "providerInstanceId": "antigravity",
+        "model": "gemini-4-neon",
+        "status": "interrupted",
+        "runCount": 1,
+        "branch": "backup/2026-12-13",
+        "worktreePath": null,
+        "isSubagent": false,
+        "updatedAt": "2026-12-13T19:13:00.352Z"
+      },
+      {
+        "threadId": "mcp:launch:ac3aaca539c067764385da5573ec591144bfc6c9c4d9707ada1e7c6cb4b4d463",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:launch:ac3aaca539c067764385da5573ec591144bfc6c9c4d9707ada1e7c6cb4b4d463",
+        "projectTitle": "World",
+        "title": "Read-only World review (gpt-6.3-astra)",
+        "providerInstanceId": "codex",
+        "model": "gpt-6.3-astra",
+        "status": "interrupted",
+        "runCount": 1,
+        "branch": "backup/2026-12-13",
+        "worktreePath": null,
+        "isSubagent": false,
+        "updatedAt": "2026-12-13T19:12:59.414Z"
+      },
+      {
         "threadId": "mcp:launch:8604514f403bd89b24b1d9d5948c8c37dd4749cedebf7078b6708ecbcfe8badb",
         "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:launch:8604514f403bd89b24b1d9d5948c8c37dd4749cedebf7078b6708ecbcfe8badb",
         "projectTitle": "World",
@@ -345,34 +379,6 @@
         "worktreePath": null,
         "isSubagent": false,
         "updatedAt": "2026-12-13T19:01:27.675Z"
-      },
-      {
-        "threadId": "mcp:launch:8bb75dfb1900bcaec7eb94d6efa6546c97666a4e492b5679e372079eb1b3aaa5",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:launch:8bb75dfb1900bcaec7eb94d6efa6546c97666a4e492b5679e372079eb1b3aaa5",
-        "projectTitle": "World",
-        "title": "Read-only World review (gemini-4-neon)",
-        "providerInstanceId": "antigravity",
-        "model": "gemini-4-neon",
-        "status": "running",
-        "runCount": 1,
-        "branch": "backup/2026-12-13",
-        "worktreePath": null,
-        "isSubagent": false,
-        "updatedAt": "2026-12-13T18:58:51.328Z"
-      },
-      {
-        "threadId": "mcp:launch:ac3aaca539c067764385da5573ec591144bfc6c9c4d9707ada1e7c6cb4b4d463",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:launch:ac3aaca539c067764385da5573ec591144bfc6c9c4d9707ada1e7c6cb4b4d463",
-        "projectTitle": "World",
-        "title": "Read-only World review (gpt-6.3-astra)",
-        "providerInstanceId": "codex",
-        "model": "gpt-6.3-astra",
-        "status": "running",
-        "runCount": 1,
-        "branch": "backup/2026-12-13",
-        "worktreePath": null,
-        "isSubagent": false,
-        "updatedAt": "2026-12-13T18:58:48.636Z"
       },
       {
         "threadId": "1c95830a-81f5-432b-aac2-c8d6ab6b54ba",
@@ -455,7 +461,7 @@
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-13T19:12:19.612Z",
+      "fetchedAt": "2026-12-13T19:13:49.629Z",
       "commits": [
         {
           "shortSha": "53c10f7",
