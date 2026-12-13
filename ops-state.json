@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-13T22:28:05.350Z",
+  "generatedAt": "2026-12-13T22:28:55.294Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -38,10 +38,10 @@
   "resources": {
     "cpuAvgPercent": null,
     "cpuWindowSeconds": 0,
-    "availableMemoryMb": 1559,
+    "availableMemoryMb": 1549,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-13T22:28:04.923Z",
+    "sampledAt": "2026-12-13T22:28:54.865Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1536,
@@ -49,13 +49,19 @@
     "guardReasons": []
   },
   "watchdog": {
-    "startedAt": "2026-12-13T22:28:04.487Z",
-    "lastTickAt": "2026-12-13T22:28:04.931Z",
+    "startedAt": "2026-12-13T22:28:54.431Z",
+    "lastTickAt": "2026-12-13T22:28:54.874Z",
     "ticks": 1,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-13T22:28:06.850Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-13T22:27:31.220Z",
         "level": "info",
@@ -136,12 +142,6 @@
       },
       {
         "at": "2026-12-13T20:14:23.533Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
-      },
-      {
-        "at": "2026-12-13T20:12:23.082Z",
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
@@ -579,7 +579,7 @@
     "previewUrl": "https://github.com/bensanders14/World-preview",
     "previewLiveUrl": "https://bensanders14.github.io/World-preview/",
     "currentBranch": "backup/2026-12-13",
-    "dirtyCount": 8,
+    "dirtyCount": 9,
     "dirtySample": [],
     "worktrees": [
       {
