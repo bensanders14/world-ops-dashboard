@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-13T20:16:22.253Z",
+  "generatedAt": "2026-12-13T20:18:22.117Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -22,18 +22,24 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-13T20:14:23.533Z",
+      "lastPublishedAt": "2026-12-13T20:16:26.933Z",
       "lastError": null
     }
   },
   "watchdog": {
     "startedAt": "2026-12-13T20:12:20.033Z",
-    "lastTickAt": "2026-12-13T20:16:21.250Z",
-    "ticks": 9,
+    "lastTickAt": "2026-12-13T20:18:21.278Z",
+    "ticks": 13,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-13T20:16:26.934Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-13T20:14:23.533Z",
         "level": "info",
@@ -114,12 +120,6 @@
       },
       {
         "at": "2026-12-13T19:10:24.372Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
-      },
-      {
-        "at": "2026-12-13T19:08:24.212Z",
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
@@ -242,7 +242,7 @@
         }
       ],
       "nextResetAt": "2026-12-13T23:58:45Z",
-      "checkedAt": "2026-12-13T20:15:22.827Z",
+      "checkedAt": "2026-12-13T20:17:22.695Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -265,7 +265,7 @@
       "health": "ready",
       "maxUsedPercent": 5.8,
       "headroomPercent": 94.2,
-      "activeRunCount": 2,
+      "activeRunCount": 1,
       "windows": [
         {
           "id": "autoPercentUsed",
@@ -351,20 +351,6 @@
     },
     "threads": [
       {
-        "threadId": "mcp:fc6af8b0-9beb-46fa-a4f7-5fd11d4b8d22",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:fc6af8b0-9beb-46fa-a4f7-5fd11d4b8d22",
-        "projectTitle": "World",
-        "title": "M1 detail view plan - Neon cross-check",
-        "providerInstanceId": "cursor",
-        "model": "gemini-4-neon",
-        "status": "running",
-        "runCount": 1,
-        "branch": "backup/2026-12-13",
-        "worktreePath": null,
-        "isSubagent": false,
-        "updatedAt": "2026-12-13T20:16:21.319Z"
-      },
-      {
         "threadId": "mcp:26dfb7be-afa8-4322-a5af-76cf9c511a2f",
         "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:26dfb7be-afa8-4322-a5af-76cf9c511a2f",
         "projectTitle": "World",
@@ -376,7 +362,21 @@
         "branch": "backup/2026-12-13",
         "worktreePath": null,
         "isSubagent": false,
-        "updatedAt": "2026-12-13T20:16:21.307Z"
+        "updatedAt": "2026-12-13T20:17:01.261Z"
+      },
+      {
+        "threadId": "mcp:fc6af8b0-9beb-46fa-a4f7-5fd11d4b8d22",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:fc6af8b0-9beb-46fa-a4f7-5fd11d4b8d22",
+        "projectTitle": "World",
+        "title": "M1 detail view plan - Neon cross-check",
+        "providerInstanceId": "cursor",
+        "model": "gemini-4-neon",
+        "status": "failed",
+        "runCount": 1,
+        "branch": "backup/2026-12-13",
+        "worktreePath": null,
+        "isSubagent": false,
+        "updatedAt": "2026-12-13T20:16:21.876Z"
       },
       {
         "threadId": "mcp:9d362b47-2ba2-4f3e-b91b-e0ee8bed74aa",
@@ -564,7 +564,7 @@
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-13T20:14:22.551Z",
+      "fetchedAt": "2026-12-13T20:16:25.536Z",
       "commits": [
         {
           "shortSha": "948a45e",
