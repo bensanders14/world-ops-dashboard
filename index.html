@@ -1,0 +1,1049 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#0b0f17" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <title>World — Ops Control Room</title>
+  <style>
+    :root {
+      --bg: #0b0f17;
+      --bg-elev: #121826;
+      --bg-card: #161e2e;
+      --bg-hover: #1d273b;
+      --border: #263249;
+      --text: #e6edf7;
+      --muted: #8fa1bf;
+      --accent: #38bdf8;
+      --accent-soft: rgba(56, 189, 248, 0.14);
+      --ok: #22c55e;
+      --ok-soft: rgba(34, 197, 94, 0.14);
+      --warn: #f59e0b;
+      --warn-soft: rgba(245, 158, 11, 0.15);
+      --bad: #ef4444;
+      --bad-soft: rgba(239, 68, 68, 0.16);
+      --radius: 12px;
+      --font: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, sans-serif;
+      --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: var(--font);
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.45;
+      font-size: 14px;
+      -webkit-tap-highlight-color: transparent;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .shell {
+      max-width: 1460px;
+      margin: 0 auto;
+      padding: 16px 18px 80px;
+    }
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      align-items: center;
+      justify-content: space-between;
+      padding: 13px 16px;
+      background: var(--bg-elev);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      margin-bottom: 16px;
+    }
+    .brand { display: flex; align-items: center; gap: 11px; }
+    .pulse {
+      width: 11px; height: 11px; border-radius: 999px; flex-shrink: 0;
+      background: var(--ok);
+      box-shadow: 0 0 0 0 rgba(34,197,94,0.65);
+      animation: pulse 2s infinite;
+    }
+    .pulse.static { background: var(--accent); animation: none; }
+    .pulse.offline { background: var(--bad); animation: none; }
+    @keyframes pulse {
+      0% { box-shadow: 0 0 0 0 rgba(34,197,94,0.65); }
+      70% { box-shadow: 0 0 0 10px rgba(34,197,94,0); }
+      100% { box-shadow: 0 0 0 0 rgba(34,197,94,0); }
+    }
+    h1 { margin: 0; font-size: 17px; font-weight: 700; letter-spacing: -0.01em; }
+    .subtitle { color: var(--muted); font-size: 12px; }
+    .header-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 7px; }
+    .pill {
+      display: inline-flex; align-items: center; gap: 6px;
+      padding: 5px 10px; border-radius: 999px;
+      font-size: 12px; font-weight: 600;
+      border: 1px solid var(--border);
+      background: var(--bg-card);
+    }
+    .pill.ok { color: var(--ok); border-color: rgba(34,197,94,0.4); background: var(--ok-soft); }
+    .pill.warn { color: var(--warn); border-color: rgba(245,158,11,0.4); background: var(--warn-soft); }
+    .pill.bad { color: var(--bad); border-color: rgba(239,68,68,0.45); background: var(--bad-soft); }
+    .pill.info { color: var(--accent); border-color: rgba(56,189,248,0.4); background: var(--accent-soft); }
+
+    button {
+      font-family: inherit; font-size: 12px; font-weight: 600;
+      color: var(--text); background: var(--bg-card);
+      border: 1px solid var(--border); border-radius: 8px;
+      padding: 7px 12px; cursor: pointer;
+      transition: background 0.15s, border-color 0.15s;
+    }
+    button:hover { background: var(--bg-hover); border-color: var(--accent); }
+    button.primary { background: #0284c7; border-color: #0ea5e9; color: #fff; }
+    button.primary:hover { background: #0369a1; }
+    button.danger { border-color: rgba(239,68,68,0.5); color: #fca5a5; }
+    button.toggle-on { background: var(--ok-soft); border-color: var(--ok); color: #86efac; }
+    button:disabled { opacity: 0.45; cursor: not-allowed; }
+
+    .section-title {
+      font-size: 11px; text-transform: uppercase; letter-spacing: 0.08em;
+      color: var(--muted); font-weight: 700; margin: 0 0 10px;
+      display: flex; align-items: center; justify-content: space-between; gap: 8px;
+    }
+
+    .kpi-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin-bottom: 16px; }
+    .provider-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin-bottom: 16px; }
+    .main-grid { display: grid; grid-template-columns: 1.3fr 1fr; gap: 16px; margin-bottom: 16px; }
+    .card {
+      background: var(--bg-elev);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 15px 16px;
+    }
+    .kpi-val { font-size: 22px; font-weight: 700; margin-top: 4px; }
+    .kpi-sub { font-size: 12px; color: var(--muted); margin-top: 2px; }
+
+    .provider-card {
+      background: var(--bg-elev);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 13px 14px;
+      display: flex; flex-direction: column; gap: 9px;
+    }
+    .provider-card.rate_limited { border-color: var(--bad); }
+    .provider-card.warning { border-color: var(--warn); }
+    .provider-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; }
+    .provider-name { font-weight: 700; font-size: 14px; }
+    .provider-plan { font-size: 11px; color: var(--muted); }
+    .bar-row { display: flex; flex-direction: column; gap: 4px; }
+    .bar-meta { display: flex; justify-content: space-between; font-size: 11px; color: var(--muted); }
+    .bar-track { height: 7px; border-radius: 999px; background: #0c1220; border: 1px solid var(--border); overflow: hidden; }
+    .bar-fill { height: 100%; border-radius: 999px; background: var(--ok); transition: width 0.35s ease; }
+    .bar-fill.warn { background: var(--warn); }
+    .bar-fill.bad { background: var(--bad); }
+    .guardrail { font-size: 11px; color: var(--muted); background: rgba(255,255,255,0.03); border: 1px dashed var(--border); border-radius: 8px; padding: 6px 8px; }
+    .model-chips { display: flex; flex-wrap: wrap; gap: 4px; }
+    .chip { font-family: var(--mono); font-size: 10px; padding: 2px 6px; border-radius: 5px; background: var(--bg-card); border: 1px solid var(--border); color: var(--text); }
+    .chip.blocked { color: #fca5a5; border-color: rgba(239,68,68,0.45); background: var(--bad-soft); text-decoration: line-through; }
+
+    .list { display: flex; flex-direction: column; gap: 8px; }
+    .row-item { background: var(--bg-card); border: 1px solid var(--border); border-radius: 10px; padding: 10px 12px; display: flex; flex-direction: column; gap: 6px; }
+    .row-top { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; }
+    .row-title { font-weight: 600; font-size: 13px; }
+    .row-meta { display: flex; flex-wrap: wrap; gap: 8px; font-size: 11px; color: var(--muted); align-items: center; }
+    .mono { font-family: var(--mono); }
+
+    .tabs { display: flex; gap: 6px; margin-bottom: 10px; flex-wrap: wrap; }
+    .tab { padding: 5px 10px; font-size: 12px; border-radius: 7px; }
+    .tab.active { background: var(--accent-soft); border-color: var(--accent); color: var(--accent); }
+
+    input, select, textarea {
+      font-family: inherit; font-size: 13px; color: var(--text);
+      background: var(--bg); border: 1px solid var(--border);
+      border-radius: 8px; padding: 8px 10px; width: 100%;
+    }
+    textarea { resize: vertical; min-height: 60px; }
+    .checkbox-row { display: flex; align-items: center; justify-content: space-between; gap: 10px; font-size: 12px; color: var(--muted); flex-wrap: wrap; }
+    .checkbox-row label { display: inline-flex; align-items: center; gap: 6px; cursor: pointer; }
+    .checkbox-row input[type="checkbox"] { width: auto; }
+
+    /* Prompt & Chat Studio */
+    .prompt-studio { margin-bottom: 16px; }
+    .prompt-controls { display: grid; grid-template-columns: 1.4fr 1fr auto; gap: 8px; margin-bottom: 10px; }
+    .chat-feed {
+      max-height: 260px; overflow-y: auto; display: flex; flex-direction: column; gap: 8px;
+      padding: 10px; background: var(--bg); border: 1px solid var(--border); border-radius: 10px;
+      margin-bottom: 10px;
+    }
+    .msg { padding: 8px 11px; border-radius: 9px; font-size: 12.5px; white-space: pre-wrap; word-break: break-word; }
+    .msg.user { background: var(--accent-soft); border: 1px solid rgba(56,189,248,0.3); align-self: flex-end; max-width: 90%; }
+    .msg.assistant { background: var(--bg-card); border: 1px solid var(--border); align-self: flex-start; max-width: 96%; }
+    .msg-role { font-size: 10px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); margin-bottom: 3px; font-weight: 700; }
+    .composer-row { display: grid; grid-template-columns: 1fr auto; gap: 8px; align-items: end; }
+
+    form.queue-form { display: grid; grid-template-columns: 1fr 130px 110px auto; gap: 8px; margin-bottom: 12px; }
+    form.queue-form textarea, form.queue-form .checkbox-row { grid-column: 1 / -1; }
+
+    .log-list { max-height: 210px; overflow-y: auto; display: flex; flex-direction: column; gap: 6px; }
+    .log-entry { font-size: 11px; padding: 6px 8px; border-radius: 7px; background: var(--bg-card); border-left: 3px solid var(--accent); }
+    .log-entry.success { border-left-color: var(--ok); }
+    .log-entry.warn { border-left-color: var(--warn); }
+    .log-entry.error { border-left-color: var(--bad); }
+
+    .modal-backdrop {
+      position: fixed; inset: 0; background: rgba(5, 8, 15, 0.78);
+      display: none; align-items: center; justify-content: center; padding: 16px; z-index: 200;
+    }
+    .modal-backdrop.open { display: flex; }
+    .modal {
+      background: var(--bg-elev); border: 1px solid var(--border); border-radius: 14px;
+      padding: 18px; max-width: 520px; width: 100%; display: flex; flex-direction: column; gap: 12px;
+    }
+    .code-box {
+      font-family: var(--mono); font-size: 11px; background: var(--bg);
+      border: 1px solid var(--border); border-radius: 8px; padding: 9px 10px;
+      word-break: break-all; user-select: all;
+    }
+
+    .mobile-nav {
+      display: none;
+      position: fixed; bottom: 0; left: 0; right: 0;
+      background: rgba(18, 24, 38, 0.96); backdrop-filter: blur(10px);
+      border-top: 1px solid var(--border);
+      padding: 6px 6px calc(6px + env(safe-area-inset-bottom));
+      z-index: 150;
+      grid-template-columns: repeat(5, 1fr); gap: 4px;
+    }
+    .mobile-nav button {
+      border: 0; background: transparent; padding: 8px 4px; font-size: 11px;
+      color: var(--muted); border-radius: 8px;
+    }
+    .mobile-nav button.active { background: var(--accent-soft); color: var(--accent); }
+
+    .toast {
+      position: fixed; bottom: 72px; right: 16px;
+      background: var(--bg-card); border: 1px solid var(--accent);
+      padding: 10px 14px; border-radius: 10px; font-size: 12px;
+      box-shadow: 0 12px 30px rgba(0,0,0,0.45);
+      display: none; z-index: 250;
+    }
+
+    @media (max-width: 1120px) {
+      .kpi-grid, .provider-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .main-grid { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 720px) {
+      .shell { padding: 12px 12px 86px; }
+      .kpi-grid, .provider-grid { grid-template-columns: 1fr; }
+      .prompt-controls, form.queue-form, .composer-row { grid-template-columns: 1fr; }
+      .mobile-nav { display: grid; }
+      [data-mobile-section] { display: none; }
+      [data-mobile-section].mobile-active { display: block; }
+      .provider-grid.mobile-active { display: grid; }
+    }
+  </style>
+</head>
+<body>
+  <div class="shell">
+    <header>
+      <div class="brand">
+        <div id="connPulse" class="pulse"></div>
+        <div>
+          <h1>World — Ops Control Room</h1>
+          <div id="subHeader" class="subtitle">Connecting to World Ops state…</div>
+        </div>
+      </div>
+      <div class="header-actions">
+        <span id="modeBadge" class="pill ok">Monthly Subscriptions Only</span>
+        <button id="watchdogBtn" class="live-only" onclick="toggleWatchdog()">24/7 Auto-Resume: OFF</button>
+        <button id="pairBtn" class="live-only" onclick="openMobileModal()">Phone &amp; Remote</button>
+        <button id="pagesSyncBtn" class="live-only" onclick="syncPagesNow()">Sync GitHub Pages</button>
+        <a id="t3ConnectLink" class="pill info" href="https://app.t3.codes" target="_blank" rel="noreferrer">T3 Mobile ↗</a>
+        <a id="ghHeaderLink" class="pill" href="https://github.com/bensanders14/World" target="_blank" rel="noreferrer">GitHub ↗</a>
+        <button onclick="manualRefresh()">Refresh</button>
+      </div>
+    </header>
+
+    <section class="kpi-grid" id="kpiGrid"></section>
+
+    <!-- Prompt & Interact Studio (Works on Desktop & Phone!) -->
+    <section class="card prompt-studio mobile-active" data-mobile-section="prompt">
+      <div class="section-title">
+        <span>Prompt &amp; Interact with T3 Agents (Subscription-Only)</span>
+        <span id="promptModeHint" class="mono"></span>
+      </div>
+      <div id="staticPromptNotice" style="display:none;margin-bottom:10px;" class="guardrail">
+        Viewing live sanitized snapshot on <strong>GitHub Pages</strong> (read-only away from home). Tap
+        <a href="https://app.t3.codes" target="_blank" rel="noreferrer"><strong>Open T3 Connect ↗</strong></a>
+        (or any thread's <em>Open in T3</em> button) to prompt agents from your phone anywhere, or open your LAN/Tailscale dashboard URL for direct control here.
+      </div>
+      <div id="livePromptBox">
+        <div class="prompt-controls">
+          <select id="promptThreadSelect" onchange="onSelectPromptThread()">
+            <option value="__new__">+ Start New T3 Thread</option>
+          </select>
+          <select id="promptModelSelect">
+            <option value="auto">Auto (Best Healthy Subscription)</option>
+            <option value="codex|gpt-6.3-astra">Codex • GPT-6.3 Astra</option>
+            <option value="claudeAgent|claude-opus-5-5">Claude Pro • Opus 5.5</option>
+            <option value="claudeAgent|claude-sonnet-5-5">Claude Pro • Sonnet 5.5</option>
+            <option value="antigravity|gemini-4-neon">Antigravity • Gemini 4 Neon</option>
+            <option value="cursor|grok-4.7">Grok Build • Grok 4.7</option>
+            <option value="cursor|composer-2.5">Grok Build • Composer 2.5</option>
+          </select>
+          <button type="button" onclick="loadThreadMessages()">Reload Chat</button>
+        </div>
+        <div id="chatFeed" class="chat-feed">
+          <div class="subtitle">Select an active thread above to read recent messages, or start a new thread below.</div>
+        </div>
+        <div class="composer-row">
+          <textarea id="promptInput" placeholder="Prompt your World agents from desktop or phone… (Ctrl+Enter to send)"></textarea>
+          <button id="sendPromptBtn" class="primary" style="height:60px;min-width:110px;" onclick="sendDirectPrompt()">Send Prompt</button>
+        </div>
+        <div class="checkbox-row" style="margin-top:8px;">
+          <label id="newThreadWtWrap"><input id="promptWorktree" type="checkbox" /> Isolate new thread in a Git worktree</label>
+          <a id="openThreadInT3" href="https://app.t3.codes" target="_blank" rel="noreferrer" class="mono">Open in T3 Connect ↗</a>
+        </div>
+      </div>
+    </section>
+
+    <div data-mobile-section="quotas">
+      <div class="section-title">
+        <span>Subscription Quotas &amp; Rate-Limit Recovery (Zero Extra Billing)</span>
+        <span id="nextResetBadge" class="mono"></span>
+      </div>
+      <section class="provider-grid" id="providerGrid"></section>
+    </div>
+
+    <section class="main-grid">
+      <div class="card" data-mobile-section="agents">
+        <div class="section-title">
+          <span>Active &amp; Recent T3 Agents / Threads</span>
+          <span id="threadCountBadge" class="mono"></span>
+        </div>
+        <div id="threadsList" class="list"></div>
+      </div>
+
+      <div class="card" data-mobile-section="github">
+        <div class="section-title">
+          <span>GitHub Repository — Commits, PRs / MRs &amp; Worktrees</span>
+          <span id="ghSyncBadge" class="mono"></span>
+        </div>
+        <div id="ghLinksStrip" class="row-meta" style="margin-bottom:10px;"></div>
+        <div class="tabs">
+          <button class="tab active" data-tab="prs" onclick="switchGhTab('prs')">PRs / MRs (<span id="prCount">0</span>)</button>
+          <button class="tab" data-tab="commits" onclick="switchGhTab('commits')">Commits (<span id="commitCount">0</span>)</button>
+          <button class="tab" data-tab="worktrees" onclick="switchGhTab('worktrees')">Worktrees (<span id="wtCount">0</span>)</button>
+        </div>
+        <div id="ghTabBody" class="list"></div>
+      </div>
+    </section>
+
+    <section class="main-grid" data-mobile-section="queue">
+      <div class="card">
+        <div class="section-title">
+          <span>24/7 Continuous Task Queue</span>
+          <span id="queueCountBadge" class="mono"></span>
+        </div>
+        <form id="queueForm" class="queue-form live-only" onsubmit="addTask(event)">
+          <input id="taskTitle" placeholder="Task title (e.g., Expand Minoan Crete timeline)" required />
+          <select id="taskRole">
+            <option value="builder">Role: Builder</option>
+            <option value="lead">Role: Lead / Audit</option>
+            <option value="fast_builder">Role: Fast Builder</option>
+            <option value="research">Role: Research / Docs</option>
+            <option value="reviewer">Role: QA / Reviewer</option>
+          </select>
+          <select id="taskPriority">
+            <option value="high">High</option>
+            <option value="medium" selected>Medium</option>
+            <option value="low">Low</option>
+          </select>
+          <button type="submit" class="primary">+ Queue</button>
+          <textarea id="taskPrompt" placeholder="Full brief (context, files, DONE WHEN, DO NOT)..." required></textarea>
+          <div class="checkbox-row">
+            <label><input id="taskWorktree" type="checkbox" checked /> Run in isolated Git worktree</label>
+            <span id="recommendedHint" class="mono"></span>
+          </div>
+        </form>
+        <div id="queueList" class="list"></div>
+      </div>
+
+      <div class="card">
+        <div class="section-title">
+          <span>Scheduled Tasks &amp; 24/7 Watchdog Log</span>
+          <span id="watchdogMeta" class="mono"></span>
+        </div>
+        <div id="scheduledList" class="list" style="margin-bottom:14px;"></div>
+        <div class="section-title" style="margin-top:8px;">
+          <span>Zero-Token Watchdog Events</span>
+          <span class="mono">0 LLM tokens</span>
+        </div>
+        <div id="watchdogLog" class="log-list"></div>
+      </div>
+    </section>
+  </div>
+
+  <!-- Mobile Bottom Navigation -->
+  <nav class="mobile-nav" aria-label="Dashboard sections">
+    <button class="active" data-mnav="prompt" onclick="switchMobileSection('prompt')">Prompt</button>
+    <button data-mnav="agents" onclick="switchMobileSection('agents')">Agents</button>
+    <button data-mnav="quotas" onclick="switchMobileSection('quotas')">Quotas</button>
+    <button data-mnav="github" onclick="switchMobileSection('github')">GitHub</button>
+    <button data-mnav="queue" onclick="switchMobileSection('queue')">Queue</button>
+  </nav>
+
+  <!-- Phone & Remote Access Modal -->
+  <div id="mobileModal" class="modal-backdrop" onclick="if(event.target===this)closeMobileModal()">
+    <div class="modal">
+      <div class="row-top">
+        <div class="row-title" style="font-size:16px;">Phone &amp; Away-From-Home Access</div>
+        <button onclick="closeMobileModal()">Close</button>
+      </div>
+      <div class="subtitle"><strong>1. Home Wi-Fi (Full Live Dashboard + Direct Prompting):</strong></div>
+      <div id="lanPairBox" class="code-box">Loading…</div>
+      <div class="row-meta">
+        <button class="primary" onclick="copyText('lanPairBox')">Copy 1-Tap Phone Pairing Link</button>
+        <span id="lanListenHint"></span>
+      </div>
+      <div class="subtitle"><strong>2. Away From Home — View Anytime (GitHub Pages):</strong></div>
+      <div id="pagesUrlBox" class="code-box">https://bensanders14.github.io/world-ops-dashboard/</div>
+      <div class="subtitle"><strong>3. Away From Home — Full Prompting &amp; Diffs (T3 Connect):</strong><br/>Run <span class="mono">t3 up --connect</span> once in PowerShell, then open <a href="https://app.t3.codes" target="_blank" rel="noreferrer">app.t3.codes</a> on your phone.</div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast"></div>
+
+  <script>
+    let currentState = null;
+    let isStaticMode = false;
+    let activeGhTab = "prs";
+    let selectedThreadId = "__new__";
+
+    function esc(s) {
+      return String(s ?? "")
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
+    }
+
+    function showToast(msg) {
+      const el = document.getElementById("toast");
+      el.textContent = msg;
+      el.style.display = "block";
+      clearTimeout(showToast._t);
+      showToast._t = setTimeout(() => (el.style.display = "none"), 3600);
+    }
+
+    function fmtRelTime(iso) {
+      if (!iso) return "—";
+      const diffSec = Math.round((Date.now() - Date.parse(iso)) / 1000);
+      if (Number.isNaN(diffSec)) return "—";
+      if (Math.abs(diffSec) < 60) return diffSec >= 0 ? `${diffSec}s ago` : `in ${-diffSec}s`;
+      const mins = Math.round(diffSec / 60);
+      if (Math.abs(mins) < 60) return mins >= 0 ? `${mins}m ago` : `in ${-mins}m`;
+      const hrs = Math.round(mins / 60);
+      if (Math.abs(hrs) < 48) return hrs >= 0 ? `${hrs}h ago` : `in ${-hrs}h`;
+      const days = Math.round(hrs / 24);
+      return days >= 0 ? `${days}d ago` : `in ${-days}d`;
+    }
+
+    function fmtCountdown(iso) {
+      if (!iso) return "n/a";
+      const ms = Date.parse(iso) - Date.now();
+      if (Number.isNaN(ms)) return "n/a";
+      if (ms <= 0) return "Ready now";
+      const s = Math.floor(ms / 1000);
+      const d = Math.floor(s / 86400);
+      const h = Math.floor((s % 86400) / 3600);
+      const m = Math.floor((s % 3600) / 60);
+      if (d > 0) return `${d}d ${h}h`;
+      return `${h}h ${m}m`;
+    }
+
+    function statusClass(status) {
+      if (["running", "starting", "preparing", "ready", "merged", "open", "completed", "success"].includes(status)) return "ok";
+      if (["queued", "waiting", "warning", "idle"].includes(status)) return "warn";
+      if (["failed", "rate_limited", "offline", "error"].includes(status)) return "bad";
+      return "info";
+    }
+
+    function switchMobileSection(name) {
+      document.querySelectorAll("[data-mobile-section]").forEach((el) => {
+        el.classList.toggle("mobile-active", el.dataset.mobileSection === name);
+      });
+      document.querySelectorAll("[data-mnav]").forEach((el) => {
+        el.classList.toggle("active", el.dataset.mnav === name);
+      });
+    }
+
+    function applyModeVisibility() {
+      document.querySelectorAll(".live-only").forEach((el) => {
+        el.style.display = isStaticMode ? "none" : "";
+      });
+      document.getElementById("staticPromptNotice").style.display = isStaticMode ? "block" : "none";
+      document.getElementById("livePromptBox").style.display = isStaticMode ? "none" : "block";
+    }
+
+    function render(state) {
+      currentState = state;
+      isStaticMode = state.mode === "pages_snapshot";
+      applyModeVisibility();
+
+      const pulse = document.getElementById("connPulse");
+      pulse.className = "pulse " + (isStaticMode ? "static" : state.t3.server?.online ? "" : "offline");
+
+      document.getElementById("subHeader").textContent = isStaticMode
+        ? `GitHub Pages Remote Snapshot • Synced ${fmtRelTime(state.generatedAt)} (${new Date(state.generatedAt).toLocaleString()})`
+        : `${state.machine.hostname} • T3 v${state.t3.server?.version || "?"} ${state.t3.server?.online ? "ONLINE" : "OFFLINE"} • ${new Date(state.generatedAt).toLocaleTimeString()}`;
+
+      document.getElementById("modeBadge").textContent = isStaticMode
+        ? "GitHub Pages • Remote View"
+        : "Monthly Subscriptions Only";
+
+      if (!isStaticMode) {
+        const wdBtn = document.getElementById("watchdogBtn");
+        const wdOn = state.watchdog.autoResumeEnabled;
+        wdBtn.textContent = `24/7 Auto-Resume: ${wdOn ? "ON" : "OFF"}`;
+        wdBtn.className = "live-only " + (wdOn ? "toggle-on" : "");
+      }
+
+      document.getElementById("ghHeaderLink").href = state.git.htmlUrl;
+      document.getElementById("ghHeaderLink").textContent = `${state.git.owner}/${state.git.repo} ↗`;
+
+      // Thread selector for Prompt Studio
+      const sel = document.getElementById("promptThreadSelect");
+      const prevVal = sel.value;
+      const optionsHtml =
+        `<option value="__new__">+ Start New T3 Thread</option>` +
+        state.t3.threads
+          .map(
+            (t) =>
+              `<option value="${esc(t.threadId)}">[${esc(t.status)}] ${esc(t.title)} (${esc(t.providerInstanceId)}/${esc(t.model)})</option>`
+          )
+          .join("");
+      sel.innerHTML = optionsHtml;
+      if ([...sel.options].some((o) => o.value === prevVal)) {
+        sel.value = prevVal;
+      } else if (state.t3.threads.length > 0 && selectedThreadId === "__new__" && !sel.dataset.initialized) {
+        sel.value = state.t3.threads[0].threadId;
+        selectedThreadId = sel.value;
+        sel.dataset.initialized = "1";
+        if (!isStaticMode) loadThreadMessages();
+      }
+      updatePromptHelperUI();
+
+      // KPIs
+      const runningThreads = state.t3.threads.filter((t) => ["running", "starting", "preparing", "queued"].includes(t.status));
+      const readyProviders = state.providers.filter((p) => p.health === "ready").length;
+      const openPrs = state.git.github.pullRequests.filter((p) => p.state === "open").length;
+      const queuedCount = state.queue.filter((q) => q.status === "queued" || q.status === "rate_limited").length;
+
+      document.getElementById("kpiGrid").innerHTML = `
+        <div class="card">
+          <div class="section-title">Active Agents</div>
+          <div class="kpi-val">${runningThreads.length} <span style="font-size:13px;color:var(--muted)">/ ${state.policy.watchdog.maxConcurrentRuns} max</span></div>
+          <div class="kpi-sub">${state.t3.threads.length} T3 threads tracked</div>
+        </div>
+        <div class="card">
+          <div class="section-title">Healthy Subscriptions</div>
+          <div class="kpi-val" style="color:${readyProviders > 0 ? "var(--ok)" : "var(--bad)"}">${readyProviders} / ${state.providers.length}</div>
+          <div class="kpi-sub">Zero-overage monthly guardrails active</div>
+        </div>
+        <div class="card">
+          <div class="section-title">24/7 Queue Backlog</div>
+          <div class="kpi-val">${queuedCount}</div>
+          <div class="kpi-sub">Watchdog actions: ${state.watchdog.actionsTaken}</div>
+        </div>
+        <div class="card">
+          <div class="section-title">GitHub &amp; Local Git</div>
+          <div class="kpi-val">${openPrs} PRs • ${state.git.github.commits.length} commits</div>
+          <div class="kpi-sub">Branch <span class="mono">${esc(state.git.currentBranch)}</span> • ${state.git.dirtyCount} local edits</div>
+        </div>
+      `;
+
+      // Providers
+      const soonestReset = state.providers
+        .map((p) => p.nextResetAt)
+        .filter(Boolean)
+        .sort((a, b) => Date.parse(a) - Date.parse(b))[0];
+      document.getElementById("nextResetBadge").textContent = soonestReset
+        ? `Soonest reset: ${fmtCountdown(soonestReset)}`
+        : "";
+
+      document.getElementById("providerGrid").innerHTML = state.providers
+        .map((p) => {
+          const bars = (p.windows || [])
+            .map((w) => {
+              const cls = w.usedPercent >= 96 ? "bad" : w.usedPercent >= 88 ? "warn" : "";
+              return `
+                <div class="bar-row">
+                  <div class="bar-meta">
+                    <span>${esc(w.label)}</span>
+                    <span class="mono">${w.usedPercent}% used ${w.resetsAt ? "• resets " + fmtCountdown(w.resetsAt) : ""}</span>
+                  </div>
+                  <div class="bar-track"><div class="bar-fill ${cls}" style="width:${Math.min(100, w.usedPercent)}%"></div></div>
+                </div>
+              `;
+            })
+            .join("") || `<div class="subtitle">Quota telemetry syncing…</div>`;
+
+          const allowed = (p.allowedModels || []).map((m) => `<span class="chip">${esc(m)}</span>`).join("");
+          const blocked = (p.blockedModels || []).map((m) => `<span class="chip blocked">${esc(m)}</span>`).join("");
+
+          return `
+            <div class="provider-card ${esc(p.health)}">
+              <div class="provider-head">
+                <div>
+                  <div class="provider-name">${esc(p.displayName)}</div>
+                  <div class="provider-plan">${esc(p.planLabel)} ${p.activeRunCount ? "• " + p.activeRunCount + " active" : ""}</div>
+                </div>
+                <span class="pill ${statusClass(p.health)}">${esc(p.health.replace("_", " "))}</span>
+              </div>
+              ${bars}
+              <div class="model-chips">${allowed}${blocked}</div>
+              <div class="guardrail">${esc(p.billingGuardrail)}</div>
+            </div>
+          `;
+        })
+        .join("");
+
+      // Threads
+      document.getElementById("threadCountBadge").textContent = `${state.t3.threads.length} threads`;
+      document.getElementById("threadsList").innerHTML = state.t3.threads.length
+        ? state.t3.threads
+            .map(
+              (t) => `
+          <div class="row-item">
+            <div class="row-top">
+              <div class="row-title">${t.isSubagent ? "↳ [Subagent] " : ""}${esc(t.title)}</div>
+              <div style="display:flex;gap:6px;align-items:center;flex-wrap:wrap;">
+                <span class="pill ${statusClass(t.status)}">${esc(t.status)}</span>
+                ${
+                  !isStaticMode
+                    ? `<button onclick="focusThreadInChat('${esc(t.threadId)}')">Chat</button>
+                       <button onclick="failoverThread('${esc(t.threadId)}')">Failover ↻</button>`
+                    : ""
+                }
+                <a class="pill info" href="${esc(t.t3WebUrl || "https://app.t3.codes")}" target="_blank" rel="noreferrer">Open in T3 ↗</a>
+              </div>
+            </div>
+            <div class="row-meta">
+              <span class="chip">${esc(t.providerInstanceId)} / ${esc(t.model)}</span>
+              ${t.branch ? `<span class="mono">branch: ${esc(t.branch)}</span>` : ""}
+              ${t.worktreePath ? `<span class="mono">worktree</span>` : ""}
+              <span>Runs: ${t.runCount}</span>
+              <span>Updated ${fmtRelTime(t.updatedAt)}</span>
+            </div>
+            ${t.activeNode ? `<div class="row-meta"><span class="pill info">Working: ${esc(t.activeNode.label)}</span></div>` : ""}
+            ${t.latestError ? `<div class="row-meta" style="color:#fca5a5;">Error: ${esc(t.latestError)}</div>` : ""}
+          </div>
+        `
+            )
+            .join("")
+        : `<div class="subtitle">No T3 threads yet.</div>`;
+
+      // GitHub Hub
+      document.getElementById("ghSyncBadge").textContent = state.git.github.connected
+        ? `GitHub Live • ${fmtRelTime(state.git.github.fetchedAt)}`
+        : `Local Git`;
+
+      document.getElementById("ghLinksStrip").innerHTML = `
+        <a href="${esc(state.git.htmlUrl)}" target="_blank" rel="noreferrer">Repo Home ↗</a> ·
+        <a href="${esc(state.git.htmlUrl)}/commits" target="_blank" rel="noreferrer">Commits ↗</a> ·
+        <a href="${esc(state.git.htmlUrl)}/pulls" target="_blank" rel="noreferrer">PRs / MRs ↗</a> ·
+        <a href="${esc(state.git.previewLiveUrl || state.git.previewUrl)}" target="_blank" rel="noreferrer">Atlas Preview ↗</a>
+      `;
+      document.getElementById("prCount").textContent = state.git.github.pullRequests.length;
+      document.getElementById("commitCount").textContent = state.git.github.commits.length;
+      document.getElementById("wtCount").textContent = state.git.worktrees.length;
+      renderGhTab();
+
+      // Queue
+      const roleEl = document.getElementById("taskRole");
+      const rec = roleEl ? state.recommendedTargets[roleEl.value] : null;
+      const recHint = document.getElementById("recommendedHint");
+      if (recHint) {
+        recHint.textContent = rec
+          ? `Next auto-route: ${rec.provider}/${rec.model} (${rec.headroomPercent}% free)`
+          : "All pools rate-limited";
+      }
+      document.getElementById("queueCountBadge").textContent = `${state.queue.length} tasks`;
+      document.getElementById("queueList").innerHTML = state.queue.length
+        ? state.queue
+            .map(
+              (q) => `
+          <div class="row-item">
+            <div class="row-top">
+              <div class="row-title">${esc(q.title)}</div>
+              <div style="display:flex;gap:6px;align-items:center;">
+                <span class="pill ${statusClass(q.status)}">${esc(q.status)}</span>
+                ${
+                  !isStaticMode
+                    ? (q.status === "queued" || q.status === "rate_limited"
+                        ? `<button class="primary" onclick="dispatchTask('${esc(q.id)}')">Dispatch</button>`
+                        : `<button onclick="requeueTask('${esc(q.id)}')">Requeue</button>`) +
+                      `<button class="danger" onclick="deleteTask('${esc(q.id)}')">✕</button>`
+                    : ""
+                }
+              </div>
+            </div>
+            <div class="row-meta">
+              <span class="chip">${esc(q.role)}</span>
+              <span class="chip">${esc(q.priority)}</span>
+              ${q.useWorktree ? `<span class="chip">worktree</span>` : ""}
+              ${q.assignedProvider ? `<span class="mono">→ ${esc(q.assignedProvider)}/${esc(q.assignedModel)}</span>` : ""}
+            </div>
+            <div class="subtitle">${esc(q.prompt.slice(0, 180))}${q.prompt.length > 180 ? "…" : ""}</div>
+          </div>
+        `
+            )
+            .join("")
+        : `<div class="subtitle">Queue is empty.</div>`;
+
+      // Scheduled + Watchdog log
+      document.getElementById("watchdogMeta").textContent = `Ticks: ${state.watchdog.ticks}`;
+      document.getElementById("scheduledList").innerHTML = state.t3.scheduledTasks.length
+        ? state.t3.scheduledTasks
+            .map(
+              (s) => `
+          <div class="row-item">
+            <div class="row-top">
+              <div class="row-title">${esc(s.title)}</div>
+              <span class="pill ${s.enabled ? "ok" : "warn"}">${s.enabled ? "Enabled" : "Paused"}</span>
+            </div>
+            <div class="row-meta">
+              <span class="chip">${esc(s.modelSelection?.instanceId || "default")}/${esc(s.modelSelection?.model || "default")}</span>
+              <span>Next: ${s.nextRunAt ? fmtCountdown(s.nextRunAt) : "—"}</span>
+              <span>Last: ${esc(s.lastRunStatus)}</span>
+            </div>
+          </div>
+        `
+            )
+            .join("")
+        : `<div class="subtitle">No scheduled tasks.</div>`;
+
+      document.getElementById("watchdogLog").innerHTML = state.watchdog.logs.length
+        ? state.watchdog.logs
+            .map(
+              (l) => `
+          <div class="log-entry ${esc(l.level)}">
+            <div><strong>${esc(l.event)}</strong> <span class="mono" style="color:var(--muted)">${fmtRelTime(l.at)}</span></div>
+            ${l.detail ? `<div style="color:var(--muted)">${esc(l.detail)}</div>` : ""}
+          </div>
+        `
+            )
+            .join("")
+        : `<div class="subtitle">Polling silently at 0 LLM tokens.</div>`;
+    }
+
+    function updatePromptHelperUI() {
+      const sel = document.getElementById("promptThreadSelect");
+      selectedThreadId = sel.value;
+      const isNew = selectedThreadId === "__new__";
+      document.getElementById("promptModelSelect").style.display = isNew ? "" : "none";
+      document.getElementById("newThreadWtWrap").style.display = isNew ? "" : "none";
+      document.getElementById("promptModeHint").textContent = isNew
+        ? "Creating new T3 thread"
+        : `Replying to thread ${selectedThreadId.slice(0, 8)}`;
+      const th = currentState?.t3?.threads?.find((t) => t.threadId === selectedThreadId);
+      document.getElementById("openThreadInT3").href = th?.t3WebUrl || "https://app.t3.codes";
+    }
+
+    function onSelectPromptThread() {
+      updatePromptHelperUI();
+      if (selectedThreadId === "__new__") {
+        document.getElementById("chatFeed").innerHTML =
+          `<div class="subtitle">Type your prompt below to start a brand-new T3 thread on your chosen monthly subscription model.</div>`;
+      } else {
+        loadThreadMessages();
+      }
+    }
+
+    function focusThreadInChat(threadId) {
+      document.getElementById("promptThreadSelect").value = threadId;
+      onSelectPromptThread();
+      switchMobileSection("prompt");
+      document.getElementById("promptInput").focus();
+    }
+
+    async function loadThreadMessages() {
+      if (isStaticMode || !selectedThreadId || selectedThreadId === "__new__") return;
+      const feed = document.getElementById("chatFeed");
+      feed.innerHTML = `<div class="subtitle">Loading messages…</div>`;
+      try {
+        const res = await fetch(`/api/thread/messages?threadId=${encodeURIComponent(selectedThreadId)}&limit=10`);
+        const data = await res.json();
+        const msgs = data.messages || [];
+        feed.innerHTML = msgs.length
+          ? msgs
+              .map(
+                (m) => `
+            <div class="msg ${esc(m.role)}">
+              <div class="msg-role">${esc(m.role)}</div>
+              <div>${esc((m.text || "").slice(0, 1400))}${(m.text || "").length > 1400 ? "…" : ""}</div>
+            </div>
+          `
+              )
+              .join("")
+          : `<div class="subtitle">No messages in this thread yet.</div>`;
+        feed.scrollTop = feed.scrollHeight;
+      } catch (err) {
+        feed.innerHTML = `<div class="subtitle">Could not load thread messages: ${esc(err.message)}</div>`;
+      }
+    }
+
+    async function sendDirectPrompt() {
+      if (isStaticMode) return;
+      const input = document.getElementById("promptInput");
+      const message = input.value.trim();
+      if (!message) return;
+      const btn = document.getElementById("sendPromptBtn");
+      btn.disabled = true;
+      btn.textContent = "Sending…";
+      try {
+        if (selectedThreadId === "__new__") {
+          const val = document.getElementById("promptModelSelect").value;
+          const [provider, model] = val === "auto" ? ["auto", null] : val.split("|");
+          const useWorktree = document.getElementById("promptWorktree").checked;
+          const res = await fetch("/api/thread/start", {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({ message, provider, model, useWorktree }),
+          });
+          const data = await res.json();
+          if (!data.ok) throw new Error(data.error || "Failed to start thread");
+          input.value = "";
+          showToast(`Started thread on ${data.target.provider}/${data.target.model}`);
+          if (data.threadId) {
+            selectedThreadId = data.threadId;
+            setTimeout(() => {
+              document.getElementById("promptThreadSelect").value = data.threadId;
+              updatePromptHelperUI();
+              loadThreadMessages();
+            }, 1200);
+          }
+        } else {
+          const res = await fetch("/api/thread/send", {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({ threadId: selectedThreadId, message }),
+          });
+          const data = await res.json();
+          if (!data.ok) throw new Error(data.error || "Failed to send");
+          input.value = "";
+          showToast("Prompt sent to T3 thread.");
+          setTimeout(loadThreadMessages, 900);
+        }
+      } catch (err) {
+        showToast("Error: " + err.message);
+      } finally {
+        btn.disabled = false;
+        btn.textContent = "Send Prompt";
+      }
+    }
+
+    function switchGhTab(tab) {
+      activeGhTab = tab;
+      document.querySelectorAll(".tab").forEach((el) => el.classList.toggle("active", el.dataset.tab === tab));
+      renderGhTab();
+    }
+
+    function renderGhTab() {
+      if (!currentState) return;
+      const body = document.getElementById("ghTabBody");
+      const gh = currentState.git.github;
+
+      if (activeGhTab === "prs") {
+        body.innerHTML = gh.pullRequests.length
+          ? gh.pullRequests
+              .map(
+                (pr) => `
+            <div class="row-item">
+              <div class="row-top">
+                <a class="row-title" href="${esc(pr.url)}" target="_blank" rel="noreferrer">#${pr.number} ${esc(pr.title)} ↗</a>
+                <span class="pill ${statusClass(pr.state)}">${pr.draft ? "draft" : esc(pr.state)}</span>
+              </div>
+              <div class="row-meta">
+                <span class="mono">${esc(pr.headRef)} → ${esc(pr.baseRef)}</span>
+                <span>by ${esc(pr.author)}</span>
+                <span>${fmtRelTime(pr.updatedAt)}</span>
+              </div>
+            </div>
+          `
+              )
+              .join("")
+          : `<div class="subtitle">No Pull Requests / MRs on <a href="${esc(currentState.git.htmlUrl)}/pulls" target="_blank" rel="noreferrer">${esc(currentState.git.owner)}/${esc(currentState.git.repo)}</a> yet.</div>`;
+      } else if (activeGhTab === "commits") {
+        body.innerHTML = gh.commits.length
+          ? gh.commits
+              .slice(0, 15)
+              .map(
+                (c) => `
+            <div class="row-item">
+              <div class="row-top">
+                <a class="row-title" href="${esc(c.url)}" target="_blank" rel="noreferrer">${esc(c.message)} ↗</a>
+                <span class="chip mono">${esc(c.shortSha)}</span>
+              </div>
+              <div class="row-meta"><span>${esc(c.author)}</span><span>${fmtRelTime(c.date)}</span></div>
+            </div>
+          `
+              )
+              .join("")
+          : `<div class="subtitle">No commits found.</div>`;
+      } else {
+        body.innerHTML = currentState.git.worktrees
+          .map(
+            (w) => `
+          <div class="row-item">
+            <div class="row-top">
+              <div class="row-title mono">${esc(w.branch || "(detached)")}</div>
+              <span class="chip mono">${esc(w.head)}</span>
+            </div>
+            <div class="row-meta mono">${esc(w.path)}</div>
+          </div>
+        `
+          )
+          .join("");
+      }
+    }
+
+    async function manualRefresh() {
+      if (isStaticMode) {
+        await loadStaticSnapshot();
+        showToast("Refreshed GitHub Pages snapshot.");
+        return;
+      }
+      const res = await fetch("/api/refresh", { method: "POST" });
+      const data = await res.json();
+      if (data.state) render(data.state);
+      showToast("Refreshed live T3, quotas, and GitHub.");
+    }
+
+    async function syncPagesNow() {
+      showToast("Publishing sanitized snapshot to GitHub Pages…");
+      const res = await fetch("/api/pages/publish", { method: "POST" });
+      const data = await res.json();
+      showToast(data.ok ? "Synced to GitHub Pages!" : "Sync error: " + (data.error || "unknown"));
+    }
+
+    async function toggleWatchdog() {
+      if (!currentState || isStaticMode) return;
+      const next = !currentState.watchdog.autoResumeEnabled;
+      const res = await fetch("/api/watchdog/toggle", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ autoResumeEnabled: next }),
+      });
+      const data = await res.json();
+      if (data.ok) showToast(`24/7 Auto-Resume turned ${next ? "ON" : "OFF"}.`);
+    }
+
+    async function addTask(e) {
+      e.preventDefault();
+      const res = await fetch("/api/queue", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          title: document.getElementById("taskTitle").value.trim(),
+          role: document.getElementById("taskRole").value,
+          priority: document.getElementById("taskPriority").value,
+          prompt: document.getElementById("taskPrompt").value.trim(),
+          useWorktree: document.getElementById("taskWorktree").checked,
+        }),
+      });
+      const data = await res.json();
+      if (data.ok) {
+        document.getElementById("taskTitle").value = "";
+        document.getElementById("taskPrompt").value = "";
+        showToast("Task added to 24/7 queue.");
+      } else showToast("Error: " + data.error);
+    }
+
+    async function dispatchTask(id) {
+      showToast("Dispatching to best healthy subscription…");
+      const res = await fetch("/api/dispatch", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ id }),
+      });
+      const data = await res.json();
+      showToast(data.ok ? `Dispatched on ${data.task.assignedProvider}/${data.task.assignedModel}` : `Error: ${data.error}`);
+    }
+
+    async function requeueTask(id) {
+      await fetch("/api/queue", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ action: "requeue", id }) });
+      showToast("Task re-queued.");
+    }
+
+    async function deleteTask(id) {
+      await fetch("/api/queue", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ action: "delete", id }) });
+      showToast("Task removed.");
+    }
+
+    async function failoverThread(threadId) {
+      showToast("Switching thread to backup subscription…");
+      const res = await fetch("/api/thread/failover", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ threadId }),
+      });
+      const data = await res.json();
+      showToast(data.ok ? `Failed over to ${data.target.provider}/${data.target.model}` : `Error: ${data.error}`);
+    }
+
+    async function openMobileModal() {
+      document.getElementById("mobileModal").classList.add("open");
+      try {
+        const info = await (await fetch("/api/mobile-info")).json();
+        document.getElementById("lanPairBox").textContent = info.lanPairUrl || info.localUrl;
+        document.getElementById("lanListenHint").textContent = info.lanListening
+          ? "LAN listening active"
+          : "Tip: launch via Desktop shortcut or npm run ops:dashboard:lan for phone Wi-Fi";
+        if (info.pagesUrl) document.getElementById("pagesUrlBox").textContent = info.pagesUrl;
+      } catch {}
+    }
+    function closeMobileModal() {
+      document.getElementById("mobileModal").classList.remove("open");
+    }
+    function copyText(id) {
+      const text = document.getElementById(id).textContent;
+      navigator.clipboard?.writeText(text).then(() => showToast("Copied to clipboard!"));
+    }
+
+    document.getElementById("promptInput").addEventListener("keydown", (e) => {
+      if ((e.ctrlKey || e.metaKey) && e.key === "Enter") sendDirectPrompt();
+    });
+    document.getElementById("taskRole").addEventListener("change", () => {
+      if (currentState) render(currentState);
+    });
+
+    async function loadStaticSnapshot() {
+      const res = await fetch(`./ops-state.json?t=${Date.now()}`, { cache: "no-store" });
+      if (!res.ok) throw new Error("Snapshot not found");
+      render(await res.json());
+    }
+
+    async function boot() {
+      try {
+        const res = await fetch("/api/state", { cache: "no-store" });
+        if (!res.ok) throw new Error("No live API");
+        render(await res.json());
+        const es = new EventSource("/api/events");
+        es.onmessage = (ev) => {
+          try { render(JSON.parse(ev.data)); } catch {}
+        };
+        es.onerror = () => {
+          document.getElementById("connPulse").className = "pulse offline";
+        };
+      } catch {
+        // Static GitHub Pages fallback mode!
+        try {
+          await loadStaticSnapshot();
+          setInterval(() => loadStaticSnapshot().catch(() => {}), 30000);
+        } catch {
+          document.getElementById("subHeader").textContent = "Waiting for initial snapshot sync…";
+        }
+      }
+    }
+    boot();
+  </script>
+</body>
+</html>
