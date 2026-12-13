@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-13T18:50:16.186Z",
+  "generatedAt": "2026-12-13T18:50:22.206Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -27,13 +27,19 @@
     }
   },
   "watchdog": {
-    "startedAt": "2026-12-13T18:50:15.218Z",
-    "lastTickAt": "2026-12-13T18:50:15.697Z",
+    "startedAt": "2026-12-13T18:50:21.222Z",
+    "lastTickAt": "2026-12-13T18:50:21.728Z",
     "ticks": 1,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-13T18:50:17.445Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-13T18:49:57.848Z",
         "level": "info",
@@ -72,14 +78,33 @@
       "displayName": "Codex (ChatGPT Plus)",
       "planLabel": "ChatGPT Plus Monthly",
       "enabled": true,
-      "status": "error",
-      "health": "offline",
-      "maxUsedPercent": 0,
-      "headroomPercent": 100,
+      "status": "ready",
+      "health": "ready",
+      "maxUsedPercent": 13,
+      "headroomPercent": 87,
       "activeRunCount": 0,
-      "windows": [],
-      "nextResetAt": null,
-      "checkedAt": "2026-12-13T18:36:43.587Z",
+      "windows": [
+        {
+          "id": "primary",
+          "kind": "session",
+          "label": "Session",
+          "usedPercent": 13,
+          "remainingPercent": 87,
+          "windowDurationMins": 300,
+          "resetsAt": "2026-12-13T22:08:12.000Z"
+        },
+        {
+          "id": "secondary",
+          "kind": "weekly",
+          "label": "Weekly",
+          "usedPercent": 2,
+          "remainingPercent": 98,
+          "windowDurationMins": 10080,
+          "resetsAt": "2026-12-20T17:08:12.000Z"
+        }
+      ],
+      "nextResetAt": "2026-12-13T22:08:12.000Z",
+      "checkedAt": "2026-12-13T18:50:16.816Z",
       "allowedModels": [
         "gpt-6.3-astra",
         "gpt-6.2-sol",
@@ -207,10 +232,12 @@
   ],
   "recommendedTargets": {
     "lead": {
-      "provider": "cursor",
-      "model": "grok-4.7",
-      "options": {},
-      "headroomPercent": 94.2
+      "provider": "codex",
+      "model": "gpt-6.3-astra",
+      "options": {
+        "reasoningEffort": "medium"
+      },
+      "headroomPercent": 87
     },
     "builder": {
       "provider": "claudeAgent",
