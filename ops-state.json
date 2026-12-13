@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-13T20:22:22.155Z",
+  "generatedAt": "2026-12-13T20:24:22.231Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -22,18 +22,24 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-13T20:20:23.685Z",
+      "lastPublishedAt": "2026-12-13T20:22:23.629Z",
       "lastError": null
     }
   },
   "watchdog": {
     "startedAt": "2026-12-13T20:12:20.033Z",
-    "lastTickAt": "2026-12-13T20:22:21.342Z",
-    "ticks": 21,
+    "lastTickAt": "2026-12-13T20:24:21.386Z",
+    "ticks": 25,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-13T20:22:23.630Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-13T20:20:23.685Z",
         "level": "info",
@@ -114,12 +120,6 @@
       },
       {
         "at": "2026-12-13T19:24:24.748Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
-      },
-      {
-        "at": "2026-12-13T19:14:24.428Z",
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
@@ -218,9 +218,9 @@
       "enabled": true,
       "status": "ready",
       "health": "ready",
-      "maxUsedPercent": 2,
-      "headroomPercent": 98,
-      "activeRunCount": 1,
+      "maxUsedPercent": 3,
+      "headroomPercent": 97,
+      "activeRunCount": 0,
       "windows": [
         {
           "id": "weekly",
@@ -235,14 +235,14 @@
           "id": "five_hour",
           "kind": "session",
           "label": "Session (5h)",
-          "usedPercent": 2,
-          "remainingPercent": 98,
+          "usedPercent": 3,
+          "remainingPercent": 97,
           "windowDurationMins": 300,
           "resetsAt": "2026-12-13T23:58:45Z"
         }
       ],
       "nextResetAt": "2026-12-13T23:58:45Z",
-      "checkedAt": "2026-12-13T20:21:22.778Z",
+      "checkedAt": "2026-12-13T20:23:22.964Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -334,7 +334,7 @@
       "options": {
         "thought_level": "high"
       },
-      "headroomPercent": 98
+      "headroomPercent": 97
     },
     "reviewer": {
       "provider": "cursor",
@@ -357,12 +357,12 @@
         "title": "M1 detail view plan - Neon cross-check (antigravity)",
         "providerInstanceId": "antigravity",
         "model": "gemini-4-neon",
-        "status": "running",
+        "status": "completed",
         "runCount": 1,
         "branch": "backup/2026-12-13",
         "worktreePath": null,
         "isSubagent": false,
-        "updatedAt": "2026-12-13T20:22:20.844Z"
+        "updatedAt": "2026-12-13T20:22:33.276Z"
       },
       {
         "threadId": "mcp:26dfb7be-afa8-4322-a5af-76cf9c511a2f",
@@ -578,7 +578,7 @@
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-13T20:20:22.666Z",
+      "fetchedAt": "2026-12-13T20:22:22.648Z",
       "commits": [
         {
           "shortSha": "948a45e",
