@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-13T19:24:23.556Z",
+  "generatedAt": "2026-12-13T19:32:24.780Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -22,18 +22,24 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-13T19:14:24.428Z",
+      "lastPublishedAt": "2026-12-13T19:24:24.748Z",
       "lastError": null
     }
   },
   "watchdog": {
     "startedAt": "2026-12-13T18:50:21.222Z",
-    "lastTickAt": "2026-12-13T19:24:23.166Z",
-    "ticks": 69,
+    "lastTickAt": "2026-12-13T19:32:24.387Z",
+    "ticks": 85,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-13T19:24:24.748Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-13T19:14:24.428Z",
         "level": "info",
@@ -212,16 +218,16 @@
       "enabled": true,
       "status": "ready",
       "health": "ready",
-      "maxUsedPercent": 1,
-      "headroomPercent": 99,
+      "maxUsedPercent": 0,
+      "headroomPercent": 100,
       "activeRunCount": 0,
       "windows": [
         {
           "id": "weekly",
           "kind": "weekly",
           "label": "Weekly (7d)",
-          "usedPercent": 1,
-          "remainingPercent": 99,
+          "usedPercent": 0,
+          "remainingPercent": 100,
           "windowDurationMins": 10080,
           "resetsAt": "2026-12-20T18:58:45Z"
         },
@@ -229,14 +235,14 @@
           "id": "five_hour",
           "kind": "session",
           "label": "Session (5h)",
-          "usedPercent": 1,
-          "remainingPercent": 99,
+          "usedPercent": 0,
+          "remainingPercent": 100,
           "windowDurationMins": 300,
           "resetsAt": "2026-12-13T23:58:45Z"
         }
       ],
       "nextResetAt": "2026-12-13T23:58:45Z",
-      "checkedAt": "2026-12-13T19:23:33.637Z",
+      "checkedAt": "2026-12-13T19:32:07.467Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -328,7 +334,7 @@
       "options": {
         "thought_level": "high"
       },
-      "headroomPercent": 99
+      "headroomPercent": 100
     },
     "reviewer": {
       "provider": "cursor",
@@ -511,7 +517,7 @@
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-13T19:24:20.998Z",
+      "fetchedAt": "2026-12-13T19:31:52.275Z",
       "commits": [
         {
           "shortSha": "53c10f7",
