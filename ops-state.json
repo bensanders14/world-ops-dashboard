@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-13T20:14:22.026Z",
+  "generatedAt": "2026-12-13T20:16:22.253Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -22,18 +22,24 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-13T20:12:23.081Z",
+      "lastPublishedAt": "2026-12-13T20:14:23.533Z",
       "lastError": null
     }
   },
   "watchdog": {
     "startedAt": "2026-12-13T20:12:20.033Z",
-    "lastTickAt": "2026-12-13T20:14:21.208Z",
-    "ticks": 5,
+    "lastTickAt": "2026-12-13T20:16:21.250Z",
+    "ticks": 9,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-13T20:14:23.533Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-13T20:12:23.082Z",
         "level": "info",
@@ -117,12 +123,6 @@
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
-      },
-      {
-        "at": "2026-12-13T19:02:24.294Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
       }
     ]
   },
@@ -134,16 +134,16 @@
       "enabled": true,
       "status": "ready",
       "health": "ready",
-      "maxUsedPercent": 19,
-      "headroomPercent": 81,
-      "activeRunCount": 1,
+      "maxUsedPercent": 20,
+      "headroomPercent": 80,
+      "activeRunCount": 0,
       "windows": [
         {
           "id": "primary",
           "kind": "session",
           "label": "Session",
-          "usedPercent": 19,
-          "remainingPercent": 81,
+          "usedPercent": 20,
+          "remainingPercent": 80,
           "windowDurationMins": 300,
           "resetsAt": "2026-12-13T22:08:12.000Z"
         },
@@ -158,7 +158,7 @@
         }
       ],
       "nextResetAt": "2026-12-13T22:08:12.000Z",
-      "checkedAt": "2026-12-13T20:13:17.138Z",
+      "checkedAt": "2026-12-13T20:16:05.037Z",
       "allowedModels": [
         "gpt-6.3-astra",
         "gpt-6.2-sol",
@@ -242,7 +242,7 @@
         }
       ],
       "nextResetAt": "2026-12-13T23:58:45Z",
-      "checkedAt": "2026-12-13T20:13:22.754Z",
+      "checkedAt": "2026-12-13T20:15:22.827Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -265,7 +265,7 @@
       "health": "ready",
       "maxUsedPercent": 5.8,
       "headroomPercent": 94.2,
-      "activeRunCount": 0,
+      "activeRunCount": 2,
       "windows": [
         {
           "id": "autoPercentUsed",
@@ -310,7 +310,7 @@
       "options": {
         "reasoningEffort": "medium"
       },
-      "headroomPercent": 81
+      "headroomPercent": 80
     },
     "builder": {
       "provider": "claudeAgent",
@@ -351,18 +351,46 @@
     },
     "threads": [
       {
+        "threadId": "mcp:fc6af8b0-9beb-46fa-a4f7-5fd11d4b8d22",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:fc6af8b0-9beb-46fa-a4f7-5fd11d4b8d22",
+        "projectTitle": "World",
+        "title": "M1 detail view plan - Neon cross-check",
+        "providerInstanceId": "cursor",
+        "model": "gemini-4-neon",
+        "status": "running",
+        "runCount": 1,
+        "branch": "backup/2026-12-13",
+        "worktreePath": null,
+        "isSubagent": false,
+        "updatedAt": "2026-12-13T20:16:21.319Z"
+      },
+      {
+        "threadId": "mcp:26dfb7be-afa8-4322-a5af-76cf9c511a2f",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:26dfb7be-afa8-4322-a5af-76cf9c511a2f",
+        "projectTitle": "World",
+        "title": "M1 detail view plan - Grok cross-check",
+        "providerInstanceId": "cursor",
+        "model": "grok-4.7",
+        "status": "running",
+        "runCount": 1,
+        "branch": "backup/2026-12-13",
+        "worktreePath": null,
+        "isSubagent": false,
+        "updatedAt": "2026-12-13T20:16:21.307Z"
+      },
+      {
         "threadId": "mcp:9d362b47-2ba2-4f3e-b91b-e0ee8bed74aa",
         "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:9d362b47-2ba2-4f3e-b91b-e0ee8bed74aa",
         "projectTitle": "World",
         "title": "M1 detail view plan - Codex (lead)",
         "providerInstanceId": "codex",
         "model": "gpt-6.3-astra",
-        "status": "running",
+        "status": "completed",
         "runCount": 1,
         "branch": "backup/2026-12-13",
         "worktreePath": null,
         "isSubagent": false,
-        "updatedAt": "2026-12-13T20:14:21.376Z"
+        "updatedAt": "2026-12-13T20:16:05.137Z"
       },
       {
         "threadId": "mcp:launch:8bb75dfb1900bcaec7eb94d6efa6546c97666a4e492b5679e372079eb1b3aaa5",
@@ -536,7 +564,7 @@
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-13T20:12:26.575Z",
+      "fetchedAt": "2026-12-13T20:14:22.551Z",
       "commits": [
         {
           "shortSha": "948a45e",
