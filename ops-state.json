@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-13T22:28:55.294Z",
+  "generatedAt": "2026-12-13T22:29:31.512Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -21,7 +21,7 @@
         "enabled": true,
         "maxCpuPercent": 80,
         "cpuAverageWindowSeconds": 45,
-        "minAvailableMemoryMb": 1536,
+        "minAvailableMemoryMb": 1024,
         "sampleIntervalMs": 5000,
         "onBlocked": "queue",
         "note": "Before starting a new agent run: CPU averaged over cpuAverageWindowSeconds must be below maxCpuPercent AND available RAM (os.freemem) must be at least minAvailableMemoryMb. Otherwise the run waits in the queue; it is not dropped. Added 2026-12-13 at user request: max 4 in parallel only if the PC has headroom."
@@ -38,24 +38,30 @@
   "resources": {
     "cpuAvgPercent": null,
     "cpuWindowSeconds": 0,
-    "availableMemoryMb": 1549,
+    "availableMemoryMb": 1430,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-13T22:28:54.865Z",
+    "sampledAt": "2026-12-13T22:29:31.064Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
-    "minAvailableMemoryMb": 1536,
+    "minAvailableMemoryMb": 1024,
     "guardOk": true,
     "guardReasons": []
   },
   "watchdog": {
-    "startedAt": "2026-12-13T22:28:54.431Z",
-    "lastTickAt": "2026-12-13T22:28:54.874Z",
+    "startedAt": "2026-12-13T22:29:30.620Z",
+    "lastTickAt": "2026-12-13T22:29:31.075Z",
     "ticks": 1,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-13T22:28:56.718Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-13T22:28:06.850Z",
         "level": "info",
@@ -136,12 +142,6 @@
       },
       {
         "at": "2026-12-13T20:16:26.934Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
-      },
-      {
-        "at": "2026-12-13T20:14:23.533Z",
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
