@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-13T20:02:03.426Z",
+  "generatedAt": "2026-12-13T20:06:03.360Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -22,18 +22,24 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-13T20:00:05.031Z",
+      "lastPublishedAt": "2026-12-13T20:02:04.896Z",
       "lastError": null
     }
   },
   "watchdog": {
     "startedAt": "2026-12-13T20:00:01.582Z",
-    "lastTickAt": "2026-12-13T20:02:02.508Z",
-    "ticks": 5,
+    "lastTickAt": "2026-12-13T20:06:02.558Z",
+    "ticks": 13,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-13T20:02:04.897Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-13T20:00:05.031Z",
         "level": "info",
@@ -114,12 +120,6 @@
       },
       {
         "at": "2026-12-13T18:52:24.215Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
-      },
-      {
-        "at": "2026-12-13T18:50:23.506Z",
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
@@ -218,16 +218,16 @@
       "enabled": true,
       "status": "ready",
       "health": "ready",
-      "maxUsedPercent": 1,
-      "headroomPercent": 99,
+      "maxUsedPercent": 0,
+      "headroomPercent": 100,
       "activeRunCount": 0,
       "windows": [
         {
           "id": "weekly",
           "kind": "weekly",
           "label": "Weekly (7d)",
-          "usedPercent": 1,
-          "remainingPercent": 99,
+          "usedPercent": 0,
+          "remainingPercent": 100,
           "windowDurationMins": 10080,
           "resetsAt": "2026-12-20T18:58:45Z"
         },
@@ -235,14 +235,14 @@
           "id": "five_hour",
           "kind": "session",
           "label": "Session (5h)",
-          "usedPercent": 1,
-          "remainingPercent": 99,
+          "usedPercent": 0,
+          "remainingPercent": 100,
           "windowDurationMins": 300,
           "resetsAt": "2026-12-13T23:58:45Z"
         }
       ],
       "nextResetAt": "2026-12-13T23:58:45Z",
-      "checkedAt": "2026-12-13T20:01:06.300Z",
+      "checkedAt": "2026-12-13T20:05:04.173Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -334,7 +334,7 @@
       "options": {
         "thought_level": "high"
       },
-      "headroomPercent": 99
+      "headroomPercent": 100
     },
     "reviewer": {
       "provider": "cursor",
@@ -516,14 +516,28 @@
       },
       {
         "branch": "world-import",
-        "head": "53c10f7",
+        "head": "7527654",
         "path": "worktree #1"
       }
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-13T20:00:03.256Z",
+      "fetchedAt": "2026-12-13T20:04:03.814Z",
       "commits": [
+        {
+          "shortSha": "948a45e",
+          "message": "Merge pull request #1 from bensanders14/world-import",
+          "author": "bensanders14",
+          "date": "2026-12-13T20:03:51Z",
+          "url": "https://github.com/bensanders14/World/commit/948a45e8dfef68449b36301b532afe537501da98"
+        },
+        {
+          "shortSha": "7527654",
+          "message": "Import World atlas, ops dashboard, and tooling from backup/2026-12-13; store terrain-world.pmtiles in Git LFS",
+          "author": "bensanders14",
+          "date": "2026-12-13T20:02:22Z",
+          "url": "https://github.com/bensanders14/World/commit/752765431bfbbd9126120d1e9d4eb92a92a4b144"
+        },
         {
           "shortSha": "53c10f7",
           "message": "Initial commit",
@@ -532,7 +546,21 @@
           "url": "https://github.com/bensanders14/World/commit/53c10f71f53f0231aa0bdcf737666ec43829fffa"
         }
       ],
-      "pullRequests": [],
+      "pullRequests": [
+        {
+          "number": 1,
+          "title": "Import World atlas, ops dashboard, and tooling; terrain file in Git LFS",
+          "state": "merged",
+          "draft": false,
+          "author": "bensanders14",
+          "headRef": "world-import",
+          "baseRef": "main",
+          "createdAt": "2026-12-13T20:03:45Z",
+          "updatedAt": "2026-12-13T20:03:52Z",
+          "mergedAt": "2026-12-13T20:03:52Z",
+          "url": "https://github.com/bensanders14/World/pull/1"
+        }
+      ],
       "branches": [
         {
           "name": "backup/2026-12-13",
@@ -541,7 +569,12 @@
         },
         {
           "name": "main",
-          "sha": "53c10f7",
+          "sha": "948a45e",
+          "protected": false
+        },
+        {
+          "name": "world-import",
+          "sha": "7527654",
           "protected": false
         }
       ]
