@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-13T20:12:21.159Z",
+  "generatedAt": "2026-12-13T20:14:22.026Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -22,18 +22,24 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": null,
+      "lastPublishedAt": "2026-12-13T20:12:23.081Z",
       "lastError": null
     }
   },
   "watchdog": {
     "startedAt": "2026-12-13T20:12:20.033Z",
-    "lastTickAt": "2026-12-13T20:12:20.589Z",
-    "ticks": 1,
+    "lastTickAt": "2026-12-13T20:14:21.208Z",
+    "ticks": 5,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-13T20:12:23.082Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-13T20:06:05.551Z",
         "level": "info",
@@ -117,12 +123,6 @@
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
-      },
-      {
-        "at": "2026-12-13T19:00:24.282Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
       }
     ]
   },
@@ -134,16 +134,16 @@
       "enabled": true,
       "status": "ready",
       "health": "ready",
-      "maxUsedPercent": 14,
-      "headroomPercent": 86,
+      "maxUsedPercent": 19,
+      "headroomPercent": 81,
       "activeRunCount": 1,
       "windows": [
         {
           "id": "primary",
           "kind": "session",
           "label": "Session",
-          "usedPercent": 14,
-          "remainingPercent": 86,
+          "usedPercent": 19,
+          "remainingPercent": 81,
           "windowDurationMins": 300,
           "resetsAt": "2026-12-13T22:08:12.000Z"
         },
@@ -151,14 +151,14 @@
           "id": "secondary",
           "kind": "weekly",
           "label": "Weekly",
-          "usedPercent": 2,
-          "remainingPercent": 98,
+          "usedPercent": 3,
+          "remainingPercent": 97,
           "windowDurationMins": 10080,
           "resetsAt": "2026-12-20T17:08:12.000Z"
         }
       ],
       "nextResetAt": "2026-12-13T22:08:12.000Z",
-      "checkedAt": "2026-12-13T20:12:07.604Z",
+      "checkedAt": "2026-12-13T20:13:17.138Z",
       "allowedModels": [
         "gpt-6.3-astra",
         "gpt-6.2-sol",
@@ -221,9 +221,28 @@
       "maxUsedPercent": 0,
       "headroomPercent": 100,
       "activeRunCount": 0,
-      "windows": [],
-      "nextResetAt": null,
-      "checkedAt": "2026-12-13T18:58:42.979Z",
+      "windows": [
+        {
+          "id": "weekly",
+          "kind": "weekly",
+          "label": "Weekly (7d)",
+          "usedPercent": 0,
+          "remainingPercent": 100,
+          "windowDurationMins": 10080,
+          "resetsAt": "2026-12-20T18:58:45Z"
+        },
+        {
+          "id": "five_hour",
+          "kind": "session",
+          "label": "Session (5h)",
+          "usedPercent": 0,
+          "remainingPercent": 100,
+          "windowDurationMins": 300,
+          "resetsAt": "2026-12-13T23:58:45Z"
+        }
+      ],
+      "nextResetAt": "2026-12-13T23:58:45Z",
+      "checkedAt": "2026-12-13T20:13:22.754Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -291,7 +310,7 @@
       "options": {
         "reasoningEffort": "medium"
       },
-      "headroomPercent": 86
+      "headroomPercent": 81
     },
     "builder": {
       "provider": "claudeAgent",
@@ -343,7 +362,7 @@
         "branch": "backup/2026-12-13",
         "worktreePath": null,
         "isSubagent": false,
-        "updatedAt": "2026-12-13T20:12:11.346Z"
+        "updatedAt": "2026-12-13T20:14:21.376Z"
       },
       {
         "threadId": "mcp:launch:8bb75dfb1900bcaec7eb94d6efa6546c97666a4e492b5679e372079eb1b3aaa5",
@@ -516,26 +535,63 @@
       }
     ],
     "github": {
-      "connected": false,
-      "fetchedAt": null,
+      "connected": true,
+      "fetchedAt": "2026-12-13T20:12:26.575Z",
       "commits": [
         {
-          "shortSha": "67eddd1",
-          "message": "Backup World atlas, ops dashboard, and tooling (2026-12-13)",
+          "shortSha": "948a45e",
+          "message": "Merge pull request #1 from bensanders14/world-import",
           "author": "bensanders14",
-          "date": "2026-12-13T12:43:13-06:00",
-          "url": "https://github.com/bensanders14/World/commit/67eddd1e6d32d66faac06a5c5f2e9a4f2f335020"
+          "date": "2026-12-13T20:03:51Z",
+          "url": "https://github.com/bensanders14/World/commit/948a45e8dfef68449b36301b532afe537501da98"
+        },
+        {
+          "shortSha": "7527654",
+          "message": "Import World atlas, ops dashboard, and tooling from backup/2026-12-13; store terrain-world.pmtiles in Git LFS",
+          "author": "bensanders14",
+          "date": "2026-12-13T20:02:22Z",
+          "url": "https://github.com/bensanders14/World/commit/752765431bfbbd9126120d1e9d4eb92a92a4b144"
         },
         {
           "shortSha": "53c10f7",
           "message": "Initial commit",
           "author": "bensanders14",
-          "date": "2026-11-22T13:21:12-06:00",
+          "date": "2026-11-22T19:21:12Z",
           "url": "https://github.com/bensanders14/World/commit/53c10f71f53f0231aa0bdcf737666ec43829fffa"
         }
       ],
-      "pullRequests": [],
-      "branches": []
+      "pullRequests": [
+        {
+          "number": 1,
+          "title": "Import World atlas, ops dashboard, and tooling; terrain file in Git LFS",
+          "state": "merged",
+          "draft": false,
+          "author": "bensanders14",
+          "headRef": "world-import",
+          "baseRef": "main",
+          "createdAt": "2026-12-13T20:03:45Z",
+          "updatedAt": "2026-12-13T20:03:52Z",
+          "mergedAt": "2026-12-13T20:03:52Z",
+          "url": "https://github.com/bensanders14/World/pull/1"
+        }
+      ],
+      "branches": [
+        {
+          "name": "backup/2026-12-13",
+          "sha": "67eddd1",
+          "protected": false
+        },
+        {
+          "name": "main",
+          "sha": "948a45e",
+          "protected": false
+        },
+        {
+          "name": "world-import",
+          "sha": "7527654",
+          "protected": false
+        }
+      ]
     }
   }
 }
