@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-14T13:18:14.982Z",
+  "generatedAt": "2026-12-14T13:20:14.866Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-14T13:16:16.492Z",
+      "lastPublishedAt": "2026-12-14T13:18:16.839Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 53.9,
+    "cpuAvgPercent": 15.2,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 3151,
+    "availableMemoryMb": 3253,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-14T13:18:10.803Z",
+    "sampledAt": "2026-12-14T13:20:11.038Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-14T13:04:12.080Z",
-    "lastTickAt": "2026-12-14T13:18:14.244Z",
-    "ticks": 29,
+    "lastTickAt": "2026-12-14T13:20:14.264Z",
+    "ticks": 33,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-14T13:18:16.840Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-14T13:16:16.493Z",
         "level": "info",
@@ -139,12 +145,6 @@
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
-      },
-      {
-        "at": "2026-12-14T12:48:45.546Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
       }
     ]
   },
@@ -156,16 +156,16 @@
       "enabled": true,
       "status": "ready",
       "health": "ready",
-      "maxUsedPercent": 19,
-      "headroomPercent": 81,
-      "activeRunCount": 1,
+      "maxUsedPercent": 20,
+      "headroomPercent": 80,
+      "activeRunCount": 2,
       "windows": [
         {
           "id": "primary",
           "kind": "session",
           "label": "Session",
-          "usedPercent": 7,
-          "remainingPercent": 93,
+          "usedPercent": 11,
+          "remainingPercent": 89,
           "windowDurationMins": 300,
           "resetsAt": "2026-12-14T18:06:45.000Z"
         },
@@ -173,14 +173,14 @@
           "id": "secondary",
           "kind": "weekly",
           "label": "Weekly",
-          "usedPercent": 19,
-          "remainingPercent": 81,
+          "usedPercent": 20,
+          "remainingPercent": 80,
           "windowDurationMins": 10080,
           "resetsAt": "2026-12-20T17:08:12.000Z"
         }
       ],
       "nextResetAt": "2026-12-14T18:06:45.000Z",
-      "checkedAt": "2026-12-14T13:18:03.199Z",
+      "checkedAt": "2026-12-14T13:20:05.370Z",
       "allowedModels": [
         "gpt-6.3-astra",
         "gpt-6.2-sol",
@@ -242,7 +242,7 @@
       "health": "ready",
       "maxUsedPercent": 64,
       "headroomPercent": 36,
-      "activeRunCount": 1,
+      "activeRunCount": 2,
       "windows": [
         {
           "id": "weekly",
@@ -264,7 +264,7 @@
         }
       ],
       "nextResetAt": "2026-12-14T14:35:32Z",
-      "checkedAt": "2026-12-14T13:17:30.022Z",
+      "checkedAt": "2026-12-14T13:19:24.415Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -337,49 +337,49 @@
         "category": "planning",
         "mode": "consensus",
         "score": 84.5,
-        "reason": "spread: leader busy, idle model within 12 pts"
+        "reason": "fallback"
       }
     },
     "builder": {
-      "provider": "codex",
-      "model": "gpt-6.2-sol",
+      "provider": "claudeAgent",
+      "model": "claude-opus-5-5",
       "options": {
-        "reasoningEffort": "medium"
+        "effort": "medium"
       },
-      "headroomPercent": 81,
+      "headroomPercent": 64,
       "routing": {
         "category": "feature_build",
         "mode": "single",
-        "score": 91.1,
-        "reason": "primary"
+        "score": 76.3,
+        "reason": "fallback"
       }
     },
     "fast_builder": {
-      "provider": "codex",
-      "model": "gpt-6.2-sol",
+      "provider": "claudeAgent",
+      "model": "claude-opus-5-5",
       "options": {
-        "reasoningEffort": "medium"
+        "effort": "medium"
       },
-      "headroomPercent": 81,
+      "headroomPercent": 64,
       "routing": {
         "category": "small_fix",
         "mode": "single",
-        "score": 95.6,
-        "reason": "primary"
+        "score": 65.2,
+        "reason": "fallback"
       }
     },
     "research": {
-      "provider": "codex",
-      "model": "gpt-6.2-sol",
+      "provider": "claudeAgent",
+      "model": "claude-opus-5-5",
       "options": {
-        "reasoningEffort": "medium"
+        "effort": "medium"
       },
-      "headroomPercent": 81,
+      "headroomPercent": 64,
       "routing": {
         "category": "data_research",
         "mode": "single",
-        "score": 96.7,
-        "reason": "primary"
+        "score": 69.8,
+        "reason": "fallback"
       }
     },
     "reviewer": {
@@ -393,7 +393,7 @@
         "category": "review_audit",
         "mode": "consensus",
         "score": 82.5,
-        "reason": "spread: leader busy, idle model within 12 pts"
+        "reason": "fallback"
       }
     }
   },
@@ -739,47 +739,47 @@
       "planning": {
         "provider": "claudeAgent",
         "model": "claude-opus-5-5",
-        "reason": "spread: leader busy, idle model within 12 pts"
+        "reason": "fallback"
       },
       "feature_build": {
-        "provider": "codex",
-        "model": "gpt-6.2-sol",
-        "reason": "primary"
+        "provider": "claudeAgent",
+        "model": "claude-opus-5-5",
+        "reason": "fallback"
       },
       "small_fix": {
-        "provider": "codex",
-        "model": "gpt-6.2-sol",
-        "reason": "primary"
+        "provider": "claudeAgent",
+        "model": "claude-opus-5-5",
+        "reason": "fallback"
       },
       "ui_frontend": {
-        "provider": "codex",
-        "model": "gpt-6.3-astra",
-        "reason": "primary"
+        "provider": "claudeAgent",
+        "model": "claude-opus-5-5",
+        "reason": "fallback"
       },
       "data_research": {
-        "provider": "codex",
-        "model": "gpt-6.2-sol",
-        "reason": "primary"
+        "provider": "claudeAgent",
+        "model": "claude-opus-5-5",
+        "reason": "fallback"
       },
       "review_audit": {
         "provider": "claudeAgent",
         "model": "claude-opus-5-5",
-        "reason": "spread: leader busy, idle model within 12 pts"
+        "reason": "fallback"
       },
       "tests": {
-        "provider": "codex",
-        "model": "gpt-6.2-sol",
-        "reason": "primary"
+        "provider": "claudeAgent",
+        "model": "claude-opus-5-5",
+        "reason": "fallback"
       },
       "docs": {
-        "provider": "codex",
-        "model": "gpt-6.2-sol",
-        "reason": "primary"
+        "provider": "claudeAgent",
+        "model": "claude-opus-5-5",
+        "reason": "fallback"
       },
       "risky_change": {
         "provider": "claudeAgent",
         "model": "claude-opus-5-5",
-        "reason": "spread: leader busy, idle model within 12 pts"
+        "reason": "fallback"
       }
     },
     "sources": [
@@ -962,7 +962,7 @@
     }
   },
   "backlog": {
-    "updatedAt": "2026-12-14T11:01:12.382Z",
+    "updatedAt": "2026-12-14T13:18:43.812Z",
     "items": [
       {
         "id": "W-001",
@@ -1723,60 +1723,63 @@
         "title": "M2: how fast should world playback run?",
         "area": "milestone",
         "milestone": "M2",
-        "status": "needs_decision",
+        "status": "done",
         "priority": 2,
         "size": "S",
-        "owner": "Ben",
+        "owner": "Ben (decided) / Jeff (spec)",
         "goal": "ROADMAP says play through 3000 BCE to the present but gives no speed or step size.",
         "acceptance": [
           "Ben picks a step and speed; recorded in ROADMAP"
         ],
         "dependsOn": [],
         "links": [
-          "https://github.com/bensanders14/World/blob/milestone-1-detail-view/ROADMAP.md"
+          "https://github.com/bensanders14/World/pull/19",
+          "https://github.com/bensanders14/World/blob/main/docs/PLAYBACK-AGES.md"
         ],
-        "notes": "QUESTION FOR BEN: 5,000 years at one year per tick is very slow. Use variable steps (e.g. 25 years early, 1 year after 1500), a speed selector, or fixed one-year steps?",
-        "doneAt": null
+        "notes": "Ben decided Dec 14, 2026: variable speed with bigger steps early; a tick never jumps past a milestone; defaults are Jeff's recommendation and configurable in a global All settings panel; settings per historical age (ages researched and sourced); mark age transitions and per-civilization transitions. Spec: docs/PLAYBACK-AGES.md (PR #19, squash 0c215e0). Six ages, defaults about 2.6 min for a full run. Build items W-078 to W-087.",
+        "doneAt": "2026-12-14"
       },
       {
         "id": "W-028",
         "title": "M2: default for the appear/disappear list and milestone ticks",
         "area": "milestone",
         "milestone": "M2",
-        "status": "needs_decision",
+        "status": "done",
         "priority": 3,
         "size": "S",
-        "owner": "Ben",
+        "owner": "Ben (decided) / Jeff (spec)",
         "goal": "ROADMAP calls both 'optional' but not whether they are on by default.",
         "acceptance": [
           "Ben picks the defaults; recorded in ROADMAP"
         ],
         "dependsOn": [],
         "links": [
-          "https://github.com/bensanders14/World/blob/milestone-1-detail-view/ROADMAP.md"
+          "https://github.com/bensanders14/World/pull/19",
+          "https://github.com/bensanders14/World/blob/main/docs/PLAYBACK-AGES.md"
         ],
-        "notes": "QUESTION FOR BEN: During world playback, should the 'appears / disappears' list and the all-civilization milestone ticks be on or off by default? (Ticks for 30 territories may crowd a phone-width track.)",
-        "doneAt": null
+        "notes": "Ben decided Dec 14, 2026: show 'while this happened here, this was happening elsewhere'. Events get tiers (world, regional, local) and categories; world-major events always visible; lower tiers for selected/related civilizations; phone shows the top tier, desktop more; configurable. Defaults: ticks on (desktop world+regional, phone world only), Meanwhile strip, appear/disappear list on for desktop and a chip on phone. Spec: docs/PLAYBACK-AGES.md section 8 (PR #19, 0c215e0). Build items W-083 to W-085.",
+        "doneAt": "2026-12-14"
       },
       {
         "id": "W-029",
         "title": "M2: what does 'step back' do?",
         "area": "milestone",
         "milestone": "M2",
-        "status": "needs_decision",
+        "status": "done",
         "priority": 3,
         "size": "S",
-        "owner": "Ben",
+        "owner": "Ben (decided) / Jeff (spec)",
         "goal": "ROADMAP asks for a step-back control but doesn't say how far it steps.",
         "acceptance": [
           "Ben picks the semantics; recorded in ROADMAP"
         ],
         "dependsOn": [],
         "links": [
-          "https://github.com/bensanders14/World/blob/milestone-1-detail-view/ROADMAP.md"
+          "https://github.com/bensanders14/World/pull/19",
+          "https://github.com/bensanders14/World/blob/main/docs/PLAYBACK-AGES.md"
         ],
-        "notes": "QUESTION FOR BEN: Should step-back move back one year, or jump to the previous milestone?",
-        "doneAt": null
+        "notes": "Ben decided Dec 14, 2026: step back moves back by the current age's per-tick amount or to the previous milestone, whichever is closer; same rule as forward playback. Spec: docs/PLAYBACK-AGES.md section 7 (PR #19, 0c215e0). Engine in W-080; button in W-025.",
+        "doneAt": "2026-12-14"
       },
       {
         "id": "W-034",
@@ -2221,6 +2224,250 @@
         ],
         "notes": "Non-blocking nit from the Codex review of PR #17 (e2e/smoke.spec.ts near line 1884). Merged as 35ff86f (squash, PR #18) on 2026-12-14, CI green. Built by Neon (gemini-4-neon), reviewed by Codex (gpt-6.2-sol). First review requested changes (hint could be vertically clipped while assertions passed); fixed in 7ee469d, second review approved with no blockers. New 360x740 touch test selects Early Dynastic Egypt and asserts the disabled selector and hint are visible, unclipped (horizontally, vertically, by ancestors, and not overlapped by the mobile profile sheet), with the profile sheet open and hidden. Nit: the test runs in the chromium project only, not the mobile-chrome project.",
         "doneAt": "2026-12-14"
+      },
+      {
+        "id": "W-078",
+        "title": "Ages data: src/atlas/ages.ts",
+        "area": "milestone",
+        "milestone": "M2",
+        "status": "next",
+        "priority": 2,
+        "size": "S",
+        "owner": "unassigned",
+        "goal": "Add the six sourced ages, named bands (Axial Age, Late Antiquity), ageAt and nextAgeStart per docs/PLAYBACK-AGES.md sections 3 and 5.",
+        "acceptance": [
+          "Ages contiguous from EARLIEST_YEAR to PRESENT_YEAR, each with a citation",
+          "Unit tests for ageAt/nextAgeStart at every boundary and the BCE/CE edge",
+          "npm test and npm run build pass"
+        ],
+        "dependsOn": [],
+        "links": [
+          "https://github.com/bensanders14/World/blob/main/docs/PLAYBACK-AGES.md"
+        ],
+        "notes": "Spec section 3 and 5. No UI.",
+        "doneAt": null
+      },
+      {
+        "id": "W-079",
+        "title": "Playback settings model and persistence",
+        "area": "milestone",
+        "milestone": "M2",
+        "status": "next",
+        "priority": 2,
+        "size": "S",
+        "owner": "unassigned",
+        "goal": "Settings model with the recommended per-age step/interval, speed, mode, hold and tier thresholds, stored as overrides in world.playback.settings.v1 following src/map/preferences.ts.",
+        "acceptance": [
+          "Per-field validation and fallback, storage errors ignored",
+          "Defaults match spec section 7",
+          "Unit tests for read/validate/merge"
+        ],
+        "dependsOn": [
+          "W-078"
+        ],
+        "links": [
+          "https://github.com/bensanders14/World/blob/main/docs/PLAYBACK-AGES.md"
+        ],
+        "notes": "Spec sections 7 and 9.",
+        "doneAt": null
+      },
+      {
+        "id": "W-080",
+        "title": "Step engine and reducer: variable steps, milestone landing, holds, step back",
+        "area": "milestone",
+        "milestone": "M2",
+        "status": "next",
+        "priority": 2,
+        "size": "M",
+        "owner": "unassigned",
+        "goal": "Pure nextStop for forward and back; ticks never cross an eligible stop or age start; Play all holds in world playback; stepBack action uses ageAt(year) step (Ben's W-029 rule) with range guards and landing precedence.",
+        "acceptance": [
+          "Unit and property tests: no step skips an eligible stop",
+          "Selected territory/country playback unchanged by default (existing reducer tests green)",
+          "Hold state separate from pausedAtMilestone"
+        ],
+        "dependsOn": [
+          "W-078",
+          "W-079",
+          "W-021"
+        ],
+        "links": [
+          "https://github.com/bensanders14/World/blob/main/docs/PLAYBACK-AGES.md"
+        ],
+        "notes": "Spec section 7. W-025 step-back button builds on this.",
+        "doneAt": null
+      },
+      {
+        "id": "W-081",
+        "title": "All settings panel UI",
+        "area": "milestone",
+        "milestone": "M2",
+        "status": "next",
+        "priority": 3,
+        "size": "M",
+        "owner": "unassigned",
+        "goal": "Gear button opens All settings (desktop side sheet, phone bottom sheet) with Playback, Ages and Timeline sections and Reset to recommended; reduced-motion behavior.",
+        "acceptance": [
+          "Settings persist across reload",
+          "At 360x740 at least 333 px of map stays visible; Escape closes",
+          "e2e for persistence, reset and reduced-motion hold"
+        ],
+        "dependsOn": [
+          "W-079",
+          "W-080"
+        ],
+        "links": [
+          "https://github.com/bensanders14/World/blob/main/docs/PLAYBACK-AGES.md"
+        ],
+        "notes": "Spec section 9.",
+        "doneAt": null
+      },
+      {
+        "id": "W-082",
+        "title": "Timeline age bands and boundary markers",
+        "area": "milestone",
+        "milestone": "M2",
+        "status": "next",
+        "priority": 3,
+        "size": "S",
+        "owner": "unassigned",
+        "goal": "Age bands on the track with names (shortName or caption fallback on phones), boundary buttons that seek, current age in the play caption.",
+        "acceptance": [
+          "No label overlap at 360 px",
+          "Markers keyboard reachable with accessible names",
+          "e2e: world playback crosses an age boundary and the caption updates"
+        ],
+        "dependsOn": [
+          "W-078",
+          "W-022"
+        ],
+        "links": [
+          "https://github.com/bensanders14/World/blob/main/docs/PLAYBACK-AGES.md"
+        ],
+        "notes": "Spec section 9.",
+        "doneAt": null
+      },
+      {
+        "id": "W-083",
+        "title": "Event tier and category fields; tag existing milestones",
+        "area": "milestone",
+        "milestone": "M2",
+        "status": "next",
+        "priority": 3,
+        "size": "S",
+        "owner": "unassigned",
+        "goal": "Add optional tier and category to PlaybackMilestone with the default mapping from kind; tag existing milestones as regional where sourced; carry tier/category through generated playback stops.",
+        "acceptance": [
+          "Existing data compiles unchanged",
+          "Data tests validate tier/category values",
+          "Generated stops keep tier and category"
+        ],
+        "dependsOn": [],
+        "links": [
+          "https://github.com/bensanders14/World/blob/main/docs/PLAYBACK-AGES.md"
+        ],
+        "notes": "Spec section 5. Ben's W-028 decision.",
+        "doneAt": null
+      },
+      {
+        "id": "W-084",
+        "title": "World-major starter events data",
+        "area": "milestone",
+        "milestone": "M2",
+        "status": "next",
+        "priority": 3,
+        "size": "S",
+        "owner": "unassigned",
+        "goal": "Add src/atlas/worldEvents.ts with the 19 sourced world-major events from spec section 6, re-verifying each source and date (correct-dates rule).",
+        "acceptance": [
+          "Every event has a citation, from <= through, years in range",
+          "Data tests pass"
+        ],
+        "dependsOn": [
+          "W-083"
+        ],
+        "links": [
+          "https://github.com/bensanders14/World/blob/main/docs/PLAYBACK-AGES.md"
+        ],
+        "notes": "Spec section 6. More events only with sources.",
+        "doneAt": null
+      },
+      {
+        "id": "W-085",
+        "title": "Tier visibility: ticks, Meanwhile strip, appear/disappear defaults",
+        "area": "milestone",
+        "milestone": "M2",
+        "status": "next",
+        "priority": 3,
+        "size": "M",
+        "owner": "unassigned",
+        "goal": "World-major events always visible; lower tiers for selected/related civilizations; desktop/phone thresholds; Meanwhile context strip; appear/disappear list defaults; world-playback stops follow visibility.",
+        "acceptance": [
+          "Viewing any civilization still shows world events (e.g. 1492)",
+          "360x740 shows world ticks plus the selected civilization's only",
+          "e2e for desktop and phone"
+        ],
+        "dependsOn": [
+          "W-083",
+          "W-084",
+          "W-079",
+          "W-080",
+          "W-023",
+          "W-024"
+        ],
+        "links": [
+          "https://github.com/bensanders14/World/blob/main/docs/PLAYBACK-AGES.md"
+        ],
+        "notes": "Spec sections 7 and 8. Largest item; split the Meanwhile strip if it runs long.",
+        "doneAt": null
+      },
+      {
+        "id": "W-086",
+        "title": "Per-civilization transitions data and playback stops",
+        "area": "milestone",
+        "milestone": "M2",
+        "status": "next",
+        "priority": 3,
+        "size": "S",
+        "owner": "unassigned",
+        "goal": "Add src/atlas/transitions.ts (writing, metallurgy, industrialization) with the sourced starter rows from spec section 4; selection playback adds its own transitions as stops.",
+        "acceptance": [
+          "Subjects reference real territory ids / country codes",
+          "Every row cited; data tests pass"
+        ],
+        "dependsOn": [
+          "W-083"
+        ],
+        "links": [
+          "https://github.com/bensanders14/World/blob/main/docs/PLAYBACK-AGES.md"
+        ],
+        "notes": "Spec sections 4 and 5.",
+        "doneAt": null
+      },
+      {
+        "id": "W-087",
+        "title": "Transition markers on the coverage rail and in the detail chronology",
+        "area": "milestone",
+        "milestone": "M2",
+        "status": "next",
+        "priority": 4,
+        "size": "S",
+        "owner": "unassigned",
+        "goal": "Diamond/bar markers for the selected civilization's transitions in an accessible container over the coverage rail, and entries in the detail chronology.",
+        "acceptance": [
+          "Markers keyboard reachable with names and dates",
+          "Phone shows only the selected civilization's markers",
+          "e2e"
+        ],
+        "dependsOn": [
+          "W-086",
+          "W-082"
+        ],
+        "links": [
+          "https://github.com/bensanders14/World/blob/main/docs/PLAYBACK-AGES.md"
+        ],
+        "notes": "Spec section 9.",
+        "doneAt": null
       }
     ]
   },
@@ -2238,12 +2485,40 @@
         "title": "Dashboard: real backlog KPI + backlogSummary (Codex builder)",
         "providerInstanceId": "codex",
         "model": "gpt-6.2-sol",
-        "status": "preparing",
+        "status": "running",
         "runCount": 1,
-        "branch": null,
+        "branch": "ops/dashboard-backlog-kpi",
         "worktreePath": "isolated",
         "isSubagent": false,
-        "updatedAt": "2026-12-14T13:18:14.564Z"
+        "updatedAt": "2026-12-14T13:20:14.402Z"
+      },
+      {
+        "threadId": "mcp:5011f1aa-cbf7-4eb3-89b9-c1ee8ee39553",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:5011f1aa-cbf7-4eb3-89b9-c1ee8ee39553",
+        "projectTitle": "World",
+        "title": "Review widget backlog + double-click fix (Codex read-only)",
+        "providerInstanceId": "codex",
+        "model": "gpt-6.2-sol",
+        "status": "running",
+        "runCount": 2,
+        "branch": "ops/widget-backlog",
+        "worktreePath": "isolated",
+        "isSubagent": false,
+        "updatedAt": "2026-12-14T13:20:05.371Z"
+      },
+      {
+        "threadId": "mcp:31c187b7-3920-4b5e-92e0-f300a1cd01e8",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:31c187b7-3920-4b5e-92e0-f300a1cd01e8",
+        "projectTitle": "World",
+        "title": "Widget: show real backlog count + no open on +/- double-click (Neon builder)",
+        "providerInstanceId": "antigravity",
+        "model": "gemini-4-neon",
+        "status": "running",
+        "runCount": 2,
+        "branch": "ops/widget-backlog",
+        "worktreePath": "isolated",
+        "isSubagent": false,
+        "updatedAt": "2026-12-14T13:20:04.058Z"
       },
       {
         "threadId": "mcp:launch:261975b1b3f3397c38bb6841f58ec4363d91547df5b09e373b5596dc1df12d5c",
@@ -2257,21 +2532,7 @@
         "branch": "fix/landmark-click-keeps-place",
         "worktreePath": "isolated",
         "isSubagent": false,
-        "updatedAt": "2026-12-14T13:18:05.259Z"
-      },
-      {
-        "threadId": "mcp:5011f1aa-cbf7-4eb3-89b9-c1ee8ee39553",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:5011f1aa-cbf7-4eb3-89b9-c1ee8ee39553",
-        "projectTitle": "World",
-        "title": "Review widget backlog + double-click fix (Codex read-only)",
-        "providerInstanceId": "codex",
-        "model": "gpt-6.2-sol",
-        "status": "completed",
-        "runCount": 1,
-        "branch": "ops/widget-backlog",
-        "worktreePath": "isolated",
-        "isSubagent": false,
-        "updatedAt": "2026-12-14T13:18:03.238Z"
+        "updatedAt": "2026-12-14T13:19:52.638Z"
       },
       {
         "threadId": "mcp:launch:29c203307ca7c27e34f2557490f05d4e42716851159d01c675941f6674ba2b8f",
@@ -2286,20 +2547,6 @@
         "worktreePath": "isolated",
         "isSubagent": false,
         "updatedAt": "2026-12-14T13:17:41.587Z"
-      },
-      {
-        "threadId": "mcp:31c187b7-3920-4b5e-92e0-f300a1cd01e8",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:31c187b7-3920-4b5e-92e0-f300a1cd01e8",
-        "projectTitle": "World",
-        "title": "Widget: show real backlog count + no open on +/- double-click (Neon builder)",
-        "providerInstanceId": "antigravity",
-        "model": "gemini-4-neon",
-        "status": "completed",
-        "runCount": 1,
-        "branch": "ops/widget-backlog",
-        "worktreePath": "isolated",
-        "isSubagent": false,
-        "updatedAt": "2026-12-14T13:12:08.057Z"
       },
       {
         "threadId": "mcp:launch:dbe262c6e5fce96bc471665509c5d833edc7a96f44338307c82156c8ee36835c",
@@ -2747,7 +2994,7 @@
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-14T13:17:51.135Z",
+      "fetchedAt": "2026-12-14T13:20:10.363Z",
       "commits": [
         {
           "shortSha": "1937de4",
