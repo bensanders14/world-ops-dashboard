@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-14T06:48:39.651Z",
+  "generatedAt": "2026-12-14T06:52:39.736Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-14T06:44:43.830Z",
+      "lastPublishedAt": "2026-12-14T06:48:41.051Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 7.3,
+    "cpuAvgPercent": 7.4,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 3885,
+    "availableMemoryMb": 3844,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-14T06:48:33.509Z",
+    "sampledAt": "2026-12-14T06:52:35.074Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-14T05:50:36.286Z",
-    "lastTickAt": "2026-12-14T06:48:38.480Z",
-    "ticks": 117,
+    "lastTickAt": "2026-12-14T06:52:38.557Z",
+    "ticks": 125,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-14T06:48:41.057Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-14T06:44:43.831Z",
         "level": "info",
@@ -136,12 +142,6 @@
       },
       {
         "at": "2026-12-14T06:16:40.879Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
-      },
-      {
-        "at": "2026-12-14T06:14:40.976Z",
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
@@ -248,8 +248,8 @@
           "id": "weekly",
           "kind": "weekly",
           "label": "Weekly (7d)",
-          "usedPercent": 23,
-          "remainingPercent": 77,
+          "usedPercent": 24,
+          "remainingPercent": 76,
           "windowDurationMins": 10080,
           "resetsAt": "2026-12-20T18:58:45Z"
         },
@@ -264,7 +264,7 @@
         }
       ],
       "nextResetAt": "2026-12-14T09:35:32Z",
-      "checkedAt": "2026-12-14T06:47:39.969Z",
+      "checkedAt": "2026-12-14T06:51:40.343Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -1430,8 +1430,15 @@
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-14T06:46:40.137Z",
+      "fetchedAt": "2026-12-14T06:50:40.303Z",
       "commits": [
+        {
+          "shortSha": "c08dd9e",
+          "message": "docs: refresh ROADMAP, task-queue statuses and test plan to match main (W-069) (#12)",
+          "author": "bensanders14",
+          "date": "2026-12-14T06:50:01Z",
+          "url": "https://github.com/bensanders14/World/commit/c08dd9ed5c1ed98b4e7d129070c04267e64571c7"
+        },
         {
           "shortSha": "e6a9854",
           "message": "test(e2e): extend smoke suite: touch preview, reduced motion, 360x740, search, layer persistence (W-009) (#9)",
@@ -1529,16 +1536,22 @@
           "author": "bensanders14",
           "date": "2026-12-13T20:02:22Z",
           "url": "https://github.com/bensanders14/World/commit/752765431bfbbd9126120d1e9d4eb92a92a4b144"
-        },
-        {
-          "shortSha": "53c10f7",
-          "message": "Initial commit",
-          "author": "bensanders14",
-          "date": "2026-11-22T19:21:12Z",
-          "url": "https://github.com/bensanders14/World/commit/53c10f71f53f0231aa0bdcf737666ec43829fffa"
         }
       ],
       "pullRequests": [
+        {
+          "number": 12,
+          "title": "docs: refresh ROADMAP, task-queue statuses and test plan to match main (W-069)",
+          "state": "merged",
+          "draft": false,
+          "author": "bensanders14",
+          "headRef": "docs/roadmap-refresh",
+          "baseRef": "main",
+          "createdAt": "2026-12-14T06:44:50Z",
+          "updatedAt": "2026-12-14T06:50:02Z",
+          "mergedAt": "2026-12-14T06:50:01Z",
+          "url": "https://github.com/bensanders14/World/pull/12"
+        },
         {
           "number": 13,
           "title": "fix: keep touch preview open when detail/close basemap or overlay layers load (W-074)",
@@ -1551,19 +1564,6 @@
           "updatedAt": "2026-12-14T06:46:00Z",
           "mergedAt": null,
           "url": "https://github.com/bensanders14/World/pull/13"
-        },
-        {
-          "number": 12,
-          "title": "docs: refresh ROADMAP, task-queue statuses and test plan to match main (W-069)",
-          "state": "open",
-          "draft": false,
-          "author": "bensanders14",
-          "headRef": "docs/roadmap-refresh",
-          "baseRef": "main",
-          "createdAt": "2026-12-14T06:44:50Z",
-          "updatedAt": "2026-12-14T06:44:50Z",
-          "mergedAt": null,
-          "url": "https://github.com/bensanders14/World/pull/12"
         },
         {
           "number": 9,
@@ -1742,7 +1742,7 @@
         },
         {
           "name": "main",
-          "sha": "e6a9854",
+          "sha": "c08dd9e",
           "protected": false
         },
         {
