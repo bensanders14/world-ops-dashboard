@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-14T10:24:34.888Z",
+  "generatedAt": "2026-12-14T10:32:34.974Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-14T10:22:36.510Z",
+      "lastPublishedAt": "2026-12-14T10:24:36.545Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 6.8,
+    "cpuAvgPercent": 7.2,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 3658,
+    "availableMemoryMb": 3574,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-14T10:24:30.557Z",
+    "sampledAt": "2026-12-14T10:32:31.349Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-14T10:04:31.926Z",
-    "lastTickAt": "2026-12-14T10:24:33.732Z",
-    "ticks": 41,
+    "lastTickAt": "2026-12-14T10:32:33.852Z",
+    "ticks": 57,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-14T10:24:36.545Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-14T10:22:36.511Z",
         "level": "info",
@@ -136,12 +142,6 @@
       },
       {
         "at": "2026-12-14T08:57:26.115Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
-      },
-      {
-        "at": "2026-12-14T08:19:22.032Z",
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
@@ -257,14 +257,14 @@
           "id": "five_hour",
           "kind": "session",
           "label": "Session (5h)",
-          "usedPercent": 11,
-          "remainingPercent": 89,
+          "usedPercent": 10,
+          "remainingPercent": 90,
           "windowDurationMins": 300,
           "resetsAt": "2026-12-14T14:35:32Z"
         }
       ],
       "nextResetAt": "2026-12-14T14:35:32Z",
-      "checkedAt": "2026-12-14T10:23:35.394Z",
+      "checkedAt": "2026-12-14T10:31:35.333Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -1358,8 +1358,8 @@
         "path": "main checkout"
       },
       {
-        "branch": "feat/story-autoplay-fallback",
-        "head": "f34f619",
+        "branch": "test/w077-milestoneless-360",
+        "head": "07d366f",
         "path": "worktree #1"
       },
       {
@@ -1450,8 +1450,15 @@
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-14T10:22:35.375Z",
+      "fetchedAt": "2026-12-14T10:30:35.571Z",
       "commits": [
+        {
+          "shortSha": "07d366f",
+          "message": "Explain playback mode for territories with no milestones (W-067) (#17)",
+          "author": "bensanders14",
+          "date": "2026-12-14T10:30:15Z",
+          "url": "https://github.com/bensanders14/World/commit/07d366f274ca0652cccb754487c6ac40d620729a"
+        },
         {
           "shortSha": "592e993",
           "message": "docs: add PR template and AGENTS.md regression-test/backlog rules (W-006) (#16)",
@@ -1549,27 +1556,20 @@
           "author": "bensanders14",
           "date": "2026-12-14T03:44:53Z",
           "url": "https://github.com/bensanders14/World/commit/7702c6bd7284a0bc635a3573f6bd2b2a477fc2a8"
-        },
-        {
-          "shortSha": "bc445ca",
-          "message": "docs: document the ops desktop widget with screenshots",
-          "author": "bensanders14",
-          "date": "2026-12-14T03:15:56Z",
-          "url": "https://github.com/bensanders14/World/commit/bc445ca2de3ecb95cb95da0caef27b33d3eedf92"
         }
       ],
       "pullRequests": [
         {
           "number": 17,
           "title": "Explain playback mode for territories with no milestones (W-067)",
-          "state": "open",
+          "state": "merged",
           "draft": false,
           "author": "bensanders14",
           "headRef": "feat/story-autoplay-fallback",
           "baseRef": "main",
           "createdAt": "2026-12-14T10:20:56Z",
-          "updatedAt": "2026-12-14T10:20:56Z",
-          "mergedAt": null,
+          "updatedAt": "2026-12-14T10:30:16Z",
+          "mergedAt": "2026-12-14T10:30:16Z",
           "url": "https://github.com/bensanders14/World/pull/17"
         },
         {
@@ -1803,7 +1803,7 @@
         },
         {
           "name": "main",
-          "sha": "592e993",
+          "sha": "07d366f",
           "protected": false
         },
         {
