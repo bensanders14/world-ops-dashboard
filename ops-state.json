@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-14T06:14:39.132Z",
+  "generatedAt": "2026-12-14T06:16:39.157Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-14T06:12:40.692Z",
+      "lastPublishedAt": "2026-12-14T06:14:40.975Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 7.6,
+    "cpuAvgPercent": 7.4,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 3881,
+    "availableMemoryMb": 4042,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-14T06:14:35.245Z",
+    "sampledAt": "2026-12-14T06:16:35.452Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-14T05:50:36.286Z",
-    "lastTickAt": "2026-12-14T06:14:37.961Z",
-    "ticks": 49,
+    "lastTickAt": "2026-12-14T06:16:37.997Z",
+    "ticks": 53,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-14T06:14:40.976Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-14T06:12:40.693Z",
         "level": "info",
@@ -136,12 +142,6 @@
       },
       {
         "at": "2026-12-14T05:48:33.982Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
-      },
-      {
-        "at": "2026-12-14T05:46:33.890Z",
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
@@ -264,7 +264,7 @@
         }
       ],
       "nextResetAt": "2026-12-14T09:35:32Z",
-      "checkedAt": "2026-12-14T06:13:39.659Z",
+      "checkedAt": "2026-12-14T06:15:39.781Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -1420,7 +1420,7 @@
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-14T06:12:39.729Z",
+      "fetchedAt": "2026-12-14T06:14:39.606Z",
       "commits": [
         {
           "shortSha": "566c444",
@@ -1516,6 +1516,32 @@
       ],
       "pullRequests": [
         {
+          "number": 9,
+          "title": "test(e2e): extend smoke suite (touch preview, reduced motion, 360x740, search, layer persistence)",
+          "state": "open",
+          "draft": false,
+          "author": "bensanders14",
+          "headRef": "test/smoke-extended",
+          "baseRef": "main",
+          "createdAt": "2026-12-14T05:46:59Z",
+          "updatedAt": "2026-12-14T06:13:13Z",
+          "mergedAt": null,
+          "url": "https://github.com/bensanders14/World/pull/9"
+        },
+        {
+          "number": 11,
+          "title": "fix: remove empty Loire river features and their test skips (W-072, W-073)",
+          "state": "open",
+          "draft": false,
+          "author": "bensanders14",
+          "headRef": "fix/loire-geometry",
+          "baseRef": "main",
+          "createdAt": "2026-12-14T06:13:07Z",
+          "updatedAt": "2026-12-14T06:13:07Z",
+          "mergedAt": null,
+          "url": "https://github.com/bensanders14/World/pull/11"
+        },
+        {
           "number": 10,
           "title": "fix: link chronology sources and list them in the Sources drawer (W-068)",
           "state": "merged",
@@ -1527,19 +1553,6 @@
           "updatedAt": "2026-12-14T06:00:51Z",
           "mergedAt": "2026-12-14T06:00:50Z",
           "url": "https://github.com/bensanders14/World/pull/10"
-        },
-        {
-          "number": 9,
-          "title": "test(e2e): extend smoke suite (touch preview, reduced motion, 360x740, search, layer persistence)",
-          "state": "open",
-          "draft": false,
-          "author": "bensanders14",
-          "headRef": "test/smoke-extended",
-          "baseRef": "main",
-          "createdAt": "2026-12-14T05:46:59Z",
-          "updatedAt": "2026-12-14T05:46:59Z",
-          "mergedAt": null,
-          "url": "https://github.com/bensanders14/World/pull/9"
         },
         {
           "number": 8,
@@ -1663,6 +1676,11 @@
           "protected": false
         },
         {
+          "name": "fix/loire-geometry",
+          "sha": "9658c0a",
+          "protected": false
+        },
+        {
           "name": "main",
           "sha": "566c444",
           "protected": false
@@ -1694,7 +1712,7 @@
         },
         {
           "name": "test/smoke-extended",
-          "sha": "50f3bc1",
+          "sha": "7441dfc",
           "protected": false
         },
         {
