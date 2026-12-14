@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-14T08:59:25.790Z",
+  "generatedAt": "2026-12-14T09:37:26.418Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-14T08:57:26.111Z",
+      "lastPublishedAt": "2026-12-14T08:59:27.244Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 7.4,
+    "cpuAvgPercent": 7.1,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 3891,
+    "availableMemoryMb": 3718,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-14T08:59:24.148Z",
+    "sampledAt": "2026-12-14T09:37:23.831Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,24 @@
   },
   "watchdog": {
     "startedAt": "2026-12-14T08:57:23.266Z",
-    "lastTickAt": "2026-12-14T08:59:24.622Z",
-    "ticks": 5,
+    "lastTickAt": "2026-12-14T09:37:25.171Z",
+    "ticks": 81,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-14T09:36:55.156Z",
+        "level": "success",
+        "event": "Quota window recovered for Antigravity (Gemini)",
+        "detail": ""
+      },
+      {
+        "at": "2026-12-14T08:59:27.248Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-14T08:57:54.588Z",
         "level": "warn",
@@ -130,18 +142,6 @@
       },
       {
         "at": "2026-12-14T07:37:17.939Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
-      },
-      {
-        "at": "2026-12-14T07:35:17.934Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
-      },
-      {
-        "at": "2026-12-14T07:33:17.574Z",
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
@@ -239,9 +239,9 @@
       "planLabel": "Google Account OAuth",
       "enabled": true,
       "status": "ready",
-      "health": "rate_limited",
-      "maxUsedPercent": 100,
-      "headroomPercent": 0,
+      "health": "ready",
+      "maxUsedPercent": 26,
+      "headroomPercent": 74,
       "activeRunCount": 0,
       "windows": [
         {
@@ -257,14 +257,14 @@
           "id": "five_hour",
           "kind": "session",
           "label": "Session (5h)",
-          "usedPercent": 100,
-          "remainingPercent": 0,
+          "usedPercent": 0,
+          "remainingPercent": 100,
           "windowDurationMins": 300,
-          "resetsAt": "2026-12-14T09:35:32Z"
+          "resetsAt": "2026-12-14T14:35:32Z"
         }
       ],
-      "nextResetAt": "2026-12-14T09:35:32Z",
-      "checkedAt": "2026-12-14T08:58:26.403Z",
+      "nextResetAt": "2026-12-14T14:35:32Z",
+      "checkedAt": "2026-12-14T09:36:26.670Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -1445,7 +1445,7 @@
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-14T08:57:25.115Z",
+      "fetchedAt": "2026-12-14T09:35:26.889Z",
       "commits": [
         {
           "shortSha": "592e993",
