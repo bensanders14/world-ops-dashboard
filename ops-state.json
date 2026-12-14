@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-14T00:29:35.414Z",
+  "generatedAt": "2026-12-14T00:29:39.469Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -38,10 +38,10 @@
   "resources": {
     "cpuAvgPercent": null,
     "cpuWindowSeconds": 0,
-    "availableMemoryMb": 1527,
+    "availableMemoryMb": 1457,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-14T00:29:34.986Z",
+    "sampledAt": "2026-12-14T00:29:39.042Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -49,13 +49,19 @@
     "guardReasons": []
   },
   "watchdog": {
-    "startedAt": "2026-12-14T00:29:34.534Z",
-    "lastTickAt": "2026-12-14T00:29:34.995Z",
+    "startedAt": "2026-12-14T00:29:38.590Z",
+    "lastTickAt": "2026-12-14T00:29:39.052Z",
     "ticks": 1,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-14T00:29:36.798Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-14T00:01:37.694Z",
         "level": "info",
@@ -136,12 +142,6 @@
       },
       {
         "at": "2026-12-13T20:36:25.162Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
-      },
-      {
-        "at": "2026-12-13T20:34:23.815Z",
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
@@ -313,37 +313,633 @@
       "options": {
         "reasoningEffort": "medium"
       },
-      "headroomPercent": 67
+      "headroomPercent": 67,
+      "routing": {
+        "category": "planning",
+        "mode": "consensus",
+        "score": 91.4,
+        "reason": "primary"
+      }
     },
     "builder": {
-      "provider": "claudeAgent",
-      "model": "claude-opus-5-5",
+      "provider": "codex",
+      "model": "gpt-6.2-sol",
       "options": {
-        "effort": "medium"
+        "reasoningEffort": "medium"
       },
-      "headroomPercent": 100
+      "headroomPercent": 67,
+      "routing": {
+        "category": "feature_build",
+        "mode": "single",
+        "score": 91.1,
+        "reason": "primary"
+      }
     },
     "fast_builder": {
-      "provider": "claudeAgent",
-      "model": "claude-sonnet-5-5",
+      "provider": "codex",
+      "model": "gpt-6.2-sol",
       "options": {
-        "effort": "medium"
+        "reasoningEffort": "medium"
       },
-      "headroomPercent": 100
+      "headroomPercent": 67,
+      "routing": {
+        "category": "small_fix",
+        "mode": "single",
+        "score": 95.6,
+        "reason": "primary"
+      }
     },
     "research": {
-      "provider": "antigravity",
-      "model": "gemini-4-neon",
+      "provider": "codex",
+      "model": "gpt-6.2-sol",
       "options": {
-        "thought_level": "high"
+        "reasoningEffort": "medium"
       },
-      "headroomPercent": 100
+      "headroomPercent": 67,
+      "routing": {
+        "category": "data_research",
+        "mode": "single",
+        "score": 96.7,
+        "reason": "primary"
+      }
     },
     "reviewer": {
-      "provider": "cursor",
-      "model": "grok-4.7",
-      "options": {},
-      "headroomPercent": 94.2
+      "provider": "codex",
+      "model": "gpt-6.2-sol",
+      "options": {
+        "reasoningEffort": "medium"
+      },
+      "headroomPercent": 67,
+      "routing": {
+        "category": "review_audit",
+        "mode": "consensus",
+        "score": 92.2,
+        "reason": "primary"
+      }
+    }
+  },
+  "modelRouting": {
+    "updatedAt": "2026-12-14T00:27:04.196Z",
+    "benchmarksAsOf": "2026-12-13",
+    "dispatchEnabled": true,
+    "roleToCategory": {
+      "lead": "planning",
+      "builder": "feature_build",
+      "fast_builder": "small_fix",
+      "research": "data_research",
+      "reviewer": "review_audit"
+    },
+    "loadBalance": {
+      "totalMaxConcurrent": "subscription-policy.json watchdog.maxConcurrentRuns (4)",
+      "perProviderMaxConcurrent": 2,
+      "spreadWithinPoints": 12,
+      "minScoreToAssign": 50,
+      "skipProviderHealth": [
+        "rate_limited",
+        "offline",
+        "disabled"
+      ],
+      "preferHealth": "ready before warning",
+      "rule": [
+        "Walk the category list in order; skip banned/not-allowed models, providers out of quota, and providers already at perProviderMaxConcurrent.",
+        "If the leader already has ≥1 active run and an idle provider is within spreadWithinPoints of the leader's score, give the task to the idle provider.",
+        "If everyone above minScoreToAssign is busy, the task waits in the queue (it is never dropped)."
+      ],
+      "why": "Cap 2 per provider means at full load (4) at least two subscriptions share the work and no single quota drains. 12 points ≈ the gap between Codex and the next provider on most categories, so close calls spread out but clear wins stay with the leader. Below 50 the model is too weak for the category to be worth a slot."
+    },
+    "handoff": {
+      "stickyOwner": true,
+      "rule": "One owner (provider+model) per task or task group, start to finish. Follow-up fixes, audit fix-lists and resumes go to the same owner unless its quota is exhausted, then the next fallback takes over the whole remainder.",
+      "reviewerMustDiffer": true
+    },
+    "modes": {
+      "consensus": "2–3 different providers propose or review independently; the decider picks; then ONE owner executes in single mode. Mechanism: t3-pstack poteto-mode (installed at C:\\Users\\Bensa\\.local\\share\\t3-pstack; model sheet C:\\Users\\Bensa\\.config\\t3-pstack\\models.md, no Fable). Review/audit: in the T3 thread on the branch, 'Use poteto-mode to run interrogate on my diff. Report only. No fixes.' (interrogate reviewers: codex/gpt-6.3-astra, claudeAgent/claude-opus-5-5, antigravity/gemini-4-neon, cursor/grok-4.7; drop the builder's provider). Plans/architecture: poteto-mode arena (runners codex, claude, neon; cross-judge pool incl. grok).",
+      "single": "One owner executes; no extra models unless a review is scheduled."
+    },
+    "bannedModels": [
+      {
+        "provider": "claudeAgent",
+        "model": "claude-fable-5-2",
+        "reason": "Bills Extra Usage on Claude Pro"
+      },
+      {
+        "provider": "*",
+        "model": "claude-fable-5-2",
+        "reason": "never assign anywhere"
+      }
+    ],
+    "categories": {
+      "planning": {
+        "label": "Planning & architecture specs",
+        "mode": "consensus",
+        "primary": {
+          "provider": "codex",
+          "model": "gpt-6.3-astra",
+          "score": 91.4
+        },
+        "fallbacks": [
+          {
+            "provider": "antigravity",
+            "model": "gemini-4-neon",
+            "score": 90.6
+          },
+          {
+            "provider": "claudeAgent",
+            "model": "claude-opus-5-5",
+            "score": 84.5
+          },
+          {
+            "provider": "cursor",
+            "model": "grok-4.7",
+            "score": 60.9
+          }
+        ],
+        "consensusPanel": [
+          {
+            "provider": "codex",
+            "model": "gpt-6.3-astra"
+          },
+          {
+            "provider": "antigravity",
+            "model": "gemini-4-neon"
+          },
+          {
+            "provider": "claudeAgent",
+            "model": "claude-opus-5-5"
+          }
+        ],
+        "notes": null
+      },
+      "feature_build": {
+        "label": "Large feature builds",
+        "mode": "single",
+        "primary": {
+          "provider": "codex",
+          "model": "gpt-6.2-sol",
+          "score": 91.1
+        },
+        "fallbacks": [
+          {
+            "provider": "antigravity",
+            "model": "gemini-4-neon",
+            "score": 80.9
+          },
+          {
+            "provider": "claudeAgent",
+            "model": "claude-opus-5-5",
+            "score": 76.3
+          },
+          {
+            "provider": "cursor",
+            "model": "grok-4.7",
+            "score": 54.6
+          }
+        ],
+        "consensusPanel": null,
+        "notes": "Codex uses gpt-6.2-sol by default here (91% of Astra's quality, ~5x cheaper per task, fewest tokens). Escalate to gpt-6.3-astra for hard multi-file work."
+      },
+      "small_fix": {
+        "label": "Small fixes & tweaks",
+        "mode": "single",
+        "primary": {
+          "provider": "codex",
+          "model": "gpt-6.2-sol",
+          "score": 95.6
+        },
+        "fallbacks": [
+          {
+            "provider": "antigravity",
+            "model": "gemini-4-neon",
+            "score": 72.1
+          },
+          {
+            "provider": "claudeAgent",
+            "model": "claude-opus-5-5",
+            "score": 65.2
+          },
+          {
+            "provider": "cursor",
+            "model": "grok-4.7",
+            "score": 53.8
+          }
+        ],
+        "consensusPanel": null,
+        "notes": null
+      },
+      "ui_frontend": {
+        "label": "UI / frontend & map visuals",
+        "mode": "single",
+        "primary": {
+          "provider": "codex",
+          "model": "gpt-6.3-astra",
+          "score": 88.9
+        },
+        "fallbacks": [
+          {
+            "provider": "claudeAgent",
+            "model": "claude-opus-5-5",
+            "score": 64.1
+          },
+          {
+            "provider": "antigravity",
+            "model": "gemini-4-neon",
+            "score": 60.6
+          }
+        ],
+        "consensusPanel": null,
+        "notes": "Grok 4.7 has no LMArena WebDev result (missing), so it is not ranked here."
+      },
+      "data_research": {
+        "label": "Historical data research & entry",
+        "mode": "single",
+        "primary": {
+          "provider": "codex",
+          "model": "gpt-6.2-sol",
+          "score": 96.7
+        },
+        "fallbacks": [
+          {
+            "provider": "antigravity",
+            "model": "gemini-4-neon",
+            "score": 79.2
+          },
+          {
+            "provider": "claudeAgent",
+            "model": "claude-opus-5-5",
+            "score": 69.8
+          },
+          {
+            "provider": "cursor",
+            "model": "grok-4.7",
+            "score": 69.7
+          }
+        ],
+        "consensusPanel": null,
+        "notes": null
+      },
+      "review_audit": {
+        "label": "Code review & build audit",
+        "mode": "consensus",
+        "primary": {
+          "provider": "codex",
+          "model": "gpt-6.2-sol",
+          "score": 92.2
+        },
+        "fallbacks": [
+          {
+            "provider": "antigravity",
+            "model": "gemini-4-neon",
+            "score": 86
+          },
+          {
+            "provider": "claudeAgent",
+            "model": "claude-opus-5-5",
+            "score": 82.5
+          },
+          {
+            "provider": "cursor",
+            "model": "grok-4.7",
+            "score": 57.8
+          }
+        ],
+        "consensusPanel": [
+          {
+            "provider": "codex",
+            "model": "gpt-6.2-sol"
+          },
+          {
+            "provider": "antigravity",
+            "model": "gemini-4-neon"
+          },
+          {
+            "provider": "claudeAgent",
+            "model": "claude-opus-5-5"
+          }
+        ],
+        "notes": "Reviewers must be a different provider than the builder. Panel = top 2 providers in this list that are not the builder's."
+      },
+      "tests": {
+        "label": "Tests & QA",
+        "mode": "single",
+        "primary": {
+          "provider": "codex",
+          "model": "gpt-6.2-sol",
+          "score": 94.6
+        },
+        "fallbacks": [
+          {
+            "provider": "antigravity",
+            "model": "gemini-4-carbon",
+            "score": 76.3
+          },
+          {
+            "provider": "claudeAgent",
+            "model": "claude-opus-5-5",
+            "score": 71.4
+          },
+          {
+            "provider": "cursor",
+            "model": "grok-4.7",
+            "score": 55.8
+          }
+        ],
+        "consensusPanel": null,
+        "notes": null
+      },
+      "docs": {
+        "label": "Docs & changelogs",
+        "mode": "single",
+        "primary": {
+          "provider": "codex",
+          "model": "gpt-6.2-sol",
+          "score": 97.1
+        },
+        "fallbacks": [
+          {
+            "provider": "antigravity",
+            "model": "gemini-4-neon",
+            "score": 69
+          },
+          {
+            "provider": "claudeAgent",
+            "model": "claude-opus-5-5",
+            "score": 58
+          },
+          {
+            "provider": "cursor",
+            "model": "grok-4.7",
+            "score": 53.4
+          }
+        ],
+        "consensusPanel": null,
+        "notes": null
+      },
+      "risky_change": {
+        "label": "Risky changes (migrations, deps, deletes)",
+        "mode": "consensus",
+        "primary": {
+          "provider": "codex",
+          "model": "gpt-6.3-astra",
+          "score": 95.7
+        },
+        "fallbacks": [
+          {
+            "provider": "antigravity",
+            "model": "gemini-4-carbon",
+            "score": 90.9
+          },
+          {
+            "provider": "claudeAgent",
+            "model": "claude-opus-5-5",
+            "score": 88.9
+          },
+          {
+            "provider": "cursor",
+            "model": "grok-4.7",
+            "score": 60.6
+          }
+        ],
+        "consensusPanel": [
+          {
+            "provider": "codex",
+            "model": "gpt-6.3-astra"
+          },
+          {
+            "provider": "antigravity",
+            "model": "gemini-4-carbon"
+          },
+          {
+            "provider": "claudeAgent",
+            "model": "claude-opus-5-5"
+          }
+        ],
+        "notes": null
+      }
+    },
+    "recommendedByCategory": {
+      "planning": {
+        "provider": "codex",
+        "model": "gpt-6.3-astra",
+        "reason": "primary"
+      },
+      "feature_build": {
+        "provider": "codex",
+        "model": "gpt-6.2-sol",
+        "reason": "primary"
+      },
+      "small_fix": {
+        "provider": "codex",
+        "model": "gpt-6.2-sol",
+        "reason": "primary"
+      },
+      "ui_frontend": {
+        "provider": "codex",
+        "model": "gpt-6.3-astra",
+        "reason": "primary"
+      },
+      "data_research": {
+        "provider": "codex",
+        "model": "gpt-6.2-sol",
+        "reason": "primary"
+      },
+      "review_audit": {
+        "provider": "codex",
+        "model": "gpt-6.2-sol",
+        "reason": "primary"
+      },
+      "tests": {
+        "provider": "codex",
+        "model": "gpt-6.2-sol",
+        "reason": "primary"
+      },
+      "docs": {
+        "provider": "codex",
+        "model": "gpt-6.2-sol",
+        "reason": "primary"
+      },
+      "risky_change": {
+        "provider": "codex",
+        "model": "gpt-6.3-astra",
+        "reason": "primary"
+      }
+    },
+    "sources": [
+      {
+        "id": "aa",
+        "name": "Artificial Analysis — Intelligence Index v5",
+        "url": "https://artificialanalysis.ai/leaderboards/models",
+        "sourceAsOf": "2026-12-13"
+      },
+      {
+        "id": "tb",
+        "name": "Terminal-Bench 4.1 (tbench.ai, Laude Institute)",
+        "url": "https://www.tbench.ai/leaderboard",
+        "sourceAsOf": "2026-12-13"
+      },
+      {
+        "id": "wd",
+        "name": "LMArena (Arena) Code Arena — WebDev",
+        "url": "https://lmarena.ai/leaderboard/webdev",
+        "sourceAsOf": "2026-12-13"
+      },
+      {
+        "id": "lb",
+        "name": "LiveBench 2.0",
+        "url": "https://livebench.ai/",
+        "sourceAsOf": "2026-11-11"
+      }
+    ],
+    "highlights": [
+      {
+        "key": "codex/gpt-6.3-astra",
+        "aaIndex": 64,
+        "aaCostPerTask": 6.13,
+        "terminalBench": 68.2,
+        "terminalBenchTokensB": 1.5,
+        "webDevElo": 1951,
+        "liveBench": 85
+      },
+      {
+        "key": "codex/gpt-6.2-sol",
+        "aaIndex": 57,
+        "aaCostPerTask": 1.01,
+        "terminalBench": 61.5,
+        "terminalBenchTokensB": 1.1,
+        "webDevElo": 1754,
+        "liveBench": 80.3
+      },
+      {
+        "key": "claudeAgent/claude-opus-5-5",
+        "aaIndex": 59,
+        "aaCostPerTask": 10.04,
+        "terminalBench": 65.8,
+        "terminalBenchTokensB": 8,
+        "webDevElo": 1818,
+        "liveBench": 83.4
+      },
+      {
+        "key": "antigravity/gemini-4-neon",
+        "aaIndex": 62,
+        "aaCostPerTask": 6.44,
+        "terminalBench": 61.2,
+        "terminalBenchTokensB": 3.2,
+        "webDevElo": 1757,
+        "liveBench": 87.4
+      },
+      {
+        "key": "cursor/grok-4.7",
+        "aaIndex": 35,
+        "aaCostPerTask": 12.43,
+        "terminalBench": 38.8,
+        "terminalBenchTokensB": 5.5,
+        "webDevElo": null,
+        "liveBench": 67.9
+      }
+    ],
+    "knownModels": {
+      "codex": {
+        "displayName": "Codex",
+        "models": [
+          "gpt-6.3-astra",
+          "gpt-6.2-sol",
+          "gpt-6.2-astra",
+          "gpt-6.1-terra",
+          "gpt-6.1-sol",
+          "gpt-6-astra",
+          "gpt-6-luna"
+        ],
+        "omittedModels": 2,
+        "disabled": false,
+        "passThroughNotAllowed": []
+      },
+      "claudeAgent": {
+        "displayName": "Claude",
+        "models": [
+          "claude-opus-5-5",
+          "claude-sonnet-5-5",
+          "claude-fable-5-2",
+          "claude-haiku-5-5"
+        ],
+        "omittedModels": 10,
+        "disabled": false,
+        "passThroughNotAllowed": []
+      },
+      "cursor": {
+        "displayName": "Grok Build",
+        "models": [
+          "default",
+          "grok-4.7",
+          "grok-4.6",
+          "composer-2.5",
+          "claude-opus-5-5",
+          "claude-opus-5",
+          "claude-opus-4-8",
+          "gemini-4-neon"
+        ],
+        "omittedModels": 48,
+        "disabled": false,
+        "passThroughNotAllowed": [
+          "claude-opus-5-5",
+          "claude-opus-5",
+          "claude-opus-4-8",
+          "gemini-4-neon"
+        ]
+      },
+      "opencode": {
+        "displayName": "OpenCode",
+        "models": [],
+        "omittedModels": 0,
+        "disabled": true
+      },
+      "antigravity": {
+        "displayName": "Antigravity",
+        "models": [
+          "gemini-4-neon",
+          "gemini-4-carbon",
+          "gemini-4-hydrogen",
+          "gemini-pro-orchestrator-neon",
+          "gemini-pro-orchestrator",
+          "gemini-pro-orchestrator-argon",
+          "claude-opus-5-5",
+          "claude-sonnet-5-5"
+        ],
+        "omittedModels": 0,
+        "disabled": false,
+        "passThroughNotAllowed": [
+          "claude-opus-5-5",
+          "claude-sonnet-5-5"
+        ]
+      },
+      "fx": {
+        "displayName": "fx",
+        "models": [
+          "default"
+        ],
+        "omittedModels": 0,
+        "disabled": true
+      },
+      "kiro": {
+        "displayName": "Kiro",
+        "models": [
+          "default"
+        ],
+        "omittedModels": 0,
+        "disabled": true
+      },
+      "muse": {
+        "displayName": "Muse Code",
+        "models": [],
+        "omittedModels": 0,
+        "disabled": true
+      },
+      "pi": {
+        "displayName": "Pi",
+        "models": [
+          "default"
+        ],
+        "omittedModels": 0,
+        "disabled": true
+      }
     }
   },
   "t3": {
@@ -579,7 +1175,7 @@
     "previewUrl": "https://github.com/bensanders14/World-preview",
     "previewLiveUrl": "https://bensanders14.github.io/World-preview/",
     "currentBranch": "backup/2026-12-13",
-    "dirtyCount": 9,
+    "dirtyCount": 11,
     "dirtySample": [],
     "worktrees": [
       {
