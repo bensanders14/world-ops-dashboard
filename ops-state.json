@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-14T17:06:30.272Z",
+  "generatedAt": "2026-12-14T18:02:31.200Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-14T17:04:30.775Z",
+      "lastPublishedAt": "2026-12-14T17:06:31.826Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 7.2,
+    "cpuAvgPercent": 10.3,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 3400,
+    "availableMemoryMb": 3296,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-14T17:06:28.572Z",
+    "sampledAt": "2026-12-14T18:02:26.693Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-14T17:04:27.695Z",
-    "lastTickAt": "2026-12-14T17:06:29.100Z",
-    "ticks": 5,
+    "lastTickAt": "2026-12-14T18:02:30.010Z",
+    "ticks": 117,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-14T17:06:31.827Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-14T17:04:30.776Z",
         "level": "info",
@@ -136,12 +142,6 @@
       },
       {
         "at": "2026-12-14T14:48:17.192Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
-      },
-      {
-        "at": "2026-12-14T14:46:17.384Z",
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
@@ -260,11 +260,11 @@
           "usedPercent": 0,
           "remainingPercent": 100,
           "windowDurationMins": 300,
-          "resetsAt": "2026-12-14T22:05:32Z"
+          "resetsAt": "2026-12-14T23:01:32Z"
         }
       ],
-      "nextResetAt": "2026-12-14T22:05:32Z",
-      "checkedAt": "2026-12-14T17:05:30.915Z",
+      "nextResetAt": "2026-12-14T23:01:32Z",
+      "checkedAt": "2026-12-14T18:01:31.560Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -1926,7 +1926,7 @@
         "title": "Clicking a landmark seeks, which stops playback and clears the milestone readout",
         "area": "milestone",
         "milestone": "M1",
-        "status": "needs_decision",
+        "status": "done",
         "priority": 2,
         "size": "S",
         "owner": "Ben",
@@ -1936,10 +1936,11 @@
         ],
         "dependsOn": [],
         "links": [
-          "https://github.com/bensanders14/World/pull/2"
+          "https://github.com/bensanders14/World/pull/2",
+          "https://github.com/bensanders14/World/pull/24"
         ],
-        "notes": "QUESTION FOR BEN: Clicking a landmark seeks to its year, which stops playback and clears the milestone readout. Keep that? A) Keep (clicking is an explicit navigation). B) Open the landmark card without a seek or without stopping playback. Found in the PR #2 review.",
-        "doneAt": null
+        "notes": "QUESTION FOR BEN: Clicking a landmark seeks to its year, which stops playback and clears the milestone readout. Keep that? A) Keep (clicking is an explicit navigation). B) Open the landmark card without a seek or without stopping playback. Found in the PR #2 review. Decided by Ben (keep our place in playback but show full landmark info). Implemented in PR #24, squash-merged 7a00c8e on Dec 14, 2026 after Claude and Astra approved.",
+        "doneAt": "2026-12-14"
       },
       {
         "id": "W-066",
@@ -2494,6 +2495,49 @@
         ],
         "notes": "Dec 14: Neon builder (gemini-4-neon), Codex gpt-6.2-sol reviewer (round 1 request changes on the 1818 BCE Ishchali handoff and year-name wording, fixed; round 2 approve). PR #21 squash merged as f4ed9ac after green CI (run 49296006720). Note: PR #21 body and the repo copy of backlog.json call this W-078, which collided with the Ages data item in the live backlog. npm test 55/55, e2e 37/37.",
         "doneAt": "2026-12-14"
+      },
+      {
+        "id": "W-089",
+        "title": "Ops dashboard: \"Local heavy jobs\" panel from the localq queue",
+        "area": "ops",
+        "milestone": "quality",
+        "status": "ready",
+        "priority": 4,
+        "size": "S",
+        "owner": "unassigned",
+        "goal": "Add a \"Local heavy jobs\" panel to the ops dashboard that reads (local path) and shows the running job, waiting jobs (investment-app jobs go first) and recent results with exit codes (124 = timed out, 125 = cancelled), plus current headroom (free RAM, CPU).",
+        "acceptance": [
+          "Panel reads (local path) and refreshes with the dashboard",
+          "Shows running, waiting and recent jobs with project, kind, status and exit code",
+          "Missing or unreadable status.json shows a clear empty or error state, no crash",
+          "Local file paths are scrubbed from anything published to the public Pages copy (ops/public-scrub.mjs)",
+          "Unit test for the status parsing; npm test and npm run build pass"
+        ],
+        "dependsOn": [],
+        "links": [],
+        "notes": "Added Dec 14, 2026 at the noon check-in. New rule: heavy local jobs on VENGEANCE run through (local path)",
+        "doneAt": null
+      },
+      {
+        "id": "W-090",
+        "title": "Move the live ops dashboard (port 4180) from the stale backup/2026-12-13 checkout onto main",
+        "area": "ops",
+        "milestone": "quality",
+        "status": "ready",
+        "priority": 3,
+        "size": "S",
+        "owner": "unassigned",
+        "goal": "The live dashboard on port 4180 runs from (local path), which is checked out on backup/2026-12-13 with uncommitted edits (AGENTS.md, README.md, ops/dashboard-server.mjs, ops/dashboard/index.html, ops/launch-dashboard.ps1, ops/subscription-policy.json, ops/task-queue.json, and untracked ROADMAP.md, ops/backlog.json, ops/model-benchmarks.json, ops/model-routing.json, ops/stop-dashboard.ps1). Serve it from current main instead.",
+        "acceptance": [
+          "Inventory the uncommitted edits and untracked ops files; decide which are already on main and which must be kept (for example the live backlog.json)",
+          "Run the dashboard on 4180 from a main-based checkout or worktree without losing live data",
+          "Dashboard, widget and backlog card show current data after the move",
+          "Do not discard uncommitted work; back it up before any checkout change"
+        ],
+        "dependsOn": [],
+        "links": [],
+        "notes": "Added Dec 14, 2026 at the noon check-in. Changing the (local path) checkout needs care because it holds live uncommitted ops files.",
+        "doneAt": null
       }
     ]
   },
@@ -2988,39 +3032,44 @@
         "path": "worktree #19"
       },
       {
+        "branch": "feat/w078-ages-data",
+        "head": "7a00c8e",
+        "path": "worktree #20"
+      },
+      {
         "branch": "",
         "head": "8b4ab0b",
-        "path": "worktree #20"
+        "path": "worktree #21"
       },
       {
         "branch": "ops-desktop-widget",
         "head": "595b436",
-        "path": "worktree #21"
+        "path": "worktree #22"
       },
       {
         "branch": "ops-widget-expanded-view",
         "head": "8b4ab0b",
-        "path": "worktree #22"
+        "path": "worktree #23"
       },
       {
         "branch": "t3/review-reduced-motion-outline",
         "head": "71af551",
-        "path": "worktree #23"
+        "path": "worktree #24"
       },
       {
         "branch": "t3/daily-orchestration-research",
         "head": "35ff86f",
-        "path": "worktree #24"
+        "path": "worktree #25"
       },
       {
         "branch": "t3/review-w076-motion-outline",
         "head": "71af551",
-        "path": "worktree #25"
+        "path": "worktree #26"
       }
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-14T17:04:29.733Z",
+      "fetchedAt": "2026-12-14T18:00:35.983Z",
       "commits": [
         {
           "shortSha": "ab43730",
