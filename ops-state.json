@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-14T08:05:20.258Z",
+  "generatedAt": "2026-12-14T08:09:20.909Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-14T08:03:21.730Z",
+      "lastPublishedAt": "2026-12-14T08:05:21.747Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 12.2,
+    "cpuAvgPercent": 7.6,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 3366,
+    "availableMemoryMb": 4003,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-14T08:05:19.568Z",
+    "sampledAt": "2026-12-14T08:09:15.998Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-14T07:57:18.165Z",
-    "lastTickAt": "2026-12-14T08:05:19.671Z",
-    "ticks": 17,
+    "lastTickAt": "2026-12-14T08:09:19.731Z",
+    "ticks": 25,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-14T08:05:21.748Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-14T08:03:21.730Z",
         "level": "info",
@@ -136,12 +142,6 @@
       },
       {
         "at": "2026-12-14T07:25:18.827Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
-      },
-      {
-        "at": "2026-12-14T07:23:17.438Z",
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
@@ -248,8 +248,8 @@
           "id": "weekly",
           "kind": "weekly",
           "label": "Weekly (7d)",
-          "usedPercent": 27,
-          "remainingPercent": 73,
+          "usedPercent": 28,
+          "remainingPercent": 72,
           "windowDurationMins": 10080,
           "resetsAt": "2026-12-20T18:58:45Z"
         },
@@ -264,7 +264,7 @@
         }
       ],
       "nextResetAt": "2026-12-14T09:35:32Z",
-      "checkedAt": "2026-12-14T08:04:21.384Z",
+      "checkedAt": "2026-12-14T08:08:21.310Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -1445,7 +1445,7 @@
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-14T08:04:51.309Z",
+      "fetchedAt": "2026-12-14T08:07:21.371Z",
       "commits": [
         {
           "shortSha": "7281b2a",
@@ -1554,6 +1554,19 @@
         }
       ],
       "pullRequests": [
+        {
+          "number": 16,
+          "title": "docs: PR template + AGENTS.md regression-test and backlog rules (W-006)",
+          "state": "open",
+          "draft": false,
+          "author": "bensanders14",
+          "headRef": "docs/pr-template",
+          "baseRef": "main",
+          "createdAt": "2026-12-14T08:05:32Z",
+          "updatedAt": "2026-12-14T08:05:32Z",
+          "mergedAt": null,
+          "url": "https://github.com/bensanders14/World/pull/16"
+        },
         {
           "number": 15,
           "title": "test: fill W-070 coverage gaps (landmark snapshot, story input, focus, opacity fade, 360x740 drag, comparison validation)",
@@ -1735,25 +1748,17 @@
           "updatedAt": "2026-12-14T03:44:54Z",
           "mergedAt": "2026-12-14T03:44:53Z",
           "url": "https://github.com/bensanders14/World/pull/3"
-        },
-        {
-          "number": 1,
-          "title": "Import World atlas, ops dashboard, and tooling; terrain file in Git LFS",
-          "state": "merged",
-          "draft": false,
-          "author": "bensanders14",
-          "headRef": "world-import",
-          "baseRef": "main",
-          "createdAt": "2026-12-13T20:03:45Z",
-          "updatedAt": "2026-12-13T20:03:52Z",
-          "mergedAt": "2026-12-13T20:03:52Z",
-          "url": "https://github.com/bensanders14/World/pull/1"
         }
       ],
       "branches": [
         {
           "name": "backup/2026-12-13",
           "sha": "67eddd1",
+          "protected": false
+        },
+        {
+          "name": "docs/pr-template",
+          "sha": "532297f",
           "protected": false
         },
         {
