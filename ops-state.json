@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-14T13:00:45.502Z",
+  "generatedAt": "2026-12-14T13:02:45.448Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-14T12:58:45.658Z",
+      "lastPublishedAt": "2026-12-14T13:00:47.382Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 34.7,
+    "cpuAvgPercent": 23.9,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 3462,
+    "availableMemoryMb": 2342,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-14T13:00:40.488Z",
+    "sampledAt": "2026-12-14T13:02:41.189Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-14T12:04:10.721Z",
-    "lastTickAt": "2026-12-14T13:00:44.730Z",
-    "ticks": 114,
+    "lastTickAt": "2026-12-14T13:02:44.752Z",
+    "ticks": 118,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-14T13:00:47.383Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-14T12:58:45.659Z",
         "level": "info",
@@ -139,12 +145,6 @@
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
-      },
-      {
-        "at": "2026-12-14T11:04:09.377Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
       }
     ]
   },
@@ -156,16 +156,16 @@
       "enabled": true,
       "status": "ready",
       "health": "ready",
-      "maxUsedPercent": 24,
-      "headroomPercent": 76,
-      "activeRunCount": 1,
+      "maxUsedPercent": 26,
+      "headroomPercent": 74,
+      "activeRunCount": 0,
       "windows": [
         {
           "id": "primary",
           "kind": "session",
           "label": "Session",
-          "usedPercent": 24,
-          "remainingPercent": 76,
+          "usedPercent": 26,
+          "remainingPercent": 74,
           "windowDurationMins": 300,
           "resetsAt": "2026-12-14T13:04:59.000Z"
         },
@@ -180,7 +180,7 @@
         }
       ],
       "nextResetAt": "2026-12-14T13:04:59.000Z",
-      "checkedAt": "2026-12-14T13:00:33.089Z",
+      "checkedAt": "2026-12-14T13:01:44.067Z",
       "allowedModels": [
         "gpt-6.3-astra",
         "gpt-6.2-sol",
@@ -240,16 +240,16 @@
       "enabled": true,
       "status": "ready",
       "health": "ready",
-      "maxUsedPercent": 41,
-      "headroomPercent": 59,
-      "activeRunCount": 2,
+      "maxUsedPercent": 45,
+      "headroomPercent": 55,
+      "activeRunCount": 1,
       "windows": [
         {
           "id": "weekly",
           "kind": "weekly",
           "label": "Weekly (7d)",
-          "usedPercent": 37,
-          "remainingPercent": 63,
+          "usedPercent": 39,
+          "remainingPercent": 61,
           "windowDurationMins": 10080,
           "resetsAt": "2026-12-20T18:58:45Z"
         },
@@ -257,14 +257,14 @@
           "id": "five_hour",
           "kind": "session",
           "label": "Session (5h)",
-          "usedPercent": 41,
-          "remainingPercent": 59,
+          "usedPercent": 45,
+          "remainingPercent": 55,
           "windowDurationMins": 300,
           "resetsAt": "2026-12-14T14:35:32Z"
         }
       ],
       "nextResetAt": "2026-12-14T14:35:32Z",
-      "checkedAt": "2026-12-14T12:59:52.115Z",
+      "checkedAt": "2026-12-14T13:02:39.526Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -327,17 +327,17 @@
   ],
   "recommendedTargets": {
     "lead": {
-      "provider": "claudeAgent",
-      "model": "claude-opus-5-5",
+      "provider": "codex",
+      "model": "gpt-6.3-astra",
       "options": {
-        "effort": "medium"
+        "reasoningEffort": "medium"
       },
-      "headroomPercent": 64,
+      "headroomPercent": 74,
       "routing": {
         "category": "planning",
         "mode": "consensus",
-        "score": 84.5,
-        "reason": "spread: leader busy, idle model within 12 pts"
+        "score": 91.4,
+        "reason": "primary"
       }
     },
     "builder": {
@@ -346,7 +346,7 @@
       "options": {
         "reasoningEffort": "medium"
       },
-      "headroomPercent": 76,
+      "headroomPercent": 74,
       "routing": {
         "category": "feature_build",
         "mode": "single",
@@ -360,7 +360,7 @@
       "options": {
         "reasoningEffort": "medium"
       },
-      "headroomPercent": 76,
+      "headroomPercent": 74,
       "routing": {
         "category": "small_fix",
         "mode": "single",
@@ -374,7 +374,7 @@
       "options": {
         "reasoningEffort": "medium"
       },
-      "headroomPercent": 76,
+      "headroomPercent": 74,
       "routing": {
         "category": "data_research",
         "mode": "single",
@@ -383,17 +383,17 @@
       }
     },
     "reviewer": {
-      "provider": "claudeAgent",
-      "model": "claude-opus-5-5",
+      "provider": "codex",
+      "model": "gpt-6.2-sol",
       "options": {
-        "effort": "medium"
+        "reasoningEffort": "medium"
       },
-      "headroomPercent": 64,
+      "headroomPercent": 74,
       "routing": {
         "category": "review_audit",
         "mode": "consensus",
-        "score": 82.5,
-        "reason": "spread: leader busy, idle model within 12 pts"
+        "score": 92.2,
+        "reason": "primary"
       }
     }
   },
@@ -737,9 +737,9 @@
     },
     "recommendedByCategory": {
       "planning": {
-        "provider": "claudeAgent",
-        "model": "claude-opus-5-5",
-        "reason": "spread: leader busy, idle model within 12 pts"
+        "provider": "codex",
+        "model": "gpt-6.3-astra",
+        "reason": "primary"
       },
       "feature_build": {
         "provider": "codex",
@@ -762,9 +762,9 @@
         "reason": "primary"
       },
       "review_audit": {
-        "provider": "claudeAgent",
-        "model": "claude-opus-5-5",
-        "reason": "spread: leader busy, idle model within 12 pts"
+        "provider": "codex",
+        "model": "gpt-6.2-sol",
+        "reason": "primary"
       },
       "tests": {
         "provider": "codex",
@@ -777,9 +777,9 @@
         "reason": "primary"
       },
       "risky_change": {
-        "provider": "claudeAgent",
-        "model": "claude-opus-5-5",
-        "reason": "spread: leader busy, idle model within 12 pts"
+        "provider": "codex",
+        "model": "gpt-6.3-astra",
+        "reason": "primary"
       }
     },
     "sources": [
@@ -2231,48 +2231,6 @@
     },
     "threads": [
       {
-        "threadId": "mcp:f17dd110-591e-44ca-b239-66482bbd9856",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:f17dd110-591e-44ca-b239-66482bbd9856",
-        "projectTitle": "World",
-        "title": "Fix landmark dates (6 entries) – Neon builder",
-        "providerInstanceId": "antigravity",
-        "model": "gemini-4-neon",
-        "status": "running",
-        "runCount": 4,
-        "branch": "data/landmark-dates",
-        "worktreePath": "isolated",
-        "isSubagent": false,
-        "updatedAt": "2026-12-14T13:00:42.993Z"
-      },
-      {
-        "threadId": "thread:project:3d54654f-60f3-4e91-aaea-c81da87b18b6:77a3749b-3cf2-4278-92ee-dad52499c8e3",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:project:3d54654f-60f3-4e91-aaea-c81da87b18b6:77a3749b-3cf2-4278-92ee-dad52499c8e3",
-        "projectTitle": "World",
-        "title": "World — daily agent orchestration research",
-        "providerInstanceId": "codex",
-        "model": "gpt-6.3-astra",
-        "status": "running",
-        "runCount": 1,
-        "branch": "t3/daily-orchestration-research",
-        "worktreePath": "isolated",
-        "isSubagent": false,
-        "updatedAt": "2026-12-14T13:00:40.742Z"
-      },
-      {
-        "threadId": "mcp:launch:cb724674a11144ebfd76517d01020b4590189162d33f1bf231eb112e91815b3e",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:launch:cb724674a11144ebfd76517d01020b4590189162d33f1bf231eb112e91815b3e",
-        "projectTitle": "World",
-        "title": "Review PR #19 playback ages spec (read-only)",
-        "providerInstanceId": "codex",
-        "model": "gpt-6.2-sol",
-        "status": "completed",
-        "runCount": 2,
-        "branch": "docs/playback-ages",
-        "worktreePath": "isolated",
-        "isSubagent": false,
-        "updatedAt": "2026-12-14T13:00:24.764Z"
-      },
-      {
         "threadId": "mcp:launch:261975b1b3f3397c38bb6841f58ec4363d91547df5b09e373b5596dc1df12d5c",
         "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:launch:261975b1b3f3397c38bb6841f58ec4363d91547df5b09e373b5596dc1df12d5c",
         "projectTitle": "World",
@@ -2284,7 +2242,7 @@
         "branch": "fix/landmark-click-keeps-place",
         "worktreePath": "isolated",
         "isSubagent": false,
-        "updatedAt": "2026-12-14T13:00:21.321Z"
+        "updatedAt": "2026-12-14T13:02:43.857Z"
       },
       {
         "threadId": "mcp:4e1eddf6-88fb-4925-8a35-64bec0a6c9fe",
@@ -2294,11 +2252,81 @@
         "providerInstanceId": "claudeAgent",
         "model": "claude-opus-5-5",
         "status": "completed",
-        "runCount": 1,
+        "runCount": 2,
         "branch": "ops/land-dashboard",
         "worktreePath": "isolated",
         "isSubagent": false,
-        "updatedAt": "2026-12-14T13:00:10.732Z"
+        "updatedAt": "2026-12-14T13:02:36.011Z"
+      },
+      {
+        "threadId": "mcp:launch:e588a6376ec375ba940e3be0b43a5c7edb1e4b64ad97e0fe207a2b3f9ca75f9a",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:launch:e588a6376ec375ba940e3be0b43a5c7edb1e4b64ad97e0fe207a2b3f9ca75f9a",
+        "projectTitle": "World",
+        "title": "PR #4 Opus reviewer (read-only): widget expanded view",
+        "providerInstanceId": "claudeAgent",
+        "model": "claude-opus-5-5",
+        "status": "completed",
+        "runCount": 1,
+        "branch": null,
+        "worktreePath": "isolated",
+        "isSubagent": false,
+        "updatedAt": "2026-12-14T13:02:27.623Z"
+      },
+      {
+        "threadId": "mcp:e0098608-56f7-413a-925c-c31c2d7a9384",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:e0098608-56f7-413a-925c-c31c2d7a9384",
+        "projectTitle": "World",
+        "title": "Review landmark dates (read-only) – Codex",
+        "providerInstanceId": "codex",
+        "model": "gpt-6.2-sol",
+        "status": "completed",
+        "runCount": 3,
+        "branch": "data/landmark-dates",
+        "worktreePath": "isolated",
+        "isSubagent": false,
+        "updatedAt": "2026-12-14T13:01:55.380Z"
+      },
+      {
+        "threadId": "mcp:launch:cb724674a11144ebfd76517d01020b4590189162d33f1bf231eb112e91815b3e",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:launch:cb724674a11144ebfd76517d01020b4590189162d33f1bf231eb112e91815b3e",
+        "projectTitle": "World",
+        "title": "Review PR #19 playback ages spec (read-only)",
+        "providerInstanceId": "codex",
+        "model": "gpt-6.2-sol",
+        "status": "completed",
+        "runCount": 3,
+        "branch": "docs/playback-ages",
+        "worktreePath": "isolated",
+        "isSubagent": false,
+        "updatedAt": "2026-12-14T13:01:26.548Z"
+      },
+      {
+        "threadId": "thread:project:3d54654f-60f3-4e91-aaea-c81da87b18b6:77a3749b-3cf2-4278-92ee-dad52499c8e3",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:project:3d54654f-60f3-4e91-aaea-c81da87b18b6:77a3749b-3cf2-4278-92ee-dad52499c8e3",
+        "projectTitle": "World",
+        "title": "World — daily agent orchestration research",
+        "providerInstanceId": "codex",
+        "model": "gpt-6.3-astra",
+        "status": "completed",
+        "runCount": 1,
+        "branch": "t3/daily-orchestration-research",
+        "worktreePath": "isolated",
+        "isSubagent": false,
+        "updatedAt": "2026-12-14T13:01:20.320Z"
+      },
+      {
+        "threadId": "mcp:f17dd110-591e-44ca-b239-66482bbd9856",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:f17dd110-591e-44ca-b239-66482bbd9856",
+        "projectTitle": "World",
+        "title": "Fix landmark dates (6 entries) – Neon builder",
+        "providerInstanceId": "antigravity",
+        "model": "gemini-4-neon",
+        "status": "completed",
+        "runCount": 4,
+        "branch": "data/landmark-dates",
+        "worktreePath": "isolated",
+        "isSubagent": false,
+        "updatedAt": "2026-12-14T13:01:17.281Z"
       },
       {
         "threadId": "mcp:launch:4f7dd7f7acc66f8d6ddd2adb729fac95f0f611f395b7e2077c80f558878f6bbb",
@@ -2313,20 +2341,6 @@
         "worktreePath": "isolated",
         "isSubagent": false,
         "updatedAt": "2026-12-14T12:59:35.212Z"
-      },
-      {
-        "threadId": "mcp:e0098608-56f7-413a-925c-c31c2d7a9384",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:e0098608-56f7-413a-925c-c31c2d7a9384",
-        "projectTitle": "World",
-        "title": "Review landmark dates (read-only) – Codex",
-        "providerInstanceId": "codex",
-        "model": "gpt-6.2-sol",
-        "status": "completed",
-        "runCount": 2,
-        "branch": "data/landmark-dates",
-        "worktreePath": "isolated",
-        "isSubagent": false,
-        "updatedAt": "2026-12-14T12:56:15.773Z"
       },
       {
         "threadId": "mcp:5b1678ff-a406-47aa-8bb5-77be5d687ae2",
@@ -2495,20 +2509,6 @@
         "worktreePath": "isolated",
         "isSubagent": false,
         "updatedAt": "2026-12-14T07:15:10.543Z"
-      },
-      {
-        "threadId": "mcp:launch:d38817c3671c409d89142561a836a975de3b4d2b199718c8fbe872793541df32",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:launch:d38817c3671c409d89142561a836a975de3b4d2b199718c8fbe872793541df32",
-        "projectTitle": "World",
-        "title": "W-069 Opus reviewer (read-only): docs refresh",
-        "providerInstanceId": "claudeAgent",
-        "model": "claude-opus-5-5",
-        "status": "completed",
-        "runCount": 2,
-        "branch": "docs/roadmap-refresh",
-        "worktreePath": "isolated",
-        "isSubagent": false,
-        "updatedAt": "2026-12-14T06:44:03.156Z"
       }
     ],
     "scheduledTasks": [
@@ -2620,7 +2620,7 @@
       },
       {
         "branch": "docs/playback-ages",
-        "head": "fee1b33",
+        "head": "7a942dd",
         "path": "worktree #1"
       },
       {
@@ -2650,7 +2650,7 @@
       },
       {
         "branch": "data/landmark-dates",
-        "head": "35550ee",
+        "head": "5f86cef",
         "path": "worktree #7"
       },
       {
@@ -2670,7 +2670,7 @@
       },
       {
         "branch": "ops/land-dashboard",
-        "head": "12fa0d9",
+        "head": "d38c939",
         "path": "worktree #11"
       },
       {
@@ -2736,7 +2736,7 @@
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-14T13:00:21.669Z",
+      "fetchedAt": "2026-12-14T13:02:39.656Z",
       "commits": [
         {
           "shortSha": "35ff86f",
@@ -2846,17 +2846,17 @@
       ],
       "pullRequests": [
         {
-          "number": 19,
-          "title": "docs: playback speed, historical ages, step back and event tiers (W-027, W-028, W-029)",
+          "number": 21,
+          "title": "Fix landmark dates to sourced Middle Chronology values (dadusha-stele, uruk-monuments, girsu-eninnu, royal-tombs, ishchali bricks, sin-kashid palace)",
           "state": "open",
           "draft": false,
           "author": "bensanders14",
-          "headRef": "docs/playback-ages",
+          "headRef": "data/landmark-dates",
           "baseRef": "main",
-          "createdAt": "2026-12-14T12:54:07Z",
-          "updatedAt": "2026-12-14T12:59:56Z",
+          "createdAt": "2026-12-14T13:02:39Z",
+          "updatedAt": "2026-12-14T13:02:39Z",
           "mergedAt": null,
-          "url": "https://github.com/bensanders14/World/pull/19"
+          "url": "https://github.com/bensanders14/World/pull/21"
         },
         {
           "number": 20,
@@ -2867,9 +2867,22 @@
           "headRef": "ops/land-dashboard",
           "baseRef": "main",
           "createdAt": "2026-12-14T12:58:11Z",
-          "updatedAt": "2026-12-14T12:58:11Z",
+          "updatedAt": "2026-12-14T13:01:59Z",
           "mergedAt": null,
           "url": "https://github.com/bensanders14/World/pull/20"
+        },
+        {
+          "number": 19,
+          "title": "docs: playback speed, historical ages, step back and event tiers (W-027, W-028, W-029)",
+          "state": "open",
+          "draft": false,
+          "author": "bensanders14",
+          "headRef": "docs/playback-ages",
+          "baseRef": "main",
+          "createdAt": "2026-12-14T12:54:07Z",
+          "updatedAt": "2026-12-14T13:00:59Z",
+          "mergedAt": null,
+          "url": "https://github.com/bensanders14/World/pull/19"
         },
         {
           "number": 18,
@@ -3026,19 +3039,6 @@
           "updatedAt": "2026-12-14T05:20:02Z",
           "mergedAt": "2026-12-14T05:20:01Z",
           "url": "https://github.com/bensanders14/World/pull/7"
-        },
-        {
-          "number": 6,
-          "title": "test: Playwright smoke suite + CI",
-          "state": "merged",
-          "draft": false,
-          "author": "bensanders14",
-          "headRef": "test/smoke-ci",
-          "baseRef": "main",
-          "createdAt": "2026-12-14T04:58:39Z",
-          "updatedAt": "2026-12-14T05:13:02Z",
-          "mergedAt": "2026-12-14T05:13:01Z",
-          "url": "https://github.com/bensanders14/World/pull/6"
         }
       ],
       "branches": [
@@ -3048,8 +3048,13 @@
           "protected": false
         },
         {
+          "name": "data/landmark-dates",
+          "sha": "5f86cef",
+          "protected": false
+        },
+        {
           "name": "docs/playback-ages",
-          "sha": "fee1b33",
+          "sha": "7a942dd",
           "protected": false
         },
         {
@@ -3104,7 +3109,7 @@
         },
         {
           "name": "ops/land-dashboard",
-          "sha": "12fa0d9",
+          "sha": "d38c939",
           "protected": false
         },
         {
@@ -3135,11 +3140,6 @@
         {
           "name": "test/smoke-extended",
           "sha": "7441dfc",
-          "protected": false
-        },
-        {
-          "name": "test/unit-core",
-          "sha": "dfe6e97",
           "protected": false
         }
       ]
