@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-14T05:32:30.356Z",
+  "generatedAt": "2026-12-14T05:34:30.734Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-14T05:30:31.587Z",
+      "lastPublishedAt": "2026-12-14T05:32:31.968Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 17.6,
+    "cpuAvgPercent": 35.6,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 2358,
+    "availableMemoryMb": 2006,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-14T05:32:26.750Z",
+    "sampledAt": "2026-12-14T05:34:27.015Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-14T04:50:24.408Z",
-    "lastTickAt": "2026-12-14T05:32:29.720Z",
-    "ticks": 85,
+    "lastTickAt": "2026-12-14T05:34:30.068Z",
+    "ticks": 89,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-14T05:32:31.969Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-14T05:30:31.589Z",
         "level": "info",
@@ -136,12 +142,6 @@
       },
       {
         "at": "2026-12-14T05:02:27.887Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
-      },
-      {
-        "at": "2026-12-14T05:00:28.004Z",
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
@@ -240,8 +240,8 @@
       "enabled": true,
       "status": "ready",
       "health": "ready",
-      "maxUsedPercent": 47,
-      "headroomPercent": 53,
+      "maxUsedPercent": 50,
+      "headroomPercent": 50,
       "activeRunCount": 1,
       "windows": [
         {
@@ -257,14 +257,14 @@
           "id": "five_hour",
           "kind": "session",
           "label": "Session (5h)",
-          "usedPercent": 47,
-          "remainingPercent": 53,
+          "usedPercent": 50,
+          "remainingPercent": 50,
           "windowDurationMins": 300,
           "resetsAt": "2026-12-14T09:35:32Z"
         }
       ],
       "nextResetAt": "2026-12-14T09:35:32Z",
-      "checkedAt": "2026-12-14T05:32:16.010Z",
+      "checkedAt": "2026-12-14T05:34:10.237Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -970,6 +970,20 @@
     },
     "threads": [
       {
+        "threadId": "mcp:7d41556d-16bc-488e-8321-17b9d9feb9d3",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:7d41556d-16bc-488e-8321-17b9d9feb9d3",
+        "projectTitle": "World",
+        "title": "W-009 Neon builder: extended smoke suite",
+        "providerInstanceId": "antigravity",
+        "model": "gemini-4-neon",
+        "status": "running",
+        "runCount": 1,
+        "branch": "test/smoke-extended",
+        "worktreePath": "isolated",
+        "isSubagent": false,
+        "updatedAt": "2026-12-14T05:34:27.023Z"
+      },
+      {
         "threadId": "mcp:90a4285d-b8c2-4289-b3b1-c7c2af41c302",
         "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:90a4285d-b8c2-4289-b3b1-c7c2af41c302",
         "projectTitle": "World",
@@ -982,20 +996,6 @@
         "worktreePath": "isolated",
         "isSubagent": false,
         "updatedAt": "2026-12-14T05:32:22.710Z"
-      },
-      {
-        "threadId": "mcp:7d41556d-16bc-488e-8321-17b9d9feb9d3",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:7d41556d-16bc-488e-8321-17b9d9feb9d3",
-        "projectTitle": "World",
-        "title": "W-009 Neon builder: extended smoke suite",
-        "providerInstanceId": "antigravity",
-        "model": "gemini-4-neon",
-        "status": "running",
-        "runCount": 1,
-        "branch": "test/smoke-extended",
-        "worktreePath": "isolated",
-        "isSubagent": false,
-        "updatedAt": "2026-12-14T05:32:21.764Z"
       },
       {
         "threadId": "mcp:872a9c35-0311-4473-a8b2-3aa5c4c4e4b8",
@@ -1359,7 +1359,7 @@
       },
       {
         "branch": "test/data-integrity",
-        "head": "75b4e95",
+        "head": "0a0177b",
         "path": "worktree #1"
       },
       {
@@ -1410,7 +1410,7 @@
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-14T05:31:48.602Z",
+      "fetchedAt": "2026-12-14T05:34:03.919Z",
       "commits": [
         {
           "shortSha": "99906db",
@@ -1491,6 +1491,19 @@
         }
       ],
       "pullRequests": [
+        {
+          "number": 8,
+          "title": "test: data integrity and build validation suite (W-044)",
+          "state": "open",
+          "draft": false,
+          "author": "bensanders14",
+          "headRef": "test/data-integrity",
+          "baseRef": "main",
+          "createdAt": "2026-12-14T05:33:22Z",
+          "updatedAt": "2026-12-14T05:33:22Z",
+          "mergedAt": null,
+          "url": "https://github.com/bensanders14/World/pull/8"
+        },
         {
           "number": 7,
           "title": "Node unit tests: playback reducer, year parsing, saved preferences (W-008)",
@@ -1612,6 +1625,11 @@
         {
           "name": "ops-widget-expanded-view",
           "sha": "8b4ab0b",
+          "protected": false
+        },
+        {
+          "name": "test/data-integrity",
+          "sha": "0a0177b",
           "protected": false
         },
         {
