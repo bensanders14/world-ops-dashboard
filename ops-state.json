@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-14T06:18:39.168Z",
+  "generatedAt": "2026-12-14T06:20:39.093Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-14T06:16:40.875Z",
+      "lastPublishedAt": "2026-12-14T06:18:40.905Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 8.5,
+    "cpuAvgPercent": 7.8,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 4001,
+    "availableMemoryMb": 3976,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-14T06:18:35.679Z",
+    "sampledAt": "2026-12-14T06:20:35.876Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-14T05:50:36.286Z",
-    "lastTickAt": "2026-12-14T06:18:38.005Z",
-    "ticks": 57,
+    "lastTickAt": "2026-12-14T06:20:38.057Z",
+    "ticks": 61,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-14T06:18:40.909Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-14T06:16:40.879Z",
         "level": "info",
@@ -136,12 +142,6 @@
       },
       {
         "at": "2026-12-14T05:50:39.079Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
-      },
-      {
-        "at": "2026-12-14T05:50:34.341Z",
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
@@ -248,8 +248,8 @@
           "id": "weekly",
           "kind": "weekly",
           "label": "Weekly (7d)",
-          "usedPercent": 22,
-          "remainingPercent": 78,
+          "usedPercent": 21,
+          "remainingPercent": 79,
           "windowDurationMins": 10080,
           "resetsAt": "2026-12-20T18:58:45Z"
         },
@@ -264,7 +264,7 @@
         }
       ],
       "nextResetAt": "2026-12-14T09:35:32Z",
-      "checkedAt": "2026-12-14T06:17:39.641Z",
+      "checkedAt": "2026-12-14T06:19:39.622Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -1420,8 +1420,15 @@
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-14T06:16:39.662Z",
+      "fetchedAt": "2026-12-14T06:18:39.674Z",
       "commits": [
+        {
+          "shortSha": "915d993",
+          "message": "fix: remove empty Loire river features and their test skips (W-072, W-073) (#11)",
+          "author": "bensanders14",
+          "date": "2026-12-14T06:17:39Z",
+          "url": "https://github.com/bensanders14/World/commit/915d9934aec5eacc663d5e0aa758492ef4b36f56"
+        },
         {
           "shortSha": "566c444",
           "message": "fix: link chronology sources and list them in the Sources drawer (W-068) (#10)",
@@ -1516,6 +1523,19 @@
       ],
       "pullRequests": [
         {
+          "number": 11,
+          "title": "fix: remove empty Loire river features and their test skips (W-072, W-073)",
+          "state": "merged",
+          "draft": false,
+          "author": "bensanders14",
+          "headRef": "fix/loire-geometry",
+          "baseRef": "main",
+          "createdAt": "2026-12-14T06:13:07Z",
+          "updatedAt": "2026-12-14T06:17:39Z",
+          "mergedAt": "2026-12-14T06:17:39Z",
+          "url": "https://github.com/bensanders14/World/pull/11"
+        },
+        {
           "number": 9,
           "title": "test(e2e): extend smoke suite (touch preview, reduced motion, 360x740, search, layer persistence)",
           "state": "open",
@@ -1527,19 +1547,6 @@
           "updatedAt": "2026-12-14T06:13:13Z",
           "mergedAt": null,
           "url": "https://github.com/bensanders14/World/pull/9"
-        },
-        {
-          "number": 11,
-          "title": "fix: remove empty Loire river features and their test skips (W-072, W-073)",
-          "state": "open",
-          "draft": false,
-          "author": "bensanders14",
-          "headRef": "fix/loire-geometry",
-          "baseRef": "main",
-          "createdAt": "2026-12-14T06:13:07Z",
-          "updatedAt": "2026-12-14T06:13:07Z",
-          "mergedAt": null,
-          "url": "https://github.com/bensanders14/World/pull/11"
         },
         {
           "number": 10,
@@ -1682,7 +1689,7 @@
         },
         {
           "name": "main",
-          "sha": "566c444",
+          "sha": "915d993",
           "protected": false
         },
         {
