@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-14T16:12:25.296Z",
+  "generatedAt": "2026-12-14T16:14:25.294Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-14T16:06:26.804Z",
+      "lastPublishedAt": "2026-12-14T16:12:26.981Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 7.7,
+    "cpuAvgPercent": 6.8,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 3803,
+    "availableMemoryMb": 3817,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-14T16:12:23.910Z",
+    "sampledAt": "2026-12-14T16:14:19.110Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-14T16:04:22.605Z",
-    "lastTickAt": "2026-12-14T16:12:24.101Z",
-    "ticks": 17,
+    "lastTickAt": "2026-12-14T16:14:24.132Z",
+    "ticks": 21,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-14T16:12:26.981Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-14T16:06:26.805Z",
         "level": "info",
@@ -136,12 +142,6 @@
       },
       {
         "at": "2026-12-14T14:32:17.152Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
-      },
-      {
-        "at": "2026-12-14T14:30:20.110Z",
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
@@ -260,11 +260,11 @@
           "usedPercent": 0,
           "remainingPercent": 100,
           "windowDurationMins": 300,
-          "resetsAt": "2026-12-14T21:11:26Z"
+          "resetsAt": "2026-12-14T21:13:27Z"
         }
       ],
-      "nextResetAt": "2026-12-14T21:11:26Z",
-      "checkedAt": "2026-12-14T16:11:25.793Z",
+      "nextResetAt": "2026-12-14T21:13:27Z",
+      "checkedAt": "2026-12-14T16:13:26.004Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -3020,8 +3020,15 @@
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-14T16:10:27.177Z",
+      "fetchedAt": "2026-12-14T16:12:26.829Z",
       "commits": [
+        {
+          "shortSha": "ab43730",
+          "message": "Fix reduced-motion story outline opacity (#25)",
+          "author": "bensanders14",
+          "date": "2026-12-14T16:10:36Z",
+          "url": "https://github.com/bensanders14/World/commit/ab43730eaa91f5f44fc054782a65c109f7cae6ec"
+        },
         {
           "shortSha": "4ccc6bb",
           "message": "ops(widget): show the real backlog count, no dashboard open on +/- double-click (#23)",
@@ -3119,27 +3126,33 @@
           "author": "bensanders14",
           "date": "2026-12-14T06:20:26Z",
           "url": "https://github.com/bensanders14/World/commit/e6a985443a1a27f74be53451c9ade56dadfe2c32"
-        },
-        {
-          "shortSha": "915d993",
-          "message": "fix: remove empty Loire river features and their test skips (W-072, W-073) (#11)",
-          "author": "bensanders14",
-          "date": "2026-12-14T06:17:39Z",
-          "url": "https://github.com/bensanders14/World/commit/915d9934aec5eacc663d5e0aa758492ef4b36f56"
         }
       ],
       "pullRequests": [
         {
+          "number": 24,
+          "title": "fix: landmark click keeps playback place and shows full info (W-065)",
+          "state": "open",
+          "draft": false,
+          "author": "bensanders14",
+          "headRef": "fix/landmark-click-keeps-place",
+          "baseRef": "main",
+          "createdAt": "2026-12-14T13:33:13Z",
+          "updatedAt": "2026-12-14T16:11:31Z",
+          "mergedAt": null,
+          "url": "https://github.com/bensanders14/World/pull/24"
+        },
+        {
           "number": 25,
           "title": "Reduced motion: dim previous-chapter story outline to 0.32 (W-076); rename landmark-dates backlog item to W-088",
-          "state": "open",
+          "state": "merged",
           "draft": false,
           "author": "bensanders14",
           "headRef": "fix/w076-reduced-motion-outline",
           "baseRef": "main",
           "createdAt": "2026-12-14T14:06:35Z",
-          "updatedAt": "2026-12-14T14:06:35Z",
-          "mergedAt": null,
+          "updatedAt": "2026-12-14T16:10:37Z",
+          "mergedAt": "2026-12-14T16:10:36Z",
           "url": "https://github.com/bensanders14/World/pull/25"
         },
         {
@@ -3180,19 +3193,6 @@
           "updatedAt": "2026-12-14T13:33:35Z",
           "mergedAt": "2026-12-14T13:33:34Z",
           "url": "https://github.com/bensanders14/World/pull/21"
-        },
-        {
-          "number": 24,
-          "title": "fix: landmark click keeps playback place and shows full info (W-065)",
-          "state": "open",
-          "draft": false,
-          "author": "bensanders14",
-          "headRef": "fix/landmark-click-keeps-place",
-          "baseRef": "main",
-          "createdAt": "2026-12-14T13:33:13Z",
-          "updatedAt": "2026-12-14T13:33:13Z",
-          "mergedAt": null,
-          "url": "https://github.com/bensanders14/World/pull/24"
         },
         {
           "number": 20,
@@ -3368,7 +3368,7 @@
         },
         {
           "name": "fix/landmark-click-keeps-place",
-          "sha": "d1250c5",
+          "sha": "086d29a",
           "protected": false
         },
         {
@@ -3393,7 +3393,7 @@
         },
         {
           "name": "main",
-          "sha": "4ccc6bb",
+          "sha": "ab43730",
           "protected": false
         },
         {
