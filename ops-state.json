@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-14T04:58:26.484Z",
+  "generatedAt": "2026-12-14T05:00:26.478Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-14T04:56:28.116Z",
+      "lastPublishedAt": "2026-12-14T04:58:28.046Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 18.3,
+    "cpuAvgPercent": 14.5,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 2726,
+    "availableMemoryMb": 2462,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-14T04:58:21.733Z",
+    "sampledAt": "2026-12-14T05:00:22.049Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-14T04:50:24.408Z",
-    "lastTickAt": "2026-12-14T04:58:25.806Z",
-    "ticks": 17,
+    "lastTickAt": "2026-12-14T05:00:25.837Z",
+    "ticks": 21,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-14T04:58:28.046Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-14T04:56:28.117Z",
         "level": "info",
@@ -139,12 +145,6 @@
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
-      },
-      {
-        "at": "2026-12-14T04:23:20.815Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
       }
     ]
   },
@@ -156,16 +156,16 @@
       "enabled": true,
       "status": "ready",
       "health": "ready",
-      "maxUsedPercent": 16,
-      "headroomPercent": 84,
+      "maxUsedPercent": 18,
+      "headroomPercent": 82,
       "activeRunCount": 0,
       "windows": [
         {
           "id": "primary",
           "kind": "session",
           "label": "Session",
-          "usedPercent": 16,
-          "remainingPercent": 84,
+          "usedPercent": 18,
+          "remainingPercent": 82,
           "windowDurationMins": 300,
           "resetsAt": "2026-12-14T07:58:28.000Z"
         },
@@ -180,7 +180,7 @@
         }
       ],
       "nextResetAt": "2026-12-14T07:58:28.000Z",
-      "checkedAt": "2026-12-14T04:47:50.639Z",
+      "checkedAt": "2026-12-14T04:59:26.087Z",
       "allowedModels": [
         "gpt-6.3-astra",
         "gpt-6.2-sol",
@@ -240,16 +240,16 @@
       "enabled": true,
       "status": "ready",
       "health": "ready",
-      "maxUsedPercent": 25,
-      "headroomPercent": 75,
-      "activeRunCount": 0,
+      "maxUsedPercent": 26,
+      "headroomPercent": 74,
+      "activeRunCount": 1,
       "windows": [
         {
           "id": "weekly",
           "kind": "weekly",
           "label": "Weekly (7d)",
-          "usedPercent": 7,
-          "remainingPercent": 93,
+          "usedPercent": 8,
+          "remainingPercent": 92,
           "windowDurationMins": 10080,
           "resetsAt": "2026-12-20T18:58:45Z"
         },
@@ -257,14 +257,14 @@
           "id": "five_hour",
           "kind": "session",
           "label": "Session (5h)",
-          "usedPercent": 25,
-          "remainingPercent": 75,
+          "usedPercent": 26,
+          "remainingPercent": 74,
           "windowDurationMins": 300,
           "resetsAt": "2026-12-14T09:35:32Z"
         }
       ],
       "nextResetAt": "2026-12-14T09:35:32Z",
-      "checkedAt": "2026-12-14T04:58:01.872Z",
+      "checkedAt": "2026-12-14T04:59:53.256Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -332,7 +332,7 @@
       "options": {
         "reasoningEffort": "medium"
       },
-      "headroomPercent": 84,
+      "headroomPercent": 82,
       "routing": {
         "category": "planning",
         "mode": "consensus",
@@ -346,7 +346,7 @@
       "options": {
         "reasoningEffort": "medium"
       },
-      "headroomPercent": 84,
+      "headroomPercent": 82,
       "routing": {
         "category": "feature_build",
         "mode": "single",
@@ -360,7 +360,7 @@
       "options": {
         "reasoningEffort": "medium"
       },
-      "headroomPercent": 84,
+      "headroomPercent": 82,
       "routing": {
         "category": "small_fix",
         "mode": "single",
@@ -374,7 +374,7 @@
       "options": {
         "reasoningEffort": "medium"
       },
-      "headroomPercent": 84,
+      "headroomPercent": 82,
       "routing": {
         "category": "data_research",
         "mode": "single",
@@ -388,7 +388,7 @@
       "options": {
         "reasoningEffort": "medium"
       },
-      "headroomPercent": 84,
+      "headroomPercent": 82,
       "routing": {
         "category": "review_audit",
         "mode": "consensus",
@@ -976,12 +976,26 @@
         "title": "World: Playwright smoke suite + CI (Neon builder)",
         "providerInstanceId": "antigravity",
         "model": "gemini-4-neon",
-        "status": "completed",
-        "runCount": 4,
+        "status": "running",
+        "runCount": 5,
         "branch": "test/smoke-ci",
         "worktreePath": "isolated",
         "isSubagent": false,
-        "updatedAt": "2026-12-14T04:58:05.605Z"
+        "updatedAt": "2026-12-14T05:00:24.234Z"
+      },
+      {
+        "threadId": "mcp:launch:50d8d1c3bdb702afcbb49380fd1a4566bc3bf430b3eb7d47ecc49cd9074352e0",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:launch:50d8d1c3bdb702afcbb49380fd1a4566bc3bf430b3eb7d47ecc49cd9074352e0",
+        "projectTitle": "World",
+        "title": "World: review smoke suite + CI (codex)",
+        "providerInstanceId": "codex",
+        "model": "gpt-6.2-sol",
+        "status": "completed",
+        "runCount": 2,
+        "branch": "test/smoke-ci",
+        "worktreePath": "isolated",
+        "isSubagent": false,
+        "updatedAt": "2026-12-14T04:59:51.771Z"
       },
       {
         "threadId": "mcp:launch:4cc3a24f2370f4ee46928fc723b3f44df455f0643c4c9f47b37b3bf9d98a03cb",
@@ -996,20 +1010,6 @@
         "worktreePath": "isolated",
         "isSubagent": false,
         "updatedAt": "2026-12-14T04:49:27.769Z"
-      },
-      {
-        "threadId": "mcp:launch:50d8d1c3bdb702afcbb49380fd1a4566bc3bf430b3eb7d47ecc49cd9074352e0",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:launch:50d8d1c3bdb702afcbb49380fd1a4566bc3bf430b3eb7d47ecc49cd9074352e0",
-        "projectTitle": "World",
-        "title": "World: review smoke suite + CI (codex)",
-        "providerInstanceId": "codex",
-        "model": "gpt-6.2-sol",
-        "status": "completed",
-        "runCount": 1,
-        "branch": "test/smoke-ci",
-        "worktreePath": "isolated",
-        "isSubagent": false,
-        "updatedAt": "2026-12-14T04:48:30.844Z"
       },
       {
         "threadId": "mcp:launch:955ebee2c62a265d0818305e2e1bc5134499322b2381f49ed64cd79b6f434df8",
@@ -1395,7 +1395,7 @@
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-14T04:57:58.777Z",
+      "fetchedAt": "2026-12-14T05:00:14.051Z",
       "commits": [
         {
           "shortSha": "875d80f",
@@ -1462,6 +1462,19 @@
         }
       ],
       "pullRequests": [
+        {
+          "number": 6,
+          "title": "test: Playwright smoke suite + CI",
+          "state": "open",
+          "draft": false,
+          "author": "bensanders14",
+          "headRef": "test/smoke-ci",
+          "baseRef": "main",
+          "createdAt": "2026-12-14T04:58:39Z",
+          "updatedAt": "2026-12-14T04:58:39Z",
+          "mergedAt": null,
+          "url": "https://github.com/bensanders14/World/pull/6"
+        },
         {
           "number": 2,
           "title": "Milestone 1: civilization detail view",
@@ -1557,6 +1570,11 @@
         {
           "name": "ops-widget-expanded-view",
           "sha": "8b4ab0b",
+          "protected": false
+        },
+        {
+          "name": "test/smoke-ci",
+          "sha": "c4901c3",
           "protected": false
         },
         {
