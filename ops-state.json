@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-14T13:06:14.708Z",
+  "generatedAt": "2026-12-14T13:08:14.859Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-14T13:04:15.761Z",
+      "lastPublishedAt": "2026-12-14T13:06:17.111Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 13.4,
+    "cpuAvgPercent": 57.3,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 3950,
+    "availableMemoryMb": 2644,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-14T13:06:13.941Z",
+    "sampledAt": "2026-12-14T13:08:09.399Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-14T13:04:12.080Z",
-    "lastTickAt": "2026-12-14T13:06:14.069Z",
-    "ticks": 5,
+    "lastTickAt": "2026-12-14T13:08:14.085Z",
+    "ticks": 9,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-14T13:06:17.112Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-14T13:04:15.762Z",
         "level": "info",
@@ -139,12 +145,6 @@
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
-      },
-      {
-        "at": "2026-12-14T11:52:10.836Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
       }
     ]
   },
@@ -156,31 +156,31 @@
       "enabled": true,
       "status": "ready",
       "health": "ready",
-      "maxUsedPercent": 26,
-      "headroomPercent": 74,
+      "maxUsedPercent": 19,
+      "headroomPercent": 81,
       "activeRunCount": 0,
       "windows": [
         {
           "id": "primary",
           "kind": "session",
           "label": "Session",
-          "usedPercent": 26,
-          "remainingPercent": 74,
+          "usedPercent": 1,
+          "remainingPercent": 99,
           "windowDurationMins": 300,
-          "resetsAt": "2026-12-14T13:04:59.000Z"
+          "resetsAt": "2026-12-14T18:06:45.000Z"
         },
         {
           "id": "secondary",
           "kind": "weekly",
           "label": "Weekly",
-          "usedPercent": 18,
-          "remainingPercent": 82,
+          "usedPercent": 19,
+          "remainingPercent": 81,
           "windowDurationMins": 10080,
           "resetsAt": "2026-12-20T17:08:12.000Z"
         }
       ],
-      "nextResetAt": "2026-12-20T17:08:12.000Z",
-      "checkedAt": "2026-12-14T13:01:44.067Z",
+      "nextResetAt": "2026-12-14T18:06:45.000Z",
+      "checkedAt": "2026-12-14T13:06:58.662Z",
       "allowedModels": [
         "gpt-6.3-astra",
         "gpt-6.2-sol",
@@ -240,8 +240,8 @@
       "enabled": true,
       "status": "ready",
       "health": "ready",
-      "maxUsedPercent": 50,
-      "headroomPercent": 50,
+      "maxUsedPercent": 51,
+      "headroomPercent": 49,
       "activeRunCount": 1,
       "windows": [
         {
@@ -257,14 +257,14 @@
           "id": "five_hour",
           "kind": "session",
           "label": "Session (5h)",
-          "usedPercent": 50,
-          "remainingPercent": 50,
+          "usedPercent": 51,
+          "remainingPercent": 49,
           "windowDurationMins": 300,
           "resetsAt": "2026-12-14T14:35:32Z"
         }
       ],
       "nextResetAt": "2026-12-14T14:35:32Z",
-      "checkedAt": "2026-12-14T13:06:07.322Z",
+      "checkedAt": "2026-12-14T13:08:01.552Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -332,7 +332,7 @@
       "options": {
         "reasoningEffort": "medium"
       },
-      "headroomPercent": 74,
+      "headroomPercent": 81,
       "routing": {
         "category": "planning",
         "mode": "consensus",
@@ -346,7 +346,7 @@
       "options": {
         "reasoningEffort": "medium"
       },
-      "headroomPercent": 74,
+      "headroomPercent": 81,
       "routing": {
         "category": "feature_build",
         "mode": "single",
@@ -360,7 +360,7 @@
       "options": {
         "reasoningEffort": "medium"
       },
-      "headroomPercent": 74,
+      "headroomPercent": 81,
       "routing": {
         "category": "small_fix",
         "mode": "single",
@@ -374,7 +374,7 @@
       "options": {
         "reasoningEffort": "medium"
       },
-      "headroomPercent": 74,
+      "headroomPercent": 81,
       "routing": {
         "category": "data_research",
         "mode": "single",
@@ -388,7 +388,7 @@
       "options": {
         "reasoningEffort": "medium"
       },
-      "headroomPercent": 74,
+      "headroomPercent": 81,
       "routing": {
         "category": "review_audit",
         "mode": "consensus",
@@ -2242,7 +2242,21 @@
         "branch": "ops/widget-backlog",
         "worktreePath": "isolated",
         "isSubagent": false,
-        "updatedAt": "2026-12-14T13:06:12.492Z"
+        "updatedAt": "2026-12-14T13:08:12.853Z"
+      },
+      {
+        "threadId": "mcp:launch:dbe262c6e5fce96bc471665509c5d833edc7a96f44338307c82156c8ee36835c",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:launch:dbe262c6e5fce96bc471665509c5d833edc7a96f44338307c82156c8ee36835c",
+        "projectTitle": "World",
+        "title": "W-065 review – Codex reviewer",
+        "providerInstanceId": "codex",
+        "model": "gpt-6.2-sol",
+        "status": "completed",
+        "runCount": 1,
+        "branch": "fix/landmark-click-keeps-place",
+        "worktreePath": "isolated",
+        "isSubagent": false,
+        "updatedAt": "2026-12-14T13:07:36.921Z"
       },
       {
         "threadId": "mcp:launch:261975b1b3f3397c38bb6841f58ec4363d91547df5b09e373b5596dc1df12d5c",
@@ -2495,20 +2509,6 @@
         "worktreePath": "isolated",
         "isSubagent": false,
         "updatedAt": "2026-12-14T07:28:43.439Z"
-      },
-      {
-        "threadId": "mcp:launch:0f5c9404d52e368bdadd51d16923286c274eef6cc1efd7ace122638dc421c350",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:launch:0f5c9404d52e368bdadd51d16923286c274eef6cc1efd7ace122638dc421c350",
-        "projectTitle": "World",
-        "title": "W-075 Codex builder: tap preview closes on user layer toggles",
-        "providerInstanceId": "codex",
-        "model": "gpt-6.2-sol",
-        "status": "completed",
-        "runCount": 2,
-        "branch": "fix/preview-layer-toggle",
-        "worktreePath": "isolated",
-        "isSubagent": false,
-        "updatedAt": "2026-12-14T07:27:13.414Z"
       }
     ],
     "scheduledTasks": [
@@ -2645,7 +2645,7 @@
       },
       {
         "branch": "fix/landmark-click-keeps-place",
-        "head": "8ba10a6",
+        "head": "6d9ea71",
         "path": "worktree #6"
       },
       {
@@ -2741,7 +2741,7 @@
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-14T13:05:45.910Z",
+      "fetchedAt": "2026-12-14T13:08:04.745Z",
       "commits": [
         {
           "shortSha": "99e79f2",
