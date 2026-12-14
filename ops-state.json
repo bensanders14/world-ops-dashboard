@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-14T12:52:43.918Z",
+  "generatedAt": "2026-12-14T12:54:43.380Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-14T12:50:45.592Z",
+      "lastPublishedAt": "2026-12-14T12:52:45.605Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 12.7,
+    "cpuAvgPercent": 12.5,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 2870,
+    "availableMemoryMb": 2933,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-14T12:52:41.709Z",
+    "sampledAt": "2026-12-14T12:54:41.887Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-14T12:04:10.721Z",
-    "lastTickAt": "2026-12-14T12:52:42.699Z",
-    "ticks": 98,
+    "lastTickAt": "2026-12-14T12:54:42.739Z",
+    "ticks": 102,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-14T12:52:45.605Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-14T12:50:45.593Z",
         "level": "info",
@@ -139,12 +145,6 @@
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
-      },
-      {
-        "at": "2026-12-14T10:48:36.938Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
       }
     ]
   },
@@ -156,16 +156,16 @@
       "enabled": true,
       "status": "ready",
       "health": "ready",
-      "maxUsedPercent": 15,
-      "headroomPercent": 85,
-      "activeRunCount": 1,
+      "maxUsedPercent": 16,
+      "headroomPercent": 84,
+      "activeRunCount": 2,
       "windows": [
         {
           "id": "primary",
           "kind": "session",
           "label": "Session",
-          "usedPercent": 7,
-          "remainingPercent": 93,
+          "usedPercent": 11,
+          "remainingPercent": 89,
           "windowDurationMins": 300,
           "resetsAt": "2026-12-14T13:04:59.000Z"
         },
@@ -173,14 +173,14 @@
           "id": "secondary",
           "kind": "weekly",
           "label": "Weekly",
-          "usedPercent": 15,
-          "remainingPercent": 85,
+          "usedPercent": 16,
+          "remainingPercent": 84,
           "windowDurationMins": 10080,
           "resetsAt": "2026-12-20T17:08:12.000Z"
         }
       ],
       "nextResetAt": "2026-12-14T13:04:59.000Z",
-      "checkedAt": "2026-12-14T12:52:24.669Z",
+      "checkedAt": "2026-12-14T12:54:19.863Z",
       "allowedModels": [
         "gpt-6.3-astra",
         "gpt-6.2-sol",
@@ -257,14 +257,14 @@
           "id": "five_hour",
           "kind": "session",
           "label": "Session (5h)",
-          "usedPercent": 32,
-          "remainingPercent": 68,
+          "usedPercent": 33,
+          "remainingPercent": 67,
           "windowDurationMins": 300,
           "resetsAt": "2026-12-14T14:35:32Z"
         }
       ],
       "nextResetAt": "2026-12-14T14:35:32Z",
-      "checkedAt": "2026-12-14T12:52:14.305Z",
+      "checkedAt": "2026-12-14T12:54:14.502Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -341,45 +341,45 @@
       }
     },
     "builder": {
-      "provider": "codex",
-      "model": "gpt-6.2-sol",
+      "provider": "claudeAgent",
+      "model": "claude-opus-5-5",
       "options": {
-        "reasoningEffort": "medium"
+        "effort": "medium"
       },
-      "headroomPercent": 85,
+      "headroomPercent": 64,
       "routing": {
         "category": "feature_build",
         "mode": "single",
-        "score": 91.1,
-        "reason": "primary"
+        "score": 76.3,
+        "reason": "spread: leader busy, idle model within 12 pts"
       }
     },
     "fast_builder": {
-      "provider": "codex",
-      "model": "gpt-6.2-sol",
+      "provider": "claudeAgent",
+      "model": "claude-opus-5-5",
       "options": {
-        "reasoningEffort": "medium"
+        "effort": "medium"
       },
-      "headroomPercent": 85,
+      "headroomPercent": 64,
       "routing": {
         "category": "small_fix",
         "mode": "single",
-        "score": 95.6,
-        "reason": "primary"
+        "score": 65.2,
+        "reason": "spread: leader busy, idle model within 12 pts"
       }
     },
     "research": {
-      "provider": "codex",
-      "model": "gpt-6.2-sol",
+      "provider": "claudeAgent",
+      "model": "claude-opus-5-5",
       "options": {
-        "reasoningEffort": "medium"
+        "effort": "medium"
       },
-      "headroomPercent": 85,
+      "headroomPercent": 64,
       "routing": {
         "category": "data_research",
         "mode": "single",
-        "score": 96.7,
-        "reason": "primary"
+        "score": 69.8,
+        "reason": "spread: leader busy, idle model within 12 pts"
       }
     },
     "reviewer": {
@@ -742,24 +742,24 @@
         "reason": "spread: leader busy, idle model within 12 pts"
       },
       "feature_build": {
-        "provider": "codex",
-        "model": "gpt-6.2-sol",
-        "reason": "primary"
+        "provider": "claudeAgent",
+        "model": "claude-opus-5-5",
+        "reason": "spread: leader busy, idle model within 12 pts"
       },
       "small_fix": {
-        "provider": "codex",
-        "model": "gpt-6.2-sol",
-        "reason": "primary"
+        "provider": "claudeAgent",
+        "model": "claude-opus-5-5",
+        "reason": "spread: leader busy, idle model within 12 pts"
       },
       "ui_frontend": {
-        "provider": "codex",
-        "model": "gpt-6.3-astra",
-        "reason": "primary"
+        "provider": "claudeAgent",
+        "model": "claude-opus-5-5",
+        "reason": "fallback"
       },
       "data_research": {
-        "provider": "codex",
-        "model": "gpt-6.2-sol",
-        "reason": "primary"
+        "provider": "claudeAgent",
+        "model": "claude-opus-5-5",
+        "reason": "spread: leader busy, idle model within 12 pts"
       },
       "review_audit": {
         "provider": "claudeAgent",
@@ -767,14 +767,14 @@
         "reason": "spread: leader busy, idle model within 12 pts"
       },
       "tests": {
-        "provider": "codex",
-        "model": "gpt-6.2-sol",
-        "reason": "primary"
+        "provider": "claudeAgent",
+        "model": "claude-opus-5-5",
+        "reason": "spread: leader busy, idle model within 12 pts"
       },
       "docs": {
-        "provider": "codex",
-        "model": "gpt-6.2-sol",
-        "reason": "primary"
+        "provider": "claudeAgent",
+        "model": "claude-opus-5-5",
+        "reason": "spread: leader busy, idle model within 12 pts"
       },
       "risky_change": {
         "provider": "claudeAgent",
@@ -2242,7 +2242,7 @@
         "branch": "data/landmark-dates",
         "worktreePath": "isolated",
         "isSubagent": false,
-        "updatedAt": "2026-12-14T12:52:42.205Z"
+        "updatedAt": "2026-12-14T12:54:42.697Z"
       },
       {
         "threadId": "mcp:launch:261975b1b3f3397c38bb6841f58ec4363d91547df5b09e373b5596dc1df12d5c",
@@ -2256,7 +2256,21 @@
         "branch": "fix/landmark-click-keeps-place",
         "worktreePath": "isolated",
         "isSubagent": false,
-        "updatedAt": "2026-12-14T12:52:41.122Z"
+        "updatedAt": "2026-12-14T12:54:40.370Z"
+      },
+      {
+        "threadId": "mcp:launch:4f7dd7f7acc66f8d6ddd2adb729fac95f0f611f395b7e2077c80f558878f6bbb",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:launch:4f7dd7f7acc66f8d6ddd2adb729fac95f0f611f395b7e2077c80f558878f6bbb",
+        "projectTitle": "World",
+        "title": "W-011 Astra hand test: widget PR #4 right-click Expand/Collapse",
+        "providerInstanceId": "codex",
+        "model": "gpt-6.3-astra",
+        "status": "running",
+        "runCount": 1,
+        "branch": null,
+        "worktreePath": "isolated",
+        "isSubagent": false,
+        "updatedAt": "2026-12-14T12:54:39.381Z"
       },
       {
         "threadId": "mcp:f17dd110-591e-44ca-b239-66482bbd9856",
@@ -2495,20 +2509,6 @@
         "worktreePath": "isolated",
         "isSubagent": false,
         "updatedAt": "2026-12-14T06:41:06.729Z"
-      },
-      {
-        "threadId": "mcp:launch:9f35cc8d6623ee1cc6831ab0586d49c41f06feb71a3d36fc3f1cbccdd07ebd17",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:launch:9f35cc8d6623ee1cc6831ab0586d49c41f06feb71a3d36fc3f1cbccdd07ebd17",
-        "projectTitle": "World",
-        "title": "W-072/W-073 Opus reviewer (read-only): empty Loire geometry",
-        "providerInstanceId": "claudeAgent",
-        "model": "claude-opus-5-5",
-        "status": "completed",
-        "runCount": 1,
-        "branch": "fix/loire-geometry",
-        "worktreePath": "isolated",
-        "isSubagent": false,
-        "updatedAt": "2026-12-14T06:12:51.269Z"
       }
     ],
     "scheduledTasks": [
@@ -2620,7 +2620,7 @@
       },
       {
         "branch": "docs/playback-ages",
-        "head": "35ff86f",
+        "head": "d0c57c5",
         "path": "worktree #1"
       },
       {
@@ -2709,19 +2709,24 @@
         "path": "worktree #18"
       },
       {
+        "branch": "",
+        "head": "8b4ab0b",
+        "path": "worktree #19"
+      },
+      {
         "branch": "ops-desktop-widget",
         "head": "595b436",
-        "path": "worktree #19"
+        "path": "worktree #20"
       },
       {
         "branch": "ops-widget-expanded-view",
         "head": "8b4ab0b",
-        "path": "worktree #20"
+        "path": "worktree #21"
       }
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-14T12:50:44.367Z",
+      "fetchedAt": "2026-12-14T12:54:14.950Z",
       "commits": [
         {
           "shortSha": "35ff86f",
@@ -2830,6 +2835,19 @@
         }
       ],
       "pullRequests": [
+        {
+          "number": 19,
+          "title": "docs: playback speed, historical ages, step back and event tiers (W-027, W-028, W-029)",
+          "state": "open",
+          "draft": false,
+          "author": "bensanders14",
+          "headRef": "docs/playback-ages",
+          "baseRef": "main",
+          "createdAt": "2026-12-14T12:54:07Z",
+          "updatedAt": "2026-12-14T12:54:07Z",
+          "mergedAt": null,
+          "url": "https://github.com/bensanders14/World/pull/19"
+        },
         {
           "number": 18,
           "title": "Add 360x740 smoke coverage for the milestone-less playback selector (W-077)",
@@ -3011,25 +3029,17 @@
           "updatedAt": "2026-12-14T04:50:00Z",
           "mergedAt": "2026-12-14T04:50:00Z",
           "url": "https://github.com/bensanders14/World/pull/2"
-        },
-        {
-          "number": 5,
-          "title": "docs: add test plan",
-          "state": "merged",
-          "draft": false,
-          "author": "bensanders14",
-          "headRef": "docs/test-plan",
-          "baseRef": "main",
-          "createdAt": "2026-12-14T04:31:45Z",
-          "updatedAt": "2026-12-14T04:31:59Z",
-          "mergedAt": "2026-12-14T04:31:59Z",
-          "url": "https://github.com/bensanders14/World/pull/5"
         }
       ],
       "branches": [
         {
           "name": "backup/2026-12-13",
           "sha": "67eddd1",
+          "protected": false
+        },
+        {
+          "name": "docs/playback-ages",
+          "sha": "d0c57c5",
           "protected": false
         },
         {
@@ -3120,11 +3130,6 @@
         {
           "name": "test/w077-milestoneless-360",
           "sha": "7ee469d",
-          "protected": false
-        },
-        {
-          "name": "world-import",
-          "sha": "7527654",
           "protected": false
         }
       ]
