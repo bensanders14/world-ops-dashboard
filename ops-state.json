@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-14T12:06:12.902Z",
+  "generatedAt": "2026-12-14T12:36:13.436Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-14T12:04:13.248Z",
+      "lastPublishedAt": "2026-12-14T12:06:14.525Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 7.1,
+    "cpuAvgPercent": 8.4,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 3475,
+    "availableMemoryMb": 3359,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-14T12:06:11.458Z",
+    "sampledAt": "2026-12-14T12:36:10.201Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-14T12:04:10.721Z",
-    "lastTickAt": "2026-12-14T12:06:11.944Z",
-    "ticks": 5,
+    "lastTickAt": "2026-12-14T12:36:12.412Z",
+    "ticks": 65,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-14T12:06:14.526Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-14T12:04:13.249Z",
         "level": "info",
@@ -136,12 +142,6 @@
       },
       {
         "at": "2026-12-14T10:38:37.113Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
-      },
-      {
-        "at": "2026-12-14T10:34:36.704Z",
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
@@ -242,7 +242,7 @@
       "health": "ready",
       "maxUsedPercent": 30,
       "headroomPercent": 70,
-      "activeRunCount": 0,
+      "activeRunCount": 1,
       "windows": [
         {
           "id": "weekly",
@@ -257,14 +257,14 @@
           "id": "five_hour",
           "kind": "session",
           "label": "Session (5h)",
-          "usedPercent": 17,
-          "remainingPercent": 83,
+          "usedPercent": 19,
+          "remainingPercent": 81,
           "windowDurationMins": 300,
           "resetsAt": "2026-12-14T14:35:32Z"
         }
       ],
       "nextResetAt": "2026-12-14T14:35:32Z",
-      "checkedAt": "2026-12-14T12:05:13.465Z",
+      "checkedAt": "2026-12-14T12:35:14.007Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -961,7 +961,1268 @@
       }
     }
   },
-  "backlog": null,
+  "backlog": {
+    "updatedAt": "2026-12-14T11:01:12.382Z",
+    "items": [
+      {
+        "id": "W-001",
+        "title": "M1 detail view (PR #2): cross-model review, fixes, merge",
+        "area": "milestone",
+        "milestone": "M1",
+        "status": "done",
+        "priority": 1,
+        "size": "M",
+        "owner": "Codex · gpt-6.2-sol",
+        "goal": "Land Milestone 1, the civilization detail view beside the live map, on main after an independent cross-model review.",
+        "acceptance": [
+          "Reviewer from a different provider than the builder (Claude) reports no unresolved correctness findings; real bugs get a fix plus a regression test",
+          "npm test (8/8) and npm run build pass on the PR head, rebased or merged with current main",
+          "Pan regression stays covered by tests/pan.browser.mjs (460 px drag moves about 460 px)",
+          "Ben's manual checks W-010 are not required to merge, but are required before M2 ships"
+        ],
+        "dependsOn": [],
+        "links": [
+          "https://github.com/bensanders14/World/pull/2",
+          "https://github.com/bensanders14/World/blob/milestone-1-detail-view/ROADMAP.md"
+        ],
+        "notes": "Merged as 875d80f (squash, PR #2) on 2026-12-13. Neon review found one real bug (opened landmark stayed selected and kept reopening the panel); Codex fixed it, Claude confirmed. Follow-ups from the review are W-064 to W-071.",
+        "doneAt": "2026-12-13"
+      },
+      {
+        "id": "W-002",
+        "title": "Playwright smoke suite (load, pan, zoom, play, open civilization, story + interrupt, landmark)",
+        "area": "testing",
+        "milestone": "M1",
+        "status": "done",
+        "priority": 1,
+        "size": "M",
+        "owner": "Neon · gemini-4-neon",
+        "goal": "Give World a small browser smoke suite so broken map behavior is caught before Ben sees it (test plan items 2 and 3).",
+        "acceptance": [
+          "@playwright/test added as a dev dependency with playwright.config.ts (desktop Chromium + mobile viewport) and an npm run test:e2e script",
+          "Test-only camera hook exposes the MapLibre instance; nothing is exposed in production builds",
+          "Seven smoke cases pass locally against vite preview: load, pan, zoom, play, open a civilization, run and interrupt a story, open a landmark",
+          "Codex reviews the diff (reviewer differs from builder)"
+        ],
+        "dependsOn": [],
+        "links": [
+          "https://github.com/bensanders14/World/blob/main/docs/TEST-PLAN.md",
+          "https://github.com/bensanders14/World/tree/test/smoke-ci",
+          "https://github.com/bensanders14/World/pull/6"
+        ],
+        "notes": "Merged in PR #6 as ff4f45e on 2026-12-13 (Playwright smoke suite, ci.yml, pages.yml lfs fix). Worktree (local path), branch test/smoke-ci. Same Neon owner as W-003 and W-004 (one task group).",
+        "doneAt": "2026-12-13"
+      },
+      {
+        "id": "W-003",
+        "title": "CI workflow: npm ci, npm test, npm run build, e2e on every PR",
+        "area": "infra",
+        "milestone": "M1",
+        "status": "done",
+        "priority": 1,
+        "size": "S",
+        "owner": "Neon · gemini-4-neon",
+        "goal": "Run tests and the smoke suite automatically on every pull request so a red PR is obvious (test plan item 4).",
+        "acceptance": [
+          ".github/workflows/ci.yml runs on pull_request and push to main: checkout with lfs: true, npm ci, npm test, npm run build, Playwright install, npm run test:e2e",
+          "Playwright report uploaded as an artifact on failure",
+          "CI is green on the PR that adds it"
+        ],
+        "dependsOn": [
+          "W-002"
+        ],
+        "links": [
+          "https://github.com/bensanders14/World/blob/main/docs/TEST-PLAN.md",
+          "https://github.com/bensanders14/World/pull/6"
+        ],
+        "notes": "Merged in PR #6 as ff4f45e on 2026-12-13 (Playwright smoke suite, ci.yml, pages.yml lfs fix). Part of the same Neon task as W-002.",
+        "doneAt": "2026-12-13"
+      },
+      {
+        "id": "W-004",
+        "title": "Pages workflow: add lfs: true so the terrain file deploys",
+        "area": "infra",
+        "milestone": "M1",
+        "status": "done",
+        "priority": 2,
+        "size": "S",
+        "owner": "Neon · gemini-4-neon",
+        "goal": "Make GitHub Pages deploy the real terrain-world.pmtiles instead of an LFS pointer file.",
+        "acceptance": [
+          "pages.yml checkout step sets lfs: true",
+          "A deploy run succeeds and terrain-world.pmtiles on the live site is the full file (about 82 MB), not a pointer"
+        ],
+        "dependsOn": [],
+        "links": [
+          "https://github.com/bensanders14/World/blob/main/docs/TEST-PLAN.md",
+          "https://github.com/bensanders14/World/pull/6"
+        ],
+        "notes": "Merged in PR #6 as ff4f45e on 2026-12-13 (Playwright smoke suite, ci.yml, pages.yml lfs fix). Part of the same Neon task as W-002. Deploy itself is a publish, so Ben/Jeff triggers it deliberately.",
+        "doneAt": "2026-12-13"
+      },
+      {
+        "id": "W-005",
+        "title": "M1 landmark date verification against sources",
+        "area": "data",
+        "milestone": "M1",
+        "status": "in_progress",
+        "priority": 2,
+        "size": "M",
+        "owner": "Neon · gemini-4-neon",
+        "goal": "Check each of the 4 landmarks' year ranges against the cited sources (test plan row 19).",
+        "acceptance": [
+          "Each landmark (Great Pyramid 2589-2181 BCE, Step Pyramid 2686-2181 BCE, Ziggurat of Ur 2112-2004 BCE, Lion Gate) has a source note confirming or correcting its range",
+          "Clear errors fixed in a small PR with the cited source in the PR body",
+          "Disputed dates are not changed; they are listed for Ben as a needs_decision item"
+        ],
+        "dependsOn": [],
+        "links": [
+          "https://github.com/bensanders14/World/blob/milestone-1-detail-view/ROADMAP.md"
+        ],
+        "notes": "Worktree (local path), branch data/landmark-dates. Any disputed date becomes a new needs_decision item.",
+        "doneAt": null
+      },
+      {
+        "id": "W-010",
+        "title": "Real-device touch and reduced-motion checks of M1",
+        "area": "testing",
+        "milestone": "M1",
+        "status": "ready",
+        "priority": 1,
+        "size": "S",
+        "owner": "Ben (manual)",
+        "goal": "Confirm M1 works on a real phone with touch and with reduced motion, which automated tests only emulate (M1 open items; test plan item 8).",
+        "acceptance": [
+          "On a phone: first tap on a map feature previews, View details / View landmark opens, Dismiss closes; pinch zoom and drag pan work during a story",
+          "Profile bottom sheet shows/hides, the live map keeps at least 45% of the screen, and the scrubber stays usable",
+          "With reduced motion on (device setting): camera moves finish instantly, nothing animates, and dragging mid-flyover still stops the camera",
+          "Any failure reported to Jeff and filed as a bug with a regression test"
+        ],
+        "dependsOn": [],
+        "links": [
+          "https://github.com/bensanders14/World/blob/milestone-1-detail-view/ROADMAP.md"
+        ],
+        "notes": "Desktop shortcut \"World - Milestone 1 Test\" serves (local path) on port 5174. Blocks M2 shipping per test plan.",
+        "doneAt": null
+      },
+      {
+        "id": "W-011",
+        "title": "Hand-test PR #4 right-click Expand / Collapse on the desktop widget",
+        "area": "ops",
+        "milestone": "ops",
+        "status": "ready",
+        "priority": 3,
+        "size": "S",
+        "owner": "Ben (manual)",
+        "goal": "Verify the widget's expanded view works before it merges; it has only been tested by script.",
+        "acceptance": [
+          "Right-click the widget: Expand enlarges it and shows the extra panels",
+          "Right-click again: Collapse returns to the compact size and position",
+          "The headroom label reads clearly in both sizes"
+        ],
+        "dependsOn": [],
+        "links": [
+          "https://github.com/bensanders14/World/pull/4"
+        ],
+        "notes": "PR #4, branch ops-widget-expanded-view, head 8b4ab0b. After you OK it, Jeff reviews and merges.",
+        "doneAt": null
+      },
+      {
+        "id": "W-014",
+        "title": "Clean up stale worktrees and merged branches",
+        "area": "infra",
+        "milestone": "ops",
+        "status": "ready",
+        "priority": 4,
+        "size": "S",
+        "owner": "Codex · gpt-6.2-sol",
+        "goal": "Remove leftovers so branches and worktrees on VENGEANCE match what is actually in flight.",
+        "acceptance": [
+          "Removed only after confirming no uncommitted work: old ops-desktop-widget worktree (PR #3 merged), World-testplan (PR #5 merged), World-lfs and the world-import branch (PR #1 merged)",
+          "git worktree list shows only active work (World-m1, World-smoke, World-landmarks, ops-widget-expanded-view, main checkout)",
+          "No remote branches deleted without Jeff's go-ahead"
+        ],
+        "dependsOn": [],
+        "links": [],
+        "notes": "Do not touch World-m1, World-smoke, World-landmarks or ops-widget-expanded-view until their PRs merge.",
+        "doneAt": null
+      },
+      {
+        "id": "W-043",
+        "title": "Research brief: next highest-value civilization profile gaps",
+        "area": "data",
+        "milestone": "data",
+        "status": "ready",
+        "priority": 5,
+        "size": "S",
+        "owner": "Grok · grok-4.7",
+        "goal": "Produce a sourced, read-only brief naming the best next civilization expansion from CIVILIZATION-CHECKLIST.md (queue task task-research-03).",
+        "acceptance": [
+          "Brief ranks at least 3 candidates with dated phases, rough coordinates, handoff boundaries and academic citations",
+          "Follows .agents/skills/world-civilization-profile/SKILL.md",
+          "No data files edited; a different provider reviews the sources before any data work starts"
+        ],
+        "dependsOn": [],
+        "links": [
+          "https://github.com/bensanders14/World/blob/main/CIVILIZATION-CHECKLIST.md"
+        ],
+        "notes": "Grok data_research score 69.7 (above the 50 floor); used to spread load. Brief only, never data edits.",
+        "doneAt": null
+      },
+      {
+        "id": "W-006",
+        "title": "Adopt the regression-test rule: PR template + AGENTS.md rules",
+        "area": "testing",
+        "milestone": "M1",
+        "status": "done",
+        "priority": 2,
+        "size": "S",
+        "owner": "Claude · opus-5-5",
+        "goal": "Make the test-plan rules automatic so every bug fix ships with a regression test and no PR merges on red CI (test plan item 5).",
+        "acceptance": [
+          ".github/pull_request_template.md contains the test checklist from docs/TEST-PLAN.md",
+          "AGENTS.md states: every bug fix ships with a regression test that fails before the fix; no merge while CI is red",
+          "Docs-only PR, reviewed by a different provider"
+        ],
+        "dependsOn": [
+          "W-003"
+        ],
+        "links": [
+          "https://github.com/bensanders14/World/blob/main/docs/TEST-PLAN.md",
+          "https://github.com/bensanders14/World/pull/16"
+        ],
+        "notes": "Docs category; Claude used to spread owners. Started overnight Dec 14: Neon (antigravity gemini-4-neon) builder failed on 5h quota (resets ~3:35 AM CT); Grok 4.7 (cursor) built it instead on docs/pr-template ((local path)), Codex gpt-6.2-sol review. Merged as 592e993 (squash, PR #16) on 2026-12-14. Added .github/pull_request_template.md (summary, backlog item, tests run, TEST-PLAN section 5 test checklist, screenshots, checklist: no secrets, sources cited, no publish, backlog updated) and AGENTS.md section 9 (regression test fails before fix, no merge on red CI, fill in the PR template, keep the local backlog updated). Docs-only; CI green. Codex review: APPROVE, no blockers. Nit: extra blank line at end of AGENTS.md.",
+        "doneAt": "2026-12-14"
+      },
+      {
+        "id": "W-008",
+        "title": "Node tests: playback reducer, parseYear, saved preferences",
+        "area": "testing",
+        "milestone": "M1",
+        "status": "done",
+        "priority": 3,
+        "size": "S",
+        "owner": "Neon (antigravity gemini-4-neon) builds · Codex gpt-6.2-sol reviews",
+        "goal": "Cover the pure logic the smoke suite can't reach cheaply (test plan item 6).",
+        "acceptance": [
+          "Reducer: tick advances one year; milestone mode pauses only on real events (not period changes) and keeps same-year events separate; stops at coverage end; replay restarts; Play disabled with nothing selected",
+          "parseYear: '200 BCE', '1 CE', numeric input parse; year 0, out-of-range and garbage are rejected",
+          "Preferences: valid settings round-trip; corrupt storage falls back to defaults",
+          "All run under npm test"
+        ],
+        "dependsOn": [
+          "W-001"
+        ],
+        "links": [
+          "https://github.com/bensanders14/World/blob/main/docs/TEST-PLAN.md",
+          "https://github.com/bensanders14/World/pull/7"
+        ],
+        "notes": "Merged as 99906db (squash, PR #7) on 2026-12-13. 34 node tests pass (atlas 9, reducer 9, years 9, preferences 7). Neon built, Codex reviewed (approve with nits, nits fixed). No bugs found.",
+        "doneAt": "2026-12-13"
+      },
+      {
+        "id": "W-009",
+        "title": "Extend smoke: touch preview, reduced motion, 360x740 layout, search, layers persistence",
+        "area": "testing",
+        "milestone": "M1",
+        "status": "done",
+        "priority": 3,
+        "size": "M",
+        "owner": "Neon · gemini-4-neon",
+        "goal": "Cover the mobile and accessibility behavior the first smoke suite leaves out (test plan item 7). Do before M2 ships.",
+        "acceptance": [
+          "Emulated touch: tap previews, action button opens, Dismiss closes",
+          "reducedMotion: 'reduce' makes camera moves finish immediately and interruption still works",
+          "At 360x740 the map is at least 333 px tall with a profile and a story open, with no horizontal overflow",
+          "Atlas search returns expected results and Enter opens the first; layer toggles survive a reload"
+        ],
+        "dependsOn": [
+          "W-002"
+        ],
+        "links": [
+          "https://github.com/bensanders14/World/blob/main/docs/TEST-PLAN.md",
+          "https://github.com/bensanders14/World/pull/9"
+        ],
+        "notes": "Neon builds, Codex reviews. Started overnight 2026-12-13 on branch test/smoke-extended (worktree (local path)). Merged as PR #9, squash commit e6a9854 (CI run 49225297417 green, 20 e2e tests). Found: open touch preview detaches when close-zoom basemap/detail layers finish loading (AtlasMap hover.current?.remove()); no app change made.",
+        "doneAt": "2026-12-14T06:20:34.299Z"
+      },
+      {
+        "id": "W-017",
+        "title": "Land the uncommitted ops changes on main (routing, benchmarks, backlog, dashboard, docs)",
+        "area": "ops",
+        "milestone": "ops",
+        "status": "next",
+        "priority": 3,
+        "size": "S",
+        "owner": "Codex · gpt-6.2-sol",
+        "goal": "Get the ops dashboard work that only exists as uncommitted files on backup/2026-12-13 into a reviewed PR (ROADMAP M0: commit the ops changes).",
+        "acceptance": [
+          "PR contains ops/model-routing.json, model-benchmarks.json, backlog.json, dashboard-server.mjs and dashboard/index.html changes, and the launch/stop scripts",
+          "Secret scan clean; nothing from .t3 userdata or tokens",
+          "Does not re-add ROADMAP.md if M1 already carries it (avoid a conflict)"
+        ],
+        "dependsOn": [
+          "W-001"
+        ],
+        "links": [
+          "https://github.com/bensanders14/World/blob/milestone-1-detail-view/ROADMAP.md"
+        ],
+        "notes": "Ben's rule: pushes go through the safe-push checks. Waits for M1 so ROADMAP.md doesn't conflict.",
+        "doneAt": null
+      },
+      {
+        "id": "W-044",
+        "title": "Data integrity and build validation test suite",
+        "area": "testing",
+        "milestone": "data",
+        "status": "done",
+        "priority": 4,
+        "size": "M",
+        "owner": "Codex · gpt-6.2-sol",
+        "goal": "Fast node test that validates World's historical records (queue task task-validation-02, held until source was on main).",
+        "acceptance": [
+          "Checks date ranges, settlement handoffs, citation links and GeoJSON geometry sanity across all territories",
+          "Runs under npm test in well under a minute and fails with the offending record id",
+          "No heavy runtime dependency added"
+        ],
+        "dependsOn": [
+          "W-001"
+        ],
+        "links": [],
+        "notes": "Source is on main now, so the old worktree-from-main blocker is gone. Needs the M1 npm test script. Started overnight Dec 13: Codex builder on test/data-integrity ((local path)), Opus review passed. Data issues found: W-072, W-073. Merged as PR #8 (665e56d, squash) Dec 13 overnight: 45 tests (43 pass, 2 skipped for W-072/W-073), CI green. Opus review APPROVE.",
+        "doneAt": null
+      },
+      {
+        "id": "W-040",
+        "title": "Ruler records for the early Sumerian city-states",
+        "area": "data",
+        "milestone": "data",
+        "status": "next",
+        "priority": 3,
+        "size": "L",
+        "owner": "Neon · gemini-4-neon",
+        "goal": "Fill the ruler gaps that the M1 ruler list now exposes: Early Sumer, Ur, Lagash, Umma, Kish, Adab, Shuruppak, Nippur, Malgium (ROADMAP ongoing workstream).",
+        "acceptance": [
+          "Each territory has dated ruler records, each with a citation; uncertainty noted where dates are approximate",
+          "Rulers never inferred from overview text",
+          "Follows world-civilization-profile and world-boundary-audit skills; npm test and build pass",
+          "A different provider spot-checks the sources before merge"
+        ],
+        "dependsOn": [
+          "W-001"
+        ],
+        "links": [
+          "https://github.com/bensanders14/World/blob/milestone-1-detail-view/ROADMAP.md"
+        ],
+        "notes": "16 of 30 territories had no ruler records as of M1. Neon used because Codex is at its 2-run cap tonight; data_research fallback.",
+        "doneAt": null
+      },
+      {
+        "id": "W-041",
+        "title": "Ruler records: Minoan Crete, Mycenaean Greece, Ebla, early Mari",
+        "area": "data",
+        "milestone": "data",
+        "status": "next",
+        "priority": 4,
+        "size": "M",
+        "owner": "Codex · gpt-6.2-sol",
+        "goal": "Fill ruler gaps for the Aegean profiles plus Ebla and early Mari.",
+        "acceptance": [
+          "Dated, cited ruler records for each of the four territories, uncertainty noted",
+          "No inferred rulers; where no ruler is attested the profile says so plainly",
+          "npm test and build pass; reviewed by a different provider"
+        ],
+        "dependsOn": [
+          "W-001"
+        ],
+        "links": [
+          "https://github.com/bensanders14/World/blob/milestone-1-detail-view/ROADMAP.md"
+        ],
+        "notes": "Codex data_research is the top scorer (96.7).",
+        "doneAt": null
+      },
+      {
+        "id": "W-020",
+        "title": "World playback range (3000 BCE to present) in playback.ts",
+        "area": "milestone",
+        "milestone": "M2",
+        "status": "next",
+        "priority": 2,
+        "size": "M",
+        "owner": "Codex · gpt-6.2-sol",
+        "goal": "Add a world playback range that gathers milestones from every territory, used when nothing is selected (ROADMAP priority 2).",
+        "acceptance": [
+          "src/atlas/playback.ts exposes a world range from 3000 BCE to the present with milestones from all territories",
+          "Per-territory, country-boundary and story playback unchanged (existing tests still pass)",
+          "Unit tests cover the range endpoints and milestone merging"
+        ],
+        "dependsOn": [
+          "W-001",
+          "W-008"
+        ],
+        "links": [
+          "https://github.com/bensanders14/World/blob/milestone-1-detail-view/ROADMAP.md"
+        ],
+        "notes": "M2 = ROADMAP 'Priority 2: playthrough and rewind across all civilizations'. M1 explicitly left world playback out of scope.",
+        "doneAt": null
+      },
+      {
+        "id": "W-022",
+        "title": "Enable Play with nothing selected and label it world playback",
+        "area": "milestone",
+        "milestone": "M2",
+        "status": "next",
+        "priority": 2,
+        "size": "S",
+        "owner": "Codex · gpt-6.2-sol",
+        "goal": "Let Ben press Play on the whole atlas without selecting anything first.",
+        "acceptance": [
+          "Play is enabled with no selection in src/Timeline.tsx and labelled as world playback",
+          "Existing Pause at milestones and Play all keep working for world playback",
+          "Smoke test: Play with nothing selected advances the year"
+        ],
+        "dependsOn": [
+          "W-021"
+        ],
+        "links": [
+          "https://github.com/bensanders14/World/blob/milestone-1-detail-view/ROADMAP.md"
+        ],
+        "notes": "Same owner as W-020/W-021 (sticky owner).",
+        "doneAt": null
+      },
+      {
+        "id": "W-025",
+        "title": "Rewind: step-back control and consistent backward updates",
+        "area": "milestone",
+        "milestone": "M2",
+        "status": "next",
+        "priority": 2,
+        "size": "M",
+        "owner": "Codex · gpt-6.2-sol",
+        "goal": "Moving backward updates borders, areas, rulers and the detail view exactly like moving forward.",
+        "acceptance": [
+          "A step-back control exists next to Play (step size per decision W-029)",
+          "Stepping back to year Y shows the same borders, areas, rulers and detail panel as seeking forward to Y",
+          "Unit test: forward-then-back returns to identical state"
+        ],
+        "dependsOn": [
+          "W-021",
+          "W-029"
+        ],
+        "links": [
+          "https://github.com/bensanders14/World/blob/milestone-1-detail-view/ROADMAP.md"
+        ],
+        "notes": "",
+        "doneAt": null
+      },
+      {
+        "id": "W-023",
+        "title": "Show all civilizations active during world playback, with appear/disappear list",
+        "area": "milestone",
+        "milestone": "M2",
+        "status": "next",
+        "priority": 3,
+        "size": "M",
+        "owner": "Neon · gemini-4-neon",
+        "goal": "While world playback runs, the map shows every civilization active in the current year, with an optional list of what appears or disappears at each step (src/main.tsx, src/map/AtlasMap.tsx).",
+        "acceptance": [
+          "All civilizations active in the current year are drawn on the live interactive map during world playback",
+          "An optional list names which civilizations appear or disappear at each step (default per decision W-028)",
+          "Map stays fully draggable and zoomable during playback (interaction principles 1-3 in ROADMAP)"
+        ],
+        "dependsOn": [
+          "W-020",
+          "W-028"
+        ],
+        "links": [
+          "https://github.com/bensanders14/World/blob/milestone-1-detail-view/ROADMAP.md"
+        ],
+        "notes": "Neon takes it via the 12-point spread rule (feature_build 80.9 vs Codex 91.1).",
+        "doneAt": null
+      },
+      {
+        "id": "W-024",
+        "title": "Milestone ticks for all civilizations on the timeline track",
+        "area": "milestone",
+        "milestone": "M2",
+        "status": "next",
+        "priority": 3,
+        "size": "M",
+        "owner": "Neon · gemini-4-neon",
+        "goal": "Optional ticks on the timeline track marking milestones from every civilization.",
+        "acceptance": [
+          "Ticks render for milestones from all territories without cluttering the track at 360 px wide (default per decision W-028)",
+          "Clicking or scrubbing across ticks keeps the user on the live map",
+          "Pause at milestones and Play all still work with ticks present"
+        ],
+        "dependsOn": [
+          "W-020",
+          "W-028"
+        ],
+        "links": [
+          "https://github.com/bensanders14/World/blob/milestone-1-detail-view/ROADMAP.md"
+        ],
+        "notes": "",
+        "doneAt": null
+      },
+      {
+        "id": "W-042",
+        "title": "Dated milestones for civilizations that have none",
+        "area": "data",
+        "milestone": "M2",
+        "status": "next",
+        "priority": 3,
+        "size": "L",
+        "owner": "Neon · gemini-4-neon",
+        "goal": "World playback only stops where milestones exist, so territories with none are silent (ROADMAP ongoing workstream).",
+        "acceptance": [
+          "First, a list of territories with no dated milestones is produced and attached to the PR",
+          "Each listed territory gets at least one sourced, dated milestone; uncertainty noted",
+          "npm test and build pass; sources spot-checked by a different provider"
+        ],
+        "dependsOn": [
+          "W-020"
+        ],
+        "links": [
+          "https://github.com/bensanders14/World/blob/milestone-1-detail-view/ROADMAP.md"
+        ],
+        "notes": "",
+        "doneAt": null
+      },
+      {
+        "id": "W-021",
+        "title": "Play and tick work with no selection (state.ts)",
+        "area": "milestone",
+        "milestone": "M2",
+        "status": "blocked",
+        "priority": 2,
+        "size": "M",
+        "owner": "Codex · gpt-6.2-sol",
+        "goal": "Let the reducer play through the whole world range when nothing is selected.",
+        "acceptance": [
+          "src/atlas/state.ts Play and tick advance with no selection across the world range per the agreed speed (W-027)",
+          "Existing selected-territory behavior unchanged; reducer unit tests (W-008) extended for the no-selection case"
+        ],
+        "dependsOn": [
+          "W-020",
+          "W-027"
+        ],
+        "links": [
+          "https://github.com/bensanders14/World/blob/milestone-1-detail-view/ROADMAP.md"
+        ],
+        "notes": "Blocked on Ben's playback speed decision (W-027).",
+        "doneAt": null
+      },
+      {
+        "id": "W-026",
+        "title": "Check world playback speed and smoothness on a phone-sized screen",
+        "area": "testing",
+        "milestone": "M2",
+        "status": "blocked",
+        "priority": 4,
+        "size": "S",
+        "owner": "Ben (manual)",
+        "goal": "Confirm playback is smooth and legible on a real phone.",
+        "acceptance": [
+          "World playback runs without visible stutter on Ben's iPhone",
+          "Speed matches the choice made in W-027"
+        ],
+        "dependsOn": [
+          "W-025"
+        ],
+        "links": [
+          "https://github.com/bensanders14/World/blob/milestone-1-detail-view/ROADMAP.md"
+        ],
+        "notes": "Manual; emulated check can be added to the smoke suite.",
+        "doneAt": null
+      },
+      {
+        "id": "W-012",
+        "title": "Optional component test layer (Vitest + Testing Library)",
+        "area": "testing",
+        "milestone": "M2",
+        "status": "blocked",
+        "priority": 7,
+        "size": "M",
+        "owner": "Codex · gpt-6.2-sol",
+        "goal": "Add DOM-level tests for Details, Timeline, StoryPlayer and LandmarkCard only if panel logic outgrows node tests (test plan item 9).",
+        "acceptance": [
+          "Vitest + Testing Library share Vite config and run under npm test",
+          "At least one test per component named above"
+        ],
+        "dependsOn": [
+          "W-009"
+        ],
+        "links": [
+          "https://github.com/bensanders14/World/blob/main/docs/TEST-PLAN.md"
+        ],
+        "notes": "Deliberately deferred by the test plan; start only if panel logic grows.",
+        "doneAt": null
+      },
+      {
+        "id": "W-013",
+        "title": "Post-deploy smoke against the Pages URL",
+        "area": "testing",
+        "milestone": "infra",
+        "status": "blocked",
+        "priority": 6,
+        "size": "S",
+        "owner": "Claude · opus-5-5",
+        "goal": "After deploy, confirm the live site loads with the terrain file under the Pages base path (test plan item 10).",
+        "acceptance": [
+          "Smoke run against the deployed URL passes: assets and terrain-world.pmtiles load from the Pages path"
+        ],
+        "dependsOn": [
+          "W-003",
+          "W-004"
+        ],
+        "links": [
+          "https://github.com/bensanders14/World/blob/main/docs/TEST-PLAN.md"
+        ],
+        "notes": "Needs the Pages lfs fix deployed.",
+        "doneAt": null
+      },
+      {
+        "id": "W-030",
+        "title": "Flat / Globe switch with MapLibre setProjection, saved in preferences",
+        "area": "milestone",
+        "milestone": "M3",
+        "status": "blocked",
+        "priority": 4,
+        "size": "M",
+        "owner": "Codex · gpt-6.3-astra",
+        "goal": "Add the atlas globe layer (ROADMAP priority 3) using MapLibre's built-in globe projection.",
+        "acceptance": [
+          "Flat/Globe toggle saved in src/map/preferences.ts",
+          "Globe mode calls setProjection({type:'globe'}), flat mode calls mercator; rotation and pitch allowed in globe mode",
+          "Default projection follows decision W-034"
+        ],
+        "dependsOn": [
+          "W-025",
+          "W-034"
+        ],
+        "links": [
+          "https://github.com/bensanders14/World/blob/milestone-1-detail-view/ROADMAP.md"
+        ],
+        "notes": "Starts after M2 is done.",
+        "doneAt": null
+      },
+      {
+        "id": "W-031",
+        "title": "Globe-safe overlay labels (far side, WaterLabels, ReferenceLineLabels)",
+        "area": "milestone",
+        "milestone": "M3",
+        "status": "blocked",
+        "priority": 4,
+        "size": "L",
+        "owner": "Claude · opus-5-5",
+        "goal": "HTML overlay labels assume a flat, north-up map; make them correct on the globe.",
+        "acceptance": [
+          "Labels on the far side of the globe are hidden",
+          "WaterLabels handles wrapped longitudes and flat clearance checks in globe mode",
+          "ReferenceLineLabels no longer assumes vertical meridians and horizontal parallels"
+        ],
+        "dependsOn": [
+          "W-030"
+        ],
+        "links": [
+          "https://github.com/bensanders14/World/blob/milestone-1-detail-view/ROADMAP.md"
+        ],
+        "notes": "",
+        "doneAt": null
+      },
+      {
+        "id": "W-032",
+        "title": "Globe checks: layers, playback, compare borders, phone performance",
+        "area": "testing",
+        "milestone": "M3",
+        "status": "blocked",
+        "priority": 5,
+        "size": "M",
+        "owner": "Neon · gemini-4-neon",
+        "goal": "Confirm everything still works in globe mode.",
+        "acceptance": [
+          "Markers, historical areas, borders, relief and biomes render at low and high zoom on the globe",
+          "Playback and compare-borders work in globe mode",
+          "Phone-sized performance is acceptable (Ben confirms on device)"
+        ],
+        "dependsOn": [
+          "W-031"
+        ],
+        "links": [
+          "https://github.com/bensanders14/World/blob/milestone-1-detail-view/ROADMAP.md"
+        ],
+        "notes": "",
+        "doneAt": null
+      },
+      {
+        "id": "W-050",
+        "title": "Later edition: illustrated leader portraits and tabletop pieces",
+        "area": "milestone",
+        "milestone": "later",
+        "status": "blocked",
+        "priority": 9,
+        "size": "L",
+        "owner": "Codex · gpt-6.3-astra",
+        "goal": "3D/illustrated leader avatars, deferred by Ben on Dec 13, 2026.",
+        "acceptance": [
+          "Not scheduled; plan kept in ROADMAP 'Later edition' and the README roadmap"
+        ],
+        "dependsOn": [
+          "W-051"
+        ],
+        "links": [
+          "https://github.com/bensanders14/World/blob/milestone-1-detail-view/ROADMAP.md"
+        ],
+        "notes": "Deferred. Do not start.",
+        "doneAt": null
+      },
+      {
+        "id": "W-015",
+        "title": "Decide the git identity on VENGEANCE",
+        "area": "infra",
+        "milestone": "ops",
+        "status": "needs_decision",
+        "priority": 2,
+        "size": "S",
+        "owner": "Ben",
+        "goal": "Commits on VENGEANCE currently pass Ben's noreply identity per command because git has no name or email set.",
+        "acceptance": [
+          "Ben answers the question below; Jeff sets the identity once, at repo level"
+        ],
+        "dependsOn": [],
+        "links": [],
+        "notes": "QUESTION FOR BEN: What name and email should commits on VENGEANCE use? Suggested: 'Ben Sanders' with your GitHub noreply address so your real email isn't in history.",
+        "doneAt": null
+      },
+      {
+        "id": "W-007",
+        "title": "Make the CI test job a required check on main?",
+        "area": "infra",
+        "milestone": "M1",
+        "status": "needs_decision",
+        "priority": 3,
+        "size": "S",
+        "owner": "Ben",
+        "goal": "Once CI exists, GitHub can block merging while it is red (test plan, section 3).",
+        "acceptance": [
+          "Ben chooses; if yes, Jeff enables branch protection with the test job required"
+        ],
+        "dependsOn": [
+          "W-003"
+        ],
+        "links": [
+          "https://github.com/bensanders14/World/blob/main/docs/TEST-PLAN.md"
+        ],
+        "notes": "QUESTION FOR BEN: Make the CI 'test' job a required status check on main? Upside: red PRs can't merge by accident. Downside: you or Jeff can't merge quickly past a flaky test without changing the rule.",
+        "doneAt": null
+      },
+      {
+        "id": "W-027",
+        "title": "M2: how fast should world playback run?",
+        "area": "milestone",
+        "milestone": "M2",
+        "status": "needs_decision",
+        "priority": 2,
+        "size": "S",
+        "owner": "Ben",
+        "goal": "ROADMAP says play through 3000 BCE to the present but gives no speed or step size.",
+        "acceptance": [
+          "Ben picks a step and speed; recorded in ROADMAP"
+        ],
+        "dependsOn": [],
+        "links": [
+          "https://github.com/bensanders14/World/blob/milestone-1-detail-view/ROADMAP.md"
+        ],
+        "notes": "QUESTION FOR BEN: 5,000 years at one year per tick is very slow. Use variable steps (e.g. 25 years early, 1 year after 1500), a speed selector, or fixed one-year steps?",
+        "doneAt": null
+      },
+      {
+        "id": "W-028",
+        "title": "M2: default for the appear/disappear list and milestone ticks",
+        "area": "milestone",
+        "milestone": "M2",
+        "status": "needs_decision",
+        "priority": 3,
+        "size": "S",
+        "owner": "Ben",
+        "goal": "ROADMAP calls both 'optional' but not whether they are on by default.",
+        "acceptance": [
+          "Ben picks the defaults; recorded in ROADMAP"
+        ],
+        "dependsOn": [],
+        "links": [
+          "https://github.com/bensanders14/World/blob/milestone-1-detail-view/ROADMAP.md"
+        ],
+        "notes": "QUESTION FOR BEN: During world playback, should the 'appears / disappears' list and the all-civilization milestone ticks be on or off by default? (Ticks for 30 territories may crowd a phone-width track.)",
+        "doneAt": null
+      },
+      {
+        "id": "W-029",
+        "title": "M2: what does 'step back' do?",
+        "area": "milestone",
+        "milestone": "M2",
+        "status": "needs_decision",
+        "priority": 3,
+        "size": "S",
+        "owner": "Ben",
+        "goal": "ROADMAP asks for a step-back control but doesn't say how far it steps.",
+        "acceptance": [
+          "Ben picks the semantics; recorded in ROADMAP"
+        ],
+        "dependsOn": [],
+        "links": [
+          "https://github.com/bensanders14/World/blob/milestone-1-detail-view/ROADMAP.md"
+        ],
+        "notes": "QUESTION FOR BEN: Should step-back move back one year, or jump to the previous milestone?",
+        "doneAt": null
+      },
+      {
+        "id": "W-034",
+        "title": "M3: default map projection, flat or globe?",
+        "area": "milestone",
+        "milestone": "M3",
+        "status": "needs_decision",
+        "priority": 5,
+        "size": "S",
+        "owner": "Ben",
+        "goal": "ROADMAP keeps flat as the default 'unless the user decides otherwise'.",
+        "acceptance": [
+          "Ben picks the default; recorded in ROADMAP"
+        ],
+        "dependsOn": [],
+        "links": [
+          "https://github.com/bensanders14/World/blob/milestone-1-detail-view/ROADMAP.md"
+        ],
+        "notes": "QUESTION FOR BEN: When the Globe switch ships, should the atlas open in Flat (current) or Globe?",
+        "doneAt": null
+      },
+      {
+        "id": "W-051",
+        "title": "Back up the Gudea 3D art that lives only in tmp/",
+        "area": "infra",
+        "milestone": "later",
+        "status": "needs_decision",
+        "priority": 8,
+        "size": "S",
+        "owner": "Ben",
+        "goal": "ROADMAP: the Gudea 3D art sits in tmp/ which isn't backed up; move it somewhere backed up before avatar work resumes.",
+        "acceptance": [
+          "Ben names a backup location; files copied and verified"
+        ],
+        "dependsOn": [],
+        "links": [
+          "https://github.com/bensanders14/World/blob/milestone-1-detail-view/ROADMAP.md"
+        ],
+        "notes": "QUESTION FOR BEN: Where should the Gudea 3D files be backed up (Google Drive folder, external drive, other)? Low urgency, avatars are deferred.",
+        "doneAt": null
+      },
+      {
+        "id": "W-060",
+        "title": "PR #1 merged: Import World atlas, ops dashboard and tooling; terrain file in Git LFS",
+        "area": "ops",
+        "milestone": "done",
+        "status": "done",
+        "priority": 9,
+        "size": "S",
+        "owner": "n/a (merged)",
+        "goal": "Import World atlas, ops dashboard and tooling; terrain file in Git LFS",
+        "acceptance": [
+          "Merged to main"
+        ],
+        "dependsOn": [],
+        "links": [
+          "https://github.com/bensanders14/World/pull/1"
+        ],
+        "notes": "",
+        "doneAt": "2026-12-13T20:03:52Z"
+      },
+      {
+        "id": "W-061",
+        "title": "PR #3 merged: Ops desktop status widget",
+        "area": "ops",
+        "milestone": "done",
+        "status": "done",
+        "priority": 9,
+        "size": "S",
+        "owner": "n/a (merged)",
+        "goal": "Ops desktop status widget",
+        "acceptance": [
+          "Merged to main"
+        ],
+        "dependsOn": [],
+        "links": [
+          "https://github.com/bensanders14/World/pull/3"
+        ],
+        "notes": "",
+        "doneAt": "2026-12-14T03:44:53Z"
+      },
+      {
+        "id": "W-062",
+        "title": "PR #5 merged: Test plan (docs/TEST-PLAN.md)",
+        "area": "ops",
+        "milestone": "done",
+        "status": "done",
+        "priority": 9,
+        "size": "S",
+        "owner": "Jeff / Ada review",
+        "goal": "Test plan (docs/TEST-PLAN.md)",
+        "acceptance": [
+          "Merged to main"
+        ],
+        "dependsOn": [],
+        "links": [
+          "https://github.com/bensanders14/World/pull/5"
+        ],
+        "notes": "",
+        "doneAt": "2026-12-14T04:31:59Z"
+      },
+      {
+        "id": "W-063",
+        "title": "Map drag-pan regression fixed with regression test",
+        "area": "testing",
+        "milestone": "M1",
+        "status": "done",
+        "priority": 9,
+        "size": "S",
+        "owner": "Ada (CTO bot)",
+        "goal": "Fix map click-and-drag panning broken on the M1 branch.",
+        "acceptance": [
+          "460 px drag moves the map about 460 px; tests/pan.browser.mjs added"
+        ],
+        "dependsOn": [],
+        "links": [
+          "https://github.com/bensanders14/World/pull/2"
+        ],
+        "notes": "Fixed in 6404bd1; reaches main with PR #2 (W-001). origin/main never had the bug.",
+        "doneAt": "2026-12-13"
+      },
+      {
+        "id": "W-064",
+        "title": "Play all: should a drag, scroll or touch pause autoplay?",
+        "area": "milestone",
+        "milestone": "M1",
+        "status": "needs_decision",
+        "priority": 2,
+        "size": "S",
+        "owner": "Ben",
+        "goal": "In \"Play all\" the story recenters the camera after the user pans away. Decide whether user input should pause autoplay.",
+        "acceptance": [
+          "Ben picks one option below; Jeff scopes and queues the change"
+        ],
+        "dependsOn": [],
+        "links": [
+          "https://github.com/bensanders14/World/pull/2"
+        ],
+        "notes": "QUESTION FOR BEN: In \"Play all\", the story camera recenters after you pan away. Should a drag, scroll or touch pause autoplay? A) Yes, pause autoplay on any map input (resume with Continue/Play). B) No, keep current behavior. Found in the PR #2 review.",
+        "doneAt": null
+      },
+      {
+        "id": "W-065",
+        "title": "Clicking a landmark seeks, which stops playback and clears the milestone readout",
+        "area": "milestone",
+        "milestone": "M1",
+        "status": "needs_decision",
+        "priority": 2,
+        "size": "S",
+        "owner": "Ben",
+        "goal": "Clicking a landmark sends a seek, which stops playback and clears the milestone readout. Decide if that is intended.",
+        "acceptance": [
+          "Ben picks one option below; Jeff scopes and queues the change"
+        ],
+        "dependsOn": [],
+        "links": [
+          "https://github.com/bensanders14/World/pull/2"
+        ],
+        "notes": "QUESTION FOR BEN: Clicking a landmark seeks to its year, which stops playback and clears the milestone readout. Keep that? A) Keep (clicking is an explicit navigation). B) Open the landmark card without a seek or without stopping playback. Found in the PR #2 review.",
+        "doneAt": null
+      },
+      {
+        "id": "W-066",
+        "title": "Landmark marker click with its card open jumps straight to the profile: keep?",
+        "area": "milestone",
+        "milestone": "M1",
+        "status": "needs_decision",
+        "priority": 3,
+        "size": "S",
+        "owner": "Ben",
+        "goal": "New in M1: clicking a landmark marker while its card is open jumps straight to the profile. Decide whether to keep it.",
+        "acceptance": [
+          "Ben picks one option below; Jeff scopes and queues the change"
+        ],
+        "dependsOn": [],
+        "links": [
+          "https://github.com/bensanders14/World/pull/2"
+        ],
+        "notes": "QUESTION FOR BEN: Clicking a landmark marker while its card is open jumps straight to the profile. Keep it? A) Keep. B) Second click just keeps the card open (the card's Open profile button is the only way in). Found in the PR #2 review.",
+        "doneAt": null
+      },
+      {
+        "id": "W-067",
+        "title": "Story autoplay selector for the 11 territories with no milestones",
+        "area": "milestone",
+        "milestone": "M1",
+        "status": "done",
+        "priority": 4,
+        "size": "S",
+        "owner": "Neon · Codex review",
+        "goal": "Eleven territories have no milestones, so they have no story autoplay selector. Give them a sensible, honest state.",
+        "acceptance": [
+          "Each of the 11 territories shows either a disabled/explained selector or a fallback story, never a missing control",
+          "Unit or smoke test covers one such territory",
+          "npm test and npm run build pass"
+        ],
+        "dependsOn": [],
+        "links": [
+          "https://github.com/bensanders14/World/pull/2",
+          "https://github.com/bensanders14/World/pull/17"
+        ],
+        "notes": "Merged as 07d366f (squash, PR #17) on 2026-12-14, CI green. Built by Neon (gemini-4-neon), reviewed by Codex (gpt-6.2-sol), approved with no blockers. The 11 territories with no milestones now show a disabled \"Playback mode\" selector (\"No milestones yet\") with the hint \"No dated milestones for <name> · plays straight through\". UI fallback only; real milestones for them stay with W-042. Same PR: TEST-PLAN rule 2 now says Jeff may merge, AGENTS.md trailing blank line removed, playwright.config.ts reads PLAYWRIGHT_PORT (default 4173). Follow-up nit: W-077.",
+        "doneAt": "2026-12-14"
+      },
+      {
+        "id": "W-068",
+        "title": "Chronology sources are plain text, not links, and missing from the Sources drawer",
+        "area": "milestone",
+        "milestone": "M1",
+        "status": "done",
+        "priority": 4,
+        "size": "S",
+        "owner": "Neon · Codex review",
+        "goal": "Chronology source citations should be links and also appear in the Sources drawer.",
+        "acceptance": [
+          "Every chronology source renders as a link when a URL exists",
+          "Chronology sources are listed in the Sources drawer",
+          "Existing chronology tests still pass; npm test and npm run build pass"
+        ],
+        "dependsOn": [],
+        "links": [
+          "https://github.com/bensanders14/World/pull/2"
+        ],
+        "notes": "Found in the PR #2 review. Merged as 566c444 (squash, PR #10) on 2026-12-14. Neon built, Codex review approved with no blockers. Chronology sources line moved just below each stop's seek button and grouped per stop, because links cannot nest inside a button. For Ben to check.",
+        "doneAt": "2026-12-14"
+      },
+      {
+        "id": "W-069",
+        "title": "Refresh stale ROADMAP chronology text, M0 checkboxes and task-queue statuses",
+        "area": "ops",
+        "milestone": "M1",
+        "status": "done",
+        "priority": 4,
+        "size": "S",
+        "owner": "Neon · Codex review",
+        "goal": "ROADMAP.md and ops/task-queue.json lag behind what shipped in M1.",
+        "acceptance": [
+          "ROADMAP chronology text matches the shipped behavior",
+          "M0 checkboxes are ticked where done",
+          "ops/task-queue.json statuses match reality (or point at backlog.json)",
+          "Docs only; no app behavior change"
+        ],
+        "dependsOn": [],
+        "links": [
+          "https://github.com/bensanders14/World/pull/2"
+        ],
+        "notes": "Found in the PR #2 review.",
+        "doneAt": "2026-12-14T06:55:12.399Z"
+      },
+      {
+        "id": "W-070",
+        "title": "Test gaps: landmark features in mapSnapshot, wheel/touch during a flyover, reduced motion, mobile height floor, Details focus logic",
+        "area": "testing",
+        "milestone": "M1",
+        "status": "done",
+        "priority": 4,
+        "size": "M",
+        "owner": "Neon · Codex review",
+        "goal": "Close the test gaps the PR #2 review found.",
+        "acceptance": [
+          "Landmark features covered in the mapSnapshot test",
+          "Wheel and touch during a story flyover covered in the browser smoke suite",
+          "Reduced motion covered (reducedMotion: reduce)",
+          "Mobile height floor (>=45% live map at 360x740) covered",
+          "Details focus logic covered",
+          "npm test passes"
+        ],
+        "dependsOn": [],
+        "links": [
+          "https://github.com/bensanders14/World/pull/2"
+        ],
+        "notes": "Merged Dec 14 as PR #15 (squash 7281b2a). Covered: mapSnapshot landmarks (node), wheel+touch during flyover, Details focus (e2e, scrollIntoView once per open), row 20 opacity fade, row 21 360x740 drag + mobile explorer height floor, row 25 invalid comparison input. Reduced motion and 360x740 profile+story height were already covered by PR #9. Neon hit quota mid-job; Codex built, Opus reviewed. Reduced-motion previous-outline opacity quirk tracked as W-076.",
+        "doneAt": null
+      },
+      {
+        "id": "W-071",
+        "title": "UI nits bundle from the PR #2 review (low priority)",
+        "area": "milestone",
+        "milestone": "M1",
+        "status": "next",
+        "priority": 6,
+        "size": "S",
+        "owner": "Neon · Codex review",
+        "goal": "Small M1 UI polish items, fixed together in one PR.",
+        "acceptance": [
+          "Landmark card and story player no longer cover the ScaleControl",
+          "Close button is at least 44 px",
+          "Escape listener is added once, not on every render",
+          "Icons are crisp on HiDPI screens (not 1x only)",
+          "Collapsed rail has a screen-reader name",
+          "Desktop panel opens when a new territory is picked",
+          "Leftover stop() comment removed (AtlasMap.tsx:354)",
+          "Unused .mobile-explore[hidden] CSS removed",
+          "Hard-coded lion-gate case removed or data-driven",
+          "Gap added beside the coverage note button",
+          "npm test and npm run build pass"
+        ],
+        "dependsOn": [],
+        "links": [
+          "https://github.com/bensanders14/World/pull/2"
+        ],
+        "notes": "Low priority. Found in the PR #2 review.",
+        "doneAt": null
+      },
+      {
+        "id": "W-072",
+        "title": "Empty Loire river geometry in rivers.geojson",
+        "area": "data",
+        "milestone": "data",
+        "status": "done",
+        "priority": 3,
+        "size": "S",
+        "owner": "Codex · Opus review",
+        "goal": "The Loire feature (Loire#357) in public/geography/rivers.geojson line 359 is a MultiLineString with an empty coordinates array, so it draws nothing. Found by the W-044 data integrity suite.",
+        "acceptance": [
+          "The Loire feature has real coordinates (regenerate from the source dataset or restore the missing geometry) or the empty feature is removed",
+          "Remove the matching knownIssues entry in tests/data.test.mjs; npm test passes with no skip for it"
+        ],
+        "dependsOn": [
+          "W-044"
+        ],
+        "links": [
+          "https://github.com/bensanders14/World/pull/11"
+        ],
+        "notes": "Found by W-044 on test/data-integrity. The test is skipped for this one feature only, with this id in the skip note. See scripts/generate-*.mjs for how geography files are produced. Started overnight Dec 14: Codex builder on fix/loire-geometry ((local path)), Opus review. Merged as 915d993 (squash, PR #11) on 2026-12-14. Removed the empty Loire feature because other Loire features already draw the whole river (rivers.geojson: the adjacent 63-point Loire; rivers-10m.geojson: two Loire features covering the lower/middle and upper course). No coordinates invented. Removed both knownIssues skips; npm test 43/43, 0 skipped; build passes. Codex built, Opus review APPROVE. CI green.",
+        "doneAt": "2026-12-14"
+      },
+      {
+        "id": "W-073",
+        "title": "Empty Loire river geometry in rivers-10m.geojson",
+        "area": "data",
+        "milestone": "data",
+        "status": "done",
+        "priority": 3,
+        "size": "S",
+        "owner": "Codex · Opus review",
+        "goal": "The Loire feature (Loire#1199) in public/geography/rivers-10m.geojson line 1201 is a MultiLineString with an empty coordinates array, so it draws nothing. Found by the W-044 data integrity suite.",
+        "acceptance": [
+          "The Loire feature has real coordinates (regenerate from the source dataset or restore the missing geometry) or the empty feature is removed",
+          "Remove the matching knownIssues entry in tests/data.test.mjs; npm test passes with no skip for it"
+        ],
+        "dependsOn": [
+          "W-044"
+        ],
+        "links": [
+          "https://github.com/bensanders14/World/pull/11"
+        ],
+        "notes": "Found by W-044 on test/data-integrity. The test is skipped for this one feature only, with this id in the skip note. See scripts/generate-*.mjs for how geography files are produced. Started overnight Dec 14: Codex builder on fix/loire-geometry ((local path)), Opus review. Merged as 915d993 (squash, PR #11) on 2026-12-14. Removed the empty Loire feature because other Loire features already draw the whole river (rivers.geojson: the adjacent 63-point Loire; rivers-10m.geojson: two Loire features covering the lower/middle and upper course). No coordinates invented. Removed both knownIssues skips; npm test 43/43, 0 skipped; build passes. Codex built, Opus review APPROVE. CI green.",
+        "doneAt": "2026-12-14"
+      },
+      {
+        "id": "W-074",
+        "title": "Touch preview closes when detail/close basemap layers finish loading",
+        "area": "map",
+        "milestone": "quality",
+        "status": "done",
+        "priority": 2,
+        "size": "S",
+        "owner": "Neon · Codex review",
+        "goal": "In src/map/AtlasMap.tsx (lines ~793 and ~847) hover.current?.remove() runs when the close-zoom basemap, detail or overlay layers finish loading or change visibility. That removes an already-open touch preview (View details / View landmark), so on a slow phone the preview vanishes under the finger and the tap lands on the map. The existing e2e touch preview tests work around it with waitForCloseBasemapSettled.",
+        "acceptance": [
+          "Layer/visibility changes no longer dismiss a preview opened by tap; desktop mouse hover popups still clear on those changes",
+          "Regression test in e2e/smoke.spec.ts fails before the fix and passes after: open a touch preview, let a detail-layer load happen, preview stays and View details works",
+          "npm test, npm run build and npm run test:e2e pass"
+        ],
+        "dependsOn": [],
+        "links": [
+          "https://github.com/bensanders14/World/pull/13"
+        ],
+        "notes": "Started overnight Dec 14: Neon builder on fix/touch-preview-persist ((local path)), Codex review. Merged as 6ea2e46 (squash, PR #13) on 2026-12-14. Added touchPreview ref; layer-visibility effects (comparison/detail/close and overlays/biomes) skip removing the popup when it is a tap preview; mouse hover popups still clear. New e2e regression test failed before fix (2 failed) and passes after. npm test 43/43, build pass, e2e 22/22 x3. Codex review: no blockers; SHOULD follow-up: tap preview also survives explicit user layer toggles and may show stale content.",
+        "doneAt": "2026-12-14"
+      },
+      {
+        "id": "W-075",
+        "title": "Tap preview stays open after user layer toggles and can show stale content (follow-up to W-074)",
+        "area": "map",
+        "milestone": "quality",
+        "status": "done",
+        "priority": 2,
+        "size": "S",
+        "owner": "Codex · Claude Opus review",
+        "goal": "PR #13 made the comparison/detail/close and overlays/biomes effects skip hover.current?.remove() while a tap preview is open. Those effects also run on user layer toggles, so a tap preview survives them and can show stale content (a comparison row after comparison is off, a disaster View details after the disasters overlay is hidden). Close (or refresh) the tap preview on user visibility changes while still letting it survive async layer loads.",
+        "acceptance": [
+          "An open tap preview survives async detail, close basemap and biome loads but closes or refreshes when the user toggles layer visibility",
+          "Existing e2e test \"touch preview survives async detail basemap, close basemap, and biome layer loads @mobile\" still passes",
+          "New e2e regression test: open a tap preview, toggle comparison and/or disasters overlay, preview closes or no longer shows the stale row/action; fails before the fix",
+          "Stale comment on waitForCloseBasemapSettled fixed; long sequence test has an adequate timeout",
+          "Desktop hover behavior unchanged; scene-change and disaster-data remove() calls untouched",
+          "npm test, npm run build and npm run test:e2e pass"
+        ],
+        "dependsOn": [
+          "W-074"
+        ],
+        "links": [
+          "https://github.com/bensanders14/World/pull/14"
+        ],
+        "notes": "Started overnight Dec 14: Codex builder (gpt-6.2-sol) on fix/preview-layer-toggle ((local path)), Claude Opus review. Merged as 1916dc2 (squash, PR #14) on 2026-12-14. Tap preview is dismissed from the Layers panel callbacks (onCompare, onVisibilityChange; turning biomes on is excepted), so async loads still keep it. New e2e regressions for comparison off and disaster overlay off failed before the fix (4/4) and pass after. npm test 43/43, build pass, e2e 26/26 x3. Opus review: approve, no blockers.",
+        "doneAt": "2026-12-14"
+      },
+      {
+        "id": "W-076",
+        "title": "Reduced motion: previous-chapter story outline stays at opacity 0.9 instead of dimming to 0.32",
+        "area": "map",
+        "milestone": "quality",
+        "status": "needs_decision",
+        "priority": 5,
+        "size": "S",
+        "owner": "Jeff",
+        "goal": "In src/map/AtlasMap.tsx the story outlines fade in normal motion: story-previous ends at 0.32, story-current/connection at 0.95 (lines ~755-757). Under prefers-reduced-motion the fade is skipped and story-previous stays at 0.9 (line ~747), so the previous chapter outline is brighter than in normal motion and competes with the current one. Found by the W-070 story line-opacity test. Probably an oversight, but it could be an intentional reduced-motion choice.",
+        "acceptance": [
+          "Decide intended reduced-motion value for story-previous (0.32 like normal motion, or keep 0.9)",
+          "If changed: set the final values immediately with no transition, and update the W-070 reduced-motion opacity test in e2e/smoke.spec.ts",
+          "npm test, npm run build and npm run test:e2e pass"
+        ],
+        "dependsOn": [
+          "W-070"
+        ],
+        "links": [],
+        "notes": "Found Dec 14 overnight by the W-070 test (Opus review flagged it). Tiny design call for Ben: should reduced motion dim the previous outline to 0.32 right away? Test currently asserts the 0.9 behavior.",
+        "doneAt": null
+      },
+      {
+        "id": "W-077",
+        "title": "Cover the milestone-less selector in the 360 px smoke test",
+        "area": "test",
+        "milestone": "M1",
+        "status": "done",
+        "priority": 6,
+        "size": "S",
+        "owner": "Neon · Codex review",
+        "goal": "The existing 360x740 smoke test exercises Old Kingdom Egypt, which has milestones. Add a milestone-less territory (disabled Playback mode selector and hint) so the mobile layout of the W-067 fallback is covered.",
+        "acceptance": [
+          "360x740 smoke test selects a milestone-less territory and asserts the disabled selector and hint are visible and not clipped",
+          "npm test, npm run build and npm run test:e2e pass"
+        ],
+        "dependsOn": [
+          "W-067"
+        ],
+        "links": [
+          "https://github.com/bensanders14/World/pull/17",
+          "https://github.com/bensanders14/World/pull/18"
+        ],
+        "notes": "Non-blocking nit from the Codex review of PR #17 (e2e/smoke.spec.ts near line 1884). Merged as 35ff86f (squash, PR #18) on 2026-12-14, CI green. Built by Neon (gemini-4-neon), reviewed by Codex (gpt-6.2-sol). First review requested changes (hint could be vertically clipped while assertions passed); fixed in 7ee469d, second review approved with no blockers. New 360x740 touch test selects Early Dynastic Egypt and asserts the disabled selector and hint are visible, unclipped (horizontally, vertically, by ancestors, and not overlapped by the mobile profile sheet), with the profile sheet open and hidden. Nit: the test runs in the chromium project only, not the mobile-chrome project.",
+        "doneAt": "2026-12-14"
+      }
+    ]
+  },
   "t3": {
     "server": {
       "online": true,
@@ -969,6 +2230,20 @@
       "startedAt": "2026-12-13T18:31:41.840Z"
     },
     "threads": [
+      {
+        "threadId": "mcp:f17dd110-591e-44ca-b239-66482bbd9856",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:f17dd110-591e-44ca-b239-66482bbd9856",
+        "projectTitle": "World",
+        "title": "Fix landmark dates (6 entries) – Neon builder",
+        "providerInstanceId": "antigravity",
+        "model": "gemini-4-neon",
+        "status": "running",
+        "runCount": 1,
+        "branch": "data/landmark-dates",
+        "worktreePath": "isolated",
+        "isSubagent": false,
+        "updatedAt": "2026-12-14T12:36:09.689Z"
+      },
       {
         "threadId": "mcp:5b1678ff-a406-47aa-8bb5-77be5d687ae2",
         "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:5b1678ff-a406-47aa-8bb5-77be5d687ae2",
@@ -1234,20 +2509,6 @@
         "worktreePath": "isolated",
         "isSubagent": false,
         "updatedAt": "2026-12-14T06:08:51.949Z"
-      },
-      {
-        "threadId": "mcp:7d41556d-16bc-488e-8321-17b9d9feb9d3",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:7d41556d-16bc-488e-8321-17b9d9feb9d3",
-        "projectTitle": "World",
-        "title": "W-009 Neon builder: extended smoke suite",
-        "providerInstanceId": "antigravity",
-        "model": "gemini-4-neon",
-        "status": "completed",
-        "runCount": 3,
-        "branch": "test/smoke-extended",
-        "worktreePath": "isolated",
-        "isSubagent": false,
-        "updatedAt": "2026-12-14T06:07:32.661Z"
       }
     ],
     "scheduledTasks": [
@@ -1379,7 +2640,7 @@
       },
       {
         "branch": "data/landmark-dates",
-        "head": "6404bd1",
+        "head": "35ff86f",
         "path": "worktree #5"
       },
       {
@@ -1450,7 +2711,7 @@
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-14T12:04:12.406Z",
+      "fetchedAt": "2026-12-14T12:34:13.912Z",
       "commits": [
         {
           "shortSha": "35ff86f",
