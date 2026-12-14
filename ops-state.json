@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-14T19:00:36.956Z",
+  "generatedAt": "2026-12-14T19:02:36.947Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-14T18:08:37.516Z",
+      "lastPublishedAt": "2026-12-14T19:00:41.671Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 14.4,
+    "cpuAvgPercent": 9.2,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 3034,
+    "availableMemoryMb": 2956,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-14T19:00:30.762Z",
+    "sampledAt": "2026-12-14T19:02:32.113Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-14T18:04:33.441Z",
-    "lastTickAt": "2026-12-14T19:00:35.706Z",
-    "ticks": 113,
+    "lastTickAt": "2026-12-14T19:02:35.722Z",
+    "ticks": 117,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-14T19:00:41.672Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-14T18:08:37.517Z",
         "level": "info",
@@ -139,12 +145,6 @@
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
-      },
-      {
-        "at": "2026-12-14T15:06:21.772Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
       }
     ]
   },
@@ -164,8 +164,8 @@
           "id": "primary",
           "kind": "session",
           "label": "Session",
-          "usedPercent": 1,
-          "remainingPercent": 99,
+          "usedPercent": 3,
+          "remainingPercent": 97,
           "windowDurationMins": 300,
           "resetsAt": "2026-12-14T23:59:55.000Z"
         },
@@ -180,7 +180,7 @@
         }
       ],
       "nextResetAt": "2026-12-14T23:59:55.000Z",
-      "checkedAt": "2026-12-14T18:59:57.769Z",
+      "checkedAt": "2026-12-14T19:02:07.611Z",
       "allowedModels": [
         "gpt-6.3-astra",
         "gpt-6.2-sol",
@@ -257,14 +257,14 @@
           "id": "five_hour",
           "kind": "session",
           "label": "Session (5h)",
-          "usedPercent": 4,
-          "remainingPercent": 96,
+          "usedPercent": 3,
+          "remainingPercent": 97,
           "windowDurationMins": 300,
           "resetsAt": "2026-12-14T23:02:41Z"
         }
       ],
       "nextResetAt": "2026-12-14T23:02:41Z",
-      "checkedAt": "2026-12-14T18:59:37.538Z",
+      "checkedAt": "2026-12-14T19:01:37.676Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -2549,20 +2549,6 @@
     },
     "threads": [
       {
-        "threadId": "mcp:357ef2fa-4258-4e27-a912-aba74618d6a5",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:357ef2fa-4258-4e27-a912-aba74618d6a5",
-        "projectTitle": "World",
-        "title": "W-078 review – Claude reviewer (PR #26)",
-        "providerInstanceId": "claudeAgent",
-        "model": "claude-opus-5-5",
-        "status": "running",
-        "runCount": 1,
-        "branch": "backup/2026-12-13",
-        "worktreePath": null,
-        "isSubagent": false,
-        "updatedAt": "2026-12-14T19:00:34.647Z"
-      },
-      {
         "threadId": "mcp:f0991c9d-cab0-4e17-9593-2ca6eef8aaf5",
         "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:f0991c9d-cab0-4e17-9593-2ca6eef8aaf5",
         "projectTitle": "World",
@@ -2574,7 +2560,21 @@
         "branch": "backup/2026-12-13",
         "worktreePath": null,
         "isSubagent": false,
-        "updatedAt": "2026-12-14T19:00:32.126Z"
+        "updatedAt": "2026-12-14T19:02:35.053Z"
+      },
+      {
+        "threadId": "mcp:357ef2fa-4258-4e27-a912-aba74618d6a5",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:357ef2fa-4258-4e27-a912-aba74618d6a5",
+        "projectTitle": "World",
+        "title": "W-078 review – Claude reviewer (PR #26)",
+        "providerInstanceId": "claudeAgent",
+        "model": "claude-opus-5-5",
+        "status": "running",
+        "runCount": 1,
+        "branch": "backup/2026-12-13",
+        "worktreePath": null,
+        "isSubagent": false,
+        "updatedAt": "2026-12-14T19:00:36.766Z"
       },
       {
         "threadId": "mcp:launch:10a8b3fe891146c6f35576ecd53c068948db7e0cdf0d061bf423c45b35299ebd",
@@ -3074,7 +3074,7 @@
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-14T18:58:37.493Z",
+      "fetchedAt": "2026-12-14T19:00:41.104Z",
       "commits": [
         {
           "shortSha": "7a00c8e",
@@ -3183,6 +3183,19 @@
         }
       ],
       "pullRequests": [
+        {
+          "number": 26,
+          "title": "Ages data: src/atlas/ages.ts (W-078)",
+          "state": "open",
+          "draft": false,
+          "author": "bensanders14",
+          "headRef": "feat/w078-ages-data",
+          "baseRef": "main",
+          "createdAt": "2026-12-14T18:59:44Z",
+          "updatedAt": "2026-12-14T18:59:44Z",
+          "mergedAt": null,
+          "url": "https://github.com/bensanders14/World/pull/26"
+        },
         {
           "number": 24,
           "title": "fix: landmark click keeps playback place and shows full info (W-065)",
@@ -3364,19 +3377,6 @@
           "updatedAt": "2026-12-14T07:03:33Z",
           "mergedAt": "2026-12-14T07:03:33Z",
           "url": "https://github.com/bensanders14/World/pull/13"
-        },
-        {
-          "number": 12,
-          "title": "docs: refresh ROADMAP, task-queue statuses and test plan to match main (W-069)",
-          "state": "merged",
-          "draft": false,
-          "author": "bensanders14",
-          "headRef": "docs/roadmap-refresh",
-          "baseRef": "main",
-          "createdAt": "2026-12-14T06:44:50Z",
-          "updatedAt": "2026-12-14T06:50:02Z",
-          "mergedAt": "2026-12-14T06:50:01Z",
-          "url": "https://github.com/bensanders14/World/pull/12"
         }
       ],
       "branches": [
