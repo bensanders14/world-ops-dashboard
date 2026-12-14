@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-14T13:10:14.748Z",
+  "generatedAt": "2026-12-14T13:12:14.757Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-14T13:08:16.929Z",
+      "lastPublishedAt": "2026-12-14T13:10:16.675Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 17.3,
+    "cpuAvgPercent": 13.6,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 3861,
+    "availableMemoryMb": 3896,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-14T13:10:10.023Z",
+    "sampledAt": "2026-12-14T13:12:10.244Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-14T13:04:12.080Z",
-    "lastTickAt": "2026-12-14T13:10:14.123Z",
-    "ticks": 13,
+    "lastTickAt": "2026-12-14T13:12:14.154Z",
+    "ticks": 17,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-14T13:10:16.676Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-14T13:08:16.930Z",
         "level": "info",
@@ -136,12 +142,6 @@
       },
       {
         "at": "2026-12-14T12:36:14.987Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
-      },
-      {
-        "at": "2026-12-14T12:06:14.526Z",
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
@@ -240,9 +240,9 @@
       "enabled": true,
       "status": "ready",
       "health": "ready",
-      "maxUsedPercent": 53,
-      "headroomPercent": 47,
-      "activeRunCount": 2,
+      "maxUsedPercent": 56,
+      "headroomPercent": 44,
+      "activeRunCount": 1,
       "windows": [
         {
           "id": "weekly",
@@ -257,14 +257,14 @@
           "id": "five_hour",
           "kind": "session",
           "label": "Session (5h)",
-          "usedPercent": 53,
-          "remainingPercent": 47,
+          "usedPercent": 56,
+          "remainingPercent": 44,
           "windowDurationMins": 300,
           "resetsAt": "2026-12-14T14:35:32Z"
         }
       ],
       "nextResetAt": "2026-12-14T14:35:32Z",
-      "checkedAt": "2026-12-14T13:09:57.593Z",
+      "checkedAt": "2026-12-14T13:11:50.272Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -2231,6 +2231,20 @@
     },
     "threads": [
       {
+        "threadId": "mcp:31c187b7-3920-4b5e-92e0-f300a1cd01e8",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:31c187b7-3920-4b5e-92e0-f300a1cd01e8",
+        "projectTitle": "World",
+        "title": "Widget: show real backlog count + no open on +/- double-click (Neon builder)",
+        "providerInstanceId": "antigravity",
+        "model": "gemini-4-neon",
+        "status": "completed",
+        "runCount": 1,
+        "branch": "ops/widget-backlog",
+        "worktreePath": "isolated",
+        "isSubagent": false,
+        "updatedAt": "2026-12-14T13:12:08.057Z"
+      },
+      {
         "threadId": "mcp:launch:261975b1b3f3397c38bb6841f58ec4363d91547df5b09e373b5596dc1df12d5c",
         "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:launch:261975b1b3f3397c38bb6841f58ec4363d91547df5b09e373b5596dc1df12d5c",
         "projectTitle": "World",
@@ -2242,21 +2256,7 @@
         "branch": "fix/landmark-click-keeps-place",
         "worktreePath": "isolated",
         "isSubagent": false,
-        "updatedAt": "2026-12-14T13:10:14.093Z"
-      },
-      {
-        "threadId": "mcp:31c187b7-3920-4b5e-92e0-f300a1cd01e8",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:31c187b7-3920-4b5e-92e0-f300a1cd01e8",
-        "projectTitle": "World",
-        "title": "Widget: show real backlog count + no open on +/- double-click (Neon builder)",
-        "providerInstanceId": "antigravity",
-        "model": "gemini-4-neon",
-        "status": "running",
-        "runCount": 1,
-        "branch": "ops/widget-backlog",
-        "worktreePath": "isolated",
-        "isSubagent": false,
-        "updatedAt": "2026-12-14T13:09:47.589Z"
+        "updatedAt": "2026-12-14T13:12:07.712Z"
       },
       {
         "threadId": "mcp:launch:dbe262c6e5fce96bc471665509c5d833edc7a96f44338307c82156c8ee36835c",
@@ -2720,7 +2720,7 @@
       },
       {
         "branch": "ops/widget-backlog",
-        "head": "99e79f2",
+        "head": "fddb7fd",
         "path": "worktree #21"
       },
       {
@@ -2741,7 +2741,7 @@
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-14T13:09:34.600Z",
+      "fetchedAt": "2026-12-14T13:11:49.959Z",
       "commits": [
         {
           "shortSha": "99e79f2",
