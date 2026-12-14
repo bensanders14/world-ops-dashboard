@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-14T03:49:46.221Z",
+  "generatedAt": "2026-12-14T04:13:18.610Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-14T03:45:47.196Z",
+      "lastPublishedAt": null,
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 4.4,
-    "cpuWindowSeconds": 45,
-    "availableMemoryMb": 3324,
+    "cpuAvgPercent": null,
+    "cpuWindowSeconds": 0,
+    "availableMemoryMb": 3397,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-14T03:49:43.250Z",
+    "sampledAt": "2026-12-14T04:13:18.027Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -49,13 +49,19 @@
     "guardReasons": []
   },
   "watchdog": {
-    "startedAt": "2026-12-14T03:29:43.660Z",
-    "lastTickAt": "2026-12-14T03:49:45.036Z",
-    "ticks": 41,
+    "startedAt": "2026-12-14T04:13:17.464Z",
+    "lastTickAt": "2026-12-14T04:13:18.038Z",
+    "ticks": 1,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-14T03:49:48.803Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-14T03:45:47.197Z",
         "level": "info",
@@ -136,12 +142,6 @@
       },
       {
         "at": "2026-12-14T02:31:44.730Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
-      },
-      {
-        "at": "2026-12-14T02:29:43.603Z",
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
@@ -240,31 +240,12 @@
       "enabled": true,
       "status": "ready",
       "health": "ready",
-      "maxUsedPercent": 1,
-      "headroomPercent": 99,
+      "maxUsedPercent": 0,
+      "headroomPercent": 100,
       "activeRunCount": 0,
-      "windows": [
-        {
-          "id": "weekly",
-          "kind": "weekly",
-          "label": "Weekly (7d)",
-          "usedPercent": 1,
-          "remainingPercent": 99,
-          "windowDurationMins": 10080,
-          "resetsAt": "2026-12-20T18:58:45Z"
-        },
-        {
-          "id": "five_hour",
-          "kind": "session",
-          "label": "Session (5h)",
-          "usedPercent": 0,
-          "remainingPercent": 100,
-          "windowDurationMins": 300,
-          "resetsAt": "2026-12-14T08:48:46Z"
-        }
-      ],
-      "nextResetAt": "2026-12-14T08:48:46Z",
-      "checkedAt": "2026-12-14T03:48:46.748Z",
+      "windows": [],
+      "nextResetAt": null,
+      "checkedAt": "2026-12-14T03:45:19.850Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -1266,145 +1247,26 @@
       }
     ],
     "github": {
-      "connected": true,
-      "fetchedAt": "2026-12-14T03:47:46.666Z",
+      "connected": false,
+      "fetchedAt": null,
       "commits": [
         {
-          "shortSha": "7702c6b",
-          "message": "Merge pull request #3 from bensanders14/ops-desktop-widget",
+          "shortSha": "67eddd1",
+          "message": "Backup World atlas, ops dashboard, and tooling (2026-12-13)",
           "author": "bensanders14",
-          "date": "2026-12-14T03:44:53Z",
-          "url": "https://github.com/bensanders14/World/commit/7702c6bd7284a0bc635a3573f6bd2b2a477fc2a8"
-        },
-        {
-          "shortSha": "bc445ca",
-          "message": "docs: document the ops desktop widget with screenshots",
-          "author": "bensanders14",
-          "date": "2026-12-14T03:15:56Z",
-          "url": "https://github.com/bensanders14/World/commit/bc445ca2de3ecb95cb95da0caef27b33d3eedf92"
-        },
-        {
-          "shortSha": "6f31049",
-          "message": "ops: add widget test support (fake dashboard, view-model smoke test)",
-          "author": "bensanders14",
-          "date": "2026-12-14T03:15:56Z",
-          "url": "https://github.com/bensanders14/World/commit/6f310496a6017ec096557bba3cd9bdb46bf0ab78"
-        },
-        {
-          "shortSha": "079ddb6",
-          "message": "ops: add desktop status widget (WinForms, no deps)",
-          "author": "bensanders14",
-          "date": "2026-12-14T03:15:55Z",
-          "url": "https://github.com/bensanders14/World/commit/079ddb6c81fc418c8017bbfa0481605f4d17c439"
-        },
-        {
-          "shortSha": "948a45e",
-          "message": "Merge pull request #1 from bensanders14/world-import",
-          "author": "bensanders14",
-          "date": "2026-12-13T20:03:51Z",
-          "url": "https://github.com/bensanders14/World/commit/948a45e8dfef68449b36301b532afe537501da98"
-        },
-        {
-          "shortSha": "7527654",
-          "message": "Import World atlas, ops dashboard, and tooling from backup/2026-12-13; store terrain-world.pmtiles in Git LFS",
-          "author": "bensanders14",
-          "date": "2026-12-13T20:02:22Z",
-          "url": "https://github.com/bensanders14/World/commit/752765431bfbbd9126120d1e9d4eb92a92a4b144"
+          "date": "2026-12-13T12:43:13-06:00",
+          "url": "https://github.com/bensanders14/World/commit/67eddd1e6d32d66faac06a5c5f2e9a4f2f335020"
         },
         {
           "shortSha": "53c10f7",
           "message": "Initial commit",
           "author": "bensanders14",
-          "date": "2026-11-22T19:21:12Z",
+          "date": "2026-11-22T13:21:12-06:00",
           "url": "https://github.com/bensanders14/World/commit/53c10f71f53f0231aa0bdcf737666ec43829fffa"
         }
       ],
-      "pullRequests": [
-        {
-          "number": 4,
-          "title": "ops: widget expanded view and clearer headroom label",
-          "state": "open",
-          "draft": false,
-          "author": "bensanders14",
-          "headRef": "ops-widget-expanded-view",
-          "baseRef": "main",
-          "createdAt": "2026-12-14T03:46:31Z",
-          "updatedAt": "2026-12-14T03:46:31Z",
-          "mergedAt": null,
-          "url": "https://github.com/bensanders14/World/pull/4"
-        },
-        {
-          "number": 3,
-          "title": "ops: add Windows desktop status widget for the ops dashboard",
-          "state": "merged",
-          "draft": false,
-          "author": "bensanders14",
-          "headRef": "ops-desktop-widget",
-          "baseRef": "main",
-          "createdAt": "2026-12-14T03:22:41Z",
-          "updatedAt": "2026-12-14T03:44:54Z",
-          "mergedAt": "2026-12-14T03:44:53Z",
-          "url": "https://github.com/bensanders14/World/pull/3"
-        },
-        {
-          "number": 2,
-          "title": "Milestone 1: civilization detail view",
-          "state": "open",
-          "draft": false,
-          "author": "bensanders14",
-          "headRef": "milestone-1-detail-view",
-          "baseRef": "main",
-          "createdAt": "2026-12-13T21:03:51Z",
-          "updatedAt": "2026-12-14T03:07:29Z",
-          "mergedAt": null,
-          "url": "https://github.com/bensanders14/World/pull/2"
-        },
-        {
-          "number": 1,
-          "title": "Import World atlas, ops dashboard, and tooling; terrain file in Git LFS",
-          "state": "merged",
-          "draft": false,
-          "author": "bensanders14",
-          "headRef": "world-import",
-          "baseRef": "main",
-          "createdAt": "2026-12-13T20:03:45Z",
-          "updatedAt": "2026-12-13T20:03:52Z",
-          "mergedAt": "2026-12-13T20:03:52Z",
-          "url": "https://github.com/bensanders14/World/pull/1"
-        }
-      ],
-      "branches": [
-        {
-          "name": "backup/2026-12-13",
-          "sha": "67eddd1",
-          "protected": false
-        },
-        {
-          "name": "main",
-          "sha": "7702c6b",
-          "protected": false
-        },
-        {
-          "name": "milestone-1-detail-view",
-          "sha": "9a97f7c",
-          "protected": false
-        },
-        {
-          "name": "ops-desktop-widget",
-          "sha": "bc445ca",
-          "protected": false
-        },
-        {
-          "name": "ops-widget-expanded-view",
-          "sha": "8b4ab0b",
-          "protected": false
-        },
-        {
-          "name": "world-import",
-          "sha": "7527654",
-          "protected": false
-        }
-      ]
+      "pullRequests": [],
+      "branches": []
     }
   }
 }
