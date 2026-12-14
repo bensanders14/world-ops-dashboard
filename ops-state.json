@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-14T12:54:43.380Z",
+  "generatedAt": "2026-12-14T12:56:43.247Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-14T12:52:45.605Z",
+      "lastPublishedAt": "2026-12-14T12:54:45.148Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 12.5,
+    "cpuAvgPercent": 11.7,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 2933,
+    "availableMemoryMb": 2633,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-14T12:54:41.887Z",
+    "sampledAt": "2026-12-14T12:56:42.057Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-14T12:04:10.721Z",
-    "lastTickAt": "2026-12-14T12:54:42.739Z",
-    "ticks": 102,
+    "lastTickAt": "2026-12-14T12:56:42.751Z",
+    "ticks": 106,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-14T12:54:45.149Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-14T12:52:45.605Z",
         "level": "info",
@@ -139,12 +145,6 @@
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
-      },
-      {
-        "at": "2026-12-14T10:50:36.892Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
       }
     ]
   },
@@ -156,16 +156,16 @@
       "enabled": true,
       "status": "ready",
       "health": "ready",
-      "maxUsedPercent": 16,
-      "headroomPercent": 84,
+      "maxUsedPercent": 18,
+      "headroomPercent": 82,
       "activeRunCount": 2,
       "windows": [
         {
           "id": "primary",
           "kind": "session",
           "label": "Session",
-          "usedPercent": 11,
-          "remainingPercent": 89,
+          "usedPercent": 18,
+          "remainingPercent": 82,
           "windowDurationMins": 300,
           "resetsAt": "2026-12-14T13:04:59.000Z"
         },
@@ -173,14 +173,14 @@
           "id": "secondary",
           "kind": "weekly",
           "label": "Weekly",
-          "usedPercent": 16,
-          "remainingPercent": 84,
+          "usedPercent": 17,
+          "remainingPercent": 83,
           "windowDurationMins": 10080,
           "resetsAt": "2026-12-20T17:08:12.000Z"
         }
       ],
       "nextResetAt": "2026-12-14T13:04:59.000Z",
-      "checkedAt": "2026-12-14T12:54:19.863Z",
+      "checkedAt": "2026-12-14T12:56:40.134Z",
       "allowedModels": [
         "gpt-6.3-astra",
         "gpt-6.2-sol",
@@ -240,16 +240,16 @@
       "enabled": true,
       "status": "ready",
       "health": "ready",
-      "maxUsedPercent": 35,
-      "headroomPercent": 65,
+      "maxUsedPercent": 36,
+      "headroomPercent": 64,
       "activeRunCount": 1,
       "windows": [
         {
           "id": "weekly",
           "kind": "weekly",
           "label": "Weekly (7d)",
-          "usedPercent": 35,
-          "remainingPercent": 65,
+          "usedPercent": 36,
+          "remainingPercent": 64,
           "windowDurationMins": 10080,
           "resetsAt": "2026-12-20T18:58:45Z"
         },
@@ -257,14 +257,14 @@
           "id": "five_hour",
           "kind": "session",
           "label": "Session (5h)",
-          "usedPercent": 33,
-          "remainingPercent": 67,
+          "usedPercent": 35,
+          "remainingPercent": 65,
           "windowDurationMins": 300,
           "resetsAt": "2026-12-14T14:35:32Z"
         }
       ],
       "nextResetAt": "2026-12-14T14:35:32Z",
-      "checkedAt": "2026-12-14T12:54:14.502Z",
+      "checkedAt": "2026-12-14T12:56:06.549Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -2231,20 +2231,6 @@
     },
     "threads": [
       {
-        "threadId": "mcp:e0098608-56f7-413a-925c-c31c2d7a9384",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:e0098608-56f7-413a-925c-c31c2d7a9384",
-        "projectTitle": "World",
-        "title": "Review landmark dates (read-only) – Codex",
-        "providerInstanceId": "codex",
-        "model": "gpt-6.2-sol",
-        "status": "running",
-        "runCount": 1,
-        "branch": "data/landmark-dates",
-        "worktreePath": "isolated",
-        "isSubagent": false,
-        "updatedAt": "2026-12-14T12:54:42.697Z"
-      },
-      {
         "threadId": "mcp:launch:261975b1b3f3397c38bb6841f58ec4363d91547df5b09e373b5596dc1df12d5c",
         "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:launch:261975b1b3f3397c38bb6841f58ec4363d91547df5b09e373b5596dc1df12d5c",
         "projectTitle": "World",
@@ -2256,7 +2242,7 @@
         "branch": "fix/landmark-click-keeps-place",
         "worktreePath": "isolated",
         "isSubagent": false,
-        "updatedAt": "2026-12-14T12:54:40.370Z"
+        "updatedAt": "2026-12-14T12:56:41.601Z"
       },
       {
         "threadId": "mcp:launch:4f7dd7f7acc66f8d6ddd2adb729fac95f0f611f395b7e2077c80f558878f6bbb",
@@ -2270,7 +2256,35 @@
         "branch": null,
         "worktreePath": "isolated",
         "isSubagent": false,
-        "updatedAt": "2026-12-14T12:54:39.381Z"
+        "updatedAt": "2026-12-14T12:56:40.783Z"
+      },
+      {
+        "threadId": "mcp:launch:cb724674a11144ebfd76517d01020b4590189162d33f1bf231eb112e91815b3e",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:launch:cb724674a11144ebfd76517d01020b4590189162d33f1bf231eb112e91815b3e",
+        "projectTitle": "World",
+        "title": "Review PR #19 playback ages spec (read-only)",
+        "providerInstanceId": "codex",
+        "model": "gpt-6.2-sol",
+        "status": "running",
+        "runCount": 1,
+        "branch": "docs/playback-ages",
+        "worktreePath": "isolated",
+        "isSubagent": false,
+        "updatedAt": "2026-12-14T12:56:40.135Z"
+      },
+      {
+        "threadId": "mcp:e0098608-56f7-413a-925c-c31c2d7a9384",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:e0098608-56f7-413a-925c-c31c2d7a9384",
+        "projectTitle": "World",
+        "title": "Review landmark dates (read-only) – Codex",
+        "providerInstanceId": "codex",
+        "model": "gpt-6.2-sol",
+        "status": "completed",
+        "runCount": 2,
+        "branch": "data/landmark-dates",
+        "worktreePath": "isolated",
+        "isSubagent": false,
+        "updatedAt": "2026-12-14T12:56:15.773Z"
       },
       {
         "threadId": "mcp:f17dd110-591e-44ca-b239-66482bbd9856",
@@ -2495,20 +2509,6 @@
         "worktreePath": "isolated",
         "isSubagent": false,
         "updatedAt": "2026-12-14T06:42:27.552Z"
-      },
-      {
-        "threadId": "mcp:launch:0954ac056748878e03fb35c5a9769d744b7246ed98ce919ffb4e86af63e7de89",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:launch:0954ac056748878e03fb35c5a9769d744b7246ed98ce919ffb4e86af63e7de89",
-        "projectTitle": "World",
-        "title": "W-074 touch preview persists across layer loads (Neon build)",
-        "providerInstanceId": "antigravity",
-        "model": "gemini-4-neon",
-        "status": "completed",
-        "runCount": 2,
-        "branch": "fix/touch-preview-persist",
-        "worktreePath": "isolated",
-        "isSubagent": false,
-        "updatedAt": "2026-12-14T06:41:06.729Z"
       }
     ],
     "scheduledTasks": [
@@ -2645,7 +2645,7 @@
       },
       {
         "branch": "fix/landmark-click-keeps-place",
-        "head": "35ff86f",
+        "head": "7ed0db4",
         "path": "worktree #6"
       },
       {
@@ -2669,64 +2669,69 @@
         "path": "worktree #10"
       },
       {
+        "branch": "ops/land-dashboard",
+        "head": "35ff86f",
+        "path": "worktree #11"
+      },
+      {
         "branch": "fix/touch-preview-persist",
         "head": "3a48a47",
-        "path": "worktree #11"
+        "path": "worktree #12"
       },
       {
         "branch": "fix/preview-layer-toggle",
         "head": "d848941",
-        "path": "worktree #12"
+        "path": "worktree #13"
       },
       {
         "branch": "docs/pr-template",
         "head": "532297f",
-        "path": "worktree #13"
+        "path": "worktree #14"
       },
       {
         "branch": "test/smoke-ci",
         "head": "41f3f8b",
-        "path": "worktree #14"
+        "path": "worktree #15"
       },
       {
         "branch": "test/smoke-extended",
         "head": "7441dfc",
-        "path": "worktree #15"
+        "path": "worktree #16"
       },
       {
         "branch": "fix/chronology-sources",
         "head": "0b93a15",
-        "path": "worktree #16"
+        "path": "worktree #17"
       },
       {
         "branch": "docs/test-plan",
         "head": "6edeb34",
-        "path": "worktree #17"
+        "path": "worktree #18"
       },
       {
         "branch": "test/unit-core",
         "head": "dfe6e97",
-        "path": "worktree #18"
+        "path": "worktree #19"
       },
       {
         "branch": "",
         "head": "8b4ab0b",
-        "path": "worktree #19"
+        "path": "worktree #20"
       },
       {
         "branch": "ops-desktop-widget",
         "head": "595b436",
-        "path": "worktree #20"
+        "path": "worktree #21"
       },
       {
         "branch": "ops-widget-expanded-view",
         "head": "8b4ab0b",
-        "path": "worktree #21"
+        "path": "worktree #22"
       }
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-14T12:54:14.950Z",
+      "fetchedAt": "2026-12-14T12:56:31.445Z",
       "commits": [
         {
           "shortSha": "35ff86f",
