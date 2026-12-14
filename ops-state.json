@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-14T13:22:15.157Z",
+  "generatedAt": "2026-12-14T13:24:15.311Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-14T13:20:17.060Z",
+      "lastPublishedAt": "2026-12-14T13:22:17.766Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 14.6,
+    "cpuAvgPercent": 17.3,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 3212,
+    "availableMemoryMb": 1617,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-14T13:22:11.374Z",
+    "sampledAt": "2026-12-14T13:24:11.601Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-14T13:04:12.080Z",
-    "lastTickAt": "2026-12-14T13:22:14.388Z",
-    "ticks": 37,
+    "lastTickAt": "2026-12-14T13:24:14.717Z",
+    "ticks": 41,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-14T13:22:17.767Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-14T13:20:17.061Z",
         "level": "info",
@@ -136,12 +142,6 @@
       },
       {
         "at": "2026-12-14T12:54:45.149Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
-      },
-      {
-        "at": "2026-12-14T12:52:45.605Z",
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
@@ -240,16 +240,16 @@
       "enabled": true,
       "status": "ready",
       "health": "ready",
-      "maxUsedPercent": 68,
-      "headroomPercent": 32,
+      "maxUsedPercent": 72,
+      "headroomPercent": 28,
       "activeRunCount": 1,
       "windows": [
         {
           "id": "weekly",
           "kind": "weekly",
           "label": "Weekly (7d)",
-          "usedPercent": 44,
-          "remainingPercent": 56,
+          "usedPercent": 45,
+          "remainingPercent": 55,
           "windowDurationMins": 10080,
           "resetsAt": "2026-12-20T18:58:45Z"
         },
@@ -257,14 +257,14 @@
           "id": "five_hour",
           "kind": "session",
           "label": "Session (5h)",
-          "usedPercent": 68,
-          "remainingPercent": 32,
+          "usedPercent": 72,
+          "remainingPercent": 28,
           "windowDurationMins": 300,
           "resetsAt": "2026-12-14T14:35:32Z"
         }
       ],
       "nextResetAt": "2026-12-14T14:35:32Z",
-      "checkedAt": "2026-12-14T13:21:18.578Z",
+      "checkedAt": "2026-12-14T13:24:09.896Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -2479,20 +2479,6 @@
     },
     "threads": [
       {
-        "threadId": "mcp:4c79e80f-2085-4a8b-8a85-0646b68a518f",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:4c79e80f-2085-4a8b-8a85-0646b68a518f",
-        "projectTitle": "World",
-        "title": "Dashboard: real backlog KPI + backlogSummary (Codex builder)",
-        "providerInstanceId": "codex",
-        "model": "gpt-6.2-sol",
-        "status": "running",
-        "runCount": 1,
-        "branch": "ops/dashboard-backlog-kpi",
-        "worktreePath": "isolated",
-        "isSubagent": false,
-        "updatedAt": "2026-12-14T13:22:13.640Z"
-      },
-      {
         "threadId": "mcp:launch:261975b1b3f3397c38bb6841f58ec4363d91547df5b09e373b5596dc1df12d5c",
         "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:launch:261975b1b3f3397c38bb6841f58ec4363d91547df5b09e373b5596dc1df12d5c",
         "projectTitle": "World",
@@ -2504,7 +2490,49 @@
         "branch": "fix/landmark-click-keeps-place",
         "worktreePath": "isolated",
         "isSubagent": false,
-        "updatedAt": "2026-12-14T13:22:07.870Z"
+        "updatedAt": "2026-12-14T13:24:13.479Z"
+      },
+      {
+        "threadId": "mcp:05873de2-fdac-4cb8-9b08-d86fdb7ba305",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:05873de2-fdac-4cb8-9b08-d86fdb7ba305",
+        "projectTitle": "World",
+        "title": "Review dashboard backlog KPI (Opus read-only)",
+        "providerInstanceId": "claudeAgent",
+        "model": "claude-opus-5-5",
+        "status": "completed",
+        "runCount": 1,
+        "branch": "ops/dashboard-backlog-kpi",
+        "worktreePath": "isolated",
+        "isSubagent": false,
+        "updatedAt": "2026-12-14T13:23:57.357Z"
+      },
+      {
+        "threadId": "mcp:5011f1aa-cbf7-4eb3-89b9-c1ee8ee39553",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:5011f1aa-cbf7-4eb3-89b9-c1ee8ee39553",
+        "projectTitle": "World",
+        "title": "Review widget backlog + double-click fix (Codex read-only)",
+        "providerInstanceId": "codex",
+        "model": "gpt-6.2-sol",
+        "status": "running",
+        "runCount": 3,
+        "branch": "ops/widget-backlog",
+        "worktreePath": "isolated",
+        "isSubagent": false,
+        "updatedAt": "2026-12-14T13:23:49.160Z"
+      },
+      {
+        "threadId": "mcp:4c79e80f-2085-4a8b-8a85-0646b68a518f",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:4c79e80f-2085-4a8b-8a85-0646b68a518f",
+        "projectTitle": "World",
+        "title": "Dashboard: real backlog KPI + backlogSummary (Codex builder)",
+        "providerInstanceId": "codex",
+        "model": "gpt-6.2-sol",
+        "status": "completed",
+        "runCount": 1,
+        "branch": "ops/dashboard-backlog-kpi",
+        "worktreePath": "isolated",
+        "isSubagent": false,
+        "updatedAt": "2026-12-14T13:22:27.836Z"
       },
       {
         "threadId": "mcp:31c187b7-3920-4b5e-92e0-f300a1cd01e8",
@@ -2519,20 +2547,6 @@
         "worktreePath": "isolated",
         "isSubagent": false,
         "updatedAt": "2026-12-14T13:21:15.574Z"
-      },
-      {
-        "threadId": "mcp:5011f1aa-cbf7-4eb3-89b9-c1ee8ee39553",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:5011f1aa-cbf7-4eb3-89b9-c1ee8ee39553",
-        "projectTitle": "World",
-        "title": "Review widget backlog + double-click fix (Codex read-only)",
-        "providerInstanceId": "codex",
-        "model": "gpt-6.2-sol",
-        "status": "completed",
-        "runCount": 2,
-        "branch": "ops/widget-backlog",
-        "worktreePath": "isolated",
-        "isSubagent": false,
-        "updatedAt": "2026-12-14T13:20:39.862Z"
       },
       {
         "threadId": "mcp:launch:29c203307ca7c27e34f2557490f05d4e42716851159d01c675941f6674ba2b8f",
@@ -2743,20 +2757,6 @@
         "worktreePath": "isolated",
         "isSubagent": false,
         "updatedAt": "2026-12-14T08:04:34.259Z"
-      },
-      {
-        "threadId": "mcp:launch:1e7a1fa0c0bf5e3fc0cd7ef7a96a80ac1809df705733ee9a02c06c36120d0c54",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:launch:1e7a1fa0c0bf5e3fc0cd7ef7a96a80ac1809df705733ee9a02c06c36120d0c54",
-        "projectTitle": "World",
-        "title": "W-006 Neon builder: PR template + AGENTS.md rule",
-        "providerInstanceId": "antigravity",
-        "model": "gemini-4-neon",
-        "status": "failed",
-        "runCount": 1,
-        "branch": "docs/pr-template",
-        "worktreePath": "isolated",
-        "isSubagent": false,
-        "updatedAt": "2026-12-14T08:02:55.069Z"
       }
     ],
     "scheduledTasks": [
@@ -2994,7 +2994,7 @@
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-14T13:21:40.258Z",
+      "fetchedAt": "2026-12-14T13:23:54.699Z",
       "commits": [
         {
           "shortSha": "1937de4",
