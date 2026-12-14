@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-14T09:57:29.533Z",
+  "generatedAt": "2026-12-14T09:59:30.755Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": null,
+      "lastPublishedAt": "2026-12-14T09:57:31.177Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": null,
-    "cpuWindowSeconds": 0,
-    "availableMemoryMb": 3649,
+    "cpuAvgPercent": 7.3,
+    "cpuWindowSeconds": 45,
+    "availableMemoryMb": 3831,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-14T09:57:28.861Z",
+    "sampledAt": "2026-12-14T09:59:29.082Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-14T09:57:28.224Z",
-    "lastTickAt": "2026-12-14T09:57:28.876Z",
-    "ticks": 1,
+    "lastTickAt": "2026-12-14T09:59:29.580Z",
+    "ticks": 5,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-14T09:57:31.180Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-14T09:37:28.048Z",
         "level": "info",
@@ -136,12 +142,6 @@
       },
       {
         "at": "2026-12-14T07:45:17.926Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
-      },
-      {
-        "at": "2026-12-14T07:39:17.751Z",
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
@@ -240,12 +240,31 @@
       "enabled": true,
       "status": "ready",
       "health": "ready",
-      "maxUsedPercent": 0,
-      "headroomPercent": 100,
+      "maxUsedPercent": 26,
+      "headroomPercent": 74,
       "activeRunCount": 0,
-      "windows": [],
-      "nextResetAt": null,
-      "checkedAt": "2026-12-14T08:02:48.412Z",
+      "windows": [
+        {
+          "id": "weekly",
+          "kind": "weekly",
+          "label": "Weekly (7d)",
+          "usedPercent": 26,
+          "remainingPercent": 74,
+          "windowDurationMins": 10080,
+          "resetsAt": "2026-12-20T18:58:45Z"
+        },
+        {
+          "id": "five_hour",
+          "kind": "session",
+          "label": "Session (5h)",
+          "usedPercent": 0,
+          "remainingPercent": 100,
+          "windowDurationMins": 300,
+          "resetsAt": "2026-12-14T14:35:32Z"
+        }
+      ],
+      "nextResetAt": "2026-12-14T14:35:32Z",
+      "checkedAt": "2026-12-14T09:58:31.236Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -1425,26 +1444,404 @@
       }
     ],
     "github": {
-      "connected": false,
-      "fetchedAt": null,
+      "connected": true,
+      "fetchedAt": "2026-12-14T09:57:30.005Z",
       "commits": [
         {
-          "shortSha": "67eddd1",
-          "message": "Backup World atlas, ops dashboard, and tooling (2026-12-13)",
+          "shortSha": "592e993",
+          "message": "docs: add PR template and AGENTS.md regression-test/backlog rules (W-006) (#16)",
           "author": "bensanders14",
-          "date": "2026-12-13T12:43:13-06:00",
-          "url": "https://github.com/bensanders14/World/commit/67eddd1e6d32d66faac06a5c5f2e9a4f2f335020"
+          "date": "2026-12-14T08:18:42Z",
+          "url": "https://github.com/bensanders14/World/commit/592e993aeee5090f26b36c92b5962c9623e495bb"
         },
         {
-          "shortSha": "53c10f7",
-          "message": "Initial commit",
+          "shortSha": "7281b2a",
+          "message": "test: fill W-070 coverage gaps: landmark snapshot, story input, focus, opacity fade, 360x740 drag, comparison validation (#15)",
           "author": "bensanders14",
-          "date": "2026-11-22T13:21:12-06:00",
-          "url": "https://github.com/bensanders14/World/commit/53c10f71f53f0231aa0bdcf737666ec43829fffa"
+          "date": "2026-12-14T08:00:39Z",
+          "url": "https://github.com/bensanders14/World/commit/7281b2a864748c418f7d01be77c335a9e9d80a61"
+        },
+        {
+          "shortSha": "1916dc2",
+          "message": "fix: close tap preview when the user toggles layers (W-075) (#14)",
+          "author": "bensanders14",
+          "date": "2026-12-14T07:42:37Z",
+          "url": "https://github.com/bensanders14/World/commit/1916dc2e866db098c4c3fb5837e16c477edd963a"
+        },
+        {
+          "shortSha": "6ea2e46",
+          "message": "fix: keep touch preview open when detail, close basemap or overlay layers load (W-074) (#13)",
+          "author": "bensanders14",
+          "date": "2026-12-14T07:03:33Z",
+          "url": "https://github.com/bensanders14/World/commit/6ea2e464c36b45c02a10f0dae019bc0b204cd187"
+        },
+        {
+          "shortSha": "c08dd9e",
+          "message": "docs: refresh ROADMAP, task-queue statuses and test plan to match main (W-069) (#12)",
+          "author": "bensanders14",
+          "date": "2026-12-14T06:50:01Z",
+          "url": "https://github.com/bensanders14/World/commit/c08dd9ed5c1ed98b4e7d129070c04267e64571c7"
+        },
+        {
+          "shortSha": "e6a9854",
+          "message": "test(e2e): extend smoke suite: touch preview, reduced motion, 360x740, search, layer persistence (W-009) (#9)",
+          "author": "bensanders14",
+          "date": "2026-12-14T06:20:26Z",
+          "url": "https://github.com/bensanders14/World/commit/e6a985443a1a27f74be53451c9ade56dadfe2c32"
+        },
+        {
+          "shortSha": "915d993",
+          "message": "fix: remove empty Loire river features and their test skips (W-072, W-073) (#11)",
+          "author": "bensanders14",
+          "date": "2026-12-14T06:17:39Z",
+          "url": "https://github.com/bensanders14/World/commit/915d9934aec5eacc663d5e0aa758492ef4b36f56"
+        },
+        {
+          "shortSha": "566c444",
+          "message": "fix: link chronology sources and list them in the Sources drawer (W-068) (#10)",
+          "author": "bensanders14",
+          "date": "2026-12-14T06:00:50Z",
+          "url": "https://github.com/bensanders14/World/commit/566c444f55b64f359f5a25c07ad288d1eb46208b"
+        },
+        {
+          "shortSha": "665e56d",
+          "message": "test: data integrity and build validation suite (W-044) (#8)",
+          "author": "bensanders14",
+          "date": "2026-12-14T05:37:41Z",
+          "url": "https://github.com/bensanders14/World/commit/665e56d0a61e27de73995e4ce0ea1719bf776ee1"
+        },
+        {
+          "shortSha": "99906db",
+          "message": "Node unit tests: playback reducer, year parsing, saved preferences (#7)",
+          "author": "bensanders14",
+          "date": "2026-12-14T05:20:01Z",
+          "url": "https://github.com/bensanders14/World/commit/99906dbd9e3680ae4793b0f667e624bc02d455f5"
+        },
+        {
+          "shortSha": "ff4f45e",
+          "message": "test: Playwright smoke suite + CI (#6)",
+          "author": "bensanders14",
+          "date": "2026-12-14T05:13:01Z",
+          "url": "https://github.com/bensanders14/World/commit/ff4f45e643c61cd337eaa5c00322e8c5b0c93c44"
+        },
+        {
+          "shortSha": "875d80f",
+          "message": "Milestone 1: civilization detail view (#2)",
+          "author": "bensanders14",
+          "date": "2026-12-14T04:49:59Z",
+          "url": "https://github.com/bensanders14/World/commit/875d80f3a0ede12564c48655c3a1e61cf43f6c43"
+        },
+        {
+          "shortSha": "4abe4de",
+          "message": "docs: add test plan (#5)",
+          "author": "bensanders14",
+          "date": "2026-12-14T04:31:59Z",
+          "url": "https://github.com/bensanders14/World/commit/4abe4de997956c1d314f8dc1220b283c1b7b5d2d"
+        },
+        {
+          "shortSha": "7702c6b",
+          "message": "Merge pull request #3 from bensanders14/ops-desktop-widget",
+          "author": "bensanders14",
+          "date": "2026-12-14T03:44:53Z",
+          "url": "https://github.com/bensanders14/World/commit/7702c6bd7284a0bc635a3573f6bd2b2a477fc2a8"
+        },
+        {
+          "shortSha": "bc445ca",
+          "message": "docs: document the ops desktop widget with screenshots",
+          "author": "bensanders14",
+          "date": "2026-12-14T03:15:56Z",
+          "url": "https://github.com/bensanders14/World/commit/bc445ca2de3ecb95cb95da0caef27b33d3eedf92"
         }
       ],
-      "pullRequests": [],
-      "branches": []
+      "pullRequests": [
+        {
+          "number": 16,
+          "title": "docs: PR template + AGENTS.md regression-test and backlog rules (W-006)",
+          "state": "merged",
+          "draft": false,
+          "author": "bensanders14",
+          "headRef": "docs/pr-template",
+          "baseRef": "main",
+          "createdAt": "2026-12-14T08:05:32Z",
+          "updatedAt": "2026-12-14T08:18:42Z",
+          "mergedAt": "2026-12-14T08:18:42Z",
+          "url": "https://github.com/bensanders14/World/pull/16"
+        },
+        {
+          "number": 15,
+          "title": "test: fill W-070 coverage gaps (landmark snapshot, story input, focus, opacity fade, 360x740 drag, comparison validation)",
+          "state": "merged",
+          "draft": false,
+          "author": "bensanders14",
+          "headRef": "test/gap-fill",
+          "baseRef": "main",
+          "createdAt": "2026-12-14T07:44:10Z",
+          "updatedAt": "2026-12-14T08:00:40Z",
+          "mergedAt": "2026-12-14T08:00:39Z",
+          "url": "https://github.com/bensanders14/World/pull/15"
+        },
+        {
+          "number": 14,
+          "title": "fix: close tap preview when the user toggles layers (W-075)",
+          "state": "merged",
+          "draft": false,
+          "author": "bensanders14",
+          "headRef": "fix/preview-layer-toggle",
+          "baseRef": "main",
+          "createdAt": "2026-12-14T07:32:42Z",
+          "updatedAt": "2026-12-14T07:42:38Z",
+          "mergedAt": "2026-12-14T07:42:37Z",
+          "url": "https://github.com/bensanders14/World/pull/14"
+        },
+        {
+          "number": 13,
+          "title": "fix: keep touch preview open when detail/close basemap or overlay layers load (W-074)",
+          "state": "merged",
+          "draft": false,
+          "author": "bensanders14",
+          "headRef": "fix/touch-preview-persist",
+          "baseRef": "main",
+          "createdAt": "2026-12-14T06:46:00Z",
+          "updatedAt": "2026-12-14T07:03:33Z",
+          "mergedAt": "2026-12-14T07:03:33Z",
+          "url": "https://github.com/bensanders14/World/pull/13"
+        },
+        {
+          "number": 12,
+          "title": "docs: refresh ROADMAP, task-queue statuses and test plan to match main (W-069)",
+          "state": "merged",
+          "draft": false,
+          "author": "bensanders14",
+          "headRef": "docs/roadmap-refresh",
+          "baseRef": "main",
+          "createdAt": "2026-12-14T06:44:50Z",
+          "updatedAt": "2026-12-14T06:50:02Z",
+          "mergedAt": "2026-12-14T06:50:01Z",
+          "url": "https://github.com/bensanders14/World/pull/12"
+        },
+        {
+          "number": 9,
+          "title": "test(e2e): extend smoke suite (touch preview, reduced motion, 360x740, search, layer persistence)",
+          "state": "merged",
+          "draft": false,
+          "author": "bensanders14",
+          "headRef": "test/smoke-extended",
+          "baseRef": "main",
+          "createdAt": "2026-12-14T05:46:59Z",
+          "updatedAt": "2026-12-14T06:20:27Z",
+          "mergedAt": "2026-12-14T06:20:27Z",
+          "url": "https://github.com/bensanders14/World/pull/9"
+        },
+        {
+          "number": 11,
+          "title": "fix: remove empty Loire river features and their test skips (W-072, W-073)",
+          "state": "merged",
+          "draft": false,
+          "author": "bensanders14",
+          "headRef": "fix/loire-geometry",
+          "baseRef": "main",
+          "createdAt": "2026-12-14T06:13:07Z",
+          "updatedAt": "2026-12-14T06:17:39Z",
+          "mergedAt": "2026-12-14T06:17:39Z",
+          "url": "https://github.com/bensanders14/World/pull/11"
+        },
+        {
+          "number": 10,
+          "title": "fix: link chronology sources and list them in the Sources drawer (W-068)",
+          "state": "merged",
+          "draft": false,
+          "author": "bensanders14",
+          "headRef": "fix/chronology-sources",
+          "baseRef": "main",
+          "createdAt": "2026-12-14T05:55:27Z",
+          "updatedAt": "2026-12-14T06:00:51Z",
+          "mergedAt": "2026-12-14T06:00:50Z",
+          "url": "https://github.com/bensanders14/World/pull/10"
+        },
+        {
+          "number": 8,
+          "title": "test: data integrity and build validation suite (W-044)",
+          "state": "merged",
+          "draft": false,
+          "author": "bensanders14",
+          "headRef": "test/data-integrity",
+          "baseRef": "main",
+          "createdAt": "2026-12-14T05:33:22Z",
+          "updatedAt": "2026-12-14T05:37:42Z",
+          "mergedAt": "2026-12-14T05:37:41Z",
+          "url": "https://github.com/bensanders14/World/pull/8"
+        },
+        {
+          "number": 7,
+          "title": "Node unit tests: playback reducer, year parsing, saved preferences (W-008)",
+          "state": "merged",
+          "draft": false,
+          "author": "bensanders14",
+          "headRef": "test/unit-core",
+          "baseRef": "main",
+          "createdAt": "2026-12-14T05:16:42Z",
+          "updatedAt": "2026-12-14T05:20:02Z",
+          "mergedAt": "2026-12-14T05:20:01Z",
+          "url": "https://github.com/bensanders14/World/pull/7"
+        },
+        {
+          "number": 6,
+          "title": "test: Playwright smoke suite + CI",
+          "state": "merged",
+          "draft": false,
+          "author": "bensanders14",
+          "headRef": "test/smoke-ci",
+          "baseRef": "main",
+          "createdAt": "2026-12-14T04:58:39Z",
+          "updatedAt": "2026-12-14T05:13:02Z",
+          "mergedAt": "2026-12-14T05:13:01Z",
+          "url": "https://github.com/bensanders14/World/pull/6"
+        },
+        {
+          "number": 2,
+          "title": "Milestone 1: civilization detail view",
+          "state": "merged",
+          "draft": false,
+          "author": "bensanders14",
+          "headRef": "milestone-1-detail-view",
+          "baseRef": "main",
+          "createdAt": "2026-12-13T21:03:51Z",
+          "updatedAt": "2026-12-14T04:50:00Z",
+          "mergedAt": "2026-12-14T04:50:00Z",
+          "url": "https://github.com/bensanders14/World/pull/2"
+        },
+        {
+          "number": 5,
+          "title": "docs: add test plan",
+          "state": "merged",
+          "draft": false,
+          "author": "bensanders14",
+          "headRef": "docs/test-plan",
+          "baseRef": "main",
+          "createdAt": "2026-12-14T04:31:45Z",
+          "updatedAt": "2026-12-14T04:31:59Z",
+          "mergedAt": "2026-12-14T04:31:59Z",
+          "url": "https://github.com/bensanders14/World/pull/5"
+        },
+        {
+          "number": 4,
+          "title": "ops: widget expanded view and clearer headroom label",
+          "state": "open",
+          "draft": false,
+          "author": "bensanders14",
+          "headRef": "ops-widget-expanded-view",
+          "baseRef": "main",
+          "createdAt": "2026-12-14T03:46:31Z",
+          "updatedAt": "2026-12-14T03:46:31Z",
+          "mergedAt": null,
+          "url": "https://github.com/bensanders14/World/pull/4"
+        },
+        {
+          "number": 3,
+          "title": "ops: add Windows desktop status widget for the ops dashboard",
+          "state": "merged",
+          "draft": false,
+          "author": "bensanders14",
+          "headRef": "ops-desktop-widget",
+          "baseRef": "main",
+          "createdAt": "2026-12-14T03:22:41Z",
+          "updatedAt": "2026-12-14T03:44:54Z",
+          "mergedAt": "2026-12-14T03:44:53Z",
+          "url": "https://github.com/bensanders14/World/pull/3"
+        }
+      ],
+      "branches": [
+        {
+          "name": "backup/2026-12-13",
+          "sha": "67eddd1",
+          "protected": false
+        },
+        {
+          "name": "docs/pr-template",
+          "sha": "532297f",
+          "protected": false
+        },
+        {
+          "name": "docs/roadmap-refresh",
+          "sha": "bb4d8b3",
+          "protected": false
+        },
+        {
+          "name": "docs/test-plan",
+          "sha": "6edeb34",
+          "protected": false
+        },
+        {
+          "name": "fix/chronology-sources",
+          "sha": "0b93a15",
+          "protected": false
+        },
+        {
+          "name": "fix/loire-geometry",
+          "sha": "9658c0a",
+          "protected": false
+        },
+        {
+          "name": "fix/preview-layer-toggle",
+          "sha": "d848941",
+          "protected": false
+        },
+        {
+          "name": "fix/touch-preview-persist",
+          "sha": "3a48a47",
+          "protected": false
+        },
+        {
+          "name": "main",
+          "sha": "592e993",
+          "protected": false
+        },
+        {
+          "name": "milestone-1-detail-view",
+          "sha": "a9da6fb",
+          "protected": false
+        },
+        {
+          "name": "ops-desktop-widget",
+          "sha": "bc445ca",
+          "protected": false
+        },
+        {
+          "name": "ops-widget-expanded-view",
+          "sha": "8b4ab0b",
+          "protected": false
+        },
+        {
+          "name": "test/data-integrity",
+          "sha": "0a0177b",
+          "protected": false
+        },
+        {
+          "name": "test/gap-fill",
+          "sha": "bd7746c",
+          "protected": false
+        },
+        {
+          "name": "test/smoke-ci",
+          "sha": "41f3f8b",
+          "protected": false
+        },
+        {
+          "name": "test/smoke-extended",
+          "sha": "7441dfc",
+          "protected": false
+        },
+        {
+          "name": "test/unit-core",
+          "sha": "dfe6e97",
+          "protected": false
+        },
+        {
+          "name": "world-import",
+          "sha": "7527654",
+          "protected": false
+        }
+      ]
     }
   }
 }
