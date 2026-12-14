@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-14T07:25:17.210Z",
+  "generatedAt": "2026-12-14T07:27:16.314Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-14T07:23:17.437Z",
+      "lastPublishedAt": "2026-12-14T07:25:18.826Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 50.7,
+    "cpuAvgPercent": 66.8,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 1854,
+    "availableMemoryMb": 2786,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-14T07:25:12.750Z",
+    "sampledAt": "2026-12-14T07:27:12.933Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-14T06:52:43.223Z",
-    "lastTickAt": "2026-12-14T07:25:14.854Z",
-    "ticks": 66,
+    "lastTickAt": "2026-12-14T07:27:14.905Z",
+    "ticks": 70,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-14T07:25:18.827Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-14T07:23:17.438Z",
         "level": "info",
@@ -139,12 +145,6 @@
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
-      },
-      {
-        "at": "2026-12-14T06:54:49.760Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
       }
     ]
   },
@@ -156,16 +156,16 @@
       "enabled": true,
       "status": "ready",
       "health": "ready",
-      "maxUsedPercent": 48,
-      "headroomPercent": 52,
-      "activeRunCount": 2,
+      "maxUsedPercent": 50,
+      "headroomPercent": 50,
+      "activeRunCount": 1,
       "windows": [
         {
           "id": "primary",
           "kind": "session",
           "label": "Session",
-          "usedPercent": 48,
-          "remainingPercent": 52,
+          "usedPercent": 50,
+          "remainingPercent": 50,
           "windowDurationMins": 300,
           "resetsAt": "2026-12-14T07:58:28.000Z"
         },
@@ -180,7 +180,7 @@
         }
       ],
       "nextResetAt": "2026-12-14T07:58:28.000Z",
-      "checkedAt": "2026-12-14T07:25:15.846Z",
+      "checkedAt": "2026-12-14T07:26:52.397Z",
       "allowedModels": [
         "gpt-6.3-astra",
         "gpt-6.2-sol",
@@ -264,7 +264,7 @@
         }
       ],
       "nextResetAt": "2026-12-14T09:35:32Z",
-      "checkedAt": "2026-12-14T07:24:50.393Z",
+      "checkedAt": "2026-12-14T07:26:46.785Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -337,49 +337,49 @@
         "category": "planning",
         "mode": "consensus",
         "score": 84.5,
-        "reason": "fallback"
+        "reason": "spread: leader busy, idle model within 12 pts"
       }
     },
     "builder": {
-      "provider": "claudeAgent",
-      "model": "claude-opus-5-5",
+      "provider": "codex",
+      "model": "gpt-6.2-sol",
       "options": {
-        "effort": "medium"
+        "reasoningEffort": "medium"
       },
-      "headroomPercent": 64,
+      "headroomPercent": 50,
       "routing": {
         "category": "feature_build",
         "mode": "single",
-        "score": 76.3,
-        "reason": "fallback"
+        "score": 91.1,
+        "reason": "primary"
       }
     },
     "fast_builder": {
-      "provider": "claudeAgent",
-      "model": "claude-opus-5-5",
+      "provider": "codex",
+      "model": "gpt-6.2-sol",
       "options": {
-        "effort": "medium"
+        "reasoningEffort": "medium"
       },
-      "headroomPercent": 64,
+      "headroomPercent": 50,
       "routing": {
         "category": "small_fix",
         "mode": "single",
-        "score": 65.2,
-        "reason": "fallback"
+        "score": 95.6,
+        "reason": "primary"
       }
     },
     "research": {
-      "provider": "claudeAgent",
-      "model": "claude-opus-5-5",
+      "provider": "codex",
+      "model": "gpt-6.2-sol",
       "options": {
-        "effort": "medium"
+        "reasoningEffort": "medium"
       },
-      "headroomPercent": 64,
+      "headroomPercent": 50,
       "routing": {
         "category": "data_research",
         "mode": "single",
-        "score": 69.8,
-        "reason": "fallback"
+        "score": 96.7,
+        "reason": "primary"
       }
     },
     "reviewer": {
@@ -393,7 +393,7 @@
         "category": "review_audit",
         "mode": "consensus",
         "score": 82.5,
-        "reason": "fallback"
+        "reason": "spread: leader busy, idle model within 12 pts"
       }
     }
   },
@@ -739,47 +739,47 @@
       "planning": {
         "provider": "claudeAgent",
         "model": "claude-opus-5-5",
-        "reason": "fallback"
+        "reason": "spread: leader busy, idle model within 12 pts"
       },
       "feature_build": {
-        "provider": "claudeAgent",
-        "model": "claude-opus-5-5",
-        "reason": "fallback"
+        "provider": "codex",
+        "model": "gpt-6.2-sol",
+        "reason": "primary"
       },
       "small_fix": {
-        "provider": "claudeAgent",
-        "model": "claude-opus-5-5",
-        "reason": "fallback"
+        "provider": "codex",
+        "model": "gpt-6.2-sol",
+        "reason": "primary"
       },
       "ui_frontend": {
-        "provider": "claudeAgent",
-        "model": "claude-opus-5-5",
-        "reason": "fallback"
+        "provider": "codex",
+        "model": "gpt-6.3-astra",
+        "reason": "primary"
       },
       "data_research": {
-        "provider": "claudeAgent",
-        "model": "claude-opus-5-5",
-        "reason": "fallback"
+        "provider": "codex",
+        "model": "gpt-6.2-sol",
+        "reason": "primary"
       },
       "review_audit": {
         "provider": "claudeAgent",
         "model": "claude-opus-5-5",
-        "reason": "fallback"
+        "reason": "spread: leader busy, idle model within 12 pts"
       },
       "tests": {
-        "provider": "claudeAgent",
-        "model": "claude-opus-5-5",
-        "reason": "fallback"
+        "provider": "codex",
+        "model": "gpt-6.2-sol",
+        "reason": "primary"
       },
       "docs": {
-        "provider": "claudeAgent",
-        "model": "claude-opus-5-5",
-        "reason": "fallback"
+        "provider": "codex",
+        "model": "gpt-6.2-sol",
+        "reason": "primary"
       },
       "risky_change": {
         "provider": "claudeAgent",
         "model": "claude-opus-5-5",
-        "reason": "fallback"
+        "reason": "spread: leader busy, idle model within 12 pts"
       }
     },
     "sources": [
@@ -970,6 +970,20 @@
     },
     "threads": [
       {
+        "threadId": "mcp:launch:0f5c9404d52e368bdadd51d16923286c274eef6cc1efd7ace122638dc421c350",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:launch:0f5c9404d52e368bdadd51d16923286c274eef6cc1efd7ace122638dc421c350",
+        "projectTitle": "World",
+        "title": "W-075 Codex builder: tap preview closes on user layer toggles",
+        "providerInstanceId": "codex",
+        "model": "gpt-6.2-sol",
+        "status": "completed",
+        "runCount": 2,
+        "branch": "fix/preview-layer-toggle",
+        "worktreePath": "isolated",
+        "isSubagent": false,
+        "updatedAt": "2026-12-14T07:27:13.414Z"
+      },
+      {
         "threadId": "mcp:4597168f-d16e-4ed3-92e7-eaae10439222",
         "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:4597168f-d16e-4ed3-92e7-eaae10439222",
         "projectTitle": "World",
@@ -981,21 +995,7 @@
         "branch": "test/gap-fill",
         "worktreePath": "isolated",
         "isSubagent": false,
-        "updatedAt": "2026-12-14T07:25:15.851Z"
-      },
-      {
-        "threadId": "mcp:launch:0f5c9404d52e368bdadd51d16923286c274eef6cc1efd7ace122638dc421c350",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:launch:0f5c9404d52e368bdadd51d16923286c274eef6cc1efd7ace122638dc421c350",
-        "projectTitle": "World",
-        "title": "W-075 Codex builder: tap preview closes on user layer toggles",
-        "providerInstanceId": "codex",
-        "model": "gpt-6.2-sol",
-        "status": "running",
-        "runCount": 2,
-        "branch": "fix/preview-layer-toggle",
-        "worktreePath": "isolated",
-        "isSubagent": false,
-        "updatedAt": "2026-12-14T07:25:06.848Z"
+        "updatedAt": "2026-12-14T07:27:10.988Z"
       },
       {
         "threadId": "mcp:launch:0efe550672e7fa44775a2623157ad05b9544fd13b98b84784b83c881f40448d3",
@@ -1399,7 +1399,7 @@
       },
       {
         "branch": "fix/preview-layer-toggle",
-        "head": "6890694",
+        "head": "d848941",
         "path": "worktree #9"
       },
       {
@@ -1440,7 +1440,7 @@
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-14T07:23:16.560Z",
+      "fetchedAt": "2026-12-14T07:25:17.724Z",
       "commits": [
         {
           "shortSha": "6ea2e46",
