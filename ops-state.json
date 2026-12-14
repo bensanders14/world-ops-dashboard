@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-14T10:38:35.462Z",
+  "generatedAt": "2026-12-14T10:40:34.936Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-14T10:34:36.702Z",
+      "lastPublishedAt": "2026-12-14T10:38:37.112Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 48.7,
+    "cpuAvgPercent": 7.2,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 1849,
+    "availableMemoryMb": 3291,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-14T10:38:31.864Z",
+    "sampledAt": "2026-12-14T10:40:32.081Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-14T10:04:31.926Z",
-    "lastTickAt": "2026-12-14T10:38:33.960Z",
-    "ticks": 69,
+    "lastTickAt": "2026-12-14T10:40:33.974Z",
+    "ticks": 73,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-14T10:38:37.113Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-14T10:34:36.704Z",
         "level": "info",
@@ -138,12 +144,6 @@
         "at": "2026-12-14T09:36:55.156Z",
         "level": "success",
         "event": "Quota window recovered for Antigravity (Gemini)",
-        "detail": ""
-      },
-      {
-        "at": "2026-12-14T08:59:27.248Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
       }
     ]
@@ -240,16 +240,16 @@
       "enabled": true,
       "status": "ready",
       "health": "ready",
-      "maxUsedPercent": 30,
-      "headroomPercent": 70,
-      "activeRunCount": 1,
+      "maxUsedPercent": 31,
+      "headroomPercent": 69,
+      "activeRunCount": 0,
       "windows": [
         {
           "id": "weekly",
           "kind": "weekly",
           "label": "Weekly (7d)",
-          "usedPercent": 30,
-          "remainingPercent": 70,
+          "usedPercent": 31,
+          "remainingPercent": 69,
           "windowDurationMins": 10080,
           "resetsAt": "2026-12-20T18:58:45Z"
         },
@@ -257,14 +257,14 @@
           "id": "five_hour",
           "kind": "session",
           "label": "Session (5h)",
-          "usedPercent": 14,
-          "remainingPercent": 86,
+          "usedPercent": 16,
+          "remainingPercent": 84,
           "windowDurationMins": 300,
           "resetsAt": "2026-12-14T14:35:32Z"
         }
       ],
       "nextResetAt": "2026-12-14T14:35:32Z",
-      "checkedAt": "2026-12-14T10:37:35.475Z",
+      "checkedAt": "2026-12-14T10:39:35.520Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -970,20 +970,6 @@
     },
     "threads": [
       {
-        "threadId": "mcp:49ec8753-87e5-448f-953e-723407476ed6",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:49ec8753-87e5-448f-953e-723407476ed6",
-        "projectTitle": "World",
-        "title": "W-077 Neon builder: 360px smoke coverage for milestone-less selector",
-        "providerInstanceId": "antigravity",
-        "model": "gemini-4-neon",
-        "status": "running",
-        "runCount": 1,
-        "branch": "test/w077-milestoneless-360",
-        "worktreePath": "isolated",
-        "isSubagent": false,
-        "updatedAt": "2026-12-14T10:38:34.192Z"
-      },
-      {
         "threadId": "mcp:cc0fcbaf-005a-4583-91cb-835bb055be49",
         "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:cc0fcbaf-005a-4583-91cb-835bb055be49",
         "projectTitle": "World",
@@ -992,10 +978,10 @@
         "model": "gpt-6.2-sol",
         "status": "completed",
         "runCount": 1,
-        "branch": "feat/story-autoplay-fallback",
+        "branch": "test/w077-milestoneless-360",
         "worktreePath": "isolated",
         "isSubagent": false,
-        "updatedAt": "2026-12-14T10:21:19.398Z"
+        "updatedAt": "2026-12-14T10:39:28.408Z"
       },
       {
         "threadId": "mcp:a6161db1-eb15-4978-a64e-59dfcdf2c3f7",
@@ -1006,10 +992,24 @@
         "model": "gemini-4-neon",
         "status": "completed",
         "runCount": 1,
-        "branch": "feat/story-autoplay-fallback",
+        "branch": "test/w077-milestoneless-360",
         "worktreePath": "isolated",
         "isSubagent": false,
-        "updatedAt": "2026-12-14T10:19:58.833Z"
+        "updatedAt": "2026-12-14T10:39:28.402Z"
+      },
+      {
+        "threadId": "mcp:49ec8753-87e5-448f-953e-723407476ed6",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:49ec8753-87e5-448f-953e-723407476ed6",
+        "projectTitle": "World",
+        "title": "W-077 Neon builder: 360px smoke coverage for milestone-less selector",
+        "providerInstanceId": "antigravity",
+        "model": "gemini-4-neon",
+        "status": "completed",
+        "runCount": 1,
+        "branch": "test/w077-milestoneless-360",
+        "worktreePath": "isolated",
+        "isSubagent": false,
+        "updatedAt": "2026-12-14T10:39:27.368Z"
       },
       {
         "threadId": "mcp:launch:fae381570b3214701b35a8012f19792391be9b4b214f5f5f79a42b50c37c56dd",
@@ -1359,7 +1359,7 @@
       },
       {
         "branch": "test/w077-milestoneless-360",
-        "head": "07d366f",
+        "head": "1748a22",
         "path": "worktree #1"
       },
       {
@@ -1450,7 +1450,7 @@
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-14T10:36:35.464Z",
+      "fetchedAt": "2026-12-14T10:38:35.996Z",
       "commits": [
         {
           "shortSha": "07d366f",
