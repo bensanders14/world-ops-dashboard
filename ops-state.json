@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-14T03:31:45.785Z",
+  "generatedAt": "2026-12-14T03:43:45.433Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-14T03:29:46.230Z",
+      "lastPublishedAt": "2026-12-14T03:31:47.924Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 4.8,
+    "cpuAvgPercent": 7.5,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 3082,
+    "availableMemoryMb": 3103,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-14T03:31:44.398Z",
+    "sampledAt": "2026-12-14T03:43:42.667Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-14T03:29:43.660Z",
-    "lastTickAt": "2026-12-14T03:31:44.787Z",
-    "ticks": 5,
+    "lastTickAt": "2026-12-14T03:43:44.940Z",
+    "ticks": 29,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-14T03:31:47.925Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-14T03:29:46.231Z",
         "level": "info",
@@ -136,12 +142,6 @@
       },
       {
         "at": "2026-12-14T02:08:32.690Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
-      },
-      {
-        "at": "2026-12-14T02:05:44.227Z",
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
@@ -260,11 +260,11 @@
           "usedPercent": 0,
           "remainingPercent": 100,
           "windowDurationMins": 300,
-          "resetsAt": "2026-12-14T08:30:46Z"
+          "resetsAt": "2026-12-14T08:43:29Z"
         }
       ],
-      "nextResetAt": "2026-12-14T08:30:46Z",
-      "checkedAt": "2026-12-14T03:30:46.344Z",
+      "nextResetAt": "2026-12-14T08:43:29Z",
+      "checkedAt": "2026-12-14T03:43:31.460Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -976,11 +976,11 @@
         "providerInstanceId": "claudeAgent",
         "model": "claude-opus-5-5",
         "status": "running",
-        "runCount": 1,
+        "runCount": 2,
         "branch": "ops-desktop-widget",
         "worktreePath": "isolated",
         "isSubagent": false,
-        "updatedAt": "2026-12-14T03:31:00.315Z"
+        "updatedAt": "2026-12-14T03:43:42.605Z"
       },
       {
         "threadId": "mcp:launch:de5ff749f36d77612bda07e26461530c8a208c0682a647f076634d7bff52c6d5",
@@ -1256,13 +1256,13 @@
       },
       {
         "branch": "ops-desktop-widget",
-        "head": "bc445ca",
+        "head": "dc10e7b",
         "path": "worktree #3"
       }
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-14T03:29:45.192Z",
+      "fetchedAt": "2026-12-14T03:43:33.112Z",
       "commits": [
         {
           "shortSha": "948a45e",
