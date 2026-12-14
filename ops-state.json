@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-14T02:31:43.066Z",
+  "generatedAt": "2026-12-14T02:59:43.326Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-14T02:29:43.603Z",
+      "lastPublishedAt": "2026-12-14T02:31:44.728Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 5.2,
+    "cpuAvgPercent": 8.4,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 3883,
+    "availableMemoryMb": 3856,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-14T02:31:41.352Z",
+    "sampledAt": "2026-12-14T02:59:39.552Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-14T02:29:40.572Z",
-    "lastTickAt": "2026-12-14T02:31:41.871Z",
-    "ticks": 5,
+    "lastTickAt": "2026-12-14T02:59:42.173Z",
+    "ticks": 61,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-14T02:31:44.730Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-14T02:29:43.603Z",
         "level": "info",
@@ -139,12 +145,6 @@
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
-      },
-      {
-        "at": "2026-12-13T22:28:56.718Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
       }
     ]
   },
@@ -158,16 +158,16 @@
       "health": "ready",
       "maxUsedPercent": 5,
       "headroomPercent": 95,
-      "activeRunCount": 0,
+      "activeRunCount": 1,
       "windows": [
         {
           "id": "primary",
           "kind": "session",
           "label": "Session",
-          "usedPercent": 0,
-          "remainingPercent": 100,
+          "usedPercent": 2,
+          "remainingPercent": 98,
           "windowDurationMins": 300,
-          "resetsAt": "2026-12-14T07:30:32.000Z"
+          "resetsAt": "2026-12-14T07:58:28.000Z"
         },
         {
           "id": "secondary",
@@ -179,8 +179,8 @@
           "resetsAt": "2026-12-20T17:08:12.000Z"
         }
       ],
-      "nextResetAt": "2026-12-14T07:30:32.000Z",
-      "checkedAt": "2026-12-14T02:30:31.155Z",
+      "nextResetAt": "2026-12-14T07:58:28.000Z",
+      "checkedAt": "2026-12-14T02:59:18.175Z",
       "allowedModels": [
         "gpt-6.3-astra",
         "gpt-6.2-sol",
@@ -260,11 +260,11 @@
           "usedPercent": 0,
           "remainingPercent": 100,
           "windowDurationMins": 300,
-          "resetsAt": "2026-12-14T07:30:43Z"
+          "resetsAt": "2026-12-14T07:58:43Z"
         }
       ],
-      "nextResetAt": "2026-12-14T07:30:43Z",
-      "checkedAt": "2026-12-14T02:30:43.597Z",
+      "nextResetAt": "2026-12-14T07:58:43Z",
+      "checkedAt": "2026-12-14T02:58:43.752Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -327,31 +327,31 @@
   ],
   "recommendedTargets": {
     "lead": {
-      "provider": "codex",
-      "model": "gpt-6.3-astra",
+      "provider": "antigravity",
+      "model": "gemini-4-neon",
       "options": {
-        "reasoningEffort": "medium"
+        "thought_level": "high"
       },
-      "headroomPercent": 95,
+      "headroomPercent": 99,
       "routing": {
         "category": "planning",
         "mode": "consensus",
-        "score": 91.4,
-        "reason": "primary"
+        "score": 90.6,
+        "reason": "spread: leader busy, idle model within 12 pts"
       }
     },
     "builder": {
-      "provider": "codex",
-      "model": "gpt-6.2-sol",
+      "provider": "antigravity",
+      "model": "gemini-4-neon",
       "options": {
-        "reasoningEffort": "medium"
+        "thought_level": "high"
       },
-      "headroomPercent": 95,
+      "headroomPercent": 99,
       "routing": {
         "category": "feature_build",
         "mode": "single",
-        "score": 91.1,
-        "reason": "primary"
+        "score": 80.9,
+        "reason": "spread: leader busy, idle model within 12 pts"
       }
     },
     "fast_builder": {
@@ -383,17 +383,17 @@
       }
     },
     "reviewer": {
-      "provider": "codex",
-      "model": "gpt-6.2-sol",
+      "provider": "antigravity",
+      "model": "gemini-4-neon",
       "options": {
-        "reasoningEffort": "medium"
+        "thought_level": "high"
       },
-      "headroomPercent": 95,
+      "headroomPercent": 99,
       "routing": {
         "category": "review_audit",
         "mode": "consensus",
-        "score": 92.2,
-        "reason": "primary"
+        "score": 86,
+        "reason": "spread: leader busy, idle model within 12 pts"
       }
     }
   },
@@ -737,14 +737,14 @@
     },
     "recommendedByCategory": {
       "planning": {
-        "provider": "codex",
-        "model": "gpt-6.3-astra",
-        "reason": "primary"
+        "provider": "antigravity",
+        "model": "gemini-4-neon",
+        "reason": "spread: leader busy, idle model within 12 pts"
       },
       "feature_build": {
-        "provider": "codex",
-        "model": "gpt-6.2-sol",
-        "reason": "primary"
+        "provider": "antigravity",
+        "model": "gemini-4-neon",
+        "reason": "spread: leader busy, idle model within 12 pts"
       },
       "small_fix": {
         "provider": "codex",
@@ -762,9 +762,9 @@
         "reason": "primary"
       },
       "review_audit": {
-        "provider": "codex",
-        "model": "gpt-6.2-sol",
-        "reason": "primary"
+        "provider": "antigravity",
+        "model": "gemini-4-neon",
+        "reason": "spread: leader busy, idle model within 12 pts"
       },
       "tests": {
         "provider": "codex",
@@ -777,9 +777,9 @@
         "reason": "primary"
       },
       "risky_change": {
-        "provider": "codex",
-        "model": "gpt-6.3-astra",
-        "reason": "primary"
+        "provider": "antigravity",
+        "model": "gemini-4-carbon",
+        "reason": "spread: leader busy, idle model within 12 pts"
       }
     },
     "sources": [
@@ -968,6 +968,20 @@
       "startedAt": "2026-12-13T18:31:41.840Z"
     },
     "threads": [
+      {
+        "threadId": "mcp:launch:a797d55ef676f8e1ddb5224980f3416d3fc32005e7276ee5f82ff3ac173e7e2d",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:launch:a797d55ef676f8e1ddb5224980f3416d3fc32005e7276ee5f82ff3ac173e7e2d",
+        "projectTitle": "World",
+        "title": "M1 detail view: audit fix pass",
+        "providerInstanceId": "codex",
+        "model": "gpt-6.3-astra",
+        "status": "running",
+        "runCount": 1,
+        "branch": "milestone-1-detail-view",
+        "worktreePath": "isolated",
+        "isSubagent": false,
+        "updatedAt": "2026-12-14T02:59:36.923Z"
+      },
       {
         "threadId": "mcp:launch:ac47bb84ced39f5b4510a73f87d51685db3d780705f2f3ae00163d79caef0ba5",
         "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:launch:ac47bb84ced39f5b4510a73f87d51685db3d780705f2f3ae00163d79caef0ba5",
@@ -1209,13 +1223,13 @@
       },
       {
         "branch": "milestone-1-detail-view",
-        "head": "1b8d26b",
+        "head": "d37dc57",
         "path": "worktree #2"
       }
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-14T02:29:42.454Z",
+      "fetchedAt": "2026-12-14T02:57:43.877Z",
       "commits": [
         {
           "shortSha": "948a45e",
