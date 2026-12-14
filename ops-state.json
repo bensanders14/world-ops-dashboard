@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-14T04:31:46.336Z",
+  "generatedAt": "2026-12-14T04:33:46.328Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-14T04:29:47.905Z",
+      "lastPublishedAt": "2026-12-14T04:31:48.131Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 9.7,
+    "cpuAvgPercent": 8.2,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 3493,
+    "availableMemoryMb": 3593,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-14T04:31:45.157Z",
+    "sampledAt": "2026-12-14T04:33:45.430Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-14T04:29:44.418Z",
-    "lastTickAt": "2026-12-14T04:31:45.744Z",
-    "ticks": 5,
+    "lastTickAt": "2026-12-14T04:33:45.755Z",
+    "ticks": 9,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-14T04:31:48.132Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-14T04:29:47.906Z",
         "level": "info",
@@ -136,12 +142,6 @@
       },
       {
         "at": "2026-12-14T03:23:18.433Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
-      },
-      {
-        "at": "2026-12-14T03:17:17.614Z",
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
@@ -260,11 +260,11 @@
           "usedPercent": 0,
           "remainingPercent": 100,
           "windowDurationMins": 300,
-          "resetsAt": "2026-12-14T09:31:38Z"
+          "resetsAt": "2026-12-14T09:33:33Z"
         }
       ],
-      "nextResetAt": "2026-12-14T09:31:38Z",
-      "checkedAt": "2026-12-14T04:31:38.371Z",
+      "nextResetAt": "2026-12-14T09:33:33Z",
+      "checkedAt": "2026-12-14T04:33:33.216Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -1286,8 +1286,15 @@
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-14T04:31:20.149Z",
+      "fetchedAt": "2026-12-14T04:33:35.853Z",
       "commits": [
+        {
+          "shortSha": "4abe4de",
+          "message": "docs: add test plan (#5)",
+          "author": "bensanders14",
+          "date": "2026-12-14T04:31:59Z",
+          "url": "https://github.com/bensanders14/World/commit/4abe4de997956c1d314f8dc1220b283c1b7b5d2d"
+        },
         {
           "shortSha": "7702c6b",
           "message": "Merge pull request #3 from bensanders14/ops-desktop-widget",
@@ -1339,6 +1346,19 @@
         }
       ],
       "pullRequests": [
+        {
+          "number": 5,
+          "title": "docs: add test plan",
+          "state": "merged",
+          "draft": false,
+          "author": "bensanders14",
+          "headRef": "docs/test-plan",
+          "baseRef": "main",
+          "createdAt": "2026-12-14T04:31:45Z",
+          "updatedAt": "2026-12-14T04:31:59Z",
+          "mergedAt": "2026-12-14T04:31:59Z",
+          "url": "https://github.com/bensanders14/World/pull/5"
+        },
         {
           "number": 2,
           "title": "Milestone 1: civilization detail view",
@@ -1399,8 +1419,13 @@
           "protected": false
         },
         {
+          "name": "docs/test-plan",
+          "sha": "6edeb34",
+          "protected": false
+        },
+        {
           "name": "main",
-          "sha": "7702c6b",
+          "sha": "4abe4de",
           "protected": false
         },
         {
