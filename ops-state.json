@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-14T06:04:38.982Z",
+  "generatedAt": "2026-12-14T06:06:39.056Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-14T06:02:40.501Z",
+      "lastPublishedAt": "2026-12-14T06:04:40.965Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 22.1,
+    "cpuAvgPercent": 13.6,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 2563,
+    "availableMemoryMb": 3157,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-14T06:04:34.258Z",
+    "sampledAt": "2026-12-14T06:06:34.467Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-14T05:50:36.286Z",
-    "lastTickAt": "2026-12-14T06:04:37.818Z",
-    "ticks": 29,
+    "lastTickAt": "2026-12-14T06:06:37.848Z",
+    "ticks": 33,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-14T06:04:40.966Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-14T06:02:40.506Z",
         "level": "info",
@@ -136,12 +142,6 @@
       },
       {
         "at": "2026-12-14T05:38:32.741Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
-      },
-      {
-        "at": "2026-12-14T05:36:32.368Z",
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
@@ -240,16 +240,16 @@
       "enabled": true,
       "status": "ready",
       "health": "ready",
-      "maxUsedPercent": 67,
-      "headroomPercent": 33,
+      "maxUsedPercent": 71,
+      "headroomPercent": 29,
       "activeRunCount": 1,
       "windows": [
         {
           "id": "weekly",
           "kind": "weekly",
           "label": "Weekly (7d)",
-          "usedPercent": 19,
-          "remainingPercent": 81,
+          "usedPercent": 20,
+          "remainingPercent": 80,
           "windowDurationMins": 10080,
           "resetsAt": "2026-12-20T18:58:45Z"
         },
@@ -257,14 +257,14 @@
           "id": "five_hour",
           "kind": "session",
           "label": "Session (5h)",
-          "usedPercent": 67,
-          "remainingPercent": 33,
+          "usedPercent": 71,
+          "remainingPercent": 29,
           "windowDurationMins": 300,
           "resetsAt": "2026-12-14T09:35:32Z"
         }
       ],
       "nextResetAt": "2026-12-14T09:35:32Z",
-      "checkedAt": "2026-12-14T06:03:39.585Z",
+      "checkedAt": "2026-12-14T06:05:39.404Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -981,7 +981,7 @@
         "branch": "test/smoke-extended",
         "worktreePath": "isolated",
         "isSubagent": false,
-        "updatedAt": "2026-12-14T06:04:34.334Z"
+        "updatedAt": "2026-12-14T06:06:28.000Z"
       },
       {
         "threadId": "mcp:launch:832dd0e05bfe5b54422cdd46da5ee764689ca94163ca28004c60c056e2a24ded",
@@ -1373,49 +1373,54 @@
         "path": "worktree #3"
       },
       {
+        "branch": "fix/loire-geometry",
+        "head": "566c444",
+        "path": "worktree #4"
+      },
+      {
         "branch": "milestone-1-detail-view",
         "head": "a9da6fb",
-        "path": "worktree #4"
+        "path": "worktree #5"
       },
       {
         "branch": "test/smoke-ci",
         "head": "41f3f8b",
-        "path": "worktree #5"
+        "path": "worktree #6"
       },
       {
         "branch": "test/smoke-extended",
         "head": "50f3bc1",
-        "path": "worktree #6"
+        "path": "worktree #7"
       },
       {
         "branch": "fix/chronology-sources",
         "head": "0b93a15",
-        "path": "worktree #7"
+        "path": "worktree #8"
       },
       {
         "branch": "docs/test-plan",
         "head": "6edeb34",
-        "path": "worktree #8"
+        "path": "worktree #9"
       },
       {
         "branch": "test/unit-core",
         "head": "dfe6e97",
-        "path": "worktree #9"
+        "path": "worktree #10"
       },
       {
         "branch": "ops-desktop-widget",
         "head": "595b436",
-        "path": "worktree #10"
+        "path": "worktree #11"
       },
       {
         "branch": "ops-widget-expanded-view",
         "head": "8b4ab0b",
-        "path": "worktree #11"
+        "path": "worktree #12"
       }
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-14T06:02:39.488Z",
+      "fetchedAt": "2026-12-14T06:04:39.531Z",
       "commits": [
         {
           "shortSha": "566c444",
