@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-14T05:12:27.448Z",
+  "generatedAt": "2026-12-14T05:14:27.566Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-14T05:10:28.755Z",
+      "lastPublishedAt": "2026-12-14T05:12:28.903Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 18.6,
+    "cpuAvgPercent": 19.2,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 2345,
+    "availableMemoryMb": 2077,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-14T05:12:23.783Z",
+    "sampledAt": "2026-12-14T05:14:23.987Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-14T04:50:24.408Z",
-    "lastTickAt": "2026-12-14T05:12:26.790Z",
-    "ticks": 45,
+    "lastTickAt": "2026-12-14T05:14:27.006Z",
+    "ticks": 49,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-14T05:12:28.904Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-14T05:10:28.756Z",
         "level": "info",
@@ -139,12 +145,6 @@
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
-      },
-      {
-        "at": "2026-12-14T04:41:48.048Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
       }
     ]
   },
@@ -156,16 +156,16 @@
       "enabled": true,
       "status": "ready",
       "health": "ready",
-      "maxUsedPercent": 19,
-      "headroomPercent": 81,
+      "maxUsedPercent": 20,
+      "headroomPercent": 80,
       "activeRunCount": 0,
       "windows": [
         {
           "id": "primary",
           "kind": "session",
           "label": "Session",
-          "usedPercent": 19,
-          "remainingPercent": 81,
+          "usedPercent": 20,
+          "remainingPercent": 80,
           "windowDurationMins": 300,
           "resetsAt": "2026-12-14T07:58:28.000Z"
         },
@@ -180,7 +180,7 @@
         }
       ],
       "nextResetAt": "2026-12-14T07:58:28.000Z",
-      "checkedAt": "2026-12-14T05:10:15.867Z",
+      "checkedAt": "2026-12-14T05:14:14.186Z",
       "allowedModels": [
         "gpt-6.3-astra",
         "gpt-6.2-sol",
@@ -248,8 +248,8 @@
           "id": "weekly",
           "kind": "weekly",
           "label": "Weekly (7d)",
-          "usedPercent": 10,
-          "remainingPercent": 90,
+          "usedPercent": 9,
+          "remainingPercent": 91,
           "windowDurationMins": 10080,
           "resetsAt": "2026-12-20T18:58:45Z"
         },
@@ -264,7 +264,7 @@
         }
       ],
       "nextResetAt": "2026-12-14T09:35:32Z",
-      "checkedAt": "2026-12-14T05:12:15.993Z",
+      "checkedAt": "2026-12-14T05:14:10.169Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -332,7 +332,7 @@
       "options": {
         "reasoningEffort": "medium"
       },
-      "headroomPercent": 81,
+      "headroomPercent": 80,
       "routing": {
         "category": "planning",
         "mode": "consensus",
@@ -346,7 +346,7 @@
       "options": {
         "reasoningEffort": "medium"
       },
-      "headroomPercent": 81,
+      "headroomPercent": 80,
       "routing": {
         "category": "feature_build",
         "mode": "single",
@@ -360,7 +360,7 @@
       "options": {
         "reasoningEffort": "medium"
       },
-      "headroomPercent": 81,
+      "headroomPercent": 80,
       "routing": {
         "category": "small_fix",
         "mode": "single",
@@ -374,7 +374,7 @@
       "options": {
         "reasoningEffort": "medium"
       },
-      "headroomPercent": 81,
+      "headroomPercent": 80,
       "routing": {
         "category": "data_research",
         "mode": "single",
@@ -388,7 +388,7 @@
       "options": {
         "reasoningEffort": "medium"
       },
-      "headroomPercent": 81,
+      "headroomPercent": 80,
       "routing": {
         "category": "review_audit",
         "mode": "consensus",
@@ -970,6 +970,20 @@
     },
     "threads": [
       {
+        "threadId": "mcp:launch:bae4b4153232f1527d91d0dbc5baf68b9618abd37390fcc25f641be1c3f1171f",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:launch:bae4b4153232f1527d91d0dbc5baf68b9618abd37390fcc25f641be1c3f1171f",
+        "projectTitle": "World",
+        "title": "World W-008: review of node unit tests (Codex reviewer)",
+        "providerInstanceId": "codex",
+        "model": "gpt-6.2-sol",
+        "status": "completed",
+        "runCount": 1,
+        "branch": "test/unit-core",
+        "worktreePath": "isolated",
+        "isSubagent": false,
+        "updatedAt": "2026-12-14T05:14:22.254Z"
+      },
+      {
         "threadId": "mcp:launch:1d6b951e37ac4e7dc6e1f7acc2739d8549d9c54e7fc0cbb1e02927d36cbaf0a4",
         "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:launch:1d6b951e37ac4e7dc6e1f7acc2739d8549d9c54e7fc0cbb1e02927d36cbaf0a4",
         "projectTitle": "World",
@@ -981,7 +995,7 @@
         "branch": "test/unit-core",
         "worktreePath": "isolated",
         "isSubagent": false,
-        "updatedAt": "2026-12-14T05:12:26.900Z"
+        "updatedAt": "2026-12-14T05:12:26.928Z"
       },
       {
         "threadId": "mcp:launch:50d8d1c3bdb702afcbb49380fd1a4566bc3bf430b3eb7d47ecc49cd9074352e0",
@@ -1234,20 +1248,6 @@
         "worktreePath": null,
         "isSubagent": false,
         "updatedAt": "2026-12-13T19:12:59.414Z"
-      },
-      {
-        "threadId": "mcp:launch:8604514f403bd89b24b1d9d5948c8c37dd4749cedebf7078b6708ecbcfe8badb",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:launch:8604514f403bd89b24b1d9d5948c8c37dd4749cedebf7078b6708ecbcfe8badb",
-        "projectTitle": "World",
-        "title": "Read-only World review (grok-4.7)",
-        "providerInstanceId": "cursor",
-        "model": "grok-4.7",
-        "status": "completed",
-        "runCount": 1,
-        "branch": "backup/2026-12-13",
-        "worktreePath": null,
-        "isSubagent": false,
-        "updatedAt": "2026-12-13T19:01:27.675Z"
       }
     ],
     "scheduledTasks": [
@@ -1400,8 +1400,15 @@
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-14T05:12:15.854Z",
+      "fetchedAt": "2026-12-14T05:13:46.002Z",
       "commits": [
+        {
+          "shortSha": "ff4f45e",
+          "message": "test: Playwright smoke suite + CI (#6)",
+          "author": "bensanders14",
+          "date": "2026-12-14T05:13:01Z",
+          "url": "https://github.com/bensanders14/World/commit/ff4f45e643c61cd337eaa5c00322e8c5b0c93c44"
+        },
         {
           "shortSha": "875d80f",
           "message": "Milestone 1: civilization detail view (#2)",
@@ -1470,14 +1477,14 @@
         {
           "number": 6,
           "title": "test: Playwright smoke suite + CI",
-          "state": "open",
+          "state": "merged",
           "draft": false,
           "author": "bensanders14",
           "headRef": "test/smoke-ci",
           "baseRef": "main",
           "createdAt": "2026-12-14T04:58:39Z",
-          "updatedAt": "2026-12-14T05:09:51Z",
-          "mergedAt": null,
+          "updatedAt": "2026-12-14T05:13:02Z",
+          "mergedAt": "2026-12-14T05:13:01Z",
           "url": "https://github.com/bensanders14/World/pull/6"
         },
         {
@@ -1559,7 +1566,7 @@
         },
         {
           "name": "main",
-          "sha": "875d80f",
+          "sha": "ff4f45e",
           "protected": false
         },
         {
