@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-14T05:06:26.567Z",
+  "generatedAt": "2026-12-14T05:08:27.113Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,31 +31,39 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-14T05:04:27.960Z",
+      "lastPublishedAt": "2026-12-14T05:06:28.031Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 37.4,
+    "cpuAvgPercent": 59.8,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 1429,
+    "availableMemoryMb": 953,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-14T05:06:23.178Z",
+    "sampledAt": "2026-12-14T05:08:23.370Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
-    "guardOk": true,
-    "guardReasons": []
+    "guardOk": false,
+    "guardReasons": [
+      "available RAM 953 MB is below 1024 MB"
+    ]
   },
   "watchdog": {
     "startedAt": "2026-12-14T04:50:24.408Z",
-    "lastTickAt": "2026-12-14T05:06:25.924Z",
-    "ticks": 33,
+    "lastTickAt": "2026-12-14T05:08:26.247Z",
+    "ticks": 37,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-14T05:06:28.032Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-14T05:04:27.960Z",
         "level": "info",
@@ -136,12 +144,6 @@
       },
       {
         "at": "2026-12-14T04:37:47.851Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
-      },
-      {
-        "at": "2026-12-14T04:35:47.772Z",
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
@@ -240,16 +242,16 @@
       "enabled": true,
       "status": "ready",
       "health": "ready",
-      "maxUsedPercent": 28,
-      "headroomPercent": 72,
+      "maxUsedPercent": 30,
+      "headroomPercent": 70,
       "activeRunCount": 1,
       "windows": [
         {
           "id": "weekly",
           "kind": "weekly",
           "label": "Weekly (7d)",
-          "usedPercent": 8,
-          "remainingPercent": 92,
+          "usedPercent": 9,
+          "remainingPercent": 91,
           "windowDurationMins": 10080,
           "resetsAt": "2026-12-20T18:58:45Z"
         },
@@ -257,14 +259,14 @@
           "id": "five_hour",
           "kind": "session",
           "label": "Session (5h)",
-          "usedPercent": 28,
-          "remainingPercent": 72,
+          "usedPercent": 30,
+          "remainingPercent": 70,
           "windowDurationMins": 300,
           "resetsAt": "2026-12-14T09:35:32Z"
         }
       ],
       "nextResetAt": "2026-12-14T09:35:32Z",
-      "checkedAt": "2026-12-14T05:05:36.071Z",
+      "checkedAt": "2026-12-14T05:07:30.282Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -970,18 +972,32 @@
     },
     "threads": [
       {
+        "threadId": "mcp:launch:1d6b951e37ac4e7dc6e1f7acc2739d8549d9c54e7fc0cbb1e02927d36cbaf0a4",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:launch:1d6b951e37ac4e7dc6e1f7acc2739d8549d9c54e7fc0cbb1e02927d36cbaf0a4",
+        "projectTitle": "World",
+        "title": "World W-008: node unit tests (Neon builder)",
+        "providerInstanceId": "antigravity",
+        "model": "gemini-4-neon",
+        "status": "running",
+        "runCount": 1,
+        "branch": "test/unit-core",
+        "worktreePath": "isolated",
+        "isSubagent": false,
+        "updatedAt": "2026-12-14T05:08:24.534Z"
+      },
+      {
         "threadId": "mcp:launch:17eff3e2d97b1f4647a5879170f8529315413cbafc42a84b48b3a06921173c9c",
         "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:launch:17eff3e2d97b1f4647a5879170f8529315413cbafc42a84b48b3a06921173c9c",
         "projectTitle": "World",
         "title": "World: Playwright smoke suite + CI (Neon builder)",
         "providerInstanceId": "antigravity",
         "model": "gemini-4-neon",
-        "status": "running",
+        "status": "completed",
         "runCount": 7,
         "branch": "test/smoke-ci",
         "worktreePath": "isolated",
         "isSubagent": false,
-        "updatedAt": "2026-12-14T05:06:24.763Z"
+        "updatedAt": "2026-12-14T05:07:40.459Z"
       },
       {
         "threadId": "mcp:launch:50d8d1c3bdb702afcbb49380fd1a4566bc3bf430b3eb7d47ecc49cd9074352e0",
@@ -1234,20 +1250,6 @@
         "worktreePath": null,
         "isSubagent": false,
         "updatedAt": "2026-12-13T19:01:27.675Z"
-      },
-      {
-        "threadId": "1c95830a-81f5-432b-aac2-c8d6ab6b54ba",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/1c95830a-81f5-432b-aac2-c8d6ab6b54ba",
-        "projectTitle": "World",
-        "title": "Set Up Claude Login for T3",
-        "providerInstanceId": "cursor",
-        "model": "default",
-        "status": "completed",
-        "runCount": 9,
-        "branch": "main",
-        "worktreePath": null,
-        "isSubagent": false,
-        "updatedAt": "2026-12-13T18:30:47.011Z"
       }
     ],
     "scheduledTasks": [
@@ -1400,7 +1402,7 @@
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-14T05:06:15.001Z",
+      "fetchedAt": "2026-12-14T05:07:45.160Z",
       "commits": [
         {
           "shortSha": "875d80f",
