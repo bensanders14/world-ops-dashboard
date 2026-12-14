@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-14T05:56:38.813Z",
+  "generatedAt": "2026-12-14T05:58:39.081Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-14T05:54:43.021Z",
+      "lastPublishedAt": "2026-12-14T05:56:40.728Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 6.8,
+    "cpuAvgPercent": 9.7,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 3911,
+    "availableMemoryMb": 4078,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-14T05:56:37.438Z",
+    "sampledAt": "2026-12-14T05:58:37.619Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-14T05:50:36.286Z",
-    "lastTickAt": "2026-12-14T05:56:37.659Z",
-    "ticks": 13,
+    "lastTickAt": "2026-12-14T05:58:37.700Z",
+    "ticks": 17,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-14T05:56:40.729Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-14T05:54:43.023Z",
         "level": "info",
@@ -136,12 +142,6 @@
       },
       {
         "at": "2026-12-14T05:30:31.589Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
-      },
-      {
-        "at": "2026-12-14T05:28:31.374Z",
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
@@ -264,7 +264,7 @@
         }
       ],
       "nextResetAt": "2026-12-14T09:35:32Z",
-      "checkedAt": "2026-12-14T05:55:39.181Z",
+      "checkedAt": "2026-12-14T05:57:39.172Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -1415,7 +1415,7 @@
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-14T05:54:42.081Z",
+      "fetchedAt": "2026-12-14T05:56:39.312Z",
       "commits": [
         {
           "shortSha": "665e56d",
@@ -1503,6 +1503,19 @@
         }
       ],
       "pullRequests": [
+        {
+          "number": 10,
+          "title": "fix: link chronology sources and list them in the Sources drawer (W-068)",
+          "state": "open",
+          "draft": false,
+          "author": "bensanders14",
+          "headRef": "fix/chronology-sources",
+          "baseRef": "main",
+          "createdAt": "2026-12-14T05:55:27Z",
+          "updatedAt": "2026-12-14T05:55:27Z",
+          "mergedAt": null,
+          "url": "https://github.com/bensanders14/World/pull/10"
+        },
         {
           "number": 9,
           "title": "test(e2e): extend smoke suite (touch preview, reduced motion, 360x740, search, layer persistence)",
@@ -1630,6 +1643,11 @@
         {
           "name": "docs/test-plan",
           "sha": "6edeb34",
+          "protected": false
+        },
+        {
+          "name": "fix/chronology-sources",
+          "sha": "0b93a15",
           "protected": false
         },
         {
