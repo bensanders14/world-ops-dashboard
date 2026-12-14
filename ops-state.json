@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-14T13:28:15.784Z",
+  "generatedAt": "2026-12-14T13:30:16.211Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-14T13:26:17.479Z",
+      "lastPublishedAt": "2026-12-14T13:28:17.565Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 44.6,
+    "cpuAvgPercent": 59,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 3564,
+    "availableMemoryMb": 2497,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-14T13:28:12.236Z",
+    "sampledAt": "2026-12-14T13:30:12.491Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-14T13:04:12.080Z",
-    "lastTickAt": "2026-12-14T13:28:15.194Z",
-    "ticks": 49,
+    "lastTickAt": "2026-12-14T13:30:15.511Z",
+    "ticks": 53,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-14T13:28:17.566Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-14T13:26:17.480Z",
         "level": "info",
@@ -136,12 +142,6 @@
       },
       {
         "at": "2026-12-14T13:00:47.383Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
-      },
-      {
-        "at": "2026-12-14T12:58:45.659Z",
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
@@ -240,16 +240,16 @@
       "enabled": true,
       "status": "ready",
       "health": "ready",
-      "maxUsedPercent": 82,
-      "headroomPercent": 18,
-      "activeRunCount": 1,
+      "maxUsedPercent": 83,
+      "headroomPercent": 17,
+      "activeRunCount": 0,
       "windows": [
         {
           "id": "weekly",
           "kind": "weekly",
           "label": "Weekly (7d)",
-          "usedPercent": 47,
-          "remainingPercent": 53,
+          "usedPercent": 48,
+          "remainingPercent": 52,
           "windowDurationMins": 10080,
           "resetsAt": "2026-12-20T18:58:45Z"
         },
@@ -257,14 +257,14 @@
           "id": "five_hour",
           "kind": "session",
           "label": "Session (5h)",
-          "usedPercent": 82,
-          "remainingPercent": 18,
+          "usedPercent": 83,
+          "remainingPercent": 17,
           "windowDurationMins": 300,
           "resetsAt": "2026-12-14T14:35:32Z"
         }
       ],
       "nextResetAt": "2026-12-14T14:35:32Z",
-      "checkedAt": "2026-12-14T13:27:58.561Z",
+      "checkedAt": "2026-12-14T13:29:52.832Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -2479,18 +2479,32 @@
     },
     "threads": [
       {
+        "threadId": "mcp:launch:59f2cc80c277fe566aa0d7823f5768a2272fc27af388ad400f95ef03c2b35d2b",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:launch:59f2cc80c277fe566aa0d7823f5768a2272fc27af388ad400f95ef03c2b35d2b",
+        "projectTitle": "World",
+        "title": "W-065 review round 3 – Opus reviewer",
+        "providerInstanceId": "claudeAgent",
+        "model": "claude-opus-5-5",
+        "status": "completed",
+        "runCount": 1,
+        "branch": "fix/landmark-click-keeps-place",
+        "worktreePath": "isolated",
+        "isSubagent": false,
+        "updatedAt": "2026-12-14T13:30:08.333Z"
+      },
+      {
         "threadId": "mcp:launch:261975b1b3f3397c38bb6841f58ec4363d91547df5b09e373b5596dc1df12d5c",
         "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:launch:261975b1b3f3397c38bb6841f58ec4363d91547df5b09e373b5596dc1df12d5c",
         "projectTitle": "World",
         "title": "W-065 landmark click keeps place – Neon builder",
         "providerInstanceId": "antigravity",
         "model": "gemini-4-neon",
-        "status": "running",
+        "status": "completed",
         "runCount": 4,
         "branch": "fix/landmark-click-keeps-place",
         "worktreePath": "isolated",
         "isSubagent": false,
-        "updatedAt": "2026-12-14T13:28:10.515Z"
+        "updatedAt": "2026-12-14T13:28:40.218Z"
       },
       {
         "threadId": "mcp:5011f1aa-cbf7-4eb3-89b9-c1ee8ee39553",
@@ -2743,20 +2757,6 @@
         "worktreePath": "isolated",
         "isSubagent": false,
         "updatedAt": "2026-12-14T08:05:10.517Z"
-      },
-      {
-        "threadId": "mcp:launch:c1a2715ba070f2fa39d3b18ae4ca34b3dcfda5c774f3a8bc6aab37d1fb4bf1e3",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:launch:c1a2715ba070f2fa39d3b18ae4ca34b3dcfda5c774f3a8bc6aab37d1fb4bf1e3",
-        "projectTitle": "World",
-        "title": "W-006 Grok builder (takeover from Neon quota): PR template + AGENTS.md rule",
-        "providerInstanceId": "cursor",
-        "model": "grok-4.7",
-        "status": "completed",
-        "runCount": 1,
-        "branch": "docs/pr-template",
-        "worktreePath": "isolated",
-        "isSubagent": false,
-        "updatedAt": "2026-12-14T08:04:34.259Z"
       }
     ],
     "scheduledTasks": [
@@ -2898,7 +2898,7 @@
       },
       {
         "branch": "fix/landmark-click-keeps-place",
-        "head": "4762665",
+        "head": "d1250c5",
         "path": "worktree #7"
       },
       {
@@ -2994,7 +2994,7 @@
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-14T13:27:40.301Z",
+      "fetchedAt": "2026-12-14T13:29:55.649Z",
       "commits": [
         {
           "shortSha": "1937de4",
