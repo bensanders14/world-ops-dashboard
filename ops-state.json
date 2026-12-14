@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-14T03:29:44.750Z",
+  "generatedAt": "2026-12-14T03:31:45.785Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": null,
+      "lastPublishedAt": "2026-12-14T03:29:46.230Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": null,
-    "cpuWindowSeconds": 0,
-    "availableMemoryMb": 3154,
+    "cpuAvgPercent": 4.8,
+    "cpuWindowSeconds": 45,
+    "availableMemoryMb": 3082,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-14T03:29:44.201Z",
+    "sampledAt": "2026-12-14T03:31:44.398Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-14T03:29:43.660Z",
-    "lastTickAt": "2026-12-14T03:29:44.210Z",
-    "ticks": 1,
+    "lastTickAt": "2026-12-14T03:31:44.787Z",
+    "ticks": 5,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-14T03:29:46.231Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-14T03:25:18.622Z",
         "level": "info",
@@ -139,12 +145,6 @@
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
-      },
-      {
-        "at": "2026-12-14T01:31:41.783Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
       }
     ]
   },
@@ -156,16 +156,16 @@
       "enabled": true,
       "status": "ready",
       "health": "ready",
-      "maxUsedPercent": 7,
-      "headroomPercent": 93,
+      "maxUsedPercent": 8,
+      "headroomPercent": 92,
       "activeRunCount": 0,
       "windows": [
         {
           "id": "primary",
           "kind": "session",
           "label": "Session",
-          "usedPercent": 7,
-          "remainingPercent": 93,
+          "usedPercent": 8,
+          "remainingPercent": 92,
           "windowDurationMins": 300,
           "resetsAt": "2026-12-14T07:58:28.000Z"
         },
@@ -180,7 +180,7 @@
         }
       ],
       "nextResetAt": "2026-12-14T07:58:28.000Z",
-      "checkedAt": "2026-12-14T03:04:39.813Z",
+      "checkedAt": "2026-12-14T03:30:33.490Z",
       "allowedModels": [
         "gpt-6.3-astra",
         "gpt-6.2-sol",
@@ -198,31 +198,31 @@
       "enabled": true,
       "status": "ready",
       "health": "ready",
-      "maxUsedPercent": 0,
-      "headroomPercent": 100,
+      "maxUsedPercent": 20,
+      "headroomPercent": 80,
       "activeRunCount": 1,
       "windows": [
         {
           "id": "five_hour",
           "kind": "session",
           "label": "Session",
-          "usedPercent": 0,
-          "remainingPercent": 100,
+          "usedPercent": 20,
+          "remainingPercent": 80,
           "windowDurationMins": 300,
-          "resetsAt": null
+          "resetsAt": "2026-12-14T08:00:00.071Z"
         },
         {
           "id": "seven_day",
           "kind": "weekly",
           "label": "Weekly",
-          "usedPercent": 0,
-          "remainingPercent": 100,
+          "usedPercent": 3,
+          "remainingPercent": 97,
           "windowDurationMins": 10080,
-          "resetsAt": "2026-12-19T22:00:00.000Z"
+          "resetsAt": "2026-12-19T22:00:00.071Z"
         }
       ],
-      "nextResetAt": "2026-12-19T22:00:00.000Z",
-      "checkedAt": "2026-12-14T03:00:23.688Z",
+      "nextResetAt": "2026-12-14T08:00:00.071Z",
+      "checkedAt": "2026-12-14T03:30:24.363Z",
       "allowedModels": [
         "claude-opus-5-5",
         "claude-sonnet-5-5",
@@ -240,12 +240,31 @@
       "enabled": true,
       "status": "ready",
       "health": "ready",
-      "maxUsedPercent": 0,
-      "headroomPercent": 100,
+      "maxUsedPercent": 1,
+      "headroomPercent": 99,
       "activeRunCount": 0,
-      "windows": [],
-      "nextResetAt": null,
-      "checkedAt": "2026-12-14T03:00:19.790Z",
+      "windows": [
+        {
+          "id": "weekly",
+          "kind": "weekly",
+          "label": "Weekly (7d)",
+          "usedPercent": 1,
+          "remainingPercent": 99,
+          "windowDurationMins": 10080,
+          "resetsAt": "2026-12-20T18:58:45Z"
+        },
+        {
+          "id": "five_hour",
+          "kind": "session",
+          "label": "Session (5h)",
+          "usedPercent": 0,
+          "remainingPercent": 100,
+          "windowDurationMins": 300,
+          "resetsAt": "2026-12-14T08:30:46Z"
+        }
+      ],
+      "nextResetAt": "2026-12-14T08:30:46Z",
+      "checkedAt": "2026-12-14T03:30:46.344Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -266,16 +285,16 @@
       "enabled": true,
       "status": "ready",
       "health": "ready",
-      "maxUsedPercent": 28.6,
-      "headroomPercent": 71.4,
+      "maxUsedPercent": 33.9,
+      "headroomPercent": 66.1,
       "activeRunCount": 0,
       "windows": [
         {
           "id": "autoPercentUsed",
           "kind": "monthly",
           "label": "Cursor Models",
-          "usedPercent": 28.6,
-          "remainingPercent": 71.4,
+          "usedPercent": 33.9,
+          "remainingPercent": 66.1,
           "windowDurationMins": 10080,
           "resetsAt": "2026-12-20T17:29:29.764Z"
         },
@@ -283,14 +302,14 @@
           "id": "totalPercentUsed",
           "kind": "monthly",
           "label": "Overall",
-          "usedPercent": 28.6,
-          "remainingPercent": 71.4,
+          "usedPercent": 33.9,
+          "remainingPercent": 66.1,
           "windowDurationMins": 10080,
           "resetsAt": "2026-12-20T17:29:29.764Z"
         }
       ],
       "nextResetAt": "2026-12-20T17:29:29.764Z",
-      "checkedAt": "2026-12-14T03:00:24.961Z",
+      "checkedAt": "2026-12-14T03:30:27.147Z",
       "allowedModels": [
         "default",
         "grok-4.7",
@@ -313,7 +332,7 @@
       "options": {
         "reasoningEffort": "medium"
       },
-      "headroomPercent": 93,
+      "headroomPercent": 92,
       "routing": {
         "category": "planning",
         "mode": "consensus",
@@ -327,7 +346,7 @@
       "options": {
         "reasoningEffort": "medium"
       },
-      "headroomPercent": 93,
+      "headroomPercent": 92,
       "routing": {
         "category": "feature_build",
         "mode": "single",
@@ -341,7 +360,7 @@
       "options": {
         "reasoningEffort": "medium"
       },
-      "headroomPercent": 93,
+      "headroomPercent": 92,
       "routing": {
         "category": "small_fix",
         "mode": "single",
@@ -355,7 +374,7 @@
       "options": {
         "reasoningEffort": "medium"
       },
-      "headroomPercent": 93,
+      "headroomPercent": 92,
       "routing": {
         "category": "data_research",
         "mode": "single",
@@ -369,7 +388,7 @@
       "options": {
         "reasoningEffort": "medium"
       },
-      "headroomPercent": 93,
+      "headroomPercent": 92,
       "routing": {
         "category": "review_audit",
         "mode": "consensus",
@@ -961,7 +980,7 @@
         "branch": "ops-desktop-widget",
         "worktreePath": "isolated",
         "isSubagent": false,
-        "updatedAt": "2026-12-14T03:29:42.767Z"
+        "updatedAt": "2026-12-14T03:31:00.315Z"
       },
       {
         "threadId": "mcp:launch:de5ff749f36d77612bda07e26461530c8a208c0682a647f076634d7bff52c6d5",
@@ -1242,26 +1261,99 @@
       }
     ],
     "github": {
-      "connected": false,
-      "fetchedAt": null,
+      "connected": true,
+      "fetchedAt": "2026-12-14T03:29:45.192Z",
       "commits": [
         {
-          "shortSha": "67eddd1",
-          "message": "Backup World atlas, ops dashboard, and tooling (2026-12-13)",
+          "shortSha": "948a45e",
+          "message": "Merge pull request #1 from bensanders14/world-import",
           "author": "bensanders14",
-          "date": "2026-12-13T12:43:13-06:00",
-          "url": "https://github.com/bensanders14/World/commit/67eddd1e6d32d66faac06a5c5f2e9a4f2f335020"
+          "date": "2026-12-13T20:03:51Z",
+          "url": "https://github.com/bensanders14/World/commit/948a45e8dfef68449b36301b532afe537501da98"
+        },
+        {
+          "shortSha": "7527654",
+          "message": "Import World atlas, ops dashboard, and tooling from backup/2026-12-13; store terrain-world.pmtiles in Git LFS",
+          "author": "bensanders14",
+          "date": "2026-12-13T20:02:22Z",
+          "url": "https://github.com/bensanders14/World/commit/752765431bfbbd9126120d1e9d4eb92a92a4b144"
         },
         {
           "shortSha": "53c10f7",
           "message": "Initial commit",
           "author": "bensanders14",
-          "date": "2026-11-22T13:21:12-06:00",
+          "date": "2026-11-22T19:21:12Z",
           "url": "https://github.com/bensanders14/World/commit/53c10f71f53f0231aa0bdcf737666ec43829fffa"
         }
       ],
-      "pullRequests": [],
-      "branches": []
+      "pullRequests": [
+        {
+          "number": 3,
+          "title": "ops: add Windows desktop status widget for the ops dashboard",
+          "state": "open",
+          "draft": false,
+          "author": "bensanders14",
+          "headRef": "ops-desktop-widget",
+          "baseRef": "main",
+          "createdAt": "2026-12-14T03:22:41Z",
+          "updatedAt": "2026-12-14T03:22:41Z",
+          "mergedAt": null,
+          "url": "https://github.com/bensanders14/World/pull/3"
+        },
+        {
+          "number": 2,
+          "title": "Milestone 1: civilization detail view",
+          "state": "open",
+          "draft": false,
+          "author": "bensanders14",
+          "headRef": "milestone-1-detail-view",
+          "baseRef": "main",
+          "createdAt": "2026-12-13T21:03:51Z",
+          "updatedAt": "2026-12-14T03:07:29Z",
+          "mergedAt": null,
+          "url": "https://github.com/bensanders14/World/pull/2"
+        },
+        {
+          "number": 1,
+          "title": "Import World atlas, ops dashboard, and tooling; terrain file in Git LFS",
+          "state": "merged",
+          "draft": false,
+          "author": "bensanders14",
+          "headRef": "world-import",
+          "baseRef": "main",
+          "createdAt": "2026-12-13T20:03:45Z",
+          "updatedAt": "2026-12-13T20:03:52Z",
+          "mergedAt": "2026-12-13T20:03:52Z",
+          "url": "https://github.com/bensanders14/World/pull/1"
+        }
+      ],
+      "branches": [
+        {
+          "name": "backup/2026-12-13",
+          "sha": "67eddd1",
+          "protected": false
+        },
+        {
+          "name": "main",
+          "sha": "948a45e",
+          "protected": false
+        },
+        {
+          "name": "milestone-1-detail-view",
+          "sha": "9a97f7c",
+          "protected": false
+        },
+        {
+          "name": "ops-desktop-widget",
+          "sha": "bc445ca",
+          "protected": false
+        },
+        {
+          "name": "world-import",
+          "sha": "7527654",
+          "protected": false
+        }
+      ]
     }
   }
 }
