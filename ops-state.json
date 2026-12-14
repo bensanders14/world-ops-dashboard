@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-14T04:47:57.247Z",
+  "generatedAt": "2026-12-14T04:50:25.671Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-14T04:45:59.028Z",
+      "lastPublishedAt": null,
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 10.5,
-    "cpuWindowSeconds": 45,
-    "availableMemoryMb": 3796,
+    "cpuAvgPercent": null,
+    "cpuWindowSeconds": 0,
+    "availableMemoryMb": 3735,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-14T04:47:53.373Z",
+    "sampledAt": "2026-12-14T04:50:25.046Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -49,13 +49,19 @@
     "guardReasons": []
   },
   "watchdog": {
-    "startedAt": "2026-12-14T04:29:44.418Z",
-    "lastTickAt": "2026-12-14T04:47:56.601Z",
-    "ticks": 37,
+    "startedAt": "2026-12-14T04:50:24.408Z",
+    "lastTickAt": "2026-12-14T04:50:25.056Z",
+    "ticks": 1,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-14T04:47:59.494Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-14T04:45:59.028Z",
         "level": "info",
@@ -139,12 +145,6 @@
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
-      },
-      {
-        "at": "2026-12-14T04:13:20.140Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
       }
     ]
   },
@@ -158,7 +158,7 @@
       "health": "ready",
       "maxUsedPercent": 16,
       "headroomPercent": 84,
-      "activeRunCount": 1,
+      "activeRunCount": 0,
       "windows": [
         {
           "id": "primary",
@@ -240,31 +240,12 @@
       "enabled": true,
       "status": "ready",
       "health": "ready",
-      "maxUsedPercent": 19,
-      "headroomPercent": 81,
-      "activeRunCount": 0,
-      "windows": [
-        {
-          "id": "weekly",
-          "kind": "weekly",
-          "label": "Weekly (7d)",
-          "usedPercent": 6,
-          "remainingPercent": 94,
-          "windowDurationMins": 10080,
-          "resetsAt": "2026-12-20T18:58:45Z"
-        },
-        {
-          "id": "five_hour",
-          "kind": "session",
-          "label": "Session (5h)",
-          "usedPercent": 19,
-          "remainingPercent": 81,
-          "windowDurationMins": 300,
-          "resetsAt": "2026-12-14T09:35:32Z"
-        }
-      ],
-      "nextResetAt": "2026-12-14T09:35:32Z",
-      "checkedAt": "2026-12-14T04:47:44.083Z",
+      "maxUsedPercent": 0,
+      "headroomPercent": 100,
+      "activeRunCount": 1,
+      "windows": [],
+      "nextResetAt": null,
+      "checkedAt": "2026-12-14T04:48:55.766Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -327,31 +308,31 @@
   ],
   "recommendedTargets": {
     "lead": {
-      "provider": "antigravity",
-      "model": "gemini-4-neon",
+      "provider": "codex",
+      "model": "gpt-6.3-astra",
       "options": {
-        "thought_level": "high"
+        "reasoningEffort": "medium"
       },
-      "headroomPercent": 81,
+      "headroomPercent": 84,
       "routing": {
         "category": "planning",
         "mode": "consensus",
-        "score": 90.6,
-        "reason": "spread: leader busy, idle model within 12 pts"
+        "score": 91.4,
+        "reason": "primary"
       }
     },
     "builder": {
-      "provider": "antigravity",
-      "model": "gemini-4-neon",
+      "provider": "codex",
+      "model": "gpt-6.2-sol",
       "options": {
-        "thought_level": "high"
+        "reasoningEffort": "medium"
       },
-      "headroomPercent": 81,
+      "headroomPercent": 84,
       "routing": {
         "category": "feature_build",
         "mode": "single",
-        "score": 80.9,
-        "reason": "spread: leader busy, idle model within 12 pts"
+        "score": 91.1,
+        "reason": "primary"
       }
     },
     "fast_builder": {
@@ -383,17 +364,17 @@
       }
     },
     "reviewer": {
-      "provider": "antigravity",
-      "model": "gemini-4-neon",
+      "provider": "codex",
+      "model": "gpt-6.2-sol",
       "options": {
-        "thought_level": "high"
+        "reasoningEffort": "medium"
       },
-      "headroomPercent": 81,
+      "headroomPercent": 84,
       "routing": {
         "category": "review_audit",
         "mode": "consensus",
-        "score": 86,
-        "reason": "spread: leader busy, idle model within 12 pts"
+        "score": 92.2,
+        "reason": "primary"
       }
     }
   },
@@ -737,14 +718,14 @@
     },
     "recommendedByCategory": {
       "planning": {
-        "provider": "antigravity",
-        "model": "gemini-4-neon",
-        "reason": "spread: leader busy, idle model within 12 pts"
+        "provider": "codex",
+        "model": "gpt-6.3-astra",
+        "reason": "primary"
       },
       "feature_build": {
-        "provider": "antigravity",
-        "model": "gemini-4-neon",
-        "reason": "spread: leader busy, idle model within 12 pts"
+        "provider": "codex",
+        "model": "gpt-6.2-sol",
+        "reason": "primary"
       },
       "small_fix": {
         "provider": "codex",
@@ -762,9 +743,9 @@
         "reason": "primary"
       },
       "review_audit": {
-        "provider": "antigravity",
-        "model": "gemini-4-neon",
-        "reason": "spread: leader busy, idle model within 12 pts"
+        "provider": "codex",
+        "model": "gpt-6.2-sol",
+        "reason": "primary"
       },
       "tests": {
         "provider": "codex",
@@ -777,9 +758,9 @@
         "reason": "primary"
       },
       "risky_change": {
-        "provider": "antigravity",
-        "model": "gemini-4-carbon",
-        "reason": "spread: leader busy, idle model within 12 pts"
+        "provider": "codex",
+        "model": "gpt-6.3-astra",
+        "reason": "primary"
       }
     },
     "sources": [
@@ -961,6 +942,7 @@
       }
     }
   },
+  "backlog": null,
   "t3": {
     "server": {
       "online": true,
@@ -969,32 +951,46 @@
     },
     "threads": [
       {
-        "threadId": "mcp:launch:50d8d1c3bdb702afcbb49380fd1a4566bc3bf430b3eb7d47ecc49cd9074352e0",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:launch:50d8d1c3bdb702afcbb49380fd1a4566bc3bf430b3eb7d47ecc49cd9074352e0",
-        "projectTitle": "World",
-        "title": "World: review smoke suite + CI (codex)",
-        "providerInstanceId": "codex",
-        "model": "gpt-6.2-sol",
-        "status": "running",
-        "runCount": 1,
-        "branch": "test/smoke-ci",
-        "worktreePath": "isolated",
-        "isSubagent": false,
-        "updatedAt": "2026-12-14T04:47:50.640Z"
-      },
-      {
         "threadId": "mcp:launch:17eff3e2d97b1f4647a5879170f8529315413cbafc42a84b48b3a06921173c9c",
         "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:launch:17eff3e2d97b1f4647a5879170f8529315413cbafc42a84b48b3a06921173c9c",
         "projectTitle": "World",
         "title": "World: Playwright smoke suite + CI (Neon builder)",
         "providerInstanceId": "antigravity",
         "model": "gemini-4-neon",
-        "status": "completed",
-        "runCount": 2,
+        "status": "running",
+        "runCount": 3,
         "branch": "test/smoke-ci",
         "worktreePath": "isolated",
         "isSubagent": false,
-        "updatedAt": "2026-12-14T04:46:22.035Z"
+        "updatedAt": "2026-12-14T04:50:22.257Z"
+      },
+      {
+        "threadId": "mcp:launch:4cc3a24f2370f4ee46928fc723b3f44df455f0643c4c9f47b37b3bf9d98a03cb",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:launch:4cc3a24f2370f4ee46928fc723b3f44df455f0643c4c9f47b37b3bf9d98a03cb",
+        "projectTitle": "World",
+        "title": "PR #2 recheck of a9da6fb (Claude Opus 5.5) - overnight",
+        "providerInstanceId": "claudeAgent",
+        "model": "claude-opus-5-5",
+        "status": "completed",
+        "runCount": 1,
+        "branch": "milestone-1-detail-view",
+        "worktreePath": "isolated",
+        "isSubagent": false,
+        "updatedAt": "2026-12-14T04:49:27.769Z"
+      },
+      {
+        "threadId": "mcp:launch:50d8d1c3bdb702afcbb49380fd1a4566bc3bf430b3eb7d47ecc49cd9074352e0",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:launch:50d8d1c3bdb702afcbb49380fd1a4566bc3bf430b3eb7d47ecc49cd9074352e0",
+        "projectTitle": "World",
+        "title": "World: review smoke suite + CI (codex)",
+        "providerInstanceId": "codex",
+        "model": "gpt-6.2-sol",
+        "status": "completed",
+        "runCount": 1,
+        "branch": "test/smoke-ci",
+        "worktreePath": "isolated",
+        "isSubagent": false,
+        "updatedAt": "2026-12-14T04:48:30.844Z"
       },
       {
         "threadId": "mcp:launch:955ebee2c62a265d0818305e2e1bc5134499322b2381f49ed64cd79b6f434df8",
@@ -1334,7 +1330,7 @@
     "previewUrl": "https://github.com/bensanders14/World-preview",
     "previewLiveUrl": "https://bensanders14.github.io/World-preview/",
     "currentBranch": "backup/2026-12-13",
-    "dirtyCount": 11,
+    "dirtyCount": 12,
     "dirtySample": [],
     "worktrees": [
       {
@@ -1379,170 +1375,26 @@
       }
     ],
     "github": {
-      "connected": true,
-      "fetchedAt": "2026-12-14T04:47:13.752Z",
+      "connected": false,
+      "fetchedAt": null,
       "commits": [
         {
-          "shortSha": "4abe4de",
-          "message": "docs: add test plan (#5)",
+          "shortSha": "67eddd1",
+          "message": "Backup World atlas, ops dashboard, and tooling (2026-12-13)",
           "author": "bensanders14",
-          "date": "2026-12-14T04:31:59Z",
-          "url": "https://github.com/bensanders14/World/commit/4abe4de997956c1d314f8dc1220b283c1b7b5d2d"
-        },
-        {
-          "shortSha": "7702c6b",
-          "message": "Merge pull request #3 from bensanders14/ops-desktop-widget",
-          "author": "bensanders14",
-          "date": "2026-12-14T03:44:53Z",
-          "url": "https://github.com/bensanders14/World/commit/7702c6bd7284a0bc635a3573f6bd2b2a477fc2a8"
-        },
-        {
-          "shortSha": "bc445ca",
-          "message": "docs: document the ops desktop widget with screenshots",
-          "author": "bensanders14",
-          "date": "2026-12-14T03:15:56Z",
-          "url": "https://github.com/bensanders14/World/commit/bc445ca2de3ecb95cb95da0caef27b33d3eedf92"
-        },
-        {
-          "shortSha": "6f31049",
-          "message": "ops: add widget test support (fake dashboard, view-model smoke test)",
-          "author": "bensanders14",
-          "date": "2026-12-14T03:15:56Z",
-          "url": "https://github.com/bensanders14/World/commit/6f310496a6017ec096557bba3cd9bdb46bf0ab78"
-        },
-        {
-          "shortSha": "079ddb6",
-          "message": "ops: add desktop status widget (WinForms, no deps)",
-          "author": "bensanders14",
-          "date": "2026-12-14T03:15:55Z",
-          "url": "https://github.com/bensanders14/World/commit/079ddb6c81fc418c8017bbfa0481605f4d17c439"
-        },
-        {
-          "shortSha": "948a45e",
-          "message": "Merge pull request #1 from bensanders14/world-import",
-          "author": "bensanders14",
-          "date": "2026-12-13T20:03:51Z",
-          "url": "https://github.com/bensanders14/World/commit/948a45e8dfef68449b36301b532afe537501da98"
-        },
-        {
-          "shortSha": "7527654",
-          "message": "Import World atlas, ops dashboard, and tooling from backup/2026-12-13; store terrain-world.pmtiles in Git LFS",
-          "author": "bensanders14",
-          "date": "2026-12-13T20:02:22Z",
-          "url": "https://github.com/bensanders14/World/commit/752765431bfbbd9126120d1e9d4eb92a92a4b144"
+          "date": "2026-12-13T12:43:13-06:00",
+          "url": "https://github.com/bensanders14/World/commit/67eddd1e6d32d66faac06a5c5f2e9a4f2f335020"
         },
         {
           "shortSha": "53c10f7",
           "message": "Initial commit",
           "author": "bensanders14",
-          "date": "2026-11-22T19:21:12Z",
+          "date": "2026-11-22T13:21:12-06:00",
           "url": "https://github.com/bensanders14/World/commit/53c10f71f53f0231aa0bdcf737666ec43829fffa"
         }
       ],
-      "pullRequests": [
-        {
-          "number": 5,
-          "title": "docs: add test plan",
-          "state": "merged",
-          "draft": false,
-          "author": "bensanders14",
-          "headRef": "docs/test-plan",
-          "baseRef": "main",
-          "createdAt": "2026-12-14T04:31:45Z",
-          "updatedAt": "2026-12-14T04:31:59Z",
-          "mergedAt": "2026-12-14T04:31:59Z",
-          "url": "https://github.com/bensanders14/World/pull/5"
-        },
-        {
-          "number": 2,
-          "title": "Milestone 1: civilization detail view",
-          "state": "open",
-          "draft": false,
-          "author": "bensanders14",
-          "headRef": "milestone-1-detail-view",
-          "baseRef": "main",
-          "createdAt": "2026-12-13T21:03:51Z",
-          "updatedAt": "2026-12-14T04:22:09Z",
-          "mergedAt": null,
-          "url": "https://github.com/bensanders14/World/pull/2"
-        },
-        {
-          "number": 4,
-          "title": "ops: widget expanded view and clearer headroom label",
-          "state": "open",
-          "draft": false,
-          "author": "bensanders14",
-          "headRef": "ops-widget-expanded-view",
-          "baseRef": "main",
-          "createdAt": "2026-12-14T03:46:31Z",
-          "updatedAt": "2026-12-14T03:46:31Z",
-          "mergedAt": null,
-          "url": "https://github.com/bensanders14/World/pull/4"
-        },
-        {
-          "number": 3,
-          "title": "ops: add Windows desktop status widget for the ops dashboard",
-          "state": "merged",
-          "draft": false,
-          "author": "bensanders14",
-          "headRef": "ops-desktop-widget",
-          "baseRef": "main",
-          "createdAt": "2026-12-14T03:22:41Z",
-          "updatedAt": "2026-12-14T03:44:54Z",
-          "mergedAt": "2026-12-14T03:44:53Z",
-          "url": "https://github.com/bensanders14/World/pull/3"
-        },
-        {
-          "number": 1,
-          "title": "Import World atlas, ops dashboard, and tooling; terrain file in Git LFS",
-          "state": "merged",
-          "draft": false,
-          "author": "bensanders14",
-          "headRef": "world-import",
-          "baseRef": "main",
-          "createdAt": "2026-12-13T20:03:45Z",
-          "updatedAt": "2026-12-13T20:03:52Z",
-          "mergedAt": "2026-12-13T20:03:52Z",
-          "url": "https://github.com/bensanders14/World/pull/1"
-        }
-      ],
-      "branches": [
-        {
-          "name": "backup/2026-12-13",
-          "sha": "67eddd1",
-          "protected": false
-        },
-        {
-          "name": "docs/test-plan",
-          "sha": "6edeb34",
-          "protected": false
-        },
-        {
-          "name": "main",
-          "sha": "4abe4de",
-          "protected": false
-        },
-        {
-          "name": "milestone-1-detail-view",
-          "sha": "6404bd1",
-          "protected": false
-        },
-        {
-          "name": "ops-desktop-widget",
-          "sha": "bc445ca",
-          "protected": false
-        },
-        {
-          "name": "ops-widget-expanded-view",
-          "sha": "8b4ab0b",
-          "protected": false
-        },
-        {
-          "name": "world-import",
-          "sha": "7527654",
-          "protected": false
-        }
-      ]
+      "pullRequests": [],
+      "branches": []
     }
   }
 }
