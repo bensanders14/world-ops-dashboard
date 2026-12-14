@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-14T05:08:27.113Z",
+  "generatedAt": "2026-12-14T05:10:27.150Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,33 +31,37 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-14T05:06:28.031Z",
+      "lastPublishedAt": "2026-12-14T05:08:31.567Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 59.8,
+    "cpuAvgPercent": 18.3,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 953,
+    "availableMemoryMb": 2065,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-14T05:08:23.370Z",
+    "sampledAt": "2026-12-14T05:10:23.525Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
-    "guardOk": false,
-    "guardReasons": [
-      "available RAM 953 MB is below 1024 MB"
-    ]
+    "guardOk": true,
+    "guardReasons": []
   },
   "watchdog": {
     "startedAt": "2026-12-14T04:50:24.408Z",
-    "lastTickAt": "2026-12-14T05:08:26.247Z",
-    "ticks": 37,
+    "lastTickAt": "2026-12-14T05:10:26.532Z",
+    "ticks": 41,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-14T05:08:31.568Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-14T05:06:28.032Z",
         "level": "info",
@@ -141,12 +145,6 @@
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
-      },
-      {
-        "at": "2026-12-14T04:37:47.851Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
       }
     ]
   },
@@ -158,16 +156,16 @@
       "enabled": true,
       "status": "ready",
       "health": "ready",
-      "maxUsedPercent": 18,
-      "headroomPercent": 82,
+      "maxUsedPercent": 19,
+      "headroomPercent": 81,
       "activeRunCount": 0,
       "windows": [
         {
           "id": "primary",
           "kind": "session",
           "label": "Session",
-          "usedPercent": 18,
-          "remainingPercent": 82,
+          "usedPercent": 19,
+          "remainingPercent": 81,
           "windowDurationMins": 300,
           "resetsAt": "2026-12-14T07:58:28.000Z"
         },
@@ -182,7 +180,7 @@
         }
       ],
       "nextResetAt": "2026-12-14T07:58:28.000Z",
-      "checkedAt": "2026-12-14T04:59:26.087Z",
+      "checkedAt": "2026-12-14T05:10:15.867Z",
       "allowedModels": [
         "gpt-6.3-astra",
         "gpt-6.2-sol",
@@ -242,8 +240,8 @@
       "enabled": true,
       "status": "ready",
       "health": "ready",
-      "maxUsedPercent": 30,
-      "headroomPercent": 70,
+      "maxUsedPercent": 32,
+      "headroomPercent": 68,
       "activeRunCount": 1,
       "windows": [
         {
@@ -259,14 +257,14 @@
           "id": "five_hour",
           "kind": "session",
           "label": "Session (5h)",
-          "usedPercent": 30,
-          "remainingPercent": 70,
+          "usedPercent": 32,
+          "remainingPercent": 68,
           "windowDurationMins": 300,
           "resetsAt": "2026-12-14T09:35:32Z"
         }
       ],
       "nextResetAt": "2026-12-14T09:35:32Z",
-      "checkedAt": "2026-12-14T05:07:30.282Z",
+      "checkedAt": "2026-12-14T05:10:21.647Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -334,7 +332,7 @@
       "options": {
         "reasoningEffort": "medium"
       },
-      "headroomPercent": 82,
+      "headroomPercent": 81,
       "routing": {
         "category": "planning",
         "mode": "consensus",
@@ -348,7 +346,7 @@
       "options": {
         "reasoningEffort": "medium"
       },
-      "headroomPercent": 82,
+      "headroomPercent": 81,
       "routing": {
         "category": "feature_build",
         "mode": "single",
@@ -362,7 +360,7 @@
       "options": {
         "reasoningEffort": "medium"
       },
-      "headroomPercent": 82,
+      "headroomPercent": 81,
       "routing": {
         "category": "small_fix",
         "mode": "single",
@@ -376,7 +374,7 @@
       "options": {
         "reasoningEffort": "medium"
       },
-      "headroomPercent": 82,
+      "headroomPercent": 81,
       "routing": {
         "category": "data_research",
         "mode": "single",
@@ -390,7 +388,7 @@
       "options": {
         "reasoningEffort": "medium"
       },
-      "headroomPercent": 82,
+      "headroomPercent": 81,
       "routing": {
         "category": "review_audit",
         "mode": "consensus",
@@ -972,6 +970,20 @@
     },
     "threads": [
       {
+        "threadId": "mcp:launch:50d8d1c3bdb702afcbb49380fd1a4566bc3bf430b3eb7d47ecc49cd9074352e0",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:launch:50d8d1c3bdb702afcbb49380fd1a4566bc3bf430b3eb7d47ecc49cd9074352e0",
+        "projectTitle": "World",
+        "title": "World: review smoke suite + CI (codex)",
+        "providerInstanceId": "codex",
+        "model": "gpt-6.2-sol",
+        "status": "completed",
+        "runCount": 3,
+        "branch": "test/smoke-ci",
+        "worktreePath": "isolated",
+        "isSubagent": false,
+        "updatedAt": "2026-12-14T05:10:20.941Z"
+      },
+      {
         "threadId": "mcp:launch:1d6b951e37ac4e7dc6e1f7acc2739d8549d9c54e7fc0cbb1e02927d36cbaf0a4",
         "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:launch:1d6b951e37ac4e7dc6e1f7acc2739d8549d9c54e7fc0cbb1e02927d36cbaf0a4",
         "projectTitle": "World",
@@ -983,7 +995,7 @@
         "branch": "test/unit-core",
         "worktreePath": "isolated",
         "isSubagent": false,
-        "updatedAt": "2026-12-14T05:08:24.534Z"
+        "updatedAt": "2026-12-14T05:10:17.932Z"
       },
       {
         "threadId": "mcp:launch:17eff3e2d97b1f4647a5879170f8529315413cbafc42a84b48b3a06921173c9c",
@@ -993,25 +1005,11 @@
         "providerInstanceId": "antigravity",
         "model": "gemini-4-neon",
         "status": "completed",
-        "runCount": 7,
+        "runCount": 8,
         "branch": "test/smoke-ci",
         "worktreePath": "isolated",
         "isSubagent": false,
-        "updatedAt": "2026-12-14T05:07:40.459Z"
-      },
-      {
-        "threadId": "mcp:launch:50d8d1c3bdb702afcbb49380fd1a4566bc3bf430b3eb7d47ecc49cd9074352e0",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:launch:50d8d1c3bdb702afcbb49380fd1a4566bc3bf430b3eb7d47ecc49cd9074352e0",
-        "projectTitle": "World",
-        "title": "World: review smoke suite + CI (codex)",
-        "providerInstanceId": "codex",
-        "model": "gpt-6.2-sol",
-        "status": "completed",
-        "runCount": 2,
-        "branch": "test/smoke-ci",
-        "worktreePath": "isolated",
-        "isSubagent": false,
-        "updatedAt": "2026-12-14T04:59:51.771Z"
+        "updatedAt": "2026-12-14T05:09:44.408Z"
       },
       {
         "threadId": "mcp:launch:4cc3a24f2370f4ee46928fc723b3f44df455f0643c4c9f47b37b3bf9d98a03cb",
@@ -1376,7 +1374,7 @@
       },
       {
         "branch": "test/smoke-ci",
-        "head": "07e893f",
+        "head": "41f3f8b",
         "path": "worktree #4"
       },
       {
@@ -1402,7 +1400,7 @@
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-14T05:07:45.160Z",
+      "fetchedAt": "2026-12-14T05:10:00.481Z",
       "commits": [
         {
           "shortSha": "875d80f",
@@ -1478,7 +1476,7 @@
           "headRef": "test/smoke-ci",
           "baseRef": "main",
           "createdAt": "2026-12-14T04:58:39Z",
-          "updatedAt": "2026-12-14T05:04:46Z",
+          "updatedAt": "2026-12-14T05:09:51Z",
           "mergedAt": null,
           "url": "https://github.com/bensanders14/World/pull/6"
         },
@@ -1581,7 +1579,7 @@
         },
         {
           "name": "test/smoke-ci",
-          "sha": "07e893f",
+          "sha": "41f3f8b",
           "protected": false
         },
         {
