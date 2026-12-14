@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-14T23:33:54.577Z",
+  "generatedAt": "2026-12-14T23:59:54.981Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-14T23:31:55.142Z",
+      "lastPublishedAt": "2026-12-14T23:33:59.208Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 7.4,
+    "cpuAvgPercent": 11.7,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 2990,
+    "availableMemoryMb": 2493,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-14T23:33:52.803Z",
+    "sampledAt": "2026-12-14T23:59:52.018Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-14T23:31:51.957Z",
-    "lastTickAt": "2026-12-14T23:33:53.396Z",
-    "ticks": 5,
+    "lastTickAt": "2026-12-14T23:59:53.771Z",
+    "ticks": 57,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-14T23:33:59.209Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-14T23:31:55.142Z",
         "level": "info",
@@ -136,12 +142,6 @@
       },
       {
         "at": "2026-12-14T18:08:37.517Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
-      },
-      {
-        "at": "2026-12-14T18:06:37.733Z",
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
@@ -242,7 +242,7 @@
       "health": "ready",
       "maxUsedPercent": 48,
       "headroomPercent": 52,
-      "activeRunCount": 0,
+      "activeRunCount": 1,
       "windows": [
         {
           "id": "weekly",
@@ -260,11 +260,11 @@
           "usedPercent": 0,
           "remainingPercent": 100,
           "windowDurationMins": 300,
-          "resetsAt": "2026-12-15T04:02:41Z"
+          "resetsAt": "2026-12-15T04:58:57Z"
         }
       ],
-      "nextResetAt": "2026-12-15T04:02:41Z",
-      "checkedAt": "2026-12-14T23:32:54.924Z",
+      "nextResetAt": "2026-12-15T04:58:57Z",
+      "checkedAt": "2026-12-14T23:58:55.423Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -2549,6 +2549,20 @@
     },
     "threads": [
       {
+        "threadId": "mcp:0058a3ec-d0be-4ddd-a09c-4eeea2e1f351",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:0058a3ec-d0be-4ddd-a09c-4eeea2e1f351",
+        "projectTitle": "World",
+        "title": "Next backlog item – Neon builder",
+        "providerInstanceId": "antigravity",
+        "model": "gemini-4-neon",
+        "status": "running",
+        "runCount": 1,
+        "branch": "t3/process-ready-backlog-item",
+        "worktreePath": "isolated",
+        "isSubagent": false,
+        "updatedAt": "2026-12-14T23:59:53.590Z"
+      },
+      {
         "threadId": "mcp:357ef2fa-4258-4e27-a912-aba74618d6a5",
         "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:357ef2fa-4258-4e27-a912-aba74618d6a5",
         "projectTitle": "World",
@@ -2813,20 +2827,6 @@
         "worktreePath": "isolated",
         "isSubagent": false,
         "updatedAt": "2026-12-14T13:01:26.548Z"
-      },
-      {
-        "threadId": "thread:project:3d54654f-60f3-4e91-aaea-c81da87b18b6:77a3749b-3cf2-4278-92ee-dad52499c8e3",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:project:3d54654f-60f3-4e91-aaea-c81da87b18b6:77a3749b-3cf2-4278-92ee-dad52499c8e3",
-        "projectTitle": "World",
-        "title": "World — daily agent orchestration research",
-        "providerInstanceId": "codex",
-        "model": "gpt-6.3-astra",
-        "status": "completed",
-        "runCount": 1,
-        "branch": "t3/daily-orchestration-research",
-        "worktreePath": "isolated",
-        "isSubagent": false,
-        "updatedAt": "2026-12-14T13:01:20.320Z"
       }
     ],
     "scheduledTasks": [
@@ -3057,19 +3057,24 @@
         "path": "worktree #24"
       },
       {
+        "branch": "t3/process-ready-backlog-item",
+        "head": "7a00c8e",
+        "path": "worktree #25"
+      },
+      {
         "branch": "t3/daily-orchestration-research",
         "head": "35ff86f",
-        "path": "worktree #25"
+        "path": "worktree #26"
       },
       {
         "branch": "t3/review-w076-motion-outline",
         "head": "71af551",
-        "path": "worktree #26"
+        "path": "worktree #27"
       }
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-14T23:31:53.928Z",
+      "fetchedAt": "2026-12-14T23:57:55.471Z",
       "commits": [
         {
           "shortSha": "7a00c8e",
