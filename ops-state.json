@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-14T04:35:46.297Z",
+  "generatedAt": "2026-12-14T04:37:46.440Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-14T04:33:47.794Z",
+      "lastPublishedAt": "2026-12-14T04:35:47.771Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 16.5,
+    "cpuAvgPercent": 13.2,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 2780,
+    "availableMemoryMb": 2685,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-14T04:35:45.646Z",
+    "sampledAt": "2026-12-14T04:37:41.299Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-14T04:29:44.418Z",
-    "lastTickAt": "2026-12-14T04:35:45.788Z",
-    "ticks": 13,
+    "lastTickAt": "2026-12-14T04:37:45.815Z",
+    "ticks": 17,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-14T04:35:47.772Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-14T04:33:47.794Z",
         "level": "info",
@@ -136,12 +142,6 @@
       },
       {
         "at": "2026-12-14T03:29:46.231Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
-      },
-      {
-        "at": "2026-12-14T03:25:18.622Z",
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
@@ -240,16 +240,16 @@
       "enabled": true,
       "status": "ready",
       "health": "ready",
-      "maxUsedPercent": 1,
-      "headroomPercent": 99,
+      "maxUsedPercent": 5,
+      "headroomPercent": 95,
       "activeRunCount": 3,
       "windows": [
         {
           "id": "weekly",
           "kind": "weekly",
           "label": "Weekly (7d)",
-          "usedPercent": 1,
-          "remainingPercent": 99,
+          "usedPercent": 2,
+          "remainingPercent": 98,
           "windowDurationMins": 10080,
           "resetsAt": "2026-12-20T18:58:45Z"
         },
@@ -257,14 +257,14 @@
           "id": "five_hour",
           "kind": "session",
           "label": "Session (5h)",
-          "usedPercent": 0,
-          "remainingPercent": 100,
+          "usedPercent": 5,
+          "remainingPercent": 95,
           "windowDurationMins": 300,
-          "resetsAt": "2026-12-14T09:35:27Z"
+          "resetsAt": "2026-12-14T09:35:32Z"
         }
       ],
-      "nextResetAt": "2026-12-14T09:35:27Z",
-      "checkedAt": "2026-12-14T04:35:27.316Z",
+      "nextResetAt": "2026-12-14T09:35:32Z",
+      "checkedAt": "2026-12-14T04:37:24.266Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -969,20 +969,6 @@
     },
     "threads": [
       {
-        "threadId": "mcp:launch:dd2968d629312ef3013c8b870c7d71b7ce47d2017343595d3a6ce32028cdd319",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:launch:dd2968d629312ef3013c8b870c7d71b7ce47d2017343595d3a6ce32028cdd319",
-        "projectTitle": "World",
-        "title": "Landmark dates verification (read-only)",
-        "providerInstanceId": "antigravity",
-        "model": "gemini-4-neon",
-        "status": "running",
-        "runCount": 1,
-        "branch": "data/landmark-dates",
-        "worktreePath": "isolated",
-        "isSubagent": false,
-        "updatedAt": "2026-12-14T04:35:44.806Z"
-      },
-      {
         "threadId": "mcp:launch:38c79be78bcd6f37c20e5bf71d16ff79fa85b4a904e9bff861fd152566bd45ab",
         "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:launch:38c79be78bcd6f37c20e5bf71d16ff79fa85b4a904e9bff861fd152566bd45ab",
         "projectTitle": "World",
@@ -994,7 +980,21 @@
         "branch": "milestone-1-detail-view",
         "worktreePath": "isolated",
         "isSubagent": false,
-        "updatedAt": "2026-12-14T04:35:44.755Z"
+        "updatedAt": "2026-12-14T04:37:46.069Z"
+      },
+      {
+        "threadId": "mcp:launch:dd2968d629312ef3013c8b870c7d71b7ce47d2017343595d3a6ce32028cdd319",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:launch:dd2968d629312ef3013c8b870c7d71b7ce47d2017343595d3a6ce32028cdd319",
+        "projectTitle": "World",
+        "title": "Landmark dates verification (read-only)",
+        "providerInstanceId": "antigravity",
+        "model": "gemini-4-neon",
+        "status": "running",
+        "runCount": 1,
+        "branch": "data/landmark-dates",
+        "worktreePath": "isolated",
+        "isSubagent": false,
+        "updatedAt": "2026-12-14T04:37:45.469Z"
       },
       {
         "threadId": "mcp:launch:c3ce0fd4e6d7c363eb3f765fa1559013a63bb6d1f5eb5c63954557eff30a7de7",
@@ -1008,7 +1008,7 @@
         "branch": "milestone-1-detail-view",
         "worktreePath": "isolated",
         "isSubagent": false,
-        "updatedAt": "2026-12-14T04:35:44.005Z"
+        "updatedAt": "2026-12-14T04:37:44.004Z"
       },
       {
         "threadId": "mcp:launch:17eff3e2d97b1f4647a5879170f8529315413cbafc42a84b48b3a06921173c9c",
@@ -1017,12 +1017,12 @@
         "title": "World: Playwright smoke suite + CI (Neon builder)",
         "providerInstanceId": "antigravity",
         "model": "gemini-4-neon",
-        "status": "starting",
+        "status": "running",
         "runCount": 1,
         "branch": "test/smoke-ci",
         "worktreePath": "isolated",
         "isSubagent": false,
-        "updatedAt": "2026-12-14T04:35:43.079Z"
+        "updatedAt": "2026-12-14T04:37:43.902Z"
       },
       {
         "threadId": "mcp:launch:296c224b0eaacbfc55597ced4e8cf3800ea1d68b9c8116c1a84bb48d62847ba4",
@@ -1352,7 +1352,7 @@
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-14T04:35:06.098Z",
+      "fetchedAt": "2026-12-14T04:37:24.604Z",
       "commits": [
         {
           "shortSha": "4abe4de",
