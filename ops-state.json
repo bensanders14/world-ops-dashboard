@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-14T05:16:27.891Z",
+  "generatedAt": "2026-12-14T05:18:28.170Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-14T05:14:29.129Z",
+      "lastPublishedAt": "2026-12-14T05:16:29.305Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 20.2,
+    "cpuAvgPercent": 14.6,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 2146,
+    "availableMemoryMb": 2604,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-14T05:16:24.255Z",
+    "sampledAt": "2026-12-14T05:18:24.586Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-14T04:50:24.408Z",
-    "lastTickAt": "2026-12-14T05:16:27.278Z",
-    "ticks": 53,
+    "lastTickAt": "2026-12-14T05:18:27.588Z",
+    "ticks": 57,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-14T05:16:29.305Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-14T05:14:29.130Z",
         "level": "info",
@@ -136,12 +142,6 @@
       },
       {
         "at": "2026-12-14T04:47:59.494Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
-      },
-      {
-        "at": "2026-12-14T04:45:59.028Z",
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
@@ -264,7 +264,7 @@
         }
       ],
       "nextResetAt": "2026-12-14T09:35:32Z",
-      "checkedAt": "2026-12-14T05:16:04.399Z",
+      "checkedAt": "2026-12-14T05:17:58.959Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -1400,7 +1400,7 @@
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-14T05:16:01.285Z",
+      "fetchedAt": "2026-12-14T05:18:16.613Z",
       "commits": [
         {
           "shortSha": "ff4f45e",
@@ -1474,6 +1474,19 @@
         }
       ],
       "pullRequests": [
+        {
+          "number": 7,
+          "title": "Node unit tests: playback reducer, year parsing, saved preferences (W-008)",
+          "state": "open",
+          "draft": false,
+          "author": "bensanders14",
+          "headRef": "test/unit-core",
+          "baseRef": "main",
+          "createdAt": "2026-12-14T05:16:42Z",
+          "updatedAt": "2026-12-14T05:16:42Z",
+          "mergedAt": null,
+          "url": "https://github.com/bensanders14/World/pull/7"
+        },
         {
           "number": 6,
           "title": "test: Playwright smoke suite + CI",
@@ -1587,6 +1600,11 @@
         {
           "name": "test/smoke-ci",
           "sha": "41f3f8b",
+          "protected": false
+        },
+        {
+          "name": "test/unit-core",
+          "sha": "dfe6e97",
           "protected": false
         },
         {
