@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-14T04:37:46.440Z",
+  "generatedAt": "2026-12-14T04:39:46.378Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-14T04:35:47.771Z",
+      "lastPublishedAt": "2026-12-14T04:37:47.850Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 13.2,
+    "cpuAvgPercent": 10.8,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 2685,
+    "availableMemoryMb": 2821,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-14T04:37:41.299Z",
+    "sampledAt": "2026-12-14T04:39:41.551Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-14T04:29:44.418Z",
-    "lastTickAt": "2026-12-14T04:37:45.815Z",
-    "ticks": 17,
+    "lastTickAt": "2026-12-14T04:39:45.835Z",
+    "ticks": 21,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-14T04:37:47.851Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-14T04:35:47.772Z",
         "level": "info",
@@ -139,12 +145,6 @@
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
-      },
-      {
-        "at": "2026-12-14T03:29:46.231Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
       }
     ]
   },
@@ -200,7 +200,7 @@
       "health": "ready",
       "maxUsedPercent": 36,
       "headroomPercent": 64,
-      "activeRunCount": 1,
+      "activeRunCount": 0,
       "windows": [
         {
           "id": "five_hour",
@@ -240,16 +240,16 @@
       "enabled": true,
       "status": "ready",
       "health": "ready",
-      "maxUsedPercent": 5,
-      "headroomPercent": 95,
+      "maxUsedPercent": 8,
+      "headroomPercent": 92,
       "activeRunCount": 3,
       "windows": [
         {
           "id": "weekly",
           "kind": "weekly",
           "label": "Weekly (7d)",
-          "usedPercent": 2,
-          "remainingPercent": 98,
+          "usedPercent": 3,
+          "remainingPercent": 97,
           "windowDurationMins": 10080,
           "resetsAt": "2026-12-20T18:58:45Z"
         },
@@ -257,14 +257,14 @@
           "id": "five_hour",
           "kind": "session",
           "label": "Session (5h)",
-          "usedPercent": 5,
-          "remainingPercent": 95,
+          "usedPercent": 8,
+          "remainingPercent": 92,
           "windowDurationMins": 300,
           "resetsAt": "2026-12-14T09:35:32Z"
         }
       ],
       "nextResetAt": "2026-12-14T09:35:32Z",
-      "checkedAt": "2026-12-14T04:37:24.266Z",
+      "checkedAt": "2026-12-14T04:39:12.662Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -969,20 +969,6 @@
     },
     "threads": [
       {
-        "threadId": "mcp:launch:38c79be78bcd6f37c20e5bf71d16ff79fa85b4a904e9bff861fd152566bd45ab",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:launch:38c79be78bcd6f37c20e5bf71d16ff79fa85b4a904e9bff861fd152566bd45ab",
-        "projectTitle": "World",
-        "title": "PR #2 review (Claude Opus 5.5) - overnight",
-        "providerInstanceId": "claudeAgent",
-        "model": "claude-opus-5-5",
-        "status": "running",
-        "runCount": 1,
-        "branch": "milestone-1-detail-view",
-        "worktreePath": "isolated",
-        "isSubagent": false,
-        "updatedAt": "2026-12-14T04:37:46.069Z"
-      },
-      {
         "threadId": "mcp:launch:dd2968d629312ef3013c8b870c7d71b7ce47d2017343595d3a6ce32028cdd319",
         "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:launch:dd2968d629312ef3013c8b870c7d71b7ce47d2017343595d3a6ce32028cdd319",
         "projectTitle": "World",
@@ -994,7 +980,7 @@
         "branch": "data/landmark-dates",
         "worktreePath": "isolated",
         "isSubagent": false,
-        "updatedAt": "2026-12-14T04:37:45.469Z"
+        "updatedAt": "2026-12-14T04:39:45.654Z"
       },
       {
         "threadId": "mcp:launch:c3ce0fd4e6d7c363eb3f765fa1559013a63bb6d1f5eb5c63954557eff30a7de7",
@@ -1008,7 +994,7 @@
         "branch": "milestone-1-detail-view",
         "worktreePath": "isolated",
         "isSubagent": false,
-        "updatedAt": "2026-12-14T04:37:44.004Z"
+        "updatedAt": "2026-12-14T04:39:44.568Z"
       },
       {
         "threadId": "mcp:launch:17eff3e2d97b1f4647a5879170f8529315413cbafc42a84b48b3a06921173c9c",
@@ -1018,11 +1004,25 @@
         "providerInstanceId": "antigravity",
         "model": "gemini-4-neon",
         "status": "running",
-        "runCount": 1,
+        "runCount": 2,
         "branch": "test/smoke-ci",
         "worktreePath": "isolated",
         "isSubagent": false,
-        "updatedAt": "2026-12-14T04:37:43.902Z"
+        "updatedAt": "2026-12-14T04:39:41.800Z"
+      },
+      {
+        "threadId": "mcp:launch:38c79be78bcd6f37c20e5bf71d16ff79fa85b4a904e9bff861fd152566bd45ab",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:launch:38c79be78bcd6f37c20e5bf71d16ff79fa85b4a904e9bff861fd152566bd45ab",
+        "projectTitle": "World",
+        "title": "PR #2 review (Claude Opus 5.5) - overnight",
+        "providerInstanceId": "claudeAgent",
+        "model": "claude-opus-5-5",
+        "status": "completed",
+        "runCount": 1,
+        "branch": "milestone-1-detail-view",
+        "worktreePath": "isolated",
+        "isSubagent": false,
+        "updatedAt": "2026-12-14T04:37:46.768Z"
       },
       {
         "threadId": "mcp:launch:296c224b0eaacbfc55597ced4e8cf3800ea1d68b9c8116c1a84bb48d62847ba4",
@@ -1352,7 +1352,7 @@
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-14T04:37:24.604Z",
+      "fetchedAt": "2026-12-14T04:39:39.445Z",
       "commits": [
         {
           "shortSha": "4abe4de",
