@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-14T06:32:39.439Z",
+  "generatedAt": "2026-12-14T06:34:39.231Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-14T06:30:40.706Z",
+      "lastPublishedAt": "2026-12-14T06:32:40.964Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 17.5,
+    "cpuAvgPercent": 12.5,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 3075,
+    "availableMemoryMb": 1923,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-14T06:32:37.075Z",
+    "sampledAt": "2026-12-14T06:34:37.272Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-14T05:50:36.286Z",
-    "lastTickAt": "2026-12-14T06:32:38.237Z",
-    "ticks": 85,
+    "lastTickAt": "2026-12-14T06:34:38.270Z",
+    "ticks": 89,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-14T06:32:40.967Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-14T06:30:40.706Z",
         "level": "info",
@@ -136,12 +142,6 @@
       },
       {
         "at": "2026-12-14T06:02:40.506Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
-      },
-      {
-        "at": "2026-12-14T06:00:40.406Z",
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
@@ -240,8 +240,8 @@
       "enabled": true,
       "status": "ready",
       "health": "ready",
-      "maxUsedPercent": 76,
-      "headroomPercent": 24,
+      "maxUsedPercent": 79,
+      "headroomPercent": 21,
       "activeRunCount": 2,
       "windows": [
         {
@@ -257,14 +257,14 @@
           "id": "five_hour",
           "kind": "session",
           "label": "Session (5h)",
-          "usedPercent": 76,
-          "remainingPercent": 24,
+          "usedPercent": 79,
+          "remainingPercent": 21,
           "windowDurationMins": 300,
           "resetsAt": "2026-12-14T09:35:32Z"
         }
       ],
       "nextResetAt": "2026-12-14T09:35:32Z",
-      "checkedAt": "2026-12-14T06:31:39.739Z",
+      "checkedAt": "2026-12-14T06:33:39.855Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -970,20 +970,6 @@
     },
     "threads": [
       {
-        "threadId": "mcp:launch:42ff6bb3e4bdc3ebc790444baeb7553c2467100e74d9b3124effd1723e6aef82",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:launch:42ff6bb3e4bdc3ebc790444baeb7553c2467100e74d9b3124effd1723e6aef82",
-        "projectTitle": "World",
-        "title": "W-069 Neon builder: roadmap/docs refresh",
-        "providerInstanceId": "antigravity",
-        "model": "gemini-4-neon",
-        "status": "running",
-        "runCount": 1,
-        "branch": "docs/roadmap-refresh",
-        "worktreePath": "isolated",
-        "isSubagent": false,
-        "updatedAt": "2026-12-14T06:32:37.870Z"
-      },
-      {
         "threadId": "mcp:launch:0954ac056748878e03fb35c5a9769d744b7246ed98ce919ffb4e86af63e7de89",
         "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:launch:0954ac056748878e03fb35c5a9769d744b7246ed98ce919ffb4e86af63e7de89",
         "projectTitle": "World",
@@ -995,7 +981,21 @@
         "branch": "fix/touch-preview-persist",
         "worktreePath": "isolated",
         "isSubagent": false,
-        "updatedAt": "2026-12-14T06:32:23.010Z"
+        "updatedAt": "2026-12-14T06:34:36.779Z"
+      },
+      {
+        "threadId": "mcp:launch:42ff6bb3e4bdc3ebc790444baeb7553c2467100e74d9b3124effd1723e6aef82",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:launch:42ff6bb3e4bdc3ebc790444baeb7553c2467100e74d9b3124effd1723e6aef82",
+        "projectTitle": "World",
+        "title": "W-069 Neon builder: roadmap/docs refresh",
+        "providerInstanceId": "antigravity",
+        "model": "gemini-4-neon",
+        "status": "running",
+        "runCount": 1,
+        "branch": "docs/roadmap-refresh",
+        "worktreePath": "isolated",
+        "isSubagent": false,
+        "updatedAt": "2026-12-14T06:34:15.945Z"
       },
       {
         "threadId": "mcp:launch:9f35cc8d6623ee1cc6831ab0586d49c41f06feb71a3d36fc3f1cbccdd07ebd17",
@@ -1430,7 +1430,7 @@
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-14T06:30:39.616Z",
+      "fetchedAt": "2026-12-14T06:32:39.974Z",
       "commits": [
         {
           "shortSha": "e6a9854",
