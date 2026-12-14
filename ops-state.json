@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-14T10:22:34.895Z",
+  "generatedAt": "2026-12-14T10:24:34.888Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-14T10:20:37.038Z",
+      "lastPublishedAt": "2026-12-14T10:22:36.510Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 7.7,
+    "cpuAvgPercent": 6.8,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 3453,
+    "availableMemoryMb": 3658,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-14T10:22:30.347Z",
+    "sampledAt": "2026-12-14T10:24:30.557Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-14T10:04:31.926Z",
-    "lastTickAt": "2026-12-14T10:22:33.706Z",
-    "ticks": 37,
+    "lastTickAt": "2026-12-14T10:24:33.732Z",
+    "ticks": 41,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-14T10:22:36.511Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-14T10:20:37.043Z",
         "level": "info",
@@ -136,12 +142,6 @@
       },
       {
         "at": "2026-12-14T08:19:22.032Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
-      },
-      {
-        "at": "2026-12-14T08:09:22.733Z",
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
@@ -240,16 +240,16 @@
       "enabled": true,
       "status": "ready",
       "health": "ready",
-      "maxUsedPercent": 28,
-      "headroomPercent": 72,
+      "maxUsedPercent": 29,
+      "headroomPercent": 71,
       "activeRunCount": 0,
       "windows": [
         {
           "id": "weekly",
           "kind": "weekly",
           "label": "Weekly (7d)",
-          "usedPercent": 28,
-          "remainingPercent": 72,
+          "usedPercent": 29,
+          "remainingPercent": 71,
           "windowDurationMins": 10080,
           "resetsAt": "2026-12-20T18:58:45Z"
         },
@@ -257,14 +257,14 @@
           "id": "five_hour",
           "kind": "session",
           "label": "Session (5h)",
-          "usedPercent": 10,
-          "remainingPercent": 90,
+          "usedPercent": 11,
+          "remainingPercent": 89,
           "windowDurationMins": 300,
           "resetsAt": "2026-12-14T14:35:32Z"
         }
       ],
       "nextResetAt": "2026-12-14T14:35:32Z",
-      "checkedAt": "2026-12-14T10:21:35.088Z",
+      "checkedAt": "2026-12-14T10:23:35.394Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -1450,7 +1450,7 @@
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-14T10:20:35.315Z",
+      "fetchedAt": "2026-12-14T10:22:35.375Z",
       "commits": [
         {
           "shortSha": "592e993",
@@ -1559,6 +1559,19 @@
         }
       ],
       "pullRequests": [
+        {
+          "number": 17,
+          "title": "Explain playback mode for territories with no milestones (W-067)",
+          "state": "open",
+          "draft": false,
+          "author": "bensanders14",
+          "headRef": "feat/story-autoplay-fallback",
+          "baseRef": "main",
+          "createdAt": "2026-12-14T10:20:56Z",
+          "updatedAt": "2026-12-14T10:20:56Z",
+          "mergedAt": null,
+          "url": "https://github.com/bensanders14/World/pull/17"
+        },
         {
           "number": 16,
           "title": "docs: PR template + AGENTS.md regression-test and backlog rules (W-006)",
@@ -1740,19 +1753,6 @@
           "updatedAt": "2026-12-14T03:46:31Z",
           "mergedAt": null,
           "url": "https://github.com/bensanders14/World/pull/4"
-        },
-        {
-          "number": 3,
-          "title": "ops: add Windows desktop status widget for the ops dashboard",
-          "state": "merged",
-          "draft": false,
-          "author": "bensanders14",
-          "headRef": "ops-desktop-widget",
-          "baseRef": "main",
-          "createdAt": "2026-12-14T03:22:41Z",
-          "updatedAt": "2026-12-14T03:44:54Z",
-          "mergedAt": "2026-12-14T03:44:53Z",
-          "url": "https://github.com/bensanders14/World/pull/3"
         }
       ],
       "branches": [
