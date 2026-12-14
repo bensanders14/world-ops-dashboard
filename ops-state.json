@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-14T18:02:31.200Z",
+  "generatedAt": "2026-12-14T18:04:31.570Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-14T17:06:31.826Z",
+      "lastPublishedAt": "2026-12-14T18:02:32.924Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 10.3,
+    "cpuAvgPercent": 9.6,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 3296,
+    "availableMemoryMb": 3202,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-14T18:02:26.693Z",
+    "sampledAt": "2026-12-14T18:04:26.856Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-14T17:04:27.695Z",
-    "lastTickAt": "2026-12-14T18:02:30.010Z",
-    "ticks": 117,
+    "lastTickAt": "2026-12-14T18:04:30.044Z",
+    "ticks": 121,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-14T18:02:32.925Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-14T17:06:31.827Z",
         "level": "info",
@@ -136,12 +142,6 @@
       },
       {
         "at": "2026-12-14T14:56:17.586Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
-      },
-      {
-        "at": "2026-12-14T14:48:17.192Z",
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
@@ -240,16 +240,16 @@
       "enabled": true,
       "status": "ready",
       "health": "ready",
-      "maxUsedPercent": 47,
-      "headroomPercent": 53,
-      "activeRunCount": 0,
+      "maxUsedPercent": 48,
+      "headroomPercent": 52,
+      "activeRunCount": 1,
       "windows": [
         {
           "id": "weekly",
           "kind": "weekly",
           "label": "Weekly (7d)",
-          "usedPercent": 47,
-          "remainingPercent": 53,
+          "usedPercent": 48,
+          "remainingPercent": 52,
           "windowDurationMins": 10080,
           "resetsAt": "2026-12-20T18:58:45Z"
         },
@@ -257,14 +257,14 @@
           "id": "five_hour",
           "kind": "session",
           "label": "Session (5h)",
-          "usedPercent": 0,
-          "remainingPercent": 100,
+          "usedPercent": 2,
+          "remainingPercent": 98,
           "windowDurationMins": 300,
-          "resetsAt": "2026-12-14T23:01:32Z"
+          "resetsAt": "2026-12-14T23:02:41Z"
         }
       ],
-      "nextResetAt": "2026-12-14T23:01:32Z",
-      "checkedAt": "2026-12-14T18:01:31.560Z",
+      "nextResetAt": "2026-12-14T23:02:41Z",
+      "checkedAt": "2026-12-14T18:03:31.749Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -2549,6 +2549,20 @@
     },
     "threads": [
       {
+        "threadId": "mcp:launch:10a8b3fe891146c6f35576ecd53c068948db7e0cdf0d061bf423c45b35299ebd",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:launch:10a8b3fe891146c6f35576ecd53c068948db7e0cdf0d061bf423c45b35299ebd",
+        "projectTitle": "World",
+        "title": "W-078 Ages data: src/atlas/ages.ts (Neon builder)",
+        "providerInstanceId": "antigravity",
+        "model": "gemini-4-neon",
+        "status": "running",
+        "runCount": 1,
+        "branch": "feat/w078-ages-data",
+        "worktreePath": "isolated",
+        "isSubagent": false,
+        "updatedAt": "2026-12-14T18:04:30.393Z"
+      },
+      {
         "threadId": "mcp:launch:0df1d551b1d31a0d35398530510dd3b5d1158ed9bf620b5ba26fbffabdda5b76",
         "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:launch:0df1d551b1d31a0d35398530510dd3b5d1158ed9bf620b5ba26fbffabdda5b76",
         "projectTitle": "World",
@@ -2813,20 +2827,6 @@
         "worktreePath": "isolated",
         "isSubagent": false,
         "updatedAt": "2026-12-14T12:59:35.212Z"
-      },
-      {
-        "threadId": "mcp:5b1678ff-a406-47aa-8bb5-77be5d687ae2",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:5b1678ff-a406-47aa-8bb5-77be5d687ae2",
-        "projectTitle": "World",
-        "title": "W-077 Codex reviewer (read-only): 360px milestone-less smoke",
-        "providerInstanceId": "codex",
-        "model": "gpt-6.2-sol",
-        "status": "completed",
-        "runCount": 2,
-        "branch": "test/w077-milestoneless-360",
-        "worktreePath": "isolated",
-        "isSubagent": false,
-        "updatedAt": "2026-12-14T10:54:02.367Z"
       }
     ],
     "scheduledTasks": [
@@ -3069,8 +3069,15 @@
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-14T18:00:35.983Z",
+      "fetchedAt": "2026-12-14T18:02:31.882Z",
       "commits": [
+        {
+          "shortSha": "7a00c8e",
+          "message": "fix: landmark click keeps playback place and shows full info (W-065) (#24)",
+          "author": "bensanders14",
+          "date": "2026-12-14T18:01:17Z",
+          "url": "https://github.com/bensanders14/World/commit/7a00c8eedd4e8cd5e92a93d8aef9254eab55cd2b"
+        },
         {
           "shortSha": "ab43730",
           "message": "Fix reduced-motion story outline opacity (#25)",
@@ -3168,27 +3175,20 @@
           "author": "bensanders14",
           "date": "2026-12-14T06:50:01Z",
           "url": "https://github.com/bensanders14/World/commit/c08dd9ed5c1ed98b4e7d129070c04267e64571c7"
-        },
-        {
-          "shortSha": "e6a9854",
-          "message": "test(e2e): extend smoke suite: touch preview, reduced motion, 360x740, search, layer persistence (W-009) (#9)",
-          "author": "bensanders14",
-          "date": "2026-12-14T06:20:26Z",
-          "url": "https://github.com/bensanders14/World/commit/e6a985443a1a27f74be53451c9ade56dadfe2c32"
         }
       ],
       "pullRequests": [
         {
           "number": 24,
           "title": "fix: landmark click keeps playback place and shows full info (W-065)",
-          "state": "open",
+          "state": "merged",
           "draft": false,
           "author": "bensanders14",
           "headRef": "fix/landmark-click-keeps-place",
           "baseRef": "main",
           "createdAt": "2026-12-14T13:33:13Z",
-          "updatedAt": "2026-12-14T16:11:31Z",
-          "mergedAt": null,
+          "updatedAt": "2026-12-14T18:01:18Z",
+          "mergedAt": "2026-12-14T18:01:17Z",
           "url": "https://github.com/bensanders14/World/pull/24"
         },
         {
@@ -3442,7 +3442,7 @@
         },
         {
           "name": "main",
-          "sha": "ab43730",
+          "sha": "7a00c8e",
           "protected": false
         },
         {
