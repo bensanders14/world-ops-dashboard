@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-14T10:06:34.433Z",
+  "generatedAt": "2026-12-14T10:10:34.740Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-14T10:04:34.997Z",
+      "lastPublishedAt": "2026-12-14T10:06:36.036Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 7.8,
+    "cpuAvgPercent": 10.4,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 3807,
+    "availableMemoryMb": 3402,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-14T10:06:32.880Z",
+    "sampledAt": "2026-12-14T10:10:33.286Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-14T10:04:31.926Z",
-    "lastTickAt": "2026-12-14T10:06:33.371Z",
-    "ticks": 5,
+    "lastTickAt": "2026-12-14T10:10:33.494Z",
+    "ticks": 13,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-14T10:06:36.039Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-14T10:04:34.998Z",
         "level": "info",
@@ -138,12 +144,6 @@
         "at": "2026-12-14T07:57:49.551Z",
         "level": "warn",
         "event": "Rate limit detected on Antigravity (Gemini)",
-        "detail": ""
-      },
-      {
-        "at": "2026-12-14T07:57:20.984Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
       }
     ]
@@ -242,7 +242,7 @@
       "health": "ready",
       "maxUsedPercent": 26,
       "headroomPercent": 74,
-      "activeRunCount": 0,
+      "activeRunCount": 1,
       "windows": [
         {
           "id": "weekly",
@@ -264,7 +264,7 @@
         }
       ],
       "nextResetAt": "2026-12-14T14:35:32Z",
-      "checkedAt": "2026-12-14T10:05:34.978Z",
+      "checkedAt": "2026-12-14T10:09:35.249Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -970,6 +970,20 @@
     },
     "threads": [
       {
+        "threadId": "mcp:a6161db1-eb15-4978-a64e-59dfcdf2c3f7",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:a6161db1-eb15-4978-a64e-59dfcdf2c3f7",
+        "projectTitle": "World",
+        "title": "W-067 Neon builder: milestone-less territories playback selector",
+        "providerInstanceId": "antigravity",
+        "model": "gemini-4-neon",
+        "status": "running",
+        "runCount": 1,
+        "branch": "feat/story-autoplay-fallback",
+        "worktreePath": "isolated",
+        "isSubagent": false,
+        "updatedAt": "2026-12-14T10:10:33.506Z"
+      },
+      {
         "threadId": "mcp:launch:fae381570b3214701b35a8012f19792391be9b4b214f5f5f79a42b50c37c56dd",
         "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:launch:fae381570b3214701b35a8012f19792391be9b4b214f5f5f79a42b50c37c56dd",
         "projectTitle": "World",
@@ -1234,20 +1248,6 @@
         "worktreePath": "isolated",
         "isSubagent": false,
         "updatedAt": "2026-12-14T05:43:32.474Z"
-      },
-      {
-        "threadId": "mcp:a721cd41-b74e-48ce-816d-0873c70508c7",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:a721cd41-b74e-48ce-816d-0873c70508c7",
-        "projectTitle": "World",
-        "title": "W-009 Opus reviewer: extended smoke suite (read-only)",
-        "providerInstanceId": "claudeAgent",
-        "model": "claude-opus-5-5",
-        "status": "completed",
-        "runCount": 1,
-        "branch": "test/smoke-extended",
-        "worktreePath": "isolated",
-        "isSubagent": false,
-        "updatedAt": "2026-12-14T05:39:07.590Z"
       }
     ],
     "scheduledTasks": [
@@ -1358,94 +1358,99 @@
         "path": "main checkout"
       },
       {
+        "branch": "feat/story-autoplay-fallback",
+        "head": "592e993",
+        "path": "worktree #1"
+      },
+      {
         "branch": "test/data-integrity",
         "head": "0a0177b",
-        "path": "worktree #1"
+        "path": "worktree #2"
       },
       {
         "branch": "docs/roadmap-refresh",
         "head": "bb4d8b3",
-        "path": "worktree #2"
+        "path": "worktree #3"
       },
       {
         "branch": "test/gap-fill",
         "head": "bd7746c",
-        "path": "worktree #3"
+        "path": "worktree #4"
       },
       {
         "branch": "data/landmark-dates",
         "head": "6404bd1",
-        "path": "worktree #4"
+        "path": "worktree #5"
       },
       {
         "branch": "world-import",
         "head": "7527654",
-        "path": "worktree #5"
+        "path": "worktree #6"
       },
       {
         "branch": "fix/loire-geometry",
         "head": "9658c0a",
-        "path": "worktree #6"
+        "path": "worktree #7"
       },
       {
         "branch": "milestone-1-detail-view",
         "head": "a9da6fb",
-        "path": "worktree #7"
+        "path": "worktree #8"
       },
       {
         "branch": "fix/touch-preview-persist",
         "head": "3a48a47",
-        "path": "worktree #8"
+        "path": "worktree #9"
       },
       {
         "branch": "fix/preview-layer-toggle",
         "head": "d848941",
-        "path": "worktree #9"
+        "path": "worktree #10"
       },
       {
         "branch": "docs/pr-template",
         "head": "532297f",
-        "path": "worktree #10"
+        "path": "worktree #11"
       },
       {
         "branch": "test/smoke-ci",
         "head": "41f3f8b",
-        "path": "worktree #11"
+        "path": "worktree #12"
       },
       {
         "branch": "test/smoke-extended",
         "head": "7441dfc",
-        "path": "worktree #12"
+        "path": "worktree #13"
       },
       {
         "branch": "fix/chronology-sources",
         "head": "0b93a15",
-        "path": "worktree #13"
+        "path": "worktree #14"
       },
       {
         "branch": "docs/test-plan",
         "head": "6edeb34",
-        "path": "worktree #14"
+        "path": "worktree #15"
       },
       {
         "branch": "test/unit-core",
         "head": "dfe6e97",
-        "path": "worktree #15"
+        "path": "worktree #16"
       },
       {
         "branch": "ops-desktop-widget",
         "head": "595b436",
-        "path": "worktree #16"
+        "path": "worktree #17"
       },
       {
         "branch": "ops-widget-expanded-view",
         "head": "8b4ab0b",
-        "path": "worktree #17"
+        "path": "worktree #18"
       }
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-14T10:04:33.820Z",
+      "fetchedAt": "2026-12-14T10:08:35.112Z",
       "commits": [
         {
           "shortSha": "592e993",
