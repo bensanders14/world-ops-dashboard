@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-14T13:42:18.432Z",
+  "generatedAt": "2026-12-14T13:44:18.684Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-14T13:40:19.722Z",
+      "lastPublishedAt": "2026-12-14T13:42:19.903Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 32.2,
+    "cpuAvgPercent": 40.8,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 1661,
+    "availableMemoryMb": 3796,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-14T13:42:14.879Z",
+    "sampledAt": "2026-12-14T13:44:15.098Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-14T13:04:12.080Z",
-    "lastTickAt": "2026-12-14T13:42:17.790Z",
-    "ticks": 77,
+    "lastTickAt": "2026-12-14T13:44:18.103Z",
+    "ticks": 81,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-14T13:42:19.903Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-14T13:40:19.723Z",
         "level": "info",
@@ -139,12 +145,6 @@
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
-      },
-      {
-        "at": "2026-12-14T13:06:17.112Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
       }
     ]
   },
@@ -158,7 +158,7 @@
       "health": "ready",
       "maxUsedPercent": 21,
       "headroomPercent": 79,
-      "activeRunCount": 1,
+      "activeRunCount": 2,
       "windows": [
         {
           "id": "primary",
@@ -264,7 +264,7 @@
         }
       ],
       "nextResetAt": "2026-12-14T14:35:32Z",
-      "checkedAt": "2026-12-14T13:42:16.262Z",
+      "checkedAt": "2026-12-14T13:44:12.813Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -337,7 +337,7 @@
         "category": "planning",
         "mode": "consensus",
         "score": 90.6,
-        "reason": "spread: leader busy, idle model within 12 pts"
+        "reason": "fallback"
       }
     },
     "builder": {
@@ -351,35 +351,35 @@
         "category": "feature_build",
         "mode": "single",
         "score": 80.9,
-        "reason": "spread: leader busy, idle model within 12 pts"
+        "reason": "fallback"
       }
     },
     "fast_builder": {
-      "provider": "codex",
-      "model": "gpt-6.2-sol",
+      "provider": "antigravity",
+      "model": "gemini-4-neon",
       "options": {
-        "reasoningEffort": "medium"
+        "thought_level": "high"
       },
-      "headroomPercent": 79,
+      "headroomPercent": 17,
       "routing": {
         "category": "small_fix",
         "mode": "single",
-        "score": 95.6,
-        "reason": "primary"
+        "score": 72.1,
+        "reason": "fallback"
       }
     },
     "research": {
-      "provider": "codex",
-      "model": "gpt-6.2-sol",
+      "provider": "antigravity",
+      "model": "gemini-4-neon",
       "options": {
-        "reasoningEffort": "medium"
+        "thought_level": "high"
       },
-      "headroomPercent": 79,
+      "headroomPercent": 17,
       "routing": {
         "category": "data_research",
         "mode": "single",
-        "score": 96.7,
-        "reason": "primary"
+        "score": 79.2,
+        "reason": "fallback"
       }
     },
     "reviewer": {
@@ -393,7 +393,7 @@
         "category": "review_audit",
         "mode": "consensus",
         "score": 86,
-        "reason": "spread: leader busy, idle model within 12 pts"
+        "reason": "fallback"
       }
     }
   },
@@ -739,47 +739,47 @@
       "planning": {
         "provider": "antigravity",
         "model": "gemini-4-neon",
-        "reason": "spread: leader busy, idle model within 12 pts"
+        "reason": "fallback"
       },
       "feature_build": {
         "provider": "antigravity",
         "model": "gemini-4-neon",
-        "reason": "spread: leader busy, idle model within 12 pts"
+        "reason": "fallback"
       },
       "small_fix": {
-        "provider": "codex",
-        "model": "gpt-6.2-sol",
-        "reason": "primary"
+        "provider": "antigravity",
+        "model": "gemini-4-neon",
+        "reason": "fallback"
       },
       "ui_frontend": {
-        "provider": "codex",
-        "model": "gpt-6.3-astra",
-        "reason": "primary"
+        "provider": "claudeAgent",
+        "model": "claude-opus-5-5",
+        "reason": "fallback"
       },
       "data_research": {
-        "provider": "codex",
-        "model": "gpt-6.2-sol",
-        "reason": "primary"
+        "provider": "antigravity",
+        "model": "gemini-4-neon",
+        "reason": "fallback"
       },
       "review_audit": {
         "provider": "antigravity",
         "model": "gemini-4-neon",
-        "reason": "spread: leader busy, idle model within 12 pts"
+        "reason": "fallback"
       },
       "tests": {
-        "provider": "codex",
-        "model": "gpt-6.2-sol",
-        "reason": "primary"
+        "provider": "antigravity",
+        "model": "gemini-4-carbon",
+        "reason": "fallback"
       },
       "docs": {
-        "provider": "codex",
-        "model": "gpt-6.2-sol",
-        "reason": "primary"
+        "provider": "antigravity",
+        "model": "gemini-4-neon",
+        "reason": "fallback"
       },
       "risky_change": {
         "provider": "antigravity",
         "model": "gemini-4-carbon",
-        "reason": "spread: leader busy, idle model within 12 pts"
+        "reason": "fallback"
       }
     },
     "sources": [
@@ -2509,12 +2509,12 @@
         "title": "W-076 reduced-motion outline 0.32 + backlog W-088 id fix – Codex builder",
         "providerInstanceId": "codex",
         "model": "gpt-6.2-sol",
-        "status": "running",
-        "runCount": 1,
+        "status": "queued",
+        "runCount": 2,
         "branch": "fix/w076-reduced-motion-outline",
         "worktreePath": "isolated",
         "isSubagent": false,
-        "updatedAt": "2026-12-14T13:42:15.549Z"
+        "updatedAt": "2026-12-14T13:44:15.197Z"
       },
       {
         "threadId": "mcp:launch:59f2cc80c277fe566aa0d7823f5768a2272fc27af388ad400f95ef03c2b35d2b",
@@ -3008,7 +3008,7 @@
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-14T13:41:57.945Z",
+      "fetchedAt": "2026-12-14T13:44:13.293Z",
       "commits": [
         {
           "shortSha": "4ccc6bb",
