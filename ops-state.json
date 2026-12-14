@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-14T07:02:45.521Z",
+  "generatedAt": "2026-12-14T07:04:45.794Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-14T07:00:47.050Z",
+      "lastPublishedAt": "2026-12-14T07:02:47.037Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 7.1,
+    "cpuAvgPercent": 37.1,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 3414,
+    "availableMemoryMb": 3135,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-14T07:02:40.748Z",
+    "sampledAt": "2026-12-14T07:04:40.899Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-14T06:52:43.223Z",
-    "lastTickAt": "2026-12-14T07:02:44.555Z",
-    "ticks": 21,
+    "lastTickAt": "2026-12-14T07:04:44.617Z",
+    "ticks": 25,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-14T07:02:47.038Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-14T07:00:47.051Z",
         "level": "info",
@@ -136,12 +142,6 @@
       },
       {
         "at": "2026-12-14T06:30:40.706Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
-      },
-      {
-        "at": "2026-12-14T06:28:40.789Z",
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
@@ -264,7 +264,7 @@
         }
       ],
       "nextResetAt": "2026-12-14T09:35:32Z",
-      "checkedAt": "2026-12-14T07:01:45.996Z",
+      "checkedAt": "2026-12-14T07:03:46.083Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -977,11 +977,11 @@
         "providerInstanceId": "antigravity",
         "model": "gemini-4-neon",
         "status": "running",
-        "runCount": 1,
+        "runCount": 2,
         "branch": "test/gap-fill",
         "worktreePath": "isolated",
         "isSubagent": false,
-        "updatedAt": "2026-12-14T07:02:32.552Z"
+        "updatedAt": "2026-12-14T07:04:43.139Z"
       },
       {
         "threadId": "mcp:launch:d38817c3671c409d89142561a836a975de3b4d2b199718c8fbe872793541df32",
@@ -1435,7 +1435,7 @@
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-14T07:00:46.112Z",
+      "fetchedAt": "2026-12-14T07:02:46.079Z",
       "commits": [
         {
           "shortSha": "c08dd9e",
