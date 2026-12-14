@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-14T06:54:45.507Z",
+  "generatedAt": "2026-12-14T06:58:45.534Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-14T06:52:46.041Z",
+      "lastPublishedAt": "2026-12-14T06:54:49.760Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 7.1,
+    "cpuAvgPercent": 8.5,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 3844,
+    "availableMemoryMb": 3416,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-14T06:54:44.067Z",
+    "sampledAt": "2026-12-14T06:58:44.418Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-14T06:52:43.223Z",
-    "lastTickAt": "2026-12-14T06:54:44.467Z",
-    "ticks": 5,
+    "lastTickAt": "2026-12-14T06:58:44.521Z",
+    "ticks": 13,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-14T06:54:49.760Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-14T06:52:46.042Z",
         "level": "info",
@@ -136,12 +142,6 @@
       },
       {
         "at": "2026-12-14T06:22:40.938Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
-      },
-      {
-        "at": "2026-12-14T06:20:40.622Z",
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
@@ -240,9 +240,9 @@
       "enabled": true,
       "status": "ready",
       "health": "ready",
-      "maxUsedPercent": 86,
-      "headroomPercent": 14,
-      "activeRunCount": 0,
+      "maxUsedPercent": 85,
+      "headroomPercent": 15,
+      "activeRunCount": 1,
       "windows": [
         {
           "id": "weekly",
@@ -257,14 +257,14 @@
           "id": "five_hour",
           "kind": "session",
           "label": "Session (5h)",
-          "usedPercent": 86,
-          "remainingPercent": 14,
+          "usedPercent": 85,
+          "remainingPercent": 15,
           "windowDurationMins": 300,
           "resetsAt": "2026-12-14T09:35:32Z"
         }
       ],
       "nextResetAt": "2026-12-14T09:35:32Z",
-      "checkedAt": "2026-12-14T06:53:46.151Z",
+      "checkedAt": "2026-12-14T06:57:46.011Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -970,6 +970,20 @@
     },
     "threads": [
       {
+        "threadId": "mcp:f864216a-b001-44b0-897e-b2ebcb36ae4b",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:f864216a-b001-44b0-897e-b2ebcb36ae4b",
+        "projectTitle": "World",
+        "title": "W-070 Neon builder: test gap fill (test/gap-fill)",
+        "providerInstanceId": "antigravity",
+        "model": "gemini-4-neon",
+        "status": "running",
+        "runCount": 1,
+        "branch": "test/gap-fill",
+        "worktreePath": "isolated",
+        "isSubagent": false,
+        "updatedAt": "2026-12-14T06:58:44.525Z"
+      },
+      {
         "threadId": "mcp:launch:d38817c3671c409d89142561a836a975de3b4d2b199718c8fbe872793541df32",
         "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:launch:d38817c3671c409d89142561a836a975de3b4d2b199718c8fbe872793541df32",
         "projectTitle": "World",
@@ -1234,20 +1248,6 @@
         "worktreePath": "isolated",
         "isSubagent": false,
         "updatedAt": "2026-12-14T04:49:27.769Z"
-      },
-      {
-        "threadId": "mcp:launch:955ebee2c62a265d0818305e2e1bc5134499322b2381f49ed64cd79b6f434df8",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:launch:955ebee2c62a265d0818305e2e1bc5134499322b2381f49ed64cd79b6f434df8",
-        "projectTitle": "World",
-        "title": "PR #2 fix: landmark focus once (codex gpt-6.2-sol) - overnight",
-        "providerInstanceId": "codex",
-        "model": "gpt-6.2-sol",
-        "status": "completed",
-        "runCount": 1,
-        "branch": "milestone-1-detail-view",
-        "worktreePath": "isolated",
-        "isSubagent": false,
-        "updatedAt": "2026-12-14T04:46:19.711Z"
       }
     ],
     "scheduledTasks": [
@@ -1368,69 +1368,74 @@
         "path": "worktree #2"
       },
       {
+        "branch": "test/gap-fill",
+        "head": "c08dd9e",
+        "path": "worktree #3"
+      },
+      {
         "branch": "data/landmark-dates",
         "head": "6404bd1",
-        "path": "worktree #3"
+        "path": "worktree #4"
       },
       {
         "branch": "world-import",
         "head": "7527654",
-        "path": "worktree #4"
+        "path": "worktree #5"
       },
       {
         "branch": "fix/loire-geometry",
         "head": "9658c0a",
-        "path": "worktree #5"
+        "path": "worktree #6"
       },
       {
         "branch": "milestone-1-detail-view",
         "head": "a9da6fb",
-        "path": "worktree #6"
+        "path": "worktree #7"
       },
       {
         "branch": "fix/touch-preview-persist",
-        "head": "50569a8",
-        "path": "worktree #7"
+        "head": "3a48a47",
+        "path": "worktree #8"
       },
       {
         "branch": "test/smoke-ci",
         "head": "41f3f8b",
-        "path": "worktree #8"
+        "path": "worktree #9"
       },
       {
         "branch": "test/smoke-extended",
         "head": "7441dfc",
-        "path": "worktree #9"
+        "path": "worktree #10"
       },
       {
         "branch": "fix/chronology-sources",
         "head": "0b93a15",
-        "path": "worktree #10"
+        "path": "worktree #11"
       },
       {
         "branch": "docs/test-plan",
         "head": "6edeb34",
-        "path": "worktree #11"
+        "path": "worktree #12"
       },
       {
         "branch": "test/unit-core",
         "head": "dfe6e97",
-        "path": "worktree #12"
+        "path": "worktree #13"
       },
       {
         "branch": "ops-desktop-widget",
         "head": "595b436",
-        "path": "worktree #13"
+        "path": "worktree #14"
       },
       {
         "branch": "ops-widget-expanded-view",
         "head": "8b4ab0b",
-        "path": "worktree #14"
+        "path": "worktree #15"
       }
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-14T06:52:44.911Z",
+      "fetchedAt": "2026-12-14T06:56:46.104Z",
       "commits": [
         {
           "shortSha": "c08dd9e",
@@ -1540,6 +1545,19 @@
       ],
       "pullRequests": [
         {
+          "number": 13,
+          "title": "fix: keep touch preview open when detail/close basemap or overlay layers load (W-074)",
+          "state": "open",
+          "draft": false,
+          "author": "bensanders14",
+          "headRef": "fix/touch-preview-persist",
+          "baseRef": "main",
+          "createdAt": "2026-12-14T06:46:00Z",
+          "updatedAt": "2026-12-14T06:56:04Z",
+          "mergedAt": null,
+          "url": "https://github.com/bensanders14/World/pull/13"
+        },
+        {
           "number": 12,
           "title": "docs: refresh ROADMAP, task-queue statuses and test plan to match main (W-069)",
           "state": "merged",
@@ -1551,19 +1569,6 @@
           "updatedAt": "2026-12-14T06:50:02Z",
           "mergedAt": "2026-12-14T06:50:01Z",
           "url": "https://github.com/bensanders14/World/pull/12"
-        },
-        {
-          "number": 13,
-          "title": "fix: keep touch preview open when detail/close basemap or overlay layers load (W-074)",
-          "state": "open",
-          "draft": false,
-          "author": "bensanders14",
-          "headRef": "fix/touch-preview-persist",
-          "baseRef": "main",
-          "createdAt": "2026-12-14T06:46:00Z",
-          "updatedAt": "2026-12-14T06:46:00Z",
-          "mergedAt": null,
-          "url": "https://github.com/bensanders14/World/pull/13"
         },
         {
           "number": 9,
@@ -1737,7 +1742,7 @@
         },
         {
           "name": "fix/touch-preview-persist",
-          "sha": "50569a8",
+          "sha": "3a48a47",
           "protected": false
         },
         {
