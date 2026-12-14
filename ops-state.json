@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-14T13:34:16.683Z",
+  "generatedAt": "2026-12-14T13:40:17.963Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-14T13:30:18.056Z",
+      "lastPublishedAt": "2026-12-14T13:34:18.550Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 9.5,
+    "cpuAvgPercent": 10.4,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 4161,
+    "availableMemoryMb": 4139,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-14T13:34:13.077Z",
+    "sampledAt": "2026-12-14T13:40:14.572Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-14T13:04:12.080Z",
-    "lastTickAt": "2026-12-14T13:34:16.098Z",
-    "ticks": 61,
+    "lastTickAt": "2026-12-14T13:40:17.381Z",
+    "ticks": 73,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-14T13:34:18.553Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-14T13:30:18.057Z",
         "level": "info",
@@ -136,12 +142,6 @@
       },
       {
         "at": "2026-12-14T13:04:15.762Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
-      },
-      {
-        "at": "2026-12-14T13:02:47.145Z",
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
@@ -264,7 +264,7 @@
         }
       ],
       "nextResetAt": "2026-12-14T14:35:32Z",
-      "checkedAt": "2026-12-14T13:33:41.213Z",
+      "checkedAt": "2026-12-14T13:39:24.502Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -2901,125 +2901,129 @@
         "path": "worktree #2"
       },
       {
-        "branch": "ops/dashboard-backlog-kpi",
-        "head": "4d5a703",
-        "path": "worktree #3"
-      },
-      {
         "branch": "test/data-integrity",
         "head": "0a0177b",
-        "path": "worktree #4"
+        "path": "worktree #3"
       },
       {
         "branch": "docs/roadmap-refresh",
         "head": "bb4d8b3",
-        "path": "worktree #5"
+        "path": "worktree #4"
       },
       {
         "branch": "test/gap-fill",
         "head": "bd7746c",
-        "path": "worktree #6"
+        "path": "worktree #5"
       },
       {
         "branch": "fix/landmark-click-keeps-place",
         "head": "d1250c5",
-        "path": "worktree #7"
+        "path": "worktree #6"
       },
       {
         "branch": "data/landmark-dates",
         "head": "567f863",
-        "path": "worktree #8"
+        "path": "worktree #7"
       },
       {
         "branch": "world-import",
         "head": "7527654",
-        "path": "worktree #9"
+        "path": "worktree #8"
       },
       {
         "branch": "fix/loire-geometry",
         "head": "9658c0a",
-        "path": "worktree #10"
+        "path": "worktree #9"
       },
       {
         "branch": "milestone-1-detail-view",
         "head": "a9da6fb",
-        "path": "worktree #11"
-      },
-      {
-        "branch": "ops/land-dashboard",
-        "head": "10b7a49",
-        "path": "worktree #12"
+        "path": "worktree #10"
       },
       {
         "branch": "fix/touch-preview-persist",
         "head": "3a48a47",
-        "path": "worktree #13"
+        "path": "worktree #11"
       },
       {
         "branch": "fix/preview-layer-toggle",
         "head": "d848941",
-        "path": "worktree #14"
+        "path": "worktree #12"
       },
       {
         "branch": "docs/pr-template",
         "head": "532297f",
-        "path": "worktree #15"
+        "path": "worktree #13"
       },
       {
         "branch": "test/smoke-ci",
         "head": "41f3f8b",
-        "path": "worktree #16"
+        "path": "worktree #14"
       },
       {
         "branch": "test/smoke-extended",
         "head": "7441dfc",
-        "path": "worktree #17"
+        "path": "worktree #15"
       },
       {
         "branch": "fix/chronology-sources",
         "head": "0b93a15",
-        "path": "worktree #18"
+        "path": "worktree #16"
       },
       {
         "branch": "docs/test-plan",
         "head": "6edeb34",
-        "path": "worktree #19"
+        "path": "worktree #17"
       },
       {
         "branch": "test/unit-core",
         "head": "dfe6e97",
-        "path": "worktree #20"
+        "path": "worktree #18"
+      },
+      {
+        "branch": "fix/w076-reduced-motion-outline",
+        "head": "4ccc6bb",
+        "path": "worktree #19"
       },
       {
         "branch": "",
         "head": "8b4ab0b",
-        "path": "worktree #21"
-      },
-      {
-        "branch": "ops/widget-backlog",
-        "head": "83df581",
-        "path": "worktree #22"
+        "path": "worktree #20"
       },
       {
         "branch": "ops-desktop-widget",
         "head": "595b436",
-        "path": "worktree #23"
+        "path": "worktree #21"
       },
       {
         "branch": "ops-widget-expanded-view",
         "head": "8b4ab0b",
-        "path": "worktree #24"
+        "path": "worktree #22"
       },
       {
         "branch": "t3/daily-orchestration-research",
         "head": "35ff86f",
-        "path": "worktree #25"
+        "path": "worktree #23"
       }
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-14T13:33:41.165Z",
+      "fetchedAt": "2026-12-14T13:39:42.458Z",
       "commits": [
+        {
+          "shortSha": "4ccc6bb",
+          "message": "ops(widget): show the real backlog count, no dashboard open on +/- double-click (#23)",
+          "author": "bensanders14",
+          "date": "2026-12-14T13:39:03Z",
+          "url": "https://github.com/bensanders14/World/commit/4ccc6bb5ac9d98a3a6271797d6fcc3a109bd35e7"
+        },
+        {
+          "shortSha": "cccad0e",
+          "message": "ops: dashboard shows the real backlog count, add backlogSummary (fixes backlog 0) (#22)",
+          "author": "bensanders14",
+          "date": "2026-12-14T13:38:51Z",
+          "url": "https://github.com/bensanders14/World/commit/cccad0e244a21701b0ac7784818f721561dffb28"
+        },
         {
           "shortSha": "f4ed9ac",
           "message": "Fix landmark dates to sourced Middle Chronology values (W-078) (#21)",
@@ -3110,23 +3114,35 @@
           "author": "bensanders14",
           "date": "2026-12-14T06:17:39Z",
           "url": "https://github.com/bensanders14/World/commit/915d9934aec5eacc663d5e0aa758492ef4b36f56"
-        },
-        {
-          "shortSha": "566c444",
-          "message": "fix: link chronology sources and list them in the Sources drawer (W-068) (#10)",
-          "author": "bensanders14",
-          "date": "2026-12-14T06:00:50Z",
-          "url": "https://github.com/bensanders14/World/commit/566c444f55b64f359f5a25c07ad288d1eb46208b"
-        },
-        {
-          "shortSha": "665e56d",
-          "message": "test: data integrity and build validation suite (W-044) (#8)",
-          "author": "bensanders14",
-          "date": "2026-12-14T05:37:41Z",
-          "url": "https://github.com/bensanders14/World/commit/665e56d0a61e27de73995e4ce0ea1719bf776ee1"
         }
       ],
       "pullRequests": [
+        {
+          "number": 23,
+          "title": "ops(widget): show the real backlog count, no dashboard open on +/- double-click",
+          "state": "merged",
+          "draft": false,
+          "author": "bensanders14",
+          "headRef": "ops/widget-backlog",
+          "baseRef": "main",
+          "createdAt": "2026-12-14T13:27:19Z",
+          "updatedAt": "2026-12-14T13:39:04Z",
+          "mergedAt": "2026-12-14T13:39:04Z",
+          "url": "https://github.com/bensanders14/World/pull/23"
+        },
+        {
+          "number": 22,
+          "title": "ops: dashboard shows the real backlog count, add backlogSummary (fixes backlog 0)",
+          "state": "merged",
+          "draft": false,
+          "author": "bensanders14",
+          "headRef": "ops/dashboard-backlog-kpi",
+          "baseRef": "main",
+          "createdAt": "2026-12-14T13:25:45Z",
+          "updatedAt": "2026-12-14T13:38:52Z",
+          "mergedAt": "2026-12-14T13:38:52Z",
+          "url": "https://github.com/bensanders14/World/pull/22"
+        },
         {
           "number": 21,
           "title": "Fix landmark dates to sourced Middle Chronology values (dadusha-stele, uruk-monuments, girsu-eninnu, royal-tombs, ishchali bricks, sin-kashid palace)",
@@ -3152,32 +3168,6 @@
           "updatedAt": "2026-12-14T13:33:13Z",
           "mergedAt": null,
           "url": "https://github.com/bensanders14/World/pull/24"
-        },
-        {
-          "number": 23,
-          "title": "ops(widget): show the real backlog count, no dashboard open on +/- double-click",
-          "state": "open",
-          "draft": false,
-          "author": "bensanders14",
-          "headRef": "ops/widget-backlog",
-          "baseRef": "main",
-          "createdAt": "2026-12-14T13:27:19Z",
-          "updatedAt": "2026-12-14T13:27:19Z",
-          "mergedAt": null,
-          "url": "https://github.com/bensanders14/World/pull/23"
-        },
-        {
-          "number": 22,
-          "title": "ops: dashboard shows the real backlog count, add backlogSummary (fixes backlog 0)",
-          "state": "open",
-          "draft": false,
-          "author": "bensanders14",
-          "headRef": "ops/dashboard-backlog-kpi",
-          "baseRef": "main",
-          "createdAt": "2026-12-14T13:25:45Z",
-          "updatedAt": "2026-12-14T13:25:45Z",
-          "mergedAt": null,
-          "url": "https://github.com/bensanders14/World/pull/22"
         },
         {
           "number": 20,
@@ -3386,7 +3376,7 @@
         },
         {
           "name": "main",
-          "sha": "f4ed9ac",
+          "sha": "4ccc6bb",
           "protected": false
         },
         {
