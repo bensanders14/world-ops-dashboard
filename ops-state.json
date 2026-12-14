@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-14T05:14:27.566Z",
+  "generatedAt": "2026-12-14T05:16:27.891Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-14T05:12:28.903Z",
+      "lastPublishedAt": "2026-12-14T05:14:29.129Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 19.2,
+    "cpuAvgPercent": 20.2,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 2077,
+    "availableMemoryMb": 2146,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-14T05:14:23.987Z",
+    "sampledAt": "2026-12-14T05:16:24.255Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-14T04:50:24.408Z",
-    "lastTickAt": "2026-12-14T05:14:27.006Z",
-    "ticks": 49,
+    "lastTickAt": "2026-12-14T05:16:27.278Z",
+    "ticks": 53,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-14T05:14:29.130Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-14T05:12:28.904Z",
         "level": "info",
@@ -136,12 +142,6 @@
       },
       {
         "at": "2026-12-14T04:45:59.028Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
-      },
-      {
-        "at": "2026-12-14T04:43:47.807Z",
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
@@ -240,16 +240,16 @@
       "enabled": true,
       "status": "ready",
       "health": "ready",
-      "maxUsedPercent": 34,
-      "headroomPercent": 66,
+      "maxUsedPercent": 35,
+      "headroomPercent": 65,
       "activeRunCount": 0,
       "windows": [
         {
           "id": "weekly",
           "kind": "weekly",
           "label": "Weekly (7d)",
-          "usedPercent": 9,
-          "remainingPercent": 91,
+          "usedPercent": 11,
+          "remainingPercent": 89,
           "windowDurationMins": 10080,
           "resetsAt": "2026-12-20T18:58:45Z"
         },
@@ -257,14 +257,14 @@
           "id": "five_hour",
           "kind": "session",
           "label": "Session (5h)",
-          "usedPercent": 34,
-          "remainingPercent": 66,
+          "usedPercent": 35,
+          "remainingPercent": 65,
           "windowDurationMins": 300,
           "resetsAt": "2026-12-14T09:35:32Z"
         }
       ],
       "nextResetAt": "2026-12-14T09:35:32Z",
-      "checkedAt": "2026-12-14T05:14:10.169Z",
+      "checkedAt": "2026-12-14T05:16:04.399Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -970,6 +970,20 @@
     },
     "threads": [
       {
+        "threadId": "mcp:launch:1d6b951e37ac4e7dc6e1f7acc2739d8549d9c54e7fc0cbb1e02927d36cbaf0a4",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:launch:1d6b951e37ac4e7dc6e1f7acc2739d8549d9c54e7fc0cbb1e02927d36cbaf0a4",
+        "projectTitle": "World",
+        "title": "World W-008: node unit tests (Neon builder)",
+        "providerInstanceId": "antigravity",
+        "model": "gemini-4-neon",
+        "status": "completed",
+        "runCount": 2,
+        "branch": "test/unit-core",
+        "worktreePath": "isolated",
+        "isSubagent": false,
+        "updatedAt": "2026-12-14T05:16:11.864Z"
+      },
+      {
         "threadId": "mcp:launch:bae4b4153232f1527d91d0dbc5baf68b9618abd37390fcc25f641be1c3f1171f",
         "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:launch:bae4b4153232f1527d91d0dbc5baf68b9618abd37390fcc25f641be1c3f1171f",
         "projectTitle": "World",
@@ -982,20 +996,6 @@
         "worktreePath": "isolated",
         "isSubagent": false,
         "updatedAt": "2026-12-14T05:14:22.254Z"
-      },
-      {
-        "threadId": "mcp:launch:1d6b951e37ac4e7dc6e1f7acc2739d8549d9c54e7fc0cbb1e02927d36cbaf0a4",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:launch:1d6b951e37ac4e7dc6e1f7acc2739d8549d9c54e7fc0cbb1e02927d36cbaf0a4",
-        "projectTitle": "World",
-        "title": "World W-008: node unit tests (Neon builder)",
-        "providerInstanceId": "antigravity",
-        "model": "gemini-4-neon",
-        "status": "completed",
-        "runCount": 1,
-        "branch": "test/unit-core",
-        "worktreePath": "isolated",
-        "isSubagent": false,
-        "updatedAt": "2026-12-14T05:12:26.928Z"
       },
       {
         "threadId": "mcp:launch:50d8d1c3bdb702afcbb49380fd1a4566bc3bf430b3eb7d47ecc49cd9074352e0",
@@ -1384,7 +1384,7 @@
       },
       {
         "branch": "test/unit-core",
-        "head": "fe1b575",
+        "head": "dfe6e97",
         "path": "worktree #6"
       },
       {
@@ -1400,7 +1400,7 @@
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-14T05:13:46.002Z",
+      "fetchedAt": "2026-12-14T05:16:01.285Z",
       "commits": [
         {
           "shortSha": "ff4f45e",
