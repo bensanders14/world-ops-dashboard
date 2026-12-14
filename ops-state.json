@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-14T13:20:14.866Z",
+  "generatedAt": "2026-12-14T13:22:15.157Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-14T13:18:16.839Z",
+      "lastPublishedAt": "2026-12-14T13:20:17.060Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 15.2,
+    "cpuAvgPercent": 14.6,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 3253,
+    "availableMemoryMb": 3212,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-14T13:20:11.038Z",
+    "sampledAt": "2026-12-14T13:22:11.374Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-14T13:04:12.080Z",
-    "lastTickAt": "2026-12-14T13:20:14.264Z",
-    "ticks": 33,
+    "lastTickAt": "2026-12-14T13:22:14.388Z",
+    "ticks": 37,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-14T13:20:17.061Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-14T13:18:16.840Z",
         "level": "info",
@@ -139,12 +145,6 @@
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
-      },
-      {
-        "at": "2026-12-14T12:50:45.593Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
       }
     ]
   },
@@ -158,14 +158,14 @@
       "health": "ready",
       "maxUsedPercent": 20,
       "headroomPercent": 80,
-      "activeRunCount": 2,
+      "activeRunCount": 1,
       "windows": [
         {
           "id": "primary",
           "kind": "session",
           "label": "Session",
-          "usedPercent": 11,
-          "remainingPercent": 89,
+          "usedPercent": 13,
+          "remainingPercent": 87,
           "windowDurationMins": 300,
           "resetsAt": "2026-12-14T18:06:45.000Z"
         },
@@ -180,7 +180,7 @@
         }
       ],
       "nextResetAt": "2026-12-14T18:06:45.000Z",
-      "checkedAt": "2026-12-14T13:20:05.370Z",
+      "checkedAt": "2026-12-14T13:21:39.718Z",
       "allowedModels": [
         "gpt-6.3-astra",
         "gpt-6.2-sol",
@@ -240,16 +240,16 @@
       "enabled": true,
       "status": "ready",
       "health": "ready",
-      "maxUsedPercent": 64,
-      "headroomPercent": 36,
-      "activeRunCount": 2,
+      "maxUsedPercent": 68,
+      "headroomPercent": 32,
+      "activeRunCount": 1,
       "windows": [
         {
           "id": "weekly",
           "kind": "weekly",
           "label": "Weekly (7d)",
-          "usedPercent": 43,
-          "remainingPercent": 57,
+          "usedPercent": 44,
+          "remainingPercent": 56,
           "windowDurationMins": 10080,
           "resetsAt": "2026-12-20T18:58:45Z"
         },
@@ -257,14 +257,14 @@
           "id": "five_hour",
           "kind": "session",
           "label": "Session (5h)",
-          "usedPercent": 64,
-          "remainingPercent": 36,
+          "usedPercent": 68,
+          "remainingPercent": 32,
           "windowDurationMins": 300,
           "resetsAt": "2026-12-14T14:35:32Z"
         }
       ],
       "nextResetAt": "2026-12-14T14:35:32Z",
-      "checkedAt": "2026-12-14T13:19:24.415Z",
+      "checkedAt": "2026-12-14T13:21:18.578Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -337,49 +337,49 @@
         "category": "planning",
         "mode": "consensus",
         "score": 84.5,
-        "reason": "fallback"
+        "reason": "spread: leader busy, idle model within 12 pts"
       }
     },
     "builder": {
-      "provider": "claudeAgent",
-      "model": "claude-opus-5-5",
+      "provider": "codex",
+      "model": "gpt-6.2-sol",
       "options": {
-        "effort": "medium"
+        "reasoningEffort": "medium"
       },
-      "headroomPercent": 64,
+      "headroomPercent": 80,
       "routing": {
         "category": "feature_build",
         "mode": "single",
-        "score": 76.3,
-        "reason": "fallback"
+        "score": 91.1,
+        "reason": "primary"
       }
     },
     "fast_builder": {
-      "provider": "claudeAgent",
-      "model": "claude-opus-5-5",
+      "provider": "codex",
+      "model": "gpt-6.2-sol",
       "options": {
-        "effort": "medium"
+        "reasoningEffort": "medium"
       },
-      "headroomPercent": 64,
+      "headroomPercent": 80,
       "routing": {
         "category": "small_fix",
         "mode": "single",
-        "score": 65.2,
-        "reason": "fallback"
+        "score": 95.6,
+        "reason": "primary"
       }
     },
     "research": {
-      "provider": "claudeAgent",
-      "model": "claude-opus-5-5",
+      "provider": "codex",
+      "model": "gpt-6.2-sol",
       "options": {
-        "effort": "medium"
+        "reasoningEffort": "medium"
       },
-      "headroomPercent": 64,
+      "headroomPercent": 80,
       "routing": {
         "category": "data_research",
         "mode": "single",
-        "score": 69.8,
-        "reason": "fallback"
+        "score": 96.7,
+        "reason": "primary"
       }
     },
     "reviewer": {
@@ -393,7 +393,7 @@
         "category": "review_audit",
         "mode": "consensus",
         "score": 82.5,
-        "reason": "fallback"
+        "reason": "spread: leader busy, idle model within 12 pts"
       }
     }
   },
@@ -739,47 +739,47 @@
       "planning": {
         "provider": "claudeAgent",
         "model": "claude-opus-5-5",
-        "reason": "fallback"
+        "reason": "spread: leader busy, idle model within 12 pts"
       },
       "feature_build": {
-        "provider": "claudeAgent",
-        "model": "claude-opus-5-5",
-        "reason": "fallback"
+        "provider": "codex",
+        "model": "gpt-6.2-sol",
+        "reason": "primary"
       },
       "small_fix": {
-        "provider": "claudeAgent",
-        "model": "claude-opus-5-5",
-        "reason": "fallback"
+        "provider": "codex",
+        "model": "gpt-6.2-sol",
+        "reason": "primary"
       },
       "ui_frontend": {
-        "provider": "claudeAgent",
-        "model": "claude-opus-5-5",
-        "reason": "fallback"
+        "provider": "codex",
+        "model": "gpt-6.3-astra",
+        "reason": "primary"
       },
       "data_research": {
-        "provider": "claudeAgent",
-        "model": "claude-opus-5-5",
-        "reason": "fallback"
+        "provider": "codex",
+        "model": "gpt-6.2-sol",
+        "reason": "primary"
       },
       "review_audit": {
         "provider": "claudeAgent",
         "model": "claude-opus-5-5",
-        "reason": "fallback"
+        "reason": "spread: leader busy, idle model within 12 pts"
       },
       "tests": {
-        "provider": "claudeAgent",
-        "model": "claude-opus-5-5",
-        "reason": "fallback"
+        "provider": "codex",
+        "model": "gpt-6.2-sol",
+        "reason": "primary"
       },
       "docs": {
-        "provider": "claudeAgent",
-        "model": "claude-opus-5-5",
-        "reason": "fallback"
+        "provider": "codex",
+        "model": "gpt-6.2-sol",
+        "reason": "primary"
       },
       "risky_change": {
         "provider": "claudeAgent",
         "model": "claude-opus-5-5",
-        "reason": "fallback"
+        "reason": "spread: leader busy, idle model within 12 pts"
       }
     },
     "sources": [
@@ -2490,35 +2490,7 @@
         "branch": "ops/dashboard-backlog-kpi",
         "worktreePath": "isolated",
         "isSubagent": false,
-        "updatedAt": "2026-12-14T13:20:14.402Z"
-      },
-      {
-        "threadId": "mcp:5011f1aa-cbf7-4eb3-89b9-c1ee8ee39553",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:5011f1aa-cbf7-4eb3-89b9-c1ee8ee39553",
-        "projectTitle": "World",
-        "title": "Review widget backlog + double-click fix (Codex read-only)",
-        "providerInstanceId": "codex",
-        "model": "gpt-6.2-sol",
-        "status": "running",
-        "runCount": 2,
-        "branch": "ops/widget-backlog",
-        "worktreePath": "isolated",
-        "isSubagent": false,
-        "updatedAt": "2026-12-14T13:20:05.371Z"
-      },
-      {
-        "threadId": "mcp:31c187b7-3920-4b5e-92e0-f300a1cd01e8",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:31c187b7-3920-4b5e-92e0-f300a1cd01e8",
-        "projectTitle": "World",
-        "title": "Widget: show real backlog count + no open on +/- double-click (Neon builder)",
-        "providerInstanceId": "antigravity",
-        "model": "gemini-4-neon",
-        "status": "running",
-        "runCount": 2,
-        "branch": "ops/widget-backlog",
-        "worktreePath": "isolated",
-        "isSubagent": false,
-        "updatedAt": "2026-12-14T13:20:04.058Z"
+        "updatedAt": "2026-12-14T13:22:13.640Z"
       },
       {
         "threadId": "mcp:launch:261975b1b3f3397c38bb6841f58ec4363d91547df5b09e373b5596dc1df12d5c",
@@ -2532,7 +2504,35 @@
         "branch": "fix/landmark-click-keeps-place",
         "worktreePath": "isolated",
         "isSubagent": false,
-        "updatedAt": "2026-12-14T13:19:52.638Z"
+        "updatedAt": "2026-12-14T13:22:07.870Z"
+      },
+      {
+        "threadId": "mcp:31c187b7-3920-4b5e-92e0-f300a1cd01e8",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:31c187b7-3920-4b5e-92e0-f300a1cd01e8",
+        "projectTitle": "World",
+        "title": "Widget: show real backlog count + no open on +/- double-click (Neon builder)",
+        "providerInstanceId": "antigravity",
+        "model": "gemini-4-neon",
+        "status": "completed",
+        "runCount": 2,
+        "branch": "ops/widget-backlog",
+        "worktreePath": "isolated",
+        "isSubagent": false,
+        "updatedAt": "2026-12-14T13:21:15.574Z"
+      },
+      {
+        "threadId": "mcp:5011f1aa-cbf7-4eb3-89b9-c1ee8ee39553",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:5011f1aa-cbf7-4eb3-89b9-c1ee8ee39553",
+        "projectTitle": "World",
+        "title": "Review widget backlog + double-click fix (Codex read-only)",
+        "providerInstanceId": "codex",
+        "model": "gpt-6.2-sol",
+        "status": "completed",
+        "runCount": 2,
+        "branch": "ops/widget-backlog",
+        "worktreePath": "isolated",
+        "isSubagent": false,
+        "updatedAt": "2026-12-14T13:20:39.862Z"
       },
       {
         "threadId": "mcp:launch:29c203307ca7c27e34f2557490f05d4e42716851159d01c675941f6674ba2b8f",
@@ -2878,7 +2878,7 @@
       },
       {
         "branch": "ops/dashboard-backlog-kpi",
-        "head": "1937de4",
+        "head": "4d5a703",
         "path": "worktree #3"
       },
       {
@@ -2903,7 +2903,7 @@
       },
       {
         "branch": "data/landmark-dates",
-        "head": "b576a5a",
+        "head": "567f863",
         "path": "worktree #8"
       },
       {
@@ -2973,7 +2973,7 @@
       },
       {
         "branch": "ops/widget-backlog",
-        "head": "fddb7fd",
+        "head": "71ebc05",
         "path": "worktree #22"
       },
       {
@@ -2994,7 +2994,7 @@
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-14T13:20:10.363Z",
+      "fetchedAt": "2026-12-14T13:21:40.258Z",
       "commits": [
         {
           "shortSha": "1937de4",
@@ -3104,6 +3104,19 @@
       ],
       "pullRequests": [
         {
+          "number": 21,
+          "title": "Fix landmark dates to sourced Middle Chronology values (dadusha-stele, uruk-monuments, girsu-eninnu, royal-tombs, ishchali bricks, sin-kashid palace)",
+          "state": "open",
+          "draft": false,
+          "author": "bensanders14",
+          "headRef": "data/landmark-dates",
+          "baseRef": "main",
+          "createdAt": "2026-12-14T13:02:39Z",
+          "updatedAt": "2026-12-14T13:21:29Z",
+          "mergedAt": null,
+          "url": "https://github.com/bensanders14/World/pull/21"
+        },
+        {
           "number": 20,
           "title": "ops: land dashboard backlog panel, provider guard, model routing and backlog.json (W-017)",
           "state": "merged",
@@ -3115,19 +3128,6 @@
           "updatedAt": "2026-12-14T13:17:30Z",
           "mergedAt": "2026-12-14T13:17:30Z",
           "url": "https://github.com/bensanders14/World/pull/20"
-        },
-        {
-          "number": 21,
-          "title": "Fix landmark dates to sourced Middle Chronology values (dadusha-stele, uruk-monuments, girsu-eninnu, royal-tombs, ishchali bricks, sin-kashid palace)",
-          "state": "open",
-          "draft": false,
-          "author": "bensanders14",
-          "headRef": "data/landmark-dates",
-          "baseRef": "main",
-          "createdAt": "2026-12-14T13:02:39Z",
-          "updatedAt": "2026-12-14T13:16:21Z",
-          "mergedAt": null,
-          "url": "https://github.com/bensanders14/World/pull/21"
         },
         {
           "number": 19,
@@ -3307,7 +3307,7 @@
         },
         {
           "name": "data/landmark-dates",
-          "sha": "b576a5a",
+          "sha": "567f863",
           "protected": false
         },
         {
