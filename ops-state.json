@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-14T10:32:34.974Z",
+  "generatedAt": "2026-12-14T10:34:35.138Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-14T10:24:36.545Z",
+      "lastPublishedAt": "2026-12-14T10:32:36.470Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 7.2,
+    "cpuAvgPercent": 10,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 3574,
+    "availableMemoryMb": 2905,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-14T10:32:31.349Z",
+    "sampledAt": "2026-12-14T10:34:31.566Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-14T10:04:31.926Z",
-    "lastTickAt": "2026-12-14T10:32:33.852Z",
-    "ticks": 57,
+    "lastTickAt": "2026-12-14T10:34:33.911Z",
+    "ticks": 61,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-14T10:32:36.471Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-14T10:24:36.545Z",
         "level": "info",
@@ -138,12 +144,6 @@
         "at": "2026-12-14T08:57:54.588Z",
         "level": "warn",
         "event": "Rate limit detected on Antigravity (Gemini)",
-        "detail": ""
-      },
-      {
-        "at": "2026-12-14T08:57:26.115Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
       }
     ]
@@ -242,7 +242,7 @@
       "health": "ready",
       "maxUsedPercent": 29,
       "headroomPercent": 71,
-      "activeRunCount": 0,
+      "activeRunCount": 1,
       "windows": [
         {
           "id": "weekly",
@@ -264,7 +264,7 @@
         }
       ],
       "nextResetAt": "2026-12-14T14:35:32Z",
-      "checkedAt": "2026-12-14T10:31:35.333Z",
+      "checkedAt": "2026-12-14T10:33:35.521Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -970,6 +970,20 @@
     },
     "threads": [
       {
+        "threadId": "mcp:49ec8753-87e5-448f-953e-723407476ed6",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:49ec8753-87e5-448f-953e-723407476ed6",
+        "projectTitle": "World",
+        "title": "W-077 Neon builder: 360px smoke coverage for milestone-less selector",
+        "providerInstanceId": "antigravity",
+        "model": "gemini-4-neon",
+        "status": "running",
+        "runCount": 1,
+        "branch": "test/w077-milestoneless-360",
+        "worktreePath": "isolated",
+        "isSubagent": false,
+        "updatedAt": "2026-12-14T10:34:32.718Z"
+      },
+      {
         "threadId": "mcp:cc0fcbaf-005a-4583-91cb-835bb055be49",
         "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:cc0fcbaf-005a-4583-91cb-835bb055be49",
         "projectTitle": "World",
@@ -1234,20 +1248,6 @@
         "worktreePath": "isolated",
         "isSubagent": false,
         "updatedAt": "2026-12-14T05:54:43.967Z"
-      },
-      {
-        "threadId": "mcp:launch:1b37b13333091f3414d6571e41e0d80a000cdb4930c0bc952c1da10ca60300a9",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:launch:1b37b13333091f3414d6571e41e0d80a000cdb4930c0bc952c1da10ca60300a9",
-        "projectTitle": "World",
-        "title": "W-068 Neon builder: chronology sources links + drawer",
-        "providerInstanceId": "antigravity",
-        "model": "gemini-4-neon",
-        "status": "completed",
-        "runCount": 1,
-        "branch": "fix/chronology-sources",
-        "worktreePath": "isolated",
-        "isSubagent": false,
-        "updatedAt": "2026-12-14T05:51:05.254Z"
       }
     ],
     "scheduledTasks": [
@@ -1450,7 +1450,7 @@
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-14T10:30:35.571Z",
+      "fetchedAt": "2026-12-14T10:32:35.444Z",
       "commits": [
         {
           "shortSha": "07d366f",
