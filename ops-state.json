@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-14T06:44:39.841Z",
+  "generatedAt": "2026-12-14T06:48:39.651Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-14T06:42:41.336Z",
+      "lastPublishedAt": "2026-12-14T06:44:43.830Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 54.4,
+    "cpuAvgPercent": 7.3,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 1680,
+    "availableMemoryMb": 3885,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-14T06:44:38.102Z",
+    "sampledAt": "2026-12-14T06:48:33.509Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-14T05:50:36.286Z",
-    "lastTickAt": "2026-12-14T06:44:38.424Z",
-    "ticks": 109,
+    "lastTickAt": "2026-12-14T06:48:38.480Z",
+    "ticks": 117,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-14T06:44:43.831Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-14T06:42:41.337Z",
         "level": "info",
@@ -136,12 +142,6 @@
       },
       {
         "at": "2026-12-14T06:14:40.976Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
-      },
-      {
-        "at": "2026-12-14T06:12:40.693Z",
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
@@ -248,8 +248,8 @@
           "id": "weekly",
           "kind": "weekly",
           "label": "Weekly (7d)",
-          "usedPercent": 24,
-          "remainingPercent": 76,
+          "usedPercent": 23,
+          "remainingPercent": 77,
           "windowDurationMins": 10080,
           "resetsAt": "2026-12-20T18:58:45Z"
         },
@@ -264,7 +264,7 @@
         }
       ],
       "nextResetAt": "2026-12-14T09:35:32Z",
-      "checkedAt": "2026-12-14T06:43:39.910Z",
+      "checkedAt": "2026-12-14T06:47:39.969Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -1389,7 +1389,7 @@
       },
       {
         "branch": "fix/touch-preview-persist",
-        "head": "e6a9854",
+        "head": "50569a8",
         "path": "worktree #7"
       },
       {
@@ -1430,7 +1430,7 @@
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-14T06:42:40.247Z",
+      "fetchedAt": "2026-12-14T06:46:40.137Z",
       "commits": [
         {
           "shortSha": "e6a9854",
@@ -1539,6 +1539,32 @@
         }
       ],
       "pullRequests": [
+        {
+          "number": 13,
+          "title": "fix: keep touch preview open when detail/close basemap or overlay layers load (W-074)",
+          "state": "open",
+          "draft": false,
+          "author": "bensanders14",
+          "headRef": "fix/touch-preview-persist",
+          "baseRef": "main",
+          "createdAt": "2026-12-14T06:46:00Z",
+          "updatedAt": "2026-12-14T06:46:00Z",
+          "mergedAt": null,
+          "url": "https://github.com/bensanders14/World/pull/13"
+        },
+        {
+          "number": 12,
+          "title": "docs: refresh ROADMAP, task-queue statuses and test plan to match main (W-069)",
+          "state": "open",
+          "draft": false,
+          "author": "bensanders14",
+          "headRef": "docs/roadmap-refresh",
+          "baseRef": "main",
+          "createdAt": "2026-12-14T06:44:50Z",
+          "updatedAt": "2026-12-14T06:44:50Z",
+          "mergedAt": null,
+          "url": "https://github.com/bensanders14/World/pull/12"
+        },
         {
           "number": 9,
           "title": "test(e2e): extend smoke suite (touch preview, reduced motion, 360x740, search, layer persistence)",
@@ -1690,6 +1716,11 @@
           "protected": false
         },
         {
+          "name": "docs/roadmap-refresh",
+          "sha": "bb4d8b3",
+          "protected": false
+        },
+        {
           "name": "docs/test-plan",
           "sha": "6edeb34",
           "protected": false
@@ -1702,6 +1733,11 @@
         {
           "name": "fix/loire-geometry",
           "sha": "9658c0a",
+          "protected": false
+        },
+        {
+          "name": "fix/touch-preview-persist",
+          "sha": "50569a8",
           "protected": false
         },
         {
