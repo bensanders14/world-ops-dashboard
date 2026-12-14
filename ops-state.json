@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-14T12:48:43.770Z",
+  "generatedAt": "2026-12-14T12:50:43.800Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-14T12:42:19.815Z",
+      "lastPublishedAt": "2026-12-14T12:48:45.546Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 46.1,
+    "cpuAvgPercent": 10.6,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 3181,
+    "availableMemoryMb": 3209,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-14T12:48:41.336Z",
+    "sampledAt": "2026-12-14T12:50:41.547Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-14T12:04:10.721Z",
-    "lastTickAt": "2026-12-14T12:48:42.645Z",
-    "ticks": 90,
+    "lastTickAt": "2026-12-14T12:50:42.658Z",
+    "ticks": 94,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-14T12:48:45.546Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-14T12:42:19.816Z",
         "level": "info",
@@ -136,12 +142,6 @@
       },
       {
         "at": "2026-12-14T10:46:36.507Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
-      },
-      {
-        "at": "2026-12-14T10:44:36.720Z",
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
@@ -242,7 +242,7 @@
       "health": "ready",
       "maxUsedPercent": 33,
       "headroomPercent": 67,
-      "activeRunCount": 0,
+      "activeRunCount": 1,
       "windows": [
         {
           "id": "weekly",
@@ -257,14 +257,14 @@
           "id": "five_hour",
           "kind": "session",
           "label": "Session (5h)",
-          "usedPercent": 27,
-          "remainingPercent": 73,
+          "usedPercent": 28,
+          "remainingPercent": 72,
           "windowDurationMins": 300,
           "resetsAt": "2026-12-14T14:35:32Z"
         }
       ],
       "nextResetAt": "2026-12-14T14:35:32Z",
-      "checkedAt": "2026-12-14T12:48:14.108Z",
+      "checkedAt": "2026-12-14T12:50:14.331Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -1782,10 +1782,10 @@
         "title": "M3: default map projection, flat or globe?",
         "area": "milestone",
         "milestone": "M3",
-        "status": "needs_decision",
+        "status": "ready",
         "priority": 5,
         "size": "S",
-        "owner": "Ben",
+        "owner": "Jeff",
         "goal": "ROADMAP keeps flat as the default 'unless the user decides otherwise'.",
         "acceptance": [
           "Ben picks the default; recorded in ROADMAP"
@@ -1794,7 +1794,7 @@
         "links": [
           "https://github.com/bensanders14/World/blob/milestone-1-detail-view/ROADMAP.md"
         ],
-        "notes": "QUESTION FOR BEN: When the Globe switch ships, should the atlas open in Flat (current) or Globe?",
+        "notes": "DECIDED by Ben Dec 14, 2026: the atlas opens in Globe by default once the Globe switch ships (Flat stays available). Record in ROADMAP M3. QUESTION FOR BEN: When the Globe switch ships, should the atlas open in Flat (current) or Globe?",
         "doneAt": null
       },
       {
@@ -2237,12 +2237,12 @@
         "title": "Fix landmark dates (6 entries) – Neon builder",
         "providerInstanceId": "antigravity",
         "model": "gemini-4-neon",
-        "status": "completed",
-        "runCount": 1,
+        "status": "running",
+        "runCount": 2,
         "branch": "data/landmark-dates",
         "worktreePath": "isolated",
         "isSubagent": false,
-        "updatedAt": "2026-12-14T12:47:32.304Z"
+        "updatedAt": "2026-12-14T12:50:38.446Z"
       },
       {
         "threadId": "mcp:5b1678ff-a406-47aa-8bb5-77be5d687ae2",
@@ -2644,79 +2644,84 @@
         "path": "worktree #5"
       },
       {
-        "branch": "data/landmark-dates",
+        "branch": "fix/landmark-click-keeps-place",
         "head": "35ff86f",
         "path": "worktree #6"
       },
       {
+        "branch": "data/landmark-dates",
+        "head": "35ff86f",
+        "path": "worktree #7"
+      },
+      {
         "branch": "world-import",
         "head": "7527654",
-        "path": "worktree #7"
+        "path": "worktree #8"
       },
       {
         "branch": "fix/loire-geometry",
         "head": "9658c0a",
-        "path": "worktree #8"
+        "path": "worktree #9"
       },
       {
         "branch": "milestone-1-detail-view",
         "head": "a9da6fb",
-        "path": "worktree #9"
+        "path": "worktree #10"
       },
       {
         "branch": "fix/touch-preview-persist",
         "head": "3a48a47",
-        "path": "worktree #10"
+        "path": "worktree #11"
       },
       {
         "branch": "fix/preview-layer-toggle",
         "head": "d848941",
-        "path": "worktree #11"
+        "path": "worktree #12"
       },
       {
         "branch": "docs/pr-template",
         "head": "532297f",
-        "path": "worktree #12"
+        "path": "worktree #13"
       },
       {
         "branch": "test/smoke-ci",
         "head": "41f3f8b",
-        "path": "worktree #13"
+        "path": "worktree #14"
       },
       {
         "branch": "test/smoke-extended",
         "head": "7441dfc",
-        "path": "worktree #14"
+        "path": "worktree #15"
       },
       {
         "branch": "fix/chronology-sources",
         "head": "0b93a15",
-        "path": "worktree #15"
+        "path": "worktree #16"
       },
       {
         "branch": "docs/test-plan",
         "head": "6edeb34",
-        "path": "worktree #16"
+        "path": "worktree #17"
       },
       {
         "branch": "test/unit-core",
         "head": "dfe6e97",
-        "path": "worktree #17"
+        "path": "worktree #18"
       },
       {
         "branch": "ops-desktop-widget",
         "head": "595b436",
-        "path": "worktree #18"
+        "path": "worktree #19"
       },
       {
         "branch": "ops-widget-expanded-view",
         "head": "8b4ab0b",
-        "path": "worktree #19"
+        "path": "worktree #20"
       }
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-14T12:46:44.252Z",
+      "fetchedAt": "2026-12-14T12:48:44.297Z",
       "commits": [
         {
           "shortSha": "35ff86f",
