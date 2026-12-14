@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-14T06:20:39.093Z",
+  "generatedAt": "2026-12-14T06:22:39.267Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-14T06:18:40.905Z",
+      "lastPublishedAt": "2026-12-14T06:20:40.618Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 7.8,
+    "cpuAvgPercent": 7.7,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 3976,
+    "availableMemoryMb": 3990,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-14T06:20:35.876Z",
+    "sampledAt": "2026-12-14T06:22:36.082Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-14T05:50:36.286Z",
-    "lastTickAt": "2026-12-14T06:20:38.057Z",
-    "ticks": 61,
+    "lastTickAt": "2026-12-14T06:22:38.095Z",
+    "ticks": 65,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-14T06:20:40.622Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-14T06:18:40.909Z",
         "level": "info",
@@ -136,12 +142,6 @@
       },
       {
         "at": "2026-12-14T05:52:40.362Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
-      },
-      {
-        "at": "2026-12-14T05:50:39.079Z",
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
@@ -248,8 +248,8 @@
           "id": "weekly",
           "kind": "weekly",
           "label": "Weekly (7d)",
-          "usedPercent": 21,
-          "remainingPercent": 79,
+          "usedPercent": 22,
+          "remainingPercent": 78,
           "windowDurationMins": 10080,
           "resetsAt": "2026-12-20T18:58:45Z"
         },
@@ -264,7 +264,7 @@
         }
       ],
       "nextResetAt": "2026-12-14T09:35:32Z",
-      "checkedAt": "2026-12-14T06:19:39.622Z",
+      "checkedAt": "2026-12-14T06:21:39.692Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -1420,8 +1420,15 @@
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-14T06:18:39.674Z",
+      "fetchedAt": "2026-12-14T06:20:39.609Z",
       "commits": [
+        {
+          "shortSha": "e6a9854",
+          "message": "test(e2e): extend smoke suite: touch preview, reduced motion, 360x740, search, layer persistence (W-009) (#9)",
+          "author": "bensanders14",
+          "date": "2026-12-14T06:20:26Z",
+          "url": "https://github.com/bensanders14/World/commit/e6a985443a1a27f74be53451c9ade56dadfe2c32"
+        },
         {
           "shortSha": "915d993",
           "message": "fix: remove empty Loire river features and their test skips (W-072, W-073) (#11)",
@@ -1523,6 +1530,19 @@
       ],
       "pullRequests": [
         {
+          "number": 9,
+          "title": "test(e2e): extend smoke suite (touch preview, reduced motion, 360x740, search, layer persistence)",
+          "state": "merged",
+          "draft": false,
+          "author": "bensanders14",
+          "headRef": "test/smoke-extended",
+          "baseRef": "main",
+          "createdAt": "2026-12-14T05:46:59Z",
+          "updatedAt": "2026-12-14T06:20:27Z",
+          "mergedAt": "2026-12-14T06:20:27Z",
+          "url": "https://github.com/bensanders14/World/pull/9"
+        },
+        {
           "number": 11,
           "title": "fix: remove empty Loire river features and their test skips (W-072, W-073)",
           "state": "merged",
@@ -1534,19 +1554,6 @@
           "updatedAt": "2026-12-14T06:17:39Z",
           "mergedAt": "2026-12-14T06:17:39Z",
           "url": "https://github.com/bensanders14/World/pull/11"
-        },
-        {
-          "number": 9,
-          "title": "test(e2e): extend smoke suite (touch preview, reduced motion, 360x740, search, layer persistence)",
-          "state": "open",
-          "draft": false,
-          "author": "bensanders14",
-          "headRef": "test/smoke-extended",
-          "baseRef": "main",
-          "createdAt": "2026-12-14T05:46:59Z",
-          "updatedAt": "2026-12-14T06:13:13Z",
-          "mergedAt": null,
-          "url": "https://github.com/bensanders14/World/pull/9"
         },
         {
           "number": 10,
@@ -1689,7 +1696,7 @@
         },
         {
           "name": "main",
-          "sha": "915d993",
+          "sha": "e6a9854",
           "protected": false
         },
         {
