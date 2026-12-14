@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-14T07:45:16.322Z",
+  "generatedAt": "2026-12-14T07:47:16.693Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-14T07:39:17.750Z",
+      "lastPublishedAt": "2026-12-14T07:45:17.926Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 7,
+    "cpuAvgPercent": 36.4,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 4041,
+    "availableMemoryMb": 2353,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-14T07:45:14.470Z",
+    "sampledAt": "2026-12-14T07:47:14.706Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-14T06:52:43.223Z",
-    "lastTickAt": "2026-12-14T07:45:15.165Z",
-    "ticks": 106,
+    "lastTickAt": "2026-12-14T07:47:15.207Z",
+    "ticks": 110,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-14T07:45:17.926Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-14T07:39:17.751Z",
         "level": "info",
@@ -136,12 +142,6 @@
       },
       {
         "at": "2026-12-14T07:13:17.275Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
-      },
-      {
-        "at": "2026-12-14T07:11:17.280Z",
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
@@ -264,7 +264,7 @@
         }
       ],
       "nextResetAt": "2026-12-14T09:35:32Z",
-      "checkedAt": "2026-12-14T07:44:46.855Z",
+      "checkedAt": "2026-12-14T07:46:46.880Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -1369,7 +1369,7 @@
       },
       {
         "branch": "test/gap-fill",
-        "head": "0b2f48d",
+        "head": "bd7746c",
         "path": "worktree #3"
       },
       {
@@ -1445,7 +1445,7 @@
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-14T07:43:16.899Z",
+      "fetchedAt": "2026-12-14T07:45:16.907Z",
       "commits": [
         {
           "shortSha": "1916dc2",
@@ -1554,6 +1554,19 @@
         }
       ],
       "pullRequests": [
+        {
+          "number": 15,
+          "title": "test: fill W-070 coverage gaps (landmark snapshot, story input, focus, opacity fade, 360x740 drag, comparison validation)",
+          "state": "open",
+          "draft": false,
+          "author": "bensanders14",
+          "headRef": "test/gap-fill",
+          "baseRef": "main",
+          "createdAt": "2026-12-14T07:44:10Z",
+          "updatedAt": "2026-12-14T07:44:10Z",
+          "mergedAt": null,
+          "url": "https://github.com/bensanders14/World/pull/15"
+        },
         {
           "number": 14,
           "title": "fix: close tap preview when the user toggles layers (W-075)",
@@ -1800,7 +1813,7 @@
         },
         {
           "name": "test/gap-fill",
-          "sha": "b56e169",
+          "sha": "0b2f48d",
           "protected": false
         },
         {
