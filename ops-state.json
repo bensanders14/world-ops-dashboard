@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-14T05:50:37.544Z",
+  "generatedAt": "2026-12-14T05:52:38.813Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": null,
+      "lastPublishedAt": "2026-12-14T05:50:39.078Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": null,
-    "cpuWindowSeconds": 0,
-    "availableMemoryMb": 3673,
+    "cpuAvgPercent": 14.7,
+    "cpuWindowSeconds": 45,
+    "availableMemoryMb": 3959,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-14T05:50:36.914Z",
+    "sampledAt": "2026-12-14T05:52:37.113Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-14T05:50:36.286Z",
-    "lastTickAt": "2026-12-14T05:50:36.926Z",
-    "ticks": 1,
+    "lastTickAt": "2026-12-14T05:52:37.606Z",
+    "ticks": 5,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-14T05:50:39.079Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-14T05:50:34.341Z",
         "level": "info",
@@ -136,12 +142,6 @@
       },
       {
         "at": "2026-12-14T05:24:30.749Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
-      },
-      {
-        "at": "2026-12-14T05:22:30.310Z",
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
@@ -240,12 +240,31 @@
       "enabled": true,
       "status": "ready",
       "health": "ready",
-      "maxUsedPercent": 0,
-      "headroomPercent": 100,
-      "activeRunCount": 1,
-      "windows": [],
-      "nextResetAt": null,
-      "checkedAt": "2026-12-14T05:44:31.367Z",
+      "maxUsedPercent": 63,
+      "headroomPercent": 37,
+      "activeRunCount": 0,
+      "windows": [
+        {
+          "id": "weekly",
+          "kind": "weekly",
+          "label": "Weekly (7d)",
+          "usedPercent": 19,
+          "remainingPercent": 81,
+          "windowDurationMins": 10080,
+          "resetsAt": "2026-12-20T18:58:45Z"
+        },
+        {
+          "id": "five_hour",
+          "kind": "session",
+          "label": "Session (5h)",
+          "usedPercent": 63,
+          "remainingPercent": 37,
+          "windowDurationMins": 300,
+          "resetsAt": "2026-12-14T09:35:32Z"
+        }
+      ],
+      "nextResetAt": "2026-12-14T09:35:32Z",
+      "checkedAt": "2026-12-14T05:51:39.185Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -957,12 +976,12 @@
         "title": "W-068 Neon builder: chronology sources links + drawer",
         "providerInstanceId": "antigravity",
         "model": "gemini-4-neon",
-        "status": "running",
+        "status": "completed",
         "runCount": 1,
         "branch": "fix/chronology-sources",
         "worktreePath": "isolated",
         "isSubagent": false,
-        "updatedAt": "2026-12-14T05:50:35.477Z"
+        "updatedAt": "2026-12-14T05:51:05.254Z"
       },
       {
         "threadId": "mcp:475300ff-d949-44f1-91a2-e28fadc62558",
@@ -1370,7 +1389,7 @@
       },
       {
         "branch": "fix/chronology-sources",
-        "head": "665e56d",
+        "head": "0b93a15",
         "path": "worktree #7"
       },
       {
@@ -1395,26 +1414,270 @@
       }
     ],
     "github": {
-      "connected": false,
-      "fetchedAt": null,
+      "connected": true,
+      "fetchedAt": "2026-12-14T05:50:38.040Z",
       "commits": [
         {
-          "shortSha": "67eddd1",
-          "message": "Backup World atlas, ops dashboard, and tooling (2026-12-13)",
+          "shortSha": "665e56d",
+          "message": "test: data integrity and build validation suite (W-044) (#8)",
           "author": "bensanders14",
-          "date": "2026-12-13T12:43:13-06:00",
-          "url": "https://github.com/bensanders14/World/commit/67eddd1e6d32d66faac06a5c5f2e9a4f2f335020"
+          "date": "2026-12-14T05:37:41Z",
+          "url": "https://github.com/bensanders14/World/commit/665e56d0a61e27de73995e4ce0ea1719bf776ee1"
+        },
+        {
+          "shortSha": "99906db",
+          "message": "Node unit tests: playback reducer, year parsing, saved preferences (#7)",
+          "author": "bensanders14",
+          "date": "2026-12-14T05:20:01Z",
+          "url": "https://github.com/bensanders14/World/commit/99906dbd9e3680ae4793b0f667e624bc02d455f5"
+        },
+        {
+          "shortSha": "ff4f45e",
+          "message": "test: Playwright smoke suite + CI (#6)",
+          "author": "bensanders14",
+          "date": "2026-12-14T05:13:01Z",
+          "url": "https://github.com/bensanders14/World/commit/ff4f45e643c61cd337eaa5c00322e8c5b0c93c44"
+        },
+        {
+          "shortSha": "875d80f",
+          "message": "Milestone 1: civilization detail view (#2)",
+          "author": "bensanders14",
+          "date": "2026-12-14T04:49:59Z",
+          "url": "https://github.com/bensanders14/World/commit/875d80f3a0ede12564c48655c3a1e61cf43f6c43"
+        },
+        {
+          "shortSha": "4abe4de",
+          "message": "docs: add test plan (#5)",
+          "author": "bensanders14",
+          "date": "2026-12-14T04:31:59Z",
+          "url": "https://github.com/bensanders14/World/commit/4abe4de997956c1d314f8dc1220b283c1b7b5d2d"
+        },
+        {
+          "shortSha": "7702c6b",
+          "message": "Merge pull request #3 from bensanders14/ops-desktop-widget",
+          "author": "bensanders14",
+          "date": "2026-12-14T03:44:53Z",
+          "url": "https://github.com/bensanders14/World/commit/7702c6bd7284a0bc635a3573f6bd2b2a477fc2a8"
+        },
+        {
+          "shortSha": "bc445ca",
+          "message": "docs: document the ops desktop widget with screenshots",
+          "author": "bensanders14",
+          "date": "2026-12-14T03:15:56Z",
+          "url": "https://github.com/bensanders14/World/commit/bc445ca2de3ecb95cb95da0caef27b33d3eedf92"
+        },
+        {
+          "shortSha": "6f31049",
+          "message": "ops: add widget test support (fake dashboard, view-model smoke test)",
+          "author": "bensanders14",
+          "date": "2026-12-14T03:15:56Z",
+          "url": "https://github.com/bensanders14/World/commit/6f310496a6017ec096557bba3cd9bdb46bf0ab78"
+        },
+        {
+          "shortSha": "079ddb6",
+          "message": "ops: add desktop status widget (WinForms, no deps)",
+          "author": "bensanders14",
+          "date": "2026-12-14T03:15:55Z",
+          "url": "https://github.com/bensanders14/World/commit/079ddb6c81fc418c8017bbfa0481605f4d17c439"
+        },
+        {
+          "shortSha": "948a45e",
+          "message": "Merge pull request #1 from bensanders14/world-import",
+          "author": "bensanders14",
+          "date": "2026-12-13T20:03:51Z",
+          "url": "https://github.com/bensanders14/World/commit/948a45e8dfef68449b36301b532afe537501da98"
+        },
+        {
+          "shortSha": "7527654",
+          "message": "Import World atlas, ops dashboard, and tooling from backup/2026-12-13; store terrain-world.pmtiles in Git LFS",
+          "author": "bensanders14",
+          "date": "2026-12-13T20:02:22Z",
+          "url": "https://github.com/bensanders14/World/commit/752765431bfbbd9126120d1e9d4eb92a92a4b144"
         },
         {
           "shortSha": "53c10f7",
           "message": "Initial commit",
           "author": "bensanders14",
-          "date": "2026-11-22T13:21:12-06:00",
+          "date": "2026-11-22T19:21:12Z",
           "url": "https://github.com/bensanders14/World/commit/53c10f71f53f0231aa0bdcf737666ec43829fffa"
         }
       ],
-      "pullRequests": [],
-      "branches": []
+      "pullRequests": [
+        {
+          "number": 9,
+          "title": "test(e2e): extend smoke suite (touch preview, reduced motion, 360x740, search, layer persistence)",
+          "state": "open",
+          "draft": false,
+          "author": "bensanders14",
+          "headRef": "test/smoke-extended",
+          "baseRef": "main",
+          "createdAt": "2026-12-14T05:46:59Z",
+          "updatedAt": "2026-12-14T05:46:59Z",
+          "mergedAt": null,
+          "url": "https://github.com/bensanders14/World/pull/9"
+        },
+        {
+          "number": 8,
+          "title": "test: data integrity and build validation suite (W-044)",
+          "state": "merged",
+          "draft": false,
+          "author": "bensanders14",
+          "headRef": "test/data-integrity",
+          "baseRef": "main",
+          "createdAt": "2026-12-14T05:33:22Z",
+          "updatedAt": "2026-12-14T05:37:42Z",
+          "mergedAt": "2026-12-14T05:37:41Z",
+          "url": "https://github.com/bensanders14/World/pull/8"
+        },
+        {
+          "number": 7,
+          "title": "Node unit tests: playback reducer, year parsing, saved preferences (W-008)",
+          "state": "merged",
+          "draft": false,
+          "author": "bensanders14",
+          "headRef": "test/unit-core",
+          "baseRef": "main",
+          "createdAt": "2026-12-14T05:16:42Z",
+          "updatedAt": "2026-12-14T05:20:02Z",
+          "mergedAt": "2026-12-14T05:20:01Z",
+          "url": "https://github.com/bensanders14/World/pull/7"
+        },
+        {
+          "number": 6,
+          "title": "test: Playwright smoke suite + CI",
+          "state": "merged",
+          "draft": false,
+          "author": "bensanders14",
+          "headRef": "test/smoke-ci",
+          "baseRef": "main",
+          "createdAt": "2026-12-14T04:58:39Z",
+          "updatedAt": "2026-12-14T05:13:02Z",
+          "mergedAt": "2026-12-14T05:13:01Z",
+          "url": "https://github.com/bensanders14/World/pull/6"
+        },
+        {
+          "number": 2,
+          "title": "Milestone 1: civilization detail view",
+          "state": "merged",
+          "draft": false,
+          "author": "bensanders14",
+          "headRef": "milestone-1-detail-view",
+          "baseRef": "main",
+          "createdAt": "2026-12-13T21:03:51Z",
+          "updatedAt": "2026-12-14T04:50:00Z",
+          "mergedAt": "2026-12-14T04:50:00Z",
+          "url": "https://github.com/bensanders14/World/pull/2"
+        },
+        {
+          "number": 5,
+          "title": "docs: add test plan",
+          "state": "merged",
+          "draft": false,
+          "author": "bensanders14",
+          "headRef": "docs/test-plan",
+          "baseRef": "main",
+          "createdAt": "2026-12-14T04:31:45Z",
+          "updatedAt": "2026-12-14T04:31:59Z",
+          "mergedAt": "2026-12-14T04:31:59Z",
+          "url": "https://github.com/bensanders14/World/pull/5"
+        },
+        {
+          "number": 4,
+          "title": "ops: widget expanded view and clearer headroom label",
+          "state": "open",
+          "draft": false,
+          "author": "bensanders14",
+          "headRef": "ops-widget-expanded-view",
+          "baseRef": "main",
+          "createdAt": "2026-12-14T03:46:31Z",
+          "updatedAt": "2026-12-14T03:46:31Z",
+          "mergedAt": null,
+          "url": "https://github.com/bensanders14/World/pull/4"
+        },
+        {
+          "number": 3,
+          "title": "ops: add Windows desktop status widget for the ops dashboard",
+          "state": "merged",
+          "draft": false,
+          "author": "bensanders14",
+          "headRef": "ops-desktop-widget",
+          "baseRef": "main",
+          "createdAt": "2026-12-14T03:22:41Z",
+          "updatedAt": "2026-12-14T03:44:54Z",
+          "mergedAt": "2026-12-14T03:44:53Z",
+          "url": "https://github.com/bensanders14/World/pull/3"
+        },
+        {
+          "number": 1,
+          "title": "Import World atlas, ops dashboard, and tooling; terrain file in Git LFS",
+          "state": "merged",
+          "draft": false,
+          "author": "bensanders14",
+          "headRef": "world-import",
+          "baseRef": "main",
+          "createdAt": "2026-12-13T20:03:45Z",
+          "updatedAt": "2026-12-13T20:03:52Z",
+          "mergedAt": "2026-12-13T20:03:52Z",
+          "url": "https://github.com/bensanders14/World/pull/1"
+        }
+      ],
+      "branches": [
+        {
+          "name": "backup/2026-12-13",
+          "sha": "67eddd1",
+          "protected": false
+        },
+        {
+          "name": "docs/test-plan",
+          "sha": "6edeb34",
+          "protected": false
+        },
+        {
+          "name": "main",
+          "sha": "665e56d",
+          "protected": false
+        },
+        {
+          "name": "milestone-1-detail-view",
+          "sha": "a9da6fb",
+          "protected": false
+        },
+        {
+          "name": "ops-desktop-widget",
+          "sha": "bc445ca",
+          "protected": false
+        },
+        {
+          "name": "ops-widget-expanded-view",
+          "sha": "8b4ab0b",
+          "protected": false
+        },
+        {
+          "name": "test/data-integrity",
+          "sha": "0a0177b",
+          "protected": false
+        },
+        {
+          "name": "test/smoke-ci",
+          "sha": "41f3f8b",
+          "protected": false
+        },
+        {
+          "name": "test/smoke-extended",
+          "sha": "50f3bc1",
+          "protected": false
+        },
+        {
+          "name": "test/unit-core",
+          "sha": "dfe6e97",
+          "protected": false
+        },
+        {
+          "name": "world-import",
+          "sha": "7527654",
+          "protected": false
+        }
+      ]
     }
   }
 }
