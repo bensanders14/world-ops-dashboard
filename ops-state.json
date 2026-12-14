@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-14T05:04:26.488Z",
+  "generatedAt": "2026-12-14T05:06:26.567Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-14T05:02:27.886Z",
+      "lastPublishedAt": "2026-12-14T05:04:27.960Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 21.1,
+    "cpuAvgPercent": 37.4,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 2335,
+    "availableMemoryMb": 1429,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-14T05:04:23.006Z",
+    "sampledAt": "2026-12-14T05:06:23.178Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-14T04:50:24.408Z",
-    "lastTickAt": "2026-12-14T05:04:25.876Z",
-    "ticks": 29,
+    "lastTickAt": "2026-12-14T05:06:25.924Z",
+    "ticks": 33,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-14T05:04:27.960Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-14T05:02:27.887Z",
         "level": "info",
@@ -136,12 +142,6 @@
       },
       {
         "at": "2026-12-14T04:35:47.772Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
-      },
-      {
-        "at": "2026-12-14T04:33:47.794Z",
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
@@ -240,9 +240,9 @@
       "enabled": true,
       "status": "ready",
       "health": "ready",
-      "maxUsedPercent": 26,
-      "headroomPercent": 74,
-      "activeRunCount": 0,
+      "maxUsedPercent": 28,
+      "headroomPercent": 72,
+      "activeRunCount": 1,
       "windows": [
         {
           "id": "weekly",
@@ -257,14 +257,14 @@
           "id": "five_hour",
           "kind": "session",
           "label": "Session (5h)",
-          "usedPercent": 26,
-          "remainingPercent": 74,
+          "usedPercent": 28,
+          "remainingPercent": 72,
           "windowDurationMins": 300,
           "resetsAt": "2026-12-14T09:35:32Z"
         }
       ],
       "nextResetAt": "2026-12-14T09:35:32Z",
-      "checkedAt": "2026-12-14T05:03:41.644Z",
+      "checkedAt": "2026-12-14T05:05:36.071Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -976,12 +976,12 @@
         "title": "World: Playwright smoke suite + CI (Neon builder)",
         "providerInstanceId": "antigravity",
         "model": "gemini-4-neon",
-        "status": "completed",
-        "runCount": 6,
+        "status": "running",
+        "runCount": 7,
         "branch": "test/smoke-ci",
         "worktreePath": "isolated",
         "isSubagent": false,
-        "updatedAt": "2026-12-14T05:04:01.922Z"
+        "updatedAt": "2026-12-14T05:06:24.763Z"
       },
       {
         "threadId": "mcp:launch:50d8d1c3bdb702afcbb49380fd1a4566bc3bf430b3eb7d47ecc49cd9074352e0",
@@ -1383,19 +1383,24 @@
         "path": "worktree #5"
       },
       {
+        "branch": "test/unit-core",
+        "head": "875d80f",
+        "path": "worktree #6"
+      },
+      {
         "branch": "ops-desktop-widget",
         "head": "595b436",
-        "path": "worktree #6"
+        "path": "worktree #7"
       },
       {
         "branch": "ops-widget-expanded-view",
         "head": "8b4ab0b",
-        "path": "worktree #7"
+        "path": "worktree #8"
       }
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-14T05:03:59.685Z",
+      "fetchedAt": "2026-12-14T05:06:15.001Z",
       "commits": [
         {
           "shortSha": "875d80f",
@@ -1471,7 +1476,7 @@
           "headRef": "test/smoke-ci",
           "baseRef": "main",
           "createdAt": "2026-12-14T04:58:39Z",
-          "updatedAt": "2026-12-14T04:58:39Z",
+          "updatedAt": "2026-12-14T05:04:46Z",
           "mergedAt": null,
           "url": "https://github.com/bensanders14/World/pull/6"
         },
@@ -1574,7 +1579,7 @@
         },
         {
           "name": "test/smoke-ci",
-          "sha": "c4901c3",
+          "sha": "07e893f",
           "protected": false
         },
         {
