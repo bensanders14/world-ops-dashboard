@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-14T02:59:43.326Z",
+  "generatedAt": "2026-12-14T03:01:42.713Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-14T02:31:44.728Z",
+      "lastPublishedAt": "2026-12-14T02:59:44.801Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 8.4,
+    "cpuAvgPercent": 12.7,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 3856,
+    "availableMemoryMb": 3111,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-14T02:59:39.552Z",
+    "sampledAt": "2026-12-14T03:01:39.700Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-14T02:29:40.572Z",
-    "lastTickAt": "2026-12-14T02:59:42.173Z",
-    "ticks": 61,
+    "lastTickAt": "2026-12-14T03:01:42.216Z",
+    "ticks": 65,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-14T02:59:44.802Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-14T02:31:44.730Z",
         "level": "info",
@@ -139,12 +145,6 @@
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
-      },
-      {
-        "at": "2026-12-13T22:29:33.143Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
       }
     ]
   },
@@ -156,16 +156,16 @@
       "enabled": true,
       "status": "ready",
       "health": "ready",
-      "maxUsedPercent": 5,
-      "headroomPercent": 95,
+      "maxUsedPercent": 6,
+      "headroomPercent": 94,
       "activeRunCount": 1,
       "windows": [
         {
           "id": "primary",
           "kind": "session",
           "label": "Session",
-          "usedPercent": 2,
-          "remainingPercent": 98,
+          "usedPercent": 4,
+          "remainingPercent": 96,
           "windowDurationMins": 300,
           "resetsAt": "2026-12-14T07:58:28.000Z"
         },
@@ -173,14 +173,14 @@
           "id": "secondary",
           "kind": "weekly",
           "label": "Weekly",
-          "usedPercent": 5,
-          "remainingPercent": 95,
+          "usedPercent": 6,
+          "remainingPercent": 94,
           "windowDurationMins": 10080,
           "resetsAt": "2026-12-20T17:08:12.000Z"
         }
       ],
       "nextResetAt": "2026-12-14T07:58:28.000Z",
-      "checkedAt": "2026-12-14T02:59:18.175Z",
+      "checkedAt": "2026-12-14T03:01:23.220Z",
       "allowedModels": [
         "gpt-6.3-astra",
         "gpt-6.2-sol",
@@ -200,7 +200,7 @@
       "health": "ready",
       "maxUsedPercent": 0,
       "headroomPercent": 100,
-      "activeRunCount": 0,
+      "activeRunCount": 1,
       "windows": [
         {
           "id": "five_hour",
@@ -222,7 +222,7 @@
         }
       ],
       "nextResetAt": "2026-12-19T22:00:00.000Z",
-      "checkedAt": "2026-12-14T02:30:22.960Z",
+      "checkedAt": "2026-12-14T03:00:23.688Z",
       "allowedModels": [
         "claude-opus-5-5",
         "claude-sonnet-5-5",
@@ -260,11 +260,11 @@
           "usedPercent": 0,
           "remainingPercent": 100,
           "windowDurationMins": 300,
-          "resetsAt": "2026-12-14T07:58:43Z"
+          "resetsAt": "2026-12-14T08:00:43Z"
         }
       ],
-      "nextResetAt": "2026-12-14T07:58:43Z",
-      "checkedAt": "2026-12-14T02:58:43.752Z",
+      "nextResetAt": "2026-12-14T08:00:43Z",
+      "checkedAt": "2026-12-14T03:00:43.817Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -285,16 +285,16 @@
       "enabled": true,
       "status": "ready",
       "health": "ready",
-      "maxUsedPercent": 24.2,
-      "headroomPercent": 75.8,
+      "maxUsedPercent": 28.6,
+      "headroomPercent": 71.4,
       "activeRunCount": 0,
       "windows": [
         {
           "id": "autoPercentUsed",
           "kind": "monthly",
           "label": "Cursor Models",
-          "usedPercent": 24.2,
-          "remainingPercent": 75.8,
+          "usedPercent": 28.6,
+          "remainingPercent": 71.4,
           "windowDurationMins": 10080,
           "resetsAt": "2026-12-20T17:29:29.764Z"
         },
@@ -302,14 +302,14 @@
           "id": "totalPercentUsed",
           "kind": "monthly",
           "label": "Overall",
-          "usedPercent": 24.2,
-          "remainingPercent": 75.8,
+          "usedPercent": 28.6,
+          "remainingPercent": 71.4,
           "windowDurationMins": 10080,
           "resetsAt": "2026-12-20T17:29:29.764Z"
         }
       ],
       "nextResetAt": "2026-12-20T17:29:29.764Z",
-      "checkedAt": "2026-12-14T02:30:23.946Z",
+      "checkedAt": "2026-12-14T03:00:24.961Z",
       "allowedModels": [
         "default",
         "grok-4.7",
@@ -360,7 +360,7 @@
       "options": {
         "reasoningEffort": "medium"
       },
-      "headroomPercent": 95,
+      "headroomPercent": 94,
       "routing": {
         "category": "small_fix",
         "mode": "single",
@@ -374,7 +374,7 @@
       "options": {
         "reasoningEffort": "medium"
       },
-      "headroomPercent": 95,
+      "headroomPercent": 94,
       "routing": {
         "category": "data_research",
         "mode": "single",
@@ -969,6 +969,20 @@
     },
     "threads": [
       {
+        "threadId": "mcp:launch:de5ff749f36d77612bda07e26461530c8a208c0682a647f076634d7bff52c6d5",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:launch:de5ff749f36d77612bda07e26461530c8a208c0682a647f076634d7bff52c6d5",
+        "projectTitle": "World",
+        "title": "Ops dashboard desktop widget (Windows)",
+        "providerInstanceId": "claudeAgent",
+        "model": "claude-opus-5-5",
+        "status": "running",
+        "runCount": 1,
+        "branch": "ops-desktop-widget",
+        "worktreePath": "isolated",
+        "isSubagent": false,
+        "updatedAt": "2026-12-14T03:01:40.153Z"
+      },
+      {
         "threadId": "mcp:launch:a797d55ef676f8e1ddb5224980f3416d3fc32005e7276ee5f82ff3ac173e7e2d",
         "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:launch:a797d55ef676f8e1ddb5224980f3416d3fc32005e7276ee5f82ff3ac173e7e2d",
         "projectTitle": "World",
@@ -980,7 +994,7 @@
         "branch": "milestone-1-detail-view",
         "worktreePath": "isolated",
         "isSubagent": false,
-        "updatedAt": "2026-12-14T02:59:36.923Z"
+        "updatedAt": "2026-12-14T03:01:36.388Z"
       },
       {
         "threadId": "mcp:launch:ac47bb84ced39f5b4510a73f87d51685db3d780705f2f3ae00163d79caef0ba5",
@@ -1223,13 +1237,18 @@
       },
       {
         "branch": "milestone-1-detail-view",
-        "head": "d37dc57",
+        "head": "5293427",
         "path": "worktree #2"
+      },
+      {
+        "branch": "ops-desktop-widget",
+        "head": "948a45e",
+        "path": "worktree #3"
       }
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-14T02:57:43.877Z",
+      "fetchedAt": "2026-12-14T03:01:29.859Z",
       "commits": [
         {
           "shortSha": "948a45e",
