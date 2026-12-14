@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-14T03:05:43.361Z",
+  "generatedAt": "2026-12-14T03:13:15.319Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-14T03:03:45.016Z",
+      "lastPublishedAt": null,
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 6.8,
-    "cpuWindowSeconds": 45,
-    "availableMemoryMb": 3535,
+    "cpuAvgPercent": null,
+    "cpuWindowSeconds": 0,
+    "availableMemoryMb": 3451,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-14T03:05:39.992Z",
+    "sampledAt": "2026-12-14T03:13:14.724Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -49,13 +49,19 @@
     "guardReasons": []
   },
   "watchdog": {
-    "startedAt": "2026-12-14T02:29:40.572Z",
-    "lastTickAt": "2026-12-14T03:05:42.269Z",
-    "ticks": 73,
+    "startedAt": "2026-12-14T03:13:14.139Z",
+    "lastTickAt": "2026-12-14T03:13:14.734Z",
+    "ticks": 1,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-14T03:05:47.274Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-14T03:03:45.017Z",
         "level": "info",
@@ -136,12 +142,6 @@
       },
       {
         "at": "2026-12-14T00:01:37.694Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
-      },
-      {
-        "at": "2026-12-13T23:31:37.223Z",
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
@@ -240,31 +240,12 @@
       "enabled": true,
       "status": "ready",
       "health": "ready",
-      "maxUsedPercent": 1,
-      "headroomPercent": 99,
+      "maxUsedPercent": 0,
+      "headroomPercent": 100,
       "activeRunCount": 0,
-      "windows": [
-        {
-          "id": "weekly",
-          "kind": "weekly",
-          "label": "Weekly (7d)",
-          "usedPercent": 1,
-          "remainingPercent": 99,
-          "windowDurationMins": 10080,
-          "resetsAt": "2026-12-20T18:58:45Z"
-        },
-        {
-          "id": "five_hour",
-          "kind": "session",
-          "label": "Session (5h)",
-          "usedPercent": 0,
-          "remainingPercent": 100,
-          "windowDurationMins": 300,
-          "resetsAt": "2026-12-14T08:04:43Z"
-        }
-      ],
-      "nextResetAt": "2026-12-14T08:04:43Z",
-      "checkedAt": "2026-12-14T03:04:43.971Z",
+      "windows": [],
+      "nextResetAt": null,
+      "checkedAt": "2026-12-14T03:00:19.790Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -980,7 +961,7 @@
         "branch": "ops-desktop-widget",
         "worktreePath": "isolated",
         "isSubagent": false,
-        "updatedAt": "2026-12-14T03:05:40.304Z"
+        "updatedAt": "2026-12-14T03:13:09.452Z"
       },
       {
         "threadId": "mcp:launch:a797d55ef676f8e1ddb5224980f3416d3fc32005e7276ee5f82ff3ac173e7e2d",
@@ -1247,81 +1228,26 @@
       }
     ],
     "github": {
-      "connected": true,
-      "fetchedAt": "2026-12-14T03:03:44.080Z",
+      "connected": false,
+      "fetchedAt": null,
       "commits": [
         {
-          "shortSha": "948a45e",
-          "message": "Merge pull request #1 from bensanders14/world-import",
+          "shortSha": "67eddd1",
+          "message": "Backup World atlas, ops dashboard, and tooling (2026-12-13)",
           "author": "bensanders14",
-          "date": "2026-12-13T20:03:51Z",
-          "url": "https://github.com/bensanders14/World/commit/948a45e8dfef68449b36301b532afe537501da98"
-        },
-        {
-          "shortSha": "7527654",
-          "message": "Import World atlas, ops dashboard, and tooling from backup/2026-12-13; store terrain-world.pmtiles in Git LFS",
-          "author": "bensanders14",
-          "date": "2026-12-13T20:02:22Z",
-          "url": "https://github.com/bensanders14/World/commit/752765431bfbbd9126120d1e9d4eb92a92a4b144"
+          "date": "2026-12-13T12:43:13-06:00",
+          "url": "https://github.com/bensanders14/World/commit/67eddd1e6d32d66faac06a5c5f2e9a4f2f335020"
         },
         {
           "shortSha": "53c10f7",
           "message": "Initial commit",
           "author": "bensanders14",
-          "date": "2026-11-22T19:21:12Z",
+          "date": "2026-11-22T13:21:12-06:00",
           "url": "https://github.com/bensanders14/World/commit/53c10f71f53f0231aa0bdcf737666ec43829fffa"
         }
       ],
-      "pullRequests": [
-        {
-          "number": 2,
-          "title": "Milestone 1: civilization detail view",
-          "state": "open",
-          "draft": false,
-          "author": "bensanders14",
-          "headRef": "milestone-1-detail-view",
-          "baseRef": "main",
-          "createdAt": "2026-12-13T21:03:51Z",
-          "updatedAt": "2026-12-13T21:03:51Z",
-          "mergedAt": null,
-          "url": "https://github.com/bensanders14/World/pull/2"
-        },
-        {
-          "number": 1,
-          "title": "Import World atlas, ops dashboard, and tooling; terrain file in Git LFS",
-          "state": "merged",
-          "draft": false,
-          "author": "bensanders14",
-          "headRef": "world-import",
-          "baseRef": "main",
-          "createdAt": "2026-12-13T20:03:45Z",
-          "updatedAt": "2026-12-13T20:03:52Z",
-          "mergedAt": "2026-12-13T20:03:52Z",
-          "url": "https://github.com/bensanders14/World/pull/1"
-        }
-      ],
-      "branches": [
-        {
-          "name": "backup/2026-12-13",
-          "sha": "67eddd1",
-          "protected": false
-        },
-        {
-          "name": "main",
-          "sha": "948a45e",
-          "protected": false
-        },
-        {
-          "name": "milestone-1-detail-view",
-          "sha": "1b8d26b",
-          "protected": false
-        },
-        {
-          "name": "world-import",
-          "sha": "7527654",
-          "protected": false
-        }
-      ]
+      "pullRequests": [],
+      "branches": []
     }
   }
 }
