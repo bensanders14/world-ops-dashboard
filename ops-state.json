@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-14T06:02:38.971Z",
+  "generatedAt": "2026-12-14T06:04:38.982Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-14T06:00:40.405Z",
+      "lastPublishedAt": "2026-12-14T06:02:40.501Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 16.2,
+    "cpuAvgPercent": 22.1,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 3831,
+    "availableMemoryMb": 2563,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-14T06:02:34.091Z",
+    "sampledAt": "2026-12-14T06:04:34.258Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-14T05:50:36.286Z",
-    "lastTickAt": "2026-12-14T06:02:37.796Z",
-    "ticks": 25,
+    "lastTickAt": "2026-12-14T06:04:37.818Z",
+    "ticks": 29,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-14T06:02:40.506Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-14T06:00:40.406Z",
         "level": "info",
@@ -136,12 +142,6 @@
       },
       {
         "at": "2026-12-14T05:36:32.368Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
-      },
-      {
-        "at": "2026-12-14T05:34:32.658Z",
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
@@ -240,8 +240,8 @@
       "enabled": true,
       "status": "ready",
       "health": "ready",
-      "maxUsedPercent": 65,
-      "headroomPercent": 35,
+      "maxUsedPercent": 67,
+      "headroomPercent": 33,
       "activeRunCount": 1,
       "windows": [
         {
@@ -257,14 +257,14 @@
           "id": "five_hour",
           "kind": "session",
           "label": "Session (5h)",
-          "usedPercent": 65,
-          "remainingPercent": 35,
+          "usedPercent": 67,
+          "remainingPercent": 33,
           "windowDurationMins": 300,
           "resetsAt": "2026-12-14T09:35:32Z"
         }
       ],
       "nextResetAt": "2026-12-14T09:35:32Z",
-      "checkedAt": "2026-12-14T06:01:39.453Z",
+      "checkedAt": "2026-12-14T06:03:39.585Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -981,7 +981,7 @@
         "branch": "test/smoke-extended",
         "worktreePath": "isolated",
         "isSubagent": false,
-        "updatedAt": "2026-12-14T06:02:37.484Z"
+        "updatedAt": "2026-12-14T06:04:34.334Z"
       },
       {
         "threadId": "mcp:launch:832dd0e05bfe5b54422cdd46da5ee764689ca94163ca28004c60c056e2a24ded",
@@ -1415,8 +1415,15 @@
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-14T06:00:39.395Z",
+      "fetchedAt": "2026-12-14T06:02:39.488Z",
       "commits": [
+        {
+          "shortSha": "566c444",
+          "message": "fix: link chronology sources and list them in the Sources drawer (W-068) (#10)",
+          "author": "bensanders14",
+          "date": "2026-12-14T06:00:50Z",
+          "url": "https://github.com/bensanders14/World/commit/566c444f55b64f359f5a25c07ad288d1eb46208b"
+        },
         {
           "shortSha": "665e56d",
           "message": "test: data integrity and build validation suite (W-044) (#8)",
@@ -1506,14 +1513,14 @@
         {
           "number": 10,
           "title": "fix: link chronology sources and list them in the Sources drawer (W-068)",
-          "state": "open",
+          "state": "merged",
           "draft": false,
           "author": "bensanders14",
           "headRef": "fix/chronology-sources",
           "baseRef": "main",
           "createdAt": "2026-12-14T05:55:27Z",
-          "updatedAt": "2026-12-14T05:55:27Z",
-          "mergedAt": null,
+          "updatedAt": "2026-12-14T06:00:51Z",
+          "mergedAt": "2026-12-14T06:00:50Z",
           "url": "https://github.com/bensanders14/World/pull/10"
         },
         {
@@ -1652,7 +1659,7 @@
         },
         {
           "name": "main",
-          "sha": "665e56d",
+          "sha": "566c444",
           "protected": false
         },
         {
