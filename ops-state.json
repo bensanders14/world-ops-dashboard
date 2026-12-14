@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-14T05:46:32.496Z",
+  "generatedAt": "2026-12-14T05:48:32.617Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-14T05:44:33.903Z",
+      "lastPublishedAt": "2026-12-14T05:46:33.889Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 40.6,
+    "cpuAvgPercent": 36.9,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 1536,
+    "availableMemoryMb": 1880,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-14T05:46:28.847Z",
+    "sampledAt": "2026-12-14T05:48:29.118Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-14T04:50:24.408Z",
-    "lastTickAt": "2026-12-14T05:46:31.842Z",
-    "ticks": 113,
+    "lastTickAt": "2026-12-14T05:48:32.098Z",
+    "ticks": 117,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-14T05:46:33.890Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-14T05:44:33.903Z",
         "level": "info",
@@ -136,12 +142,6 @@
       },
       {
         "at": "2026-12-14T05:16:29.305Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
-      },
-      {
-        "at": "2026-12-14T05:14:29.130Z",
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
@@ -240,8 +240,8 @@
       "enabled": true,
       "status": "ready",
       "health": "ready",
-      "maxUsedPercent": 60,
-      "headroomPercent": 40,
+      "maxUsedPercent": 61,
+      "headroomPercent": 39,
       "activeRunCount": 1,
       "windows": [
         {
@@ -257,14 +257,14 @@
           "id": "five_hour",
           "kind": "session",
           "label": "Session (5h)",
-          "usedPercent": 60,
-          "remainingPercent": 40,
+          "usedPercent": 61,
+          "remainingPercent": 39,
           "windowDurationMins": 300,
           "resetsAt": "2026-12-14T09:35:32Z"
         }
       ],
       "nextResetAt": "2026-12-14T09:35:32Z",
-      "checkedAt": "2026-12-14T05:45:35.838Z",
+      "checkedAt": "2026-12-14T05:48:27.238Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -981,7 +981,7 @@
         "branch": "fix/chronology-sources",
         "worktreePath": "isolated",
         "isSubagent": false,
-        "updatedAt": "2026-12-14T05:46:32.087Z"
+        "updatedAt": "2026-12-14T05:48:31.979Z"
       },
       {
         "threadId": "mcp:475300ff-d949-44f1-91a2-e28fadc62558",
@@ -1415,7 +1415,7 @@
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-14T05:46:05.890Z",
+      "fetchedAt": "2026-12-14T05:48:21.223Z",
       "commits": [
         {
           "shortSha": "665e56d",
@@ -1503,6 +1503,19 @@
         }
       ],
       "pullRequests": [
+        {
+          "number": 9,
+          "title": "test(e2e): extend smoke suite (touch preview, reduced motion, 360x740, search, layer persistence)",
+          "state": "open",
+          "draft": false,
+          "author": "bensanders14",
+          "headRef": "test/smoke-extended",
+          "baseRef": "main",
+          "createdAt": "2026-12-14T05:46:59Z",
+          "updatedAt": "2026-12-14T05:46:59Z",
+          "mergedAt": null,
+          "url": "https://github.com/bensanders14/World/pull/9"
+        },
         {
           "number": 8,
           "title": "test: data integrity and build validation suite (W-044)",
@@ -1651,7 +1664,7 @@
         },
         {
           "name": "test/smoke-extended",
-          "sha": "fbbb9f0",
+          "sha": "50f3bc1",
           "protected": false
         },
         {
