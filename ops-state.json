@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-14T07:15:16.070Z",
+  "generatedAt": "2026-12-14T07:17:16.049Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-14T07:13:17.271Z",
+      "lastPublishedAt": "2026-12-14T07:15:17.700Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 24,
+    "cpuAvgPercent": 16,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 1484,
+    "availableMemoryMb": 2244,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-14T07:15:11.861Z",
+    "sampledAt": "2026-12-14T07:17:12.087Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-14T06:52:43.223Z",
-    "lastTickAt": "2026-12-14T07:15:14.721Z",
-    "ticks": 46,
+    "lastTickAt": "2026-12-14T07:17:14.756Z",
+    "ticks": 50,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-14T07:15:17.701Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-14T07:13:17.275Z",
         "level": "info",
@@ -139,12 +145,6 @@
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
-      },
-      {
-        "at": "2026-12-14T06:42:41.337Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
       }
     ]
   },
@@ -156,16 +156,16 @@
       "enabled": true,
       "status": "ready",
       "health": "ready",
-      "maxUsedPercent": 34,
-      "headroomPercent": 66,
+      "maxUsedPercent": 36,
+      "headroomPercent": 64,
       "activeRunCount": 2,
       "windows": [
         {
           "id": "primary",
           "kind": "session",
           "label": "Session",
-          "usedPercent": 34,
-          "remainingPercent": 66,
+          "usedPercent": 36,
+          "remainingPercent": 64,
           "windowDurationMins": 300,
           "resetsAt": "2026-12-14T07:58:28.000Z"
         },
@@ -173,14 +173,14 @@
           "id": "secondary",
           "kind": "weekly",
           "label": "Weekly",
-          "usedPercent": 10,
-          "remainingPercent": 90,
+          "usedPercent": 11,
+          "remainingPercent": 89,
           "windowDurationMins": 10080,
           "resetsAt": "2026-12-20T17:08:12.000Z"
         }
       ],
       "nextResetAt": "2026-12-14T07:58:28.000Z",
-      "checkedAt": "2026-12-14T07:15:14.485Z",
+      "checkedAt": "2026-12-14T07:16:31.496Z",
       "allowedModels": [
         "gpt-6.3-astra",
         "gpt-6.2-sol",
@@ -264,7 +264,7 @@
         }
       ],
       "nextResetAt": "2026-12-14T09:35:32Z",
-      "checkedAt": "2026-12-14T07:14:46.417Z",
+      "checkedAt": "2026-12-14T07:16:46.297Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -970,20 +970,6 @@
     },
     "threads": [
       {
-        "threadId": "mcp:4597168f-d16e-4ed3-92e7-eaae10439222",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:4597168f-d16e-4ed3-92e7-eaae10439222",
-        "projectTitle": "World",
-        "title": "W-070 Codex builder (takeover from Neon quota): test gap fill",
-        "providerInstanceId": "codex",
-        "model": "gpt-6.2-sol",
-        "status": "running",
-        "runCount": 1,
-        "branch": "test/gap-fill",
-        "worktreePath": "isolated",
-        "isSubagent": false,
-        "updatedAt": "2026-12-14T07:15:15.043Z"
-      },
-      {
         "threadId": "mcp:launch:0f5c9404d52e368bdadd51d16923286c274eef6cc1efd7ace122638dc421c350",
         "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:launch:0f5c9404d52e368bdadd51d16923286c274eef6cc1efd7ace122638dc421c350",
         "projectTitle": "World",
@@ -995,7 +981,21 @@
         "branch": "fix/preview-layer-toggle",
         "worktreePath": "isolated",
         "isSubagent": false,
-        "updatedAt": "2026-12-14T07:15:14.487Z"
+        "updatedAt": "2026-12-14T07:17:14.222Z"
+      },
+      {
+        "threadId": "mcp:4597168f-d16e-4ed3-92e7-eaae10439222",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:4597168f-d16e-4ed3-92e7-eaae10439222",
+        "projectTitle": "World",
+        "title": "W-070 Codex builder (takeover from Neon quota): test gap fill",
+        "providerInstanceId": "codex",
+        "model": "gpt-6.2-sol",
+        "status": "running",
+        "runCount": 1,
+        "branch": "test/gap-fill",
+        "worktreePath": "isolated",
+        "isSubagent": false,
+        "updatedAt": "2026-12-14T07:16:04.537Z"
       },
       {
         "threadId": "mcp:f864216a-b001-44b0-897e-b2ebcb36ae4b",
@@ -1440,7 +1440,7 @@
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-14T07:13:16.323Z",
+      "fetchedAt": "2026-12-14T07:15:16.623Z",
       "commits": [
         {
           "shortSha": "6ea2e46",
