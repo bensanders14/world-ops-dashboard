@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-14T04:39:46.378Z",
+  "generatedAt": "2026-12-14T04:41:46.486Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-14T04:37:47.850Z",
+      "lastPublishedAt": "2026-12-14T04:39:47.801Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 10.8,
+    "cpuAvgPercent": 14.8,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 2821,
+    "availableMemoryMb": 2278,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-14T04:39:41.551Z",
+    "sampledAt": "2026-12-14T04:41:41.673Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-14T04:29:44.418Z",
-    "lastTickAt": "2026-12-14T04:39:45.835Z",
-    "ticks": 21,
+    "lastTickAt": "2026-12-14T04:41:45.870Z",
+    "ticks": 25,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-14T04:39:47.802Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-14T04:37:47.851Z",
         "level": "info",
@@ -136,12 +142,6 @@
       },
       {
         "at": "2026-12-14T03:43:46.979Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
-      },
-      {
-        "at": "2026-12-14T03:31:47.925Z",
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
@@ -240,16 +240,16 @@
       "enabled": true,
       "status": "ready",
       "health": "ready",
-      "maxUsedPercent": 8,
-      "headroomPercent": 92,
+      "maxUsedPercent": 11,
+      "headroomPercent": 89,
       "activeRunCount": 3,
       "windows": [
         {
           "id": "weekly",
           "kind": "weekly",
           "label": "Weekly (7d)",
-          "usedPercent": 3,
-          "remainingPercent": 97,
+          "usedPercent": 4,
+          "remainingPercent": 96,
           "windowDurationMins": 10080,
           "resetsAt": "2026-12-20T18:58:45Z"
         },
@@ -257,14 +257,14 @@
           "id": "five_hour",
           "kind": "session",
           "label": "Session (5h)",
-          "usedPercent": 8,
-          "remainingPercent": 92,
+          "usedPercent": 11,
+          "remainingPercent": 89,
           "windowDurationMins": 300,
           "resetsAt": "2026-12-14T09:35:32Z"
         }
       ],
       "nextResetAt": "2026-12-14T09:35:32Z",
-      "checkedAt": "2026-12-14T04:39:12.662Z",
+      "checkedAt": "2026-12-14T04:41:07.096Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -969,20 +969,6 @@
     },
     "threads": [
       {
-        "threadId": "mcp:launch:dd2968d629312ef3013c8b870c7d71b7ce47d2017343595d3a6ce32028cdd319",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:launch:dd2968d629312ef3013c8b870c7d71b7ce47d2017343595d3a6ce32028cdd319",
-        "projectTitle": "World",
-        "title": "Landmark dates verification (read-only)",
-        "providerInstanceId": "antigravity",
-        "model": "gemini-4-neon",
-        "status": "running",
-        "runCount": 1,
-        "branch": "data/landmark-dates",
-        "worktreePath": "isolated",
-        "isSubagent": false,
-        "updatedAt": "2026-12-14T04:39:45.654Z"
-      },
-      {
         "threadId": "mcp:launch:c3ce0fd4e6d7c363eb3f765fa1559013a63bb6d1f5eb5c63954557eff30a7de7",
         "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:launch:c3ce0fd4e6d7c363eb3f765fa1559013a63bb6d1f5eb5c63954557eff30a7de7",
         "projectTitle": "World",
@@ -994,7 +980,7 @@
         "branch": "milestone-1-detail-view",
         "worktreePath": "isolated",
         "isSubagent": false,
-        "updatedAt": "2026-12-14T04:39:44.568Z"
+        "updatedAt": "2026-12-14T04:41:46.067Z"
       },
       {
         "threadId": "mcp:launch:17eff3e2d97b1f4647a5879170f8529315413cbafc42a84b48b3a06921173c9c",
@@ -1008,7 +994,21 @@
         "branch": "test/smoke-ci",
         "worktreePath": "isolated",
         "isSubagent": false,
-        "updatedAt": "2026-12-14T04:39:41.800Z"
+        "updatedAt": "2026-12-14T04:41:45.621Z"
+      },
+      {
+        "threadId": "mcp:launch:dd2968d629312ef3013c8b870c7d71b7ce47d2017343595d3a6ce32028cdd319",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:launch:dd2968d629312ef3013c8b870c7d71b7ce47d2017343595d3a6ce32028cdd319",
+        "projectTitle": "World",
+        "title": "Landmark dates verification (read-only)",
+        "providerInstanceId": "antigravity",
+        "model": "gemini-4-neon",
+        "status": "running",
+        "runCount": 1,
+        "branch": "data/landmark-dates",
+        "worktreePath": "isolated",
+        "isSubagent": false,
+        "updatedAt": "2026-12-14T04:41:44.610Z"
       },
       {
         "threadId": "mcp:launch:38c79be78bcd6f37c20e5bf71d16ff79fa85b4a904e9bff861fd152566bd45ab",
@@ -1352,7 +1352,7 @@
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-14T04:39:39.445Z",
+      "fetchedAt": "2026-12-14T04:41:09.688Z",
       "commits": [
         {
           "shortSha": "4abe4de",
