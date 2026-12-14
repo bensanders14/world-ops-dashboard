@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-14T07:59:20.796Z",
+  "generatedAt": "2026-12-14T08:03:20.288Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-14T07:57:20.983Z",
+      "lastPublishedAt": "2026-12-14T07:59:22.345Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 6.9,
+    "cpuAvgPercent": 12.6,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 4095,
+    "availableMemoryMb": 3352,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-14T07:59:19.031Z",
+    "sampledAt": "2026-12-14T08:03:19.392Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-14T07:57:18.165Z",
-    "lastTickAt": "2026-12-14T07:59:19.580Z",
-    "ticks": 5,
+    "lastTickAt": "2026-12-14T08:03:19.654Z",
+    "ticks": 13,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-14T07:59:22.346Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-14T07:57:49.551Z",
         "level": "warn",
@@ -139,12 +145,6 @@
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
-      },
-      {
-        "at": "2026-12-14T07:19:17.769Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
       }
     ]
   },
@@ -221,7 +221,7 @@
           "resetsAt": "2026-12-19T22:00:00.344Z"
         }
       ],
-      "nextResetAt": "2026-12-14T08:00:00.344Z",
+      "nextResetAt": "2026-12-19T22:00:00.344Z",
       "checkedAt": "2026-12-14T04:25:29.973Z",
       "allowedModels": [
         "claude-opus-5-5",
@@ -264,7 +264,7 @@
         }
       ],
       "nextResetAt": "2026-12-14T09:35:32Z",
-      "checkedAt": "2026-12-14T07:58:21.195Z",
+      "checkedAt": "2026-12-14T08:03:16.396Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -287,7 +287,7 @@
       "health": "ready",
       "maxUsedPercent": 38,
       "headroomPercent": 62,
-      "activeRunCount": 0,
+      "activeRunCount": 1,
       "windows": [
         {
           "id": "autoPercentUsed",
@@ -970,6 +970,34 @@
     },
     "threads": [
       {
+        "threadId": "mcp:launch:c1a2715ba070f2fa39d3b18ae4ca34b3dcfda5c774f3a8bc6aab37d1fb4bf1e3",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:launch:c1a2715ba070f2fa39d3b18ae4ca34b3dcfda5c774f3a8bc6aab37d1fb4bf1e3",
+        "projectTitle": "World",
+        "title": "W-006 Grok builder (takeover from Neon quota): PR template + AGENTS.md rule",
+        "providerInstanceId": "cursor",
+        "model": "grok-4.7",
+        "status": "running",
+        "runCount": 1,
+        "branch": "docs/pr-template",
+        "worktreePath": "isolated",
+        "isSubagent": false,
+        "updatedAt": "2026-12-14T08:03:18.814Z"
+      },
+      {
+        "threadId": "mcp:launch:1e7a1fa0c0bf5e3fc0cd7ef7a96a80ac1809df705733ee9a02c06c36120d0c54",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:launch:1e7a1fa0c0bf5e3fc0cd7ef7a96a80ac1809df705733ee9a02c06c36120d0c54",
+        "projectTitle": "World",
+        "title": "W-006 Neon builder: PR template + AGENTS.md rule",
+        "providerInstanceId": "antigravity",
+        "model": "gemini-4-neon",
+        "status": "failed",
+        "runCount": 1,
+        "branch": "docs/pr-template",
+        "worktreePath": "isolated",
+        "isSubagent": false,
+        "updatedAt": "2026-12-14T08:02:55.069Z"
+      },
+      {
         "threadId": "mcp:8ee2f15d-f5ee-43d0-a751-b655b295d279",
         "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:8ee2f15d-f5ee-43d0-a751-b655b295d279",
         "projectTitle": "World",
@@ -1220,34 +1248,6 @@
         "worktreePath": "isolated",
         "isSubagent": false,
         "updatedAt": "2026-12-14T05:32:22.710Z"
-      },
-      {
-        "threadId": "mcp:872a9c35-0311-4473-a8b2-3aa5c4c4e4b8",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:872a9c35-0311-4473-a8b2-3aa5c4c4e4b8",
-        "projectTitle": "World",
-        "title": "W-044 Claude Opus reviewer (read-only): data integrity tests",
-        "providerInstanceId": "claudeAgent",
-        "model": "claude-opus-5-5",
-        "status": "completed",
-        "runCount": 1,
-        "branch": "test/data-integrity",
-        "worktreePath": "isolated",
-        "isSubagent": false,
-        "updatedAt": "2026-12-14T05:31:32.490Z"
-      },
-      {
-        "threadId": "mcp:launch:1d6b951e37ac4e7dc6e1f7acc2739d8549d9c54e7fc0cbb1e02927d36cbaf0a4",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:launch:1d6b951e37ac4e7dc6e1f7acc2739d8549d9c54e7fc0cbb1e02927d36cbaf0a4",
-        "projectTitle": "World",
-        "title": "World W-008: node unit tests (Neon builder)",
-        "providerInstanceId": "antigravity",
-        "model": "gemini-4-neon",
-        "status": "completed",
-        "runCount": 2,
-        "branch": "test/unit-core",
-        "worktreePath": "isolated",
-        "isSubagent": false,
-        "updatedAt": "2026-12-14T05:16:11.864Z"
       }
     ],
     "scheduledTasks": [
@@ -1403,45 +1403,57 @@
         "path": "worktree #9"
       },
       {
+        "branch": "docs/pr-template",
+        "head": "7281b2a",
+        "path": "worktree #10"
+      },
+      {
         "branch": "test/smoke-ci",
         "head": "41f3f8b",
-        "path": "worktree #10"
+        "path": "worktree #11"
       },
       {
         "branch": "test/smoke-extended",
         "head": "7441dfc",
-        "path": "worktree #11"
+        "path": "worktree #12"
       },
       {
         "branch": "fix/chronology-sources",
         "head": "0b93a15",
-        "path": "worktree #12"
+        "path": "worktree #13"
       },
       {
         "branch": "docs/test-plan",
         "head": "6edeb34",
-        "path": "worktree #13"
+        "path": "worktree #14"
       },
       {
         "branch": "test/unit-core",
         "head": "dfe6e97",
-        "path": "worktree #14"
+        "path": "worktree #15"
       },
       {
         "branch": "ops-desktop-widget",
         "head": "595b436",
-        "path": "worktree #15"
+        "path": "worktree #16"
       },
       {
         "branch": "ops-widget-expanded-view",
         "head": "8b4ab0b",
-        "path": "worktree #16"
+        "path": "worktree #17"
       }
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-14T07:57:20.020Z",
+      "fetchedAt": "2026-12-14T08:03:09.282Z",
       "commits": [
+        {
+          "shortSha": "7281b2a",
+          "message": "test: fill W-070 coverage gaps: landmark snapshot, story input, focus, opacity fade, 360x740 drag, comparison validation (#15)",
+          "author": "bensanders14",
+          "date": "2026-12-14T08:00:39Z",
+          "url": "https://github.com/bensanders14/World/commit/7281b2a864748c418f7d01be77c335a9e9d80a61"
+        },
         {
           "shortSha": "1916dc2",
           "message": "fix: close tap preview when the user toggles layers (W-075) (#14)",
@@ -1539,27 +1551,20 @@
           "author": "bensanders14",
           "date": "2026-12-14T03:15:56Z",
           "url": "https://github.com/bensanders14/World/commit/6f310496a6017ec096557bba3cd9bdb46bf0ab78"
-        },
-        {
-          "shortSha": "079ddb6",
-          "message": "ops: add desktop status widget (WinForms, no deps)",
-          "author": "bensanders14",
-          "date": "2026-12-14T03:15:55Z",
-          "url": "https://github.com/bensanders14/World/commit/079ddb6c81fc418c8017bbfa0481605f4d17c439"
         }
       ],
       "pullRequests": [
         {
           "number": 15,
           "title": "test: fill W-070 coverage gaps (landmark snapshot, story input, focus, opacity fade, 360x740 drag, comparison validation)",
-          "state": "open",
+          "state": "merged",
           "draft": false,
           "author": "bensanders14",
           "headRef": "test/gap-fill",
           "baseRef": "main",
           "createdAt": "2026-12-14T07:44:10Z",
-          "updatedAt": "2026-12-14T07:51:43Z",
-          "mergedAt": null,
+          "updatedAt": "2026-12-14T08:00:40Z",
+          "mergedAt": "2026-12-14T08:00:39Z",
           "url": "https://github.com/bensanders14/World/pull/15"
         },
         {
@@ -1783,7 +1788,7 @@
         },
         {
           "name": "main",
-          "sha": "1916dc2",
+          "sha": "7281b2a",
           "protected": false
         },
         {
