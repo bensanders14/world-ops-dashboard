@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-14T13:30:16.211Z",
+  "generatedAt": "2026-12-14T13:34:16.683Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-14T13:28:17.565Z",
+      "lastPublishedAt": "2026-12-14T13:30:18.056Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 59,
+    "cpuAvgPercent": 9.5,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 2497,
+    "availableMemoryMb": 4161,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-14T13:30:12.491Z",
+    "sampledAt": "2026-12-14T13:34:13.077Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-14T13:04:12.080Z",
-    "lastTickAt": "2026-12-14T13:30:15.511Z",
-    "ticks": 53,
+    "lastTickAt": "2026-12-14T13:34:16.098Z",
+    "ticks": 61,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-14T13:30:18.057Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-14T13:28:17.566Z",
         "level": "info",
@@ -136,12 +142,6 @@
       },
       {
         "at": "2026-12-14T13:02:47.145Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
-      },
-      {
-        "at": "2026-12-14T13:00:47.383Z",
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
@@ -264,7 +264,7 @@
         }
       ],
       "nextResetAt": "2026-12-14T14:35:32Z",
-      "checkedAt": "2026-12-14T13:29:52.832Z",
+      "checkedAt": "2026-12-14T13:33:41.213Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -2468,6 +2468,30 @@
         ],
         "notes": "Spec section 9.",
         "doneAt": null
+      },
+      {
+        "id": "W-088",
+        "title": "Correct sourced dates for six landmark/great-works entries (standing rule: always use correct dates)",
+        "area": "data",
+        "milestone": "quality",
+        "status": "done",
+        "priority": 2,
+        "size": "M",
+        "owner": "Neon · Codex review",
+        "goal": "Ben standing rule (Dec 14): the app always uses correct, sourced dates for monuments and every event, fixed without asking. Fix the landmark audit items: dadusha-stele, uruk-monuments, girsu-eninnu (disputed) and royal-tombs, ishchali-building-bricks, sin-kashid-palace (minor), consistent with the Middle Chronology the app uses.",
+        "acceptance": [
+          "dadusha-stele 1781-1779 with Eshnunna rulers/periods realigned (Dadusa 1800-1779, Ibal-pi-El II 1778-1765)",
+          "uruk-monuments 3000-2700 with reworded text and note",
+          "girsu-eninnu keeps 2144-2124 with a note citing the Louvre 2120-2110 and Steinkeller alternatives",
+          "royal-tombs keeps 3000-2687 with a dating note; ishchali-building-bricks 1849-1818; sin-kashid-palace 1865-1833",
+          "Regression tests pin the corrected ranges; npm test, build and e2e pass; different-provider review approves"
+        ],
+        "dependsOn": [],
+        "links": [
+          "https://github.com/bensanders14/World/pull/21"
+        ],
+        "notes": "Dec 14: Neon builder (gemini-4-neon), Codex gpt-6.2-sol reviewer (round 1 request changes on the 1818 BCE Ishchali handoff and year-name wording, fixed; round 2 approve). PR #21 squash merged as f4ed9ac after green CI (run 49296006720). Note: PR #21 body and the repo copy of backlog.json call this W-078, which collided with the Ages data item in the live backlog. npm test 55/55, e2e 37/37.",
+        "doneAt": "2026-12-14"
       }
     ]
   },
@@ -2994,8 +3018,15 @@
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-14T13:29:55.649Z",
+      "fetchedAt": "2026-12-14T13:33:41.165Z",
       "commits": [
+        {
+          "shortSha": "f4ed9ac",
+          "message": "Fix landmark dates to sourced Middle Chronology values (W-078) (#21)",
+          "author": "bensanders14",
+          "date": "2026-12-14T13:33:34Z",
+          "url": "https://github.com/bensanders14/World/commit/f4ed9ac44c0a5fcd650ba81de90b4c526040d0f7"
+        },
         {
           "shortSha": "1937de4",
           "message": "ops: land dashboard backlog panel, provider guard, model routing and backlog.json (W-017) (#20)",
@@ -3093,16 +3124,35 @@
           "author": "bensanders14",
           "date": "2026-12-14T05:37:41Z",
           "url": "https://github.com/bensanders14/World/commit/665e56d0a61e27de73995e4ce0ea1719bf776ee1"
-        },
-        {
-          "shortSha": "99906db",
-          "message": "Node unit tests: playback reducer, year parsing, saved preferences (#7)",
-          "author": "bensanders14",
-          "date": "2026-12-14T05:20:01Z",
-          "url": "https://github.com/bensanders14/World/commit/99906dbd9e3680ae4793b0f667e624bc02d455f5"
         }
       ],
       "pullRequests": [
+        {
+          "number": 21,
+          "title": "Fix landmark dates to sourced Middle Chronology values (dadusha-stele, uruk-monuments, girsu-eninnu, royal-tombs, ishchali bricks, sin-kashid palace)",
+          "state": "merged",
+          "draft": false,
+          "author": "bensanders14",
+          "headRef": "data/landmark-dates",
+          "baseRef": "main",
+          "createdAt": "2026-12-14T13:02:39Z",
+          "updatedAt": "2026-12-14T13:33:35Z",
+          "mergedAt": "2026-12-14T13:33:34Z",
+          "url": "https://github.com/bensanders14/World/pull/21"
+        },
+        {
+          "number": 24,
+          "title": "fix: landmark click keeps playback place and shows full info (W-065)",
+          "state": "open",
+          "draft": false,
+          "author": "bensanders14",
+          "headRef": "fix/landmark-click-keeps-place",
+          "baseRef": "main",
+          "createdAt": "2026-12-14T13:33:13Z",
+          "updatedAt": "2026-12-14T13:33:13Z",
+          "mergedAt": null,
+          "url": "https://github.com/bensanders14/World/pull/24"
+        },
         {
           "number": 23,
           "title": "ops(widget): show the real backlog count, no dashboard open on +/- double-click",
@@ -3128,19 +3178,6 @@
           "updatedAt": "2026-12-14T13:25:45Z",
           "mergedAt": null,
           "url": "https://github.com/bensanders14/World/pull/22"
-        },
-        {
-          "number": 21,
-          "title": "Fix landmark dates to sourced Middle Chronology values (dadusha-stele, uruk-monuments, girsu-eninnu, royal-tombs, ishchali bricks, sin-kashid palace)",
-          "state": "open",
-          "draft": false,
-          "author": "bensanders14",
-          "headRef": "data/landmark-dates",
-          "baseRef": "main",
-          "createdAt": "2026-12-14T13:02:39Z",
-          "updatedAt": "2026-12-14T13:21:29Z",
-          "mergedAt": null,
-          "url": "https://github.com/bensanders14/World/pull/21"
         },
         {
           "number": 20,
@@ -3284,19 +3321,6 @@
           "updatedAt": "2026-12-14T06:20:27Z",
           "mergedAt": "2026-12-14T06:20:27Z",
           "url": "https://github.com/bensanders14/World/pull/9"
-        },
-        {
-          "number": 11,
-          "title": "fix: remove empty Loire river features and their test skips (W-072, W-073)",
-          "state": "merged",
-          "draft": false,
-          "author": "bensanders14",
-          "headRef": "fix/loire-geometry",
-          "baseRef": "main",
-          "createdAt": "2026-12-14T06:13:07Z",
-          "updatedAt": "2026-12-14T06:17:39Z",
-          "mergedAt": "2026-12-14T06:17:39Z",
-          "url": "https://github.com/bensanders14/World/pull/11"
         }
       ],
       "branches": [
@@ -3341,6 +3365,11 @@
           "protected": false
         },
         {
+          "name": "fix/landmark-click-keeps-place",
+          "sha": "d1250c5",
+          "protected": false
+        },
+        {
           "name": "fix/loire-geometry",
           "sha": "9658c0a",
           "protected": false
@@ -3357,7 +3386,7 @@
         },
         {
           "name": "main",
-          "sha": "1937de4",
+          "sha": "f4ed9ac",
           "protected": false
         },
         {
@@ -3393,11 +3422,6 @@
         {
           "name": "test/data-integrity",
           "sha": "0a0177b",
-          "protected": false
-        },
-        {
-          "name": "test/gap-fill",
-          "sha": "bd7746c",
           "protected": false
         }
       ]
