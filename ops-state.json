@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-14T06:30:39.171Z",
+  "generatedAt": "2026-12-14T06:32:39.439Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-14T06:28:40.785Z",
+      "lastPublishedAt": "2026-12-14T06:30:40.706Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 7.5,
+    "cpuAvgPercent": 17.5,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 3412,
+    "availableMemoryMb": 3075,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-14T06:30:36.859Z",
+    "sampledAt": "2026-12-14T06:32:37.075Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-14T05:50:36.286Z",
-    "lastTickAt": "2026-12-14T06:30:38.203Z",
-    "ticks": 81,
+    "lastTickAt": "2026-12-14T06:32:38.237Z",
+    "ticks": 85,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-14T06:30:40.706Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-14T06:28:40.789Z",
         "level": "info",
@@ -136,12 +142,6 @@
       },
       {
         "at": "2026-12-14T06:00:40.406Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
-      },
-      {
-        "at": "2026-12-14T05:58:40.631Z",
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
@@ -242,7 +242,7 @@
       "health": "ready",
       "maxUsedPercent": 76,
       "headroomPercent": 24,
-      "activeRunCount": 0,
+      "activeRunCount": 2,
       "windows": [
         {
           "id": "weekly",
@@ -264,7 +264,7 @@
         }
       ],
       "nextResetAt": "2026-12-14T09:35:32Z",
-      "checkedAt": "2026-12-14T06:29:39.634Z",
+      "checkedAt": "2026-12-14T06:31:39.739Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -970,18 +970,32 @@
     },
     "threads": [
       {
+        "threadId": "mcp:launch:42ff6bb3e4bdc3ebc790444baeb7553c2467100e74d9b3124effd1723e6aef82",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:launch:42ff6bb3e4bdc3ebc790444baeb7553c2467100e74d9b3124effd1723e6aef82",
+        "projectTitle": "World",
+        "title": "W-069 Neon builder: roadmap/docs refresh",
+        "providerInstanceId": "antigravity",
+        "model": "gemini-4-neon",
+        "status": "running",
+        "runCount": 1,
+        "branch": "docs/roadmap-refresh",
+        "worktreePath": "isolated",
+        "isSubagent": false,
+        "updatedAt": "2026-12-14T06:32:37.870Z"
+      },
+      {
         "threadId": "mcp:launch:0954ac056748878e03fb35c5a9769d744b7246ed98ce919ffb4e86af63e7de89",
         "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:launch:0954ac056748878e03fb35c5a9769d744b7246ed98ce919ffb4e86af63e7de89",
         "projectTitle": "World",
         "title": "W-074 touch preview persists across layer loads (Neon build)",
         "providerInstanceId": "antigravity",
         "model": "gemini-4-neon",
-        "status": "completed",
-        "runCount": 1,
+        "status": "running",
+        "runCount": 2,
         "branch": "fix/touch-preview-persist",
         "worktreePath": "isolated",
         "isSubagent": false,
-        "updatedAt": "2026-12-14T06:28:43.674Z"
+        "updatedAt": "2026-12-14T06:32:23.010Z"
       },
       {
         "threadId": "mcp:launch:9f35cc8d6623ee1cc6831ab0586d49c41f06feb71a3d36fc3f1cbccdd07ebd17",
@@ -1234,20 +1248,6 @@
         "worktreePath": "isolated",
         "isSubagent": false,
         "updatedAt": "2026-12-14T04:41:50.788Z"
-      },
-      {
-        "threadId": "mcp:launch:38c79be78bcd6f37c20e5bf71d16ff79fa85b4a904e9bff861fd152566bd45ab",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:launch:38c79be78bcd6f37c20e5bf71d16ff79fa85b4a904e9bff861fd152566bd45ab",
-        "projectTitle": "World",
-        "title": "PR #2 review (Claude Opus 5.5) - overnight",
-        "providerInstanceId": "claudeAgent",
-        "model": "claude-opus-5-5",
-        "status": "completed",
-        "runCount": 1,
-        "branch": "milestone-1-detail-view",
-        "worktreePath": "isolated",
-        "isSubagent": false,
-        "updatedAt": "2026-12-14T04:37:46.768Z"
       }
     ],
     "scheduledTasks": [
@@ -1430,7 +1430,7 @@
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-14T06:28:39.707Z",
+      "fetchedAt": "2026-12-14T06:30:39.616Z",
       "commits": [
         {
           "shortSha": "e6a9854",
