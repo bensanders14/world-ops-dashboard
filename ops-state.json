@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-14T13:16:14.830Z",
+  "generatedAt": "2026-12-14T13:18:14.982Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-14T13:14:16.853Z",
+      "lastPublishedAt": "2026-12-14T13:16:16.492Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 46.5,
+    "cpuAvgPercent": 53.9,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 2964,
+    "availableMemoryMb": 3151,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-14T13:16:10.577Z",
+    "sampledAt": "2026-12-14T13:18:10.803Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-14T13:04:12.080Z",
-    "lastTickAt": "2026-12-14T13:16:14.214Z",
-    "ticks": 25,
+    "lastTickAt": "2026-12-14T13:18:14.244Z",
+    "ticks": 29,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-14T13:16:16.493Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-14T13:14:16.854Z",
         "level": "info",
@@ -139,12 +145,6 @@
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
-      },
-      {
-        "at": "2026-12-14T12:42:19.816Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
       }
     ]
   },
@@ -164,8 +164,8 @@
           "id": "primary",
           "kind": "session",
           "label": "Session",
-          "usedPercent": 4,
-          "remainingPercent": 96,
+          "usedPercent": 7,
+          "remainingPercent": 93,
           "windowDurationMins": 300,
           "resetsAt": "2026-12-14T18:06:45.000Z"
         },
@@ -180,7 +180,7 @@
         }
       ],
       "nextResetAt": "2026-12-14T18:06:45.000Z",
-      "checkedAt": "2026-12-14T13:15:49.169Z",
+      "checkedAt": "2026-12-14T13:18:03.199Z",
       "allowedModels": [
         "gpt-6.3-astra",
         "gpt-6.2-sol",
@@ -240,8 +240,8 @@
       "enabled": true,
       "status": "ready",
       "health": "ready",
-      "maxUsedPercent": 62,
-      "headroomPercent": 38,
+      "maxUsedPercent": 64,
+      "headroomPercent": 36,
       "activeRunCount": 1,
       "windows": [
         {
@@ -257,14 +257,14 @@
           "id": "five_hour",
           "kind": "session",
           "label": "Session (5h)",
-          "usedPercent": 62,
-          "remainingPercent": 38,
+          "usedPercent": 64,
+          "remainingPercent": 36,
           "windowDurationMins": 300,
           "resetsAt": "2026-12-14T14:35:32Z"
         }
       ],
       "nextResetAt": "2026-12-14T14:35:32Z",
-      "checkedAt": "2026-12-14T13:15:35.696Z",
+      "checkedAt": "2026-12-14T13:17:30.022Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -1251,7 +1251,7 @@
         "title": "Land the uncommitted ops changes on main (routing, benchmarks, backlog, dashboard, docs)",
         "area": "ops",
         "milestone": "ops",
-        "status": "next",
+        "status": "done",
         "priority": 3,
         "size": "S",
         "owner": "Codex · gpt-6.2-sol",
@@ -1265,10 +1265,11 @@
           "W-001"
         ],
         "links": [
-          "https://github.com/bensanders14/World/blob/milestone-1-detail-view/ROADMAP.md"
+          "https://github.com/bensanders14/World/blob/milestone-1-detail-view/ROADMAP.md",
+          "https://github.com/bensanders14/World/pull/20"
         ],
-        "notes": "Ben's rule: pushes go through the safe-push checks. Waits for M1 so ROADMAP.md doesn't conflict.",
-        "doneAt": null
+        "notes": "Ben's rule: pushes go through the safe-push checks. Waits for M1 so ROADMAP.md doesn't conflict. Landed via PR #20, squash merge 1937de4 (2026-12-14): dashboard-server.mjs, dashboard/index.html, backlog.json, model-routing.json, model-benchmarks.json, subscription-policy.json, plus ops/public-scrub.mjs and tests/ops-public-scrub.test.mjs. task-queue.json, launch/stop scripts and docs not included (main already newer or identical). Opus review: APPROVE after fixing a path leak in the public modelRouting copy. The live server runs from (local path); move that checkout to main (Jeff follow-up).",
+        "doneAt": "2026-12-14"
       },
       {
         "id": "W-044",
@@ -2231,6 +2232,20 @@
     },
     "threads": [
       {
+        "threadId": "mcp:4c79e80f-2085-4a8b-8a85-0646b68a518f",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:4c79e80f-2085-4a8b-8a85-0646b68a518f",
+        "projectTitle": "World",
+        "title": "Dashboard: real backlog KPI + backlogSummary (Codex builder)",
+        "providerInstanceId": "codex",
+        "model": "gpt-6.2-sol",
+        "status": "preparing",
+        "runCount": 1,
+        "branch": null,
+        "worktreePath": "isolated",
+        "isSubagent": false,
+        "updatedAt": "2026-12-14T13:18:14.564Z"
+      },
+      {
         "threadId": "mcp:launch:261975b1b3f3397c38bb6841f58ec4363d91547df5b09e373b5596dc1df12d5c",
         "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:launch:261975b1b3f3397c38bb6841f58ec4363d91547df5b09e373b5596dc1df12d5c",
         "projectTitle": "World",
@@ -2238,11 +2253,11 @@
         "providerInstanceId": "antigravity",
         "model": "gemini-4-neon",
         "status": "running",
-        "runCount": 3,
+        "runCount": 4,
         "branch": "fix/landmark-click-keeps-place",
         "worktreePath": "isolated",
         "isSubagent": false,
-        "updatedAt": "2026-12-14T13:16:12.027Z"
+        "updatedAt": "2026-12-14T13:18:05.259Z"
       },
       {
         "threadId": "mcp:5011f1aa-cbf7-4eb3-89b9-c1ee8ee39553",
@@ -2251,12 +2266,26 @@
         "title": "Review widget backlog + double-click fix (Codex read-only)",
         "providerInstanceId": "codex",
         "model": "gpt-6.2-sol",
-        "status": "running",
+        "status": "completed",
         "runCount": 1,
         "branch": "ops/widget-backlog",
         "worktreePath": "isolated",
         "isSubagent": false,
-        "updatedAt": "2026-12-14T13:15:58.399Z"
+        "updatedAt": "2026-12-14T13:18:03.238Z"
+      },
+      {
+        "threadId": "mcp:launch:29c203307ca7c27e34f2557490f05d4e42716851159d01c675941f6674ba2b8f",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:launch:29c203307ca7c27e34f2557490f05d4e42716851159d01c675941f6674ba2b8f",
+        "projectTitle": "World",
+        "title": "W-065 review round 2 – Codex reviewer",
+        "providerInstanceId": "codex",
+        "model": "gpt-6.2-sol",
+        "status": "completed",
+        "runCount": 1,
+        "branch": "fix/landmark-click-keeps-place",
+        "worktreePath": "isolated",
+        "isSubagent": false,
+        "updatedAt": "2026-12-14T13:17:41.587Z"
       },
       {
         "threadId": "mcp:31c187b7-3920-4b5e-92e0-f300a1cd01e8",
@@ -2481,34 +2510,6 @@
         "worktreePath": "isolated",
         "isSubagent": false,
         "updatedAt": "2026-12-14T08:02:55.069Z"
-      },
-      {
-        "threadId": "mcp:8ee2f15d-f5ee-43d0-a751-b655b295d279",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:8ee2f15d-f5ee-43d0-a751-b655b295d279",
-        "projectTitle": "World",
-        "title": "W-070 Opus reviewer (read-only): test gap fill",
-        "providerInstanceId": "claudeAgent",
-        "model": "claude-opus-5-5",
-        "status": "completed",
-        "runCount": 2,
-        "branch": "test/gap-fill",
-        "worktreePath": "isolated",
-        "isSubagent": false,
-        "updatedAt": "2026-12-14T07:38:53.789Z"
-      },
-      {
-        "threadId": "mcp:4597168f-d16e-4ed3-92e7-eaae10439222",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:4597168f-d16e-4ed3-92e7-eaae10439222",
-        "projectTitle": "World",
-        "title": "W-070 Codex builder (takeover from Neon quota): test gap fill",
-        "providerInstanceId": "codex",
-        "model": "gpt-6.2-sol",
-        "status": "completed",
-        "runCount": 2,
-        "branch": "test/gap-fill",
-        "worktreePath": "isolated",
-        "isSubagent": false,
-        "updatedAt": "2026-12-14T07:38:26.384Z"
       }
     ],
     "scheduledTasks": [
@@ -2629,120 +2630,132 @@
         "path": "worktree #2"
       },
       {
+        "branch": "ops/dashboard-backlog-kpi",
+        "head": "1937de4",
+        "path": "worktree #3"
+      },
+      {
         "branch": "test/data-integrity",
         "head": "0a0177b",
-        "path": "worktree #3"
+        "path": "worktree #4"
       },
       {
         "branch": "docs/roadmap-refresh",
         "head": "bb4d8b3",
-        "path": "worktree #4"
+        "path": "worktree #5"
       },
       {
         "branch": "test/gap-fill",
         "head": "bd7746c",
-        "path": "worktree #5"
+        "path": "worktree #6"
       },
       {
         "branch": "fix/landmark-click-keeps-place",
-        "head": "d0198cf",
-        "path": "worktree #6"
+        "head": "4762665",
+        "path": "worktree #7"
       },
       {
         "branch": "data/landmark-dates",
         "head": "b576a5a",
-        "path": "worktree #7"
+        "path": "worktree #8"
       },
       {
         "branch": "world-import",
         "head": "7527654",
-        "path": "worktree #8"
+        "path": "worktree #9"
       },
       {
         "branch": "fix/loire-geometry",
         "head": "9658c0a",
-        "path": "worktree #9"
+        "path": "worktree #10"
       },
       {
         "branch": "milestone-1-detail-view",
         "head": "a9da6fb",
-        "path": "worktree #10"
+        "path": "worktree #11"
       },
       {
         "branch": "ops/land-dashboard",
         "head": "10b7a49",
-        "path": "worktree #11"
+        "path": "worktree #12"
       },
       {
         "branch": "fix/touch-preview-persist",
         "head": "3a48a47",
-        "path": "worktree #12"
+        "path": "worktree #13"
       },
       {
         "branch": "fix/preview-layer-toggle",
         "head": "d848941",
-        "path": "worktree #13"
+        "path": "worktree #14"
       },
       {
         "branch": "docs/pr-template",
         "head": "532297f",
-        "path": "worktree #14"
+        "path": "worktree #15"
       },
       {
         "branch": "test/smoke-ci",
         "head": "41f3f8b",
-        "path": "worktree #15"
+        "path": "worktree #16"
       },
       {
         "branch": "test/smoke-extended",
         "head": "7441dfc",
-        "path": "worktree #16"
+        "path": "worktree #17"
       },
       {
         "branch": "fix/chronology-sources",
         "head": "0b93a15",
-        "path": "worktree #17"
+        "path": "worktree #18"
       },
       {
         "branch": "docs/test-plan",
         "head": "6edeb34",
-        "path": "worktree #18"
+        "path": "worktree #19"
       },
       {
         "branch": "test/unit-core",
         "head": "dfe6e97",
-        "path": "worktree #19"
+        "path": "worktree #20"
       },
       {
         "branch": "",
         "head": "8b4ab0b",
-        "path": "worktree #20"
+        "path": "worktree #21"
       },
       {
         "branch": "ops/widget-backlog",
         "head": "fddb7fd",
-        "path": "worktree #21"
+        "path": "worktree #22"
       },
       {
         "branch": "ops-desktop-widget",
         "head": "595b436",
-        "path": "worktree #22"
+        "path": "worktree #23"
       },
       {
         "branch": "ops-widget-expanded-view",
         "head": "8b4ab0b",
-        "path": "worktree #23"
+        "path": "worktree #24"
       },
       {
         "branch": "t3/daily-orchestration-research",
         "head": "35ff86f",
-        "path": "worktree #24"
+        "path": "worktree #25"
       }
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-14T13:15:35.832Z",
+      "fetchedAt": "2026-12-14T13:17:51.135Z",
       "commits": [
+        {
+          "shortSha": "1937de4",
+          "message": "ops: land dashboard backlog panel, provider guard, model routing and backlog.json (W-017) (#20)",
+          "author": "bensanders14",
+          "date": "2026-12-14T13:17:29Z",
+          "url": "https://github.com/bensanders14/World/commit/1937de48e5be2a3328bd96db7a7a3af12a3201aa"
+        },
         {
           "shortSha": "0c215e0",
           "message": "docs: playback speed, historical ages, step back and event tiers (W-027, W-028, W-029) (#19)",
@@ -2840,16 +2853,35 @@
           "author": "bensanders14",
           "date": "2026-12-14T05:20:01Z",
           "url": "https://github.com/bensanders14/World/commit/99906dbd9e3680ae4793b0f667e624bc02d455f5"
-        },
-        {
-          "shortSha": "ff4f45e",
-          "message": "test: Playwright smoke suite + CI (#6)",
-          "author": "bensanders14",
-          "date": "2026-12-14T05:13:01Z",
-          "url": "https://github.com/bensanders14/World/commit/ff4f45e643c61cd337eaa5c00322e8c5b0c93c44"
         }
       ],
       "pullRequests": [
+        {
+          "number": 20,
+          "title": "ops: land dashboard backlog panel, provider guard, model routing and backlog.json (W-017)",
+          "state": "merged",
+          "draft": false,
+          "author": "bensanders14",
+          "headRef": "ops/land-dashboard",
+          "baseRef": "main",
+          "createdAt": "2026-12-14T12:58:11Z",
+          "updatedAt": "2026-12-14T13:17:30Z",
+          "mergedAt": "2026-12-14T13:17:30Z",
+          "url": "https://github.com/bensanders14/World/pull/20"
+        },
+        {
+          "number": 21,
+          "title": "Fix landmark dates to sourced Middle Chronology values (dadusha-stele, uruk-monuments, girsu-eninnu, royal-tombs, ishchali bricks, sin-kashid palace)",
+          "state": "open",
+          "draft": false,
+          "author": "bensanders14",
+          "headRef": "data/landmark-dates",
+          "baseRef": "main",
+          "createdAt": "2026-12-14T13:02:39Z",
+          "updatedAt": "2026-12-14T13:16:21Z",
+          "mergedAt": null,
+          "url": "https://github.com/bensanders14/World/pull/21"
+        },
         {
           "number": 19,
           "title": "docs: playback speed, historical ages, step back and event tiers (W-027, W-028, W-029)",
@@ -2864,19 +2896,6 @@
           "url": "https://github.com/bensanders14/World/pull/19"
         },
         {
-          "number": 20,
-          "title": "ops: land dashboard backlog panel, provider guard, model routing and backlog.json (W-017)",
-          "state": "open",
-          "draft": false,
-          "author": "bensanders14",
-          "headRef": "ops/land-dashboard",
-          "baseRef": "main",
-          "createdAt": "2026-12-14T12:58:11Z",
-          "updatedAt": "2026-12-14T13:04:15Z",
-          "mergedAt": null,
-          "url": "https://github.com/bensanders14/World/pull/20"
-        },
-        {
           "number": 4,
           "title": "ops: widget expanded view and clearer headroom label",
           "state": "merged",
@@ -2888,19 +2907,6 @@
           "updatedAt": "2026-12-14T13:02:52Z",
           "mergedAt": "2026-12-14T13:02:52Z",
           "url": "https://github.com/bensanders14/World/pull/4"
-        },
-        {
-          "number": 21,
-          "title": "Fix landmark dates to sourced Middle Chronology values (dadusha-stele, uruk-monuments, girsu-eninnu, royal-tombs, ishchali bricks, sin-kashid palace)",
-          "state": "open",
-          "draft": false,
-          "author": "bensanders14",
-          "headRef": "data/landmark-dates",
-          "baseRef": "main",
-          "createdAt": "2026-12-14T13:02:39Z",
-          "updatedAt": "2026-12-14T13:02:39Z",
-          "mergedAt": null,
-          "url": "https://github.com/bensanders14/World/pull/21"
         },
         {
           "number": 18,
@@ -3054,7 +3060,7 @@
         },
         {
           "name": "data/landmark-dates",
-          "sha": "5f86cef",
+          "sha": "b576a5a",
           "protected": false
         },
         {
@@ -3104,7 +3110,7 @@
         },
         {
           "name": "main",
-          "sha": "0c215e0",
+          "sha": "1937de4",
           "protected": false
         },
         {
