@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-14T16:06:25.197Z",
+  "generatedAt": "2026-12-14T16:12:25.296Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-14T16:04:25.642Z",
+      "lastPublishedAt": "2026-12-14T16:06:26.804Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 6.8,
+    "cpuAvgPercent": 7.7,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 3840,
+    "availableMemoryMb": 3803,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-14T16:06:23.407Z",
+    "sampledAt": "2026-12-14T16:12:23.910Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-14T16:04:22.605Z",
-    "lastTickAt": "2026-12-14T16:06:24.020Z",
-    "ticks": 5,
+    "lastTickAt": "2026-12-14T16:12:24.101Z",
+    "ticks": 17,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-14T16:06:26.805Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-14T16:04:25.642Z",
         "level": "info",
@@ -136,12 +142,6 @@
       },
       {
         "at": "2026-12-14T14:30:20.110Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
-      },
-      {
-        "at": "2026-12-14T14:22:16.848Z",
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
@@ -260,11 +260,11 @@
           "usedPercent": 0,
           "remainingPercent": 100,
           "windowDurationMins": 300,
-          "resetsAt": "2026-12-14T21:05:26Z"
+          "resetsAt": "2026-12-14T21:11:26Z"
         }
       ],
-      "nextResetAt": "2026-12-14T21:05:26Z",
-      "checkedAt": "2026-12-14T16:05:25.665Z",
+      "nextResetAt": "2026-12-14T21:11:26Z",
+      "checkedAt": "2026-12-14T16:11:25.793Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -2184,7 +2184,7 @@
         "title": "Reduced motion: previous-chapter story outline stays at opacity 0.9 instead of dimming to 0.32",
         "area": "map",
         "milestone": "quality",
-        "status": "needs_decision",
+        "status": "done",
         "priority": 5,
         "size": "S",
         "owner": "Jeff",
@@ -2197,9 +2197,11 @@
         "dependsOn": [
           "W-070"
         ],
-        "links": [],
-        "notes": "Found Dec 14 overnight by the W-070 test (Opus review flagged it). Tiny design call for Ben: should reduced motion dim the previous outline to 0.32 right away? Test currently asserts the 0.9 behavior.",
-        "doneAt": null
+        "links": [
+          "https://github.com/bensanders14/World/pull/25"
+        ],
+        "notes": "Found Dec 14 overnight by the W-070 test (Opus review flagged it). Tiny design call for Ben: should reduced motion dim the previous outline to 0.32 right away? Test currently asserts the 0.9 behavior. Merged in PR #25 (squash ab43730) on Dec 14, 2026 after Neon and Claude approved.",
+        "doneAt": "2026-12-14"
       },
       {
         "id": "W-077",
@@ -2917,7 +2919,7 @@
       },
       {
         "branch": "fix/landmark-click-keeps-place",
-        "head": "d1250c5",
+        "head": "086d29a",
         "path": "worktree #6"
       },
       {
@@ -3018,7 +3020,7 @@
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-14T16:04:25.268Z",
+      "fetchedAt": "2026-12-14T16:10:27.177Z",
       "commits": [
         {
           "shortSha": "4ccc6bb",
