@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-14T07:39:16.284Z",
+  "generatedAt": "2026-12-14T07:45:16.322Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-14T07:37:17.938Z",
+      "lastPublishedAt": "2026-12-14T07:39:17.750Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 10.2,
+    "cpuAvgPercent": 7,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 3622,
+    "availableMemoryMb": 4041,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-14T07:39:13.983Z",
+    "sampledAt": "2026-12-14T07:45:14.470Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-14T06:52:43.223Z",
-    "lastTickAt": "2026-12-14T07:39:15.082Z",
-    "ticks": 94,
+    "lastTickAt": "2026-12-14T07:45:15.165Z",
+    "ticks": 106,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-14T07:39:17.751Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-14T07:37:17.939Z",
         "level": "info",
@@ -138,12 +144,6 @@
         "at": "2026-12-14T07:11:17.280Z",
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
-      },
-      {
-        "at": "2026-12-14T07:10:14.657Z",
-        "level": "warn",
-        "event": "Rate limit detected on Antigravity (Gemini)",
         "detail": ""
       }
     ]
@@ -264,7 +264,7 @@
         }
       ],
       "nextResetAt": "2026-12-14T09:35:32Z",
-      "checkedAt": "2026-12-14T07:38:46.703Z",
+      "checkedAt": "2026-12-14T07:44:46.855Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -1369,7 +1369,7 @@
       },
       {
         "branch": "test/gap-fill",
-        "head": "b56e169",
+        "head": "0b2f48d",
         "path": "worktree #3"
       },
       {
@@ -1445,8 +1445,15 @@
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-14T07:37:16.864Z",
+      "fetchedAt": "2026-12-14T07:43:16.899Z",
       "commits": [
+        {
+          "shortSha": "1916dc2",
+          "message": "fix: close tap preview when the user toggles layers (W-075) (#14)",
+          "author": "bensanders14",
+          "date": "2026-12-14T07:42:37Z",
+          "url": "https://github.com/bensanders14/World/commit/1916dc2e866db098c4c3fb5837e16c477edd963a"
+        },
         {
           "shortSha": "6ea2e46",
           "message": "fix: keep touch preview open when detail, close basemap or overlay layers load (W-074) (#13)",
@@ -1544,27 +1551,20 @@
           "author": "bensanders14",
           "date": "2026-12-14T03:15:55Z",
           "url": "https://github.com/bensanders14/World/commit/079ddb6c81fc418c8017bbfa0481605f4d17c439"
-        },
-        {
-          "shortSha": "948a45e",
-          "message": "Merge pull request #1 from bensanders14/world-import",
-          "author": "bensanders14",
-          "date": "2026-12-13T20:03:51Z",
-          "url": "https://github.com/bensanders14/World/commit/948a45e8dfef68449b36301b532afe537501da98"
         }
       ],
       "pullRequests": [
         {
           "number": 14,
           "title": "fix: close tap preview when the user toggles layers (W-075)",
-          "state": "open",
+          "state": "merged",
           "draft": false,
           "author": "bensanders14",
           "headRef": "fix/preview-layer-toggle",
           "baseRef": "main",
           "createdAt": "2026-12-14T07:32:42Z",
-          "updatedAt": "2026-12-14T07:32:42Z",
-          "mergedAt": null,
+          "updatedAt": "2026-12-14T07:42:38Z",
+          "mergedAt": "2026-12-14T07:42:37Z",
           "url": "https://github.com/bensanders14/World/pull/14"
         },
         {
@@ -1775,7 +1775,7 @@
         },
         {
           "name": "main",
-          "sha": "6ea2e46",
+          "sha": "1916dc2",
           "protected": false
         },
         {
@@ -1796,6 +1796,11 @@
         {
           "name": "test/data-integrity",
           "sha": "0a0177b",
+          "protected": false
+        },
+        {
+          "name": "test/gap-fill",
+          "sha": "b56e169",
           "protected": false
         },
         {
