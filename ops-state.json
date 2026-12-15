@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-15T00:01:55.067Z",
+  "generatedAt": "2026-12-15T00:03:55.103Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-14T23:59:56.531Z",
+      "lastPublishedAt": "2026-12-15T00:01:56.856Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 11.6,
+    "cpuAvgPercent": 10.1,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 1940,
+    "availableMemoryMb": 1804,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-15T00:01:52.226Z",
+    "sampledAt": "2026-12-15T00:03:52.398Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-14T23:31:51.957Z",
-    "lastTickAt": "2026-12-15T00:01:53.792Z",
-    "ticks": 61,
+    "lastTickAt": "2026-12-15T00:03:53.802Z",
+    "ticks": 65,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-15T00:01:56.856Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-14T23:59:56.533Z",
         "level": "info",
@@ -136,12 +142,6 @@
       },
       {
         "at": "2026-12-14T19:02:38.695Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
-      },
-      {
-        "at": "2026-12-14T19:00:41.672Z",
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
@@ -242,7 +242,7 @@
       "health": "ready",
       "maxUsedPercent": 49,
       "headroomPercent": 51,
-      "activeRunCount": 2,
+      "activeRunCount": 1,
       "windows": [
         {
           "id": "weekly",
@@ -257,14 +257,14 @@
           "id": "five_hour",
           "kind": "session",
           "label": "Session (5h)",
-          "usedPercent": 3,
-          "remainingPercent": 97,
+          "usedPercent": 4,
+          "remainingPercent": 96,
           "windowDurationMins": 300,
           "resetsAt": "2026-12-15T04:59:54Z"
         }
       ],
       "nextResetAt": "2026-12-15T04:59:54Z",
-      "checkedAt": "2026-12-15T00:00:55.508Z",
+      "checkedAt": "2026-12-15T00:02:55.401Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -2501,10 +2501,10 @@
         "title": "Ops dashboard: \"Local heavy jobs\" panel from the localq queue",
         "area": "ops",
         "milestone": "quality",
-        "status": "ready",
+        "status": "in_progress",
         "priority": 4,
         "size": "S",
-        "owner": "unassigned",
+        "owner": "Neon · gemini-4-neon",
         "goal": "Add a \"Local heavy jobs\" panel to the ops dashboard that reads (local path) and shows the running job, waiting jobs (investment-app jobs go first) and recent results with exit codes (124 = timed out, 125 = cancelled), plus current headroom (free RAM, CPU).",
         "acceptance": [
           "Panel reads (local path) and refreshes with the dashboard",
@@ -2515,7 +2515,7 @@
         ],
         "dependsOn": [],
         "links": [],
-        "notes": "Added Dec 14, 2026 at the noon check-in. New rule: heavy local jobs on VENGEANCE run through (local path)",
+        "notes": "Added Dec 14, 2026 at the noon check-in. New rule: heavy local jobs on VENGEANCE run through (local path) Started Dec 14 on branch feat/w-089-local-heavy-jobs-panel.",
         "doneAt": null
       },
       {
@@ -2549,20 +2549,6 @@
     },
     "threads": [
       {
-        "threadId": "mcp:launch:10a8b3fe891146c6f35576ecd53c068948db7e0cdf0d061bf423c45b35299ebd",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:launch:10a8b3fe891146c6f35576ecd53c068948db7e0cdf0d061bf423c45b35299ebd",
-        "projectTitle": "World",
-        "title": "W-078 Ages data: src/atlas/ages.ts (Neon builder)",
-        "providerInstanceId": "antigravity",
-        "model": "gemini-4-neon",
-        "status": "running",
-        "runCount": 2,
-        "branch": "feat/w078-ages-data",
-        "worktreePath": "isolated",
-        "isSubagent": false,
-        "updatedAt": "2026-12-15T00:01:53.640Z"
-      },
-      {
         "threadId": "mcp:0058a3ec-d0be-4ddd-a09c-4eeea2e1f351",
         "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:0058a3ec-d0be-4ddd-a09c-4eeea2e1f351",
         "projectTitle": "World",
@@ -2574,7 +2560,21 @@
         "branch": "t3/process-ready-backlog-item",
         "worktreePath": "isolated",
         "isSubagent": false,
-        "updatedAt": "2026-12-15T00:01:50.664Z"
+        "updatedAt": "2026-12-15T00:03:52.452Z"
+      },
+      {
+        "threadId": "mcp:launch:10a8b3fe891146c6f35576ecd53c068948db7e0cdf0d061bf423c45b35299ebd",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:launch:10a8b3fe891146c6f35576ecd53c068948db7e0cdf0d061bf423c45b35299ebd",
+        "projectTitle": "World",
+        "title": "W-078 Ages data: src/atlas/ages.ts (Neon builder)",
+        "providerInstanceId": "antigravity",
+        "model": "gemini-4-neon",
+        "status": "completed",
+        "runCount": 2,
+        "branch": "feat/w078-ages-data",
+        "worktreePath": "isolated",
+        "isSubagent": false,
+        "updatedAt": "2026-12-15T00:02:02.889Z"
       },
       {
         "threadId": "mcp:357ef2fa-4258-4e27-a912-aba74618d6a5",
@@ -3057,7 +3057,7 @@
         "path": "worktree #24"
       },
       {
-        "branch": "t3/process-ready-backlog-item",
+        "branch": "feat/w-089-local-heavy-jobs-panel",
         "head": "7a00c8e",
         "path": "worktree #25"
       },
@@ -3074,7 +3074,7 @@
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-14T23:59:55.543Z",
+      "fetchedAt": "2026-12-15T00:01:55.758Z",
       "commits": [
         {
           "shortSha": "7a00c8e",
