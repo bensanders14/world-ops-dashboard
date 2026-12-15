@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-15T00:11:55.136Z",
+  "generatedAt": "2026-12-15T00:16:25.168Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-15T00:09:56.631Z",
+      "lastPublishedAt": "2026-12-15T00:11:56.658Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 7.4,
+    "cpuAvgPercent": 6.8,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 2095,
+    "availableMemoryMb": 2185,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-15T00:11:53.055Z",
+    "sampledAt": "2026-12-15T00:16:23.502Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-14T23:31:51.957Z",
-    "lastTickAt": "2026-12-15T00:11:53.940Z",
-    "ticks": 81,
+    "lastTickAt": "2026-12-15T00:16:23.964Z",
+    "ticks": 90,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-15T00:11:56.658Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-15T00:09:56.632Z",
         "level": "info",
@@ -136,12 +142,6 @@
       },
       {
         "at": "2026-12-14T20:31:52.365Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
-      },
-      {
-        "at": "2026-12-14T19:33:58.334Z",
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
@@ -242,7 +242,7 @@
       "health": "ready",
       "maxUsedPercent": 52,
       "headroomPercent": 48,
-      "activeRunCount": 2,
+      "activeRunCount": 1,
       "windows": [
         {
           "id": "weekly",
@@ -257,14 +257,14 @@
           "id": "five_hour",
           "kind": "session",
           "label": "Session (5h)",
-          "usedPercent": 10,
-          "remainingPercent": 90,
+          "usedPercent": 12,
+          "remainingPercent": 88,
           "windowDurationMins": 300,
           "resetsAt": "2026-12-15T04:59:54Z"
         }
       ],
       "nextResetAt": "2026-12-15T04:59:54Z",
-      "checkedAt": "2026-12-15T00:10:55.349Z",
+      "checkedAt": "2026-12-15T00:15:55.660Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -2515,7 +2515,7 @@
         ],
         "dependsOn": [],
         "links": [],
-        "notes": "Added Dec 14, 2026 at the noon check-in. New rule: heavy local jobs on VENGEANCE run through (local path) Started Dec 14 on branch feat/w-089-local-heavy-jobs-panel.",
+        "notes": "Added Dec 14, 2026 at the noon check-in. New rule: heavy local jobs on VENGEANCE run through (local path) Started Dec 14 on branch feat/w-089-local-heavy-jobs-panel (worktree (local path)): code and unit tests implemented, blocked on localq RAM gate (free RAM ~2.05 GB < 3.0 GB min) before npm test, npm run build, and PR creation.",
         "doneAt": null
       },
       {
@@ -2555,12 +2555,12 @@
         "title": "Next backlog item – Neon builder",
         "providerInstanceId": "antigravity",
         "model": "gemini-4-neon",
-        "status": "running",
+        "status": "completed",
         "runCount": 2,
         "branch": "feat/w-089-local-heavy-jobs-panel",
         "worktreePath": "isolated",
         "isSubagent": false,
-        "updatedAt": "2026-12-15T00:10:58.492Z"
+        "updatedAt": "2026-12-15T00:14:44.707Z"
       },
       {
         "threadId": "mcp:launch:10a8b3fe891146c6f35576ecd53c068948db7e0cdf0d061bf423c45b35299ebd",
@@ -3074,7 +3074,7 @@
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-15T00:09:55.637Z",
+      "fetchedAt": "2026-12-15T00:14:25.681Z",
       "commits": [
         {
           "shortSha": "7a00c8e",
