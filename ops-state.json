@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-15T06:04:18.648Z",
+  "generatedAt": "2026-12-15T13:01:20.065Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-15T05:56:18.936Z",
+      "lastPublishedAt": "2026-12-15T06:04:20.437Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 8.6,
+    "cpuAvgPercent": 8.4,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 2590,
+    "availableMemoryMb": 2207,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-15T06:04:14.959Z",
+    "sampledAt": "2026-12-15T13:01:16.476Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-15T03:31:56.497Z",
-    "lastTickAt": "2026-12-15T06:04:17.984Z",
-    "ticks": 305,
+    "lastTickAt": "2026-12-15T13:01:19.449Z",
+    "ticks": 1137,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-15T06:04:20.439Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-15T05:56:18.937Z",
         "level": "info",
@@ -139,12 +145,6 @@
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
-      },
-      {
-        "at": "2026-12-15T00:11:56.658Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
       }
     ]
   },
@@ -156,31 +156,31 @@
       "enabled": true,
       "status": "ready",
       "health": "ready",
-      "maxUsedPercent": 24,
-      "headroomPercent": 76,
+      "maxUsedPercent": 25,
+      "headroomPercent": 75,
       "activeRunCount": 0,
       "windows": [
         {
           "id": "primary",
           "kind": "session",
           "label": "Session",
-          "usedPercent": 12,
-          "remainingPercent": 88,
+          "usedPercent": 2,
+          "remainingPercent": 98,
           "windowDurationMins": 300,
-          "resetsAt": "2026-12-15T08:26:54.000Z"
+          "resetsAt": "2026-12-15T18:00:11.000Z"
         },
         {
           "id": "secondary",
           "kind": "weekly",
           "label": "Weekly",
-          "usedPercent": 24,
-          "remainingPercent": 76,
+          "usedPercent": 25,
+          "remainingPercent": 75,
           "windowDurationMins": 10080,
           "resetsAt": "2026-12-20T17:08:12.000Z"
         }
       ],
-      "nextResetAt": "2026-12-15T08:26:54.000Z",
-      "checkedAt": "2026-12-15T06:03:15.195Z",
+      "nextResetAt": "2026-12-15T18:00:11.000Z",
+      "checkedAt": "2026-12-15T13:00:52.582Z",
       "allowedModels": [
         "gpt-6.3-astra",
         "gpt-6.2-sol",
@@ -260,11 +260,11 @@
           "usedPercent": 0,
           "remainingPercent": 100,
           "windowDurationMins": 300,
-          "resetsAt": "2026-12-15T11:04:16Z"
+          "resetsAt": "2026-12-15T18:00:27Z"
         }
       ],
-      "nextResetAt": "2026-12-15T11:04:16Z",
-      "checkedAt": "2026-12-15T06:04:16.357Z",
+      "nextResetAt": "2026-12-15T18:00:27Z",
+      "checkedAt": "2026-12-15T13:00:30.091Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -332,7 +332,7 @@
       "options": {
         "reasoningEffort": "medium"
       },
-      "headroomPercent": 76,
+      "headroomPercent": 75,
       "routing": {
         "category": "planning",
         "mode": "consensus",
@@ -346,7 +346,7 @@
       "options": {
         "reasoningEffort": "medium"
       },
-      "headroomPercent": 76,
+      "headroomPercent": 75,
       "routing": {
         "category": "feature_build",
         "mode": "single",
@@ -360,7 +360,7 @@
       "options": {
         "reasoningEffort": "medium"
       },
-      "headroomPercent": 76,
+      "headroomPercent": 75,
       "routing": {
         "category": "small_fix",
         "mode": "single",
@@ -374,7 +374,7 @@
       "options": {
         "reasoningEffort": "medium"
       },
-      "headroomPercent": 76,
+      "headroomPercent": 75,
       "routing": {
         "category": "data_research",
         "mode": "single",
@@ -388,7 +388,7 @@
       "options": {
         "reasoningEffort": "medium"
       },
-      "headroomPercent": 76,
+      "headroomPercent": 75,
       "routing": {
         "category": "review_audit",
         "mode": "consensus",
@@ -2549,6 +2549,20 @@
     },
     "threads": [
       {
+        "threadId": "thread:project:3d54654f-60f3-4e91-aaea-c81da87b18b6:77a3749b-3cf2-4278-92ee-dad52499c8e3",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:project:3d54654f-60f3-4e91-aaea-c81da87b18b6:77a3749b-3cf2-4278-92ee-dad52499c8e3",
+        "projectTitle": "World",
+        "title": "World — daily agent orchestration research",
+        "providerInstanceId": "codex",
+        "model": "gpt-6.3-astra",
+        "status": "completed",
+        "runCount": 2,
+        "branch": "t3/daily-orchestration-research",
+        "worktreePath": "isolated",
+        "isSubagent": false,
+        "updatedAt": "2026-12-15T13:01:15.603Z"
+      },
+      {
         "threadId": "mcp:launch:99cbfebd9fb829e70674758f1b39afbf13642c99f97b91afbd172500fc496326",
         "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:launch:99cbfebd9fb829e70674758f1b39afbf13642c99f97b91afbd172500fc496326",
         "projectTitle": "No project",
@@ -2813,20 +2827,6 @@
         "worktreePath": "isolated",
         "isSubagent": false,
         "updatedAt": "2026-12-14T13:02:27.623Z"
-      },
-      {
-        "threadId": "mcp:e0098608-56f7-413a-925c-c31c2d7a9384",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:e0098608-56f7-413a-925c-c31c2d7a9384",
-        "projectTitle": "World",
-        "title": "Review landmark dates (read-only) – Codex",
-        "providerInstanceId": "codex",
-        "model": "gpt-6.2-sol",
-        "status": "completed",
-        "runCount": 3,
-        "branch": "data/landmark-dates",
-        "worktreePath": "isolated",
-        "isSubagent": false,
-        "updatedAt": "2026-12-14T13:01:55.380Z"
       }
     ],
     "scheduledTasks": [
@@ -2837,7 +2837,7 @@
           "instanceId": "codex",
           "model": "gpt-6.3-astra"
         },
-        "nextRunAt": "2026-12-15T13:00:00.000Z",
+        "nextRunAt": "2026-12-16T13:00:00.000Z",
         "lastRunStatus": "succeeded"
       }
     ]
@@ -3074,7 +3074,7 @@
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-15T06:03:54.957Z",
+      "fetchedAt": "2026-12-15T13:01:14.725Z",
       "commits": [
         {
           "shortSha": "7a00c8e",
