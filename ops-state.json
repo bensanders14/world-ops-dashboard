@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-15T03:33:58.641Z",
+  "generatedAt": "2026-12-15T05:48:16.215Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-15T03:31:59.804Z",
+      "lastPublishedAt": "2026-12-15T03:34:00.529Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 7.6,
+    "cpuAvgPercent": 8,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 3079,
+    "availableMemoryMb": 2718,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-15T03:33:57.578Z",
+    "sampledAt": "2026-12-15T05:48:12.576Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-15T03:31:56.497Z",
-    "lastTickAt": "2026-12-15T03:33:58.008Z",
-    "ticks": 5,
+    "lastTickAt": "2026-12-15T05:48:15.599Z",
+    "ticks": 273,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-15T03:34:00.530Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-15T03:31:59.805Z",
         "level": "info",
@@ -139,12 +145,6 @@
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
-      },
-      {
-        "at": "2026-12-15T00:04:00.146Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
       }
     ]
   },
@@ -158,16 +158,16 @@
       "health": "ready",
       "maxUsedPercent": 22,
       "headroomPercent": 78,
-      "activeRunCount": 0,
+      "activeRunCount": 1,
       "windows": [
         {
           "id": "primary",
           "kind": "session",
           "label": "Session",
-          "usedPercent": 0,
-          "remainingPercent": 100,
+          "usedPercent": 1,
+          "remainingPercent": 99,
           "windowDurationMins": 300,
-          "resetsAt": "2026-12-15T08:01:45.000Z"
+          "resetsAt": "2026-12-15T08:26:54.000Z"
         },
         {
           "id": "secondary",
@@ -179,8 +179,8 @@
           "resetsAt": "2026-12-20T17:08:12.000Z"
         }
       ],
-      "nextResetAt": "2026-12-15T08:01:45.000Z",
-      "checkedAt": "2026-12-15T03:01:43.824Z",
+      "nextResetAt": "2026-12-15T08:26:54.000Z",
+      "checkedAt": "2026-12-15T05:47:43.449Z",
       "allowedModels": [
         "gpt-6.3-astra",
         "gpt-6.2-sol",
@@ -257,14 +257,14 @@
           "id": "five_hour",
           "kind": "session",
           "label": "Session (5h)",
-          "usedPercent": 10,
-          "remainingPercent": 90,
+          "usedPercent": 0,
+          "remainingPercent": 100,
           "windowDurationMins": 300,
-          "resetsAt": "2026-12-15T04:59:54Z"
+          "resetsAt": "2026-12-15T10:48:05Z"
         }
       ],
-      "nextResetAt": "2026-12-15T04:59:54Z",
-      "checkedAt": "2026-12-15T03:33:51.119Z",
+      "nextResetAt": "2026-12-15T10:48:05Z",
+      "checkedAt": "2026-12-15T05:48:04.910Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -327,17 +327,17 @@
   ],
   "recommendedTargets": {
     "lead": {
-      "provider": "codex",
-      "model": "gpt-6.3-astra",
+      "provider": "claudeAgent",
+      "model": "claude-opus-5-5",
       "options": {
-        "reasoningEffort": "medium"
+        "effort": "medium"
       },
-      "headroomPercent": 78,
+      "headroomPercent": 64,
       "routing": {
         "category": "planning",
         "mode": "consensus",
-        "score": 91.4,
-        "reason": "primary"
+        "score": 84.5,
+        "reason": "spread: leader busy, idle model within 12 pts"
       }
     },
     "builder": {
@@ -383,17 +383,17 @@
       }
     },
     "reviewer": {
-      "provider": "codex",
-      "model": "gpt-6.2-sol",
+      "provider": "claudeAgent",
+      "model": "claude-opus-5-5",
       "options": {
-        "reasoningEffort": "medium"
+        "effort": "medium"
       },
-      "headroomPercent": 78,
+      "headroomPercent": 64,
       "routing": {
         "category": "review_audit",
         "mode": "consensus",
-        "score": 92.2,
-        "reason": "primary"
+        "score": 82.5,
+        "reason": "spread: leader busy, idle model within 12 pts"
       }
     }
   },
@@ -737,9 +737,9 @@
     },
     "recommendedByCategory": {
       "planning": {
-        "provider": "codex",
-        "model": "gpt-6.3-astra",
-        "reason": "primary"
+        "provider": "claudeAgent",
+        "model": "claude-opus-5-5",
+        "reason": "spread: leader busy, idle model within 12 pts"
       },
       "feature_build": {
         "provider": "codex",
@@ -762,9 +762,9 @@
         "reason": "primary"
       },
       "review_audit": {
-        "provider": "codex",
-        "model": "gpt-6.2-sol",
-        "reason": "primary"
+        "provider": "claudeAgent",
+        "model": "claude-opus-5-5",
+        "reason": "spread: leader busy, idle model within 12 pts"
       },
       "tests": {
         "provider": "codex",
@@ -777,9 +777,9 @@
         "reason": "primary"
       },
       "risky_change": {
-        "provider": "codex",
-        "model": "gpt-6.3-astra",
-        "reason": "primary"
+        "provider": "claudeAgent",
+        "model": "claude-opus-5-5",
+        "reason": "spread: leader busy, idle model within 12 pts"
       }
     },
     "sources": [
@@ -2549,6 +2549,20 @@
     },
     "threads": [
       {
+        "threadId": "mcp:launch:99cbfebd9fb829e70674758f1b39afbf13642c99f97b91afbd172500fc496326",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:launch:99cbfebd9fb829e70674758f1b39afbf13642c99f97b91afbd172500fc496326",
+        "projectTitle": "No project",
+        "title": "Invest v1: scaffold + buckets and order cards",
+        "providerInstanceId": "codex",
+        "model": "gpt-6.3-astra",
+        "status": "running",
+        "runCount": 1,
+        "branch": null,
+        "worktreePath": "isolated",
+        "isSubagent": false,
+        "updatedAt": "2026-12-15T05:48:15.067Z"
+      },
+      {
         "threadId": "mcp:0058a3ec-d0be-4ddd-a09c-4eeea2e1f351",
         "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:0058a3ec-d0be-4ddd-a09c-4eeea2e1f351",
         "projectTitle": "World",
@@ -2813,20 +2827,6 @@
         "worktreePath": "isolated",
         "isSubagent": false,
         "updatedAt": "2026-12-14T13:01:55.380Z"
-      },
-      {
-        "threadId": "mcp:launch:cb724674a11144ebfd76517d01020b4590189162d33f1bf231eb112e91815b3e",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:launch:cb724674a11144ebfd76517d01020b4590189162d33f1bf231eb112e91815b3e",
-        "projectTitle": "World",
-        "title": "Review PR #19 playback ages spec (read-only)",
-        "providerInstanceId": "codex",
-        "model": "gpt-6.2-sol",
-        "status": "completed",
-        "runCount": 3,
-        "branch": "docs/playback-ages",
-        "worktreePath": "isolated",
-        "isSubagent": false,
-        "updatedAt": "2026-12-14T13:01:26.548Z"
       }
     ],
     "scheduledTasks": [
@@ -3074,7 +3074,7 @@
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-15T03:33:29.796Z",
+      "fetchedAt": "2026-12-15T05:48:07.657Z",
       "commits": [
         {
           "shortSha": "7a00c8e",
