@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-15T00:09:55.090Z",
+  "generatedAt": "2026-12-15T00:11:55.136Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-15T00:07:56.715Z",
+      "lastPublishedAt": "2026-12-15T00:09:56.631Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 7.3,
+    "cpuAvgPercent": 7.4,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 2133,
+    "availableMemoryMb": 2095,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-15T00:09:52.919Z",
+    "sampledAt": "2026-12-15T00:11:53.055Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-14T23:31:51.957Z",
-    "lastTickAt": "2026-12-15T00:09:53.879Z",
-    "ticks": 77,
+    "lastTickAt": "2026-12-15T00:11:53.940Z",
+    "ticks": 81,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-15T00:09:56.632Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-15T00:07:56.716Z",
         "level": "info",
@@ -136,12 +142,6 @@
       },
       {
         "at": "2026-12-14T19:33:58.334Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
-      },
-      {
-        "at": "2026-12-14T19:31:57.165Z",
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
@@ -242,7 +242,7 @@
       "health": "ready",
       "maxUsedPercent": 52,
       "headroomPercent": 48,
-      "activeRunCount": 1,
+      "activeRunCount": 2,
       "windows": [
         {
           "id": "weekly",
@@ -264,7 +264,7 @@
         }
       ],
       "nextResetAt": "2026-12-15T04:59:54Z",
-      "checkedAt": "2026-12-15T00:08:55.464Z",
+      "checkedAt": "2026-12-15T00:10:55.349Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -2555,12 +2555,12 @@
         "title": "Next backlog item – Neon builder",
         "providerInstanceId": "antigravity",
         "model": "gemini-4-neon",
-        "status": "completed",
-        "runCount": 1,
+        "status": "running",
+        "runCount": 2,
         "branch": "feat/w-089-local-heavy-jobs-panel",
         "worktreePath": "isolated",
         "isSubagent": false,
-        "updatedAt": "2026-12-15T00:08:11.337Z"
+        "updatedAt": "2026-12-15T00:10:58.492Z"
       },
       {
         "threadId": "mcp:launch:10a8b3fe891146c6f35576ecd53c068948db7e0cdf0d061bf423c45b35299ebd",
@@ -3074,7 +3074,7 @@
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-15T00:07:55.616Z",
+      "fetchedAt": "2026-12-15T00:09:55.637Z",
       "commits": [
         {
           "shortSha": "7a00c8e",
