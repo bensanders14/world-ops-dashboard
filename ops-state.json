@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-14T23:59:54.981Z",
+  "generatedAt": "2026-12-15T00:01:55.067Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-14T23:33:59.208Z",
+      "lastPublishedAt": "2026-12-14T23:59:56.531Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 11.7,
+    "cpuAvgPercent": 11.6,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 2493,
+    "availableMemoryMb": 1940,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-14T23:59:52.018Z",
+    "sampledAt": "2026-12-15T00:01:52.226Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-14T23:31:51.957Z",
-    "lastTickAt": "2026-12-14T23:59:53.771Z",
-    "ticks": 57,
+    "lastTickAt": "2026-12-15T00:01:53.792Z",
+    "ticks": 61,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-14T23:59:56.533Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-14T23:33:59.209Z",
         "level": "info",
@@ -139,12 +145,6 @@
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
-      },
-      {
-        "at": "2026-12-14T18:08:37.517Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
       }
     ]
   },
@@ -179,7 +179,7 @@
           "resetsAt": "2026-12-20T17:08:12.000Z"
         }
       ],
-      "nextResetAt": "2026-12-14T23:59:55.000Z",
+      "nextResetAt": "2026-12-20T17:08:12.000Z",
       "checkedAt": "2026-12-14T23:02:58.097Z",
       "allowedModels": [
         "gpt-6.3-astra",
@@ -240,16 +240,16 @@
       "enabled": true,
       "status": "ready",
       "health": "ready",
-      "maxUsedPercent": 48,
-      "headroomPercent": 52,
-      "activeRunCount": 1,
+      "maxUsedPercent": 49,
+      "headroomPercent": 51,
+      "activeRunCount": 2,
       "windows": [
         {
           "id": "weekly",
           "kind": "weekly",
           "label": "Weekly (7d)",
-          "usedPercent": 48,
-          "remainingPercent": 52,
+          "usedPercent": 49,
+          "remainingPercent": 51,
           "windowDurationMins": 10080,
           "resetsAt": "2026-12-20T18:58:45Z"
         },
@@ -257,14 +257,14 @@
           "id": "five_hour",
           "kind": "session",
           "label": "Session (5h)",
-          "usedPercent": 0,
-          "remainingPercent": 100,
+          "usedPercent": 3,
+          "remainingPercent": 97,
           "windowDurationMins": 300,
-          "resetsAt": "2026-12-15T04:58:57Z"
+          "resetsAt": "2026-12-15T04:59:54Z"
         }
       ],
-      "nextResetAt": "2026-12-15T04:58:57Z",
-      "checkedAt": "2026-12-14T23:58:55.423Z",
+      "nextResetAt": "2026-12-15T04:59:54Z",
+      "checkedAt": "2026-12-15T00:00:55.508Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -2549,6 +2549,20 @@
     },
     "threads": [
       {
+        "threadId": "mcp:launch:10a8b3fe891146c6f35576ecd53c068948db7e0cdf0d061bf423c45b35299ebd",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:launch:10a8b3fe891146c6f35576ecd53c068948db7e0cdf0d061bf423c45b35299ebd",
+        "projectTitle": "World",
+        "title": "W-078 Ages data: src/atlas/ages.ts (Neon builder)",
+        "providerInstanceId": "antigravity",
+        "model": "gemini-4-neon",
+        "status": "running",
+        "runCount": 2,
+        "branch": "feat/w078-ages-data",
+        "worktreePath": "isolated",
+        "isSubagent": false,
+        "updatedAt": "2026-12-15T00:01:53.640Z"
+      },
+      {
         "threadId": "mcp:0058a3ec-d0be-4ddd-a09c-4eeea2e1f351",
         "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:0058a3ec-d0be-4ddd-a09c-4eeea2e1f351",
         "projectTitle": "World",
@@ -2560,7 +2574,7 @@
         "branch": "t3/process-ready-backlog-item",
         "worktreePath": "isolated",
         "isSubagent": false,
-        "updatedAt": "2026-12-14T23:59:53.590Z"
+        "updatedAt": "2026-12-15T00:01:50.664Z"
       },
       {
         "threadId": "mcp:357ef2fa-4258-4e27-a912-aba74618d6a5",
@@ -2589,20 +2603,6 @@
         "worktreePath": null,
         "isSubagent": false,
         "updatedAt": "2026-12-14T19:02:46.158Z"
-      },
-      {
-        "threadId": "mcp:launch:10a8b3fe891146c6f35576ecd53c068948db7e0cdf0d061bf423c45b35299ebd",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:launch:10a8b3fe891146c6f35576ecd53c068948db7e0cdf0d061bf423c45b35299ebd",
-        "projectTitle": "World",
-        "title": "W-078 Ages data: src/atlas/ages.ts (Neon builder)",
-        "providerInstanceId": "antigravity",
-        "model": "gemini-4-neon",
-        "status": "completed",
-        "runCount": 1,
-        "branch": "feat/w078-ages-data",
-        "worktreePath": "isolated",
-        "isSubagent": false,
-        "updatedAt": "2026-12-14T18:07:15.642Z"
       },
       {
         "threadId": "mcp:launch:0df1d551b1d31a0d35398530510dd3b5d1158ed9bf620b5ba26fbffabdda5b76",
@@ -3074,7 +3074,7 @@
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-14T23:57:55.471Z",
+      "fetchedAt": "2026-12-14T23:59:55.543Z",
       "commits": [
         {
           "shortSha": "7a00c8e",
