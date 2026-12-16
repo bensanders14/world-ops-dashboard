@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-16T19:06:59.039Z",
+  "generatedAt": "2026-12-16T19:09:28.753Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-16T19:05:00.494Z",
+      "lastPublishedAt": "2026-12-16T19:07:00.820Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 23.4,
+    "cpuAvgPercent": 7.6,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 1362,
+    "availableMemoryMb": 2073,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-16T19:06:57.140Z",
+    "sampledAt": "2026-12-16T19:09:27.368Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-16T19:02:56.112Z",
-    "lastTickAt": "2026-12-16T19:06:57.805Z",
-    "ticks": 9,
+    "lastTickAt": "2026-12-16T19:09:27.551Z",
+    "ticks": 14,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-16T19:07:00.820Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-16T19:05:00.494Z",
         "level": "info",
@@ -139,12 +145,6 @@
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
-      },
-      {
-        "at": "2026-12-16T15:02:52.344Z",
-        "level": "warn",
-        "event": "Rate limit detected on Grok Build",
-        "detail": ""
       }
     ]
   },
@@ -158,7 +158,7 @@
       "health": "ready",
       "maxUsedPercent": 35,
       "headroomPercent": 65,
-      "activeRunCount": 1,
+      "activeRunCount": 0,
       "windows": [
         {
           "id": "primary",
@@ -240,16 +240,16 @@
       "enabled": true,
       "status": "ready",
       "health": "ready",
-      "maxUsedPercent": 53,
-      "headroomPercent": 47,
+      "maxUsedPercent": 54,
+      "headroomPercent": 46,
       "activeRunCount": 1,
       "windows": [
         {
           "id": "weekly",
           "kind": "weekly",
           "label": "Weekly (7d)",
-          "usedPercent": 53,
-          "remainingPercent": 47,
+          "usedPercent": 54,
+          "remainingPercent": 46,
           "windowDurationMins": 10080,
           "resetsAt": "2026-12-20T18:58:45Z"
         },
@@ -257,14 +257,14 @@
           "id": "five_hour",
           "kind": "session",
           "label": "Session (5h)",
-          "usedPercent": 0,
-          "remainingPercent": 100,
+          "usedPercent": 2,
+          "remainingPercent": 98,
           "windowDurationMins": 300,
-          "resetsAt": "2026-12-17T00:06:00Z"
+          "resetsAt": "2026-12-17T00:06:47Z"
         }
       ],
-      "nextResetAt": "2026-12-17T00:06:00Z",
-      "checkedAt": "2026-12-16T19:05:59.127Z",
+      "nextResetAt": "2026-12-17T00:06:47Z",
+      "checkedAt": "2026-12-16T19:08:59.507Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -327,17 +327,17 @@
   ],
   "recommendedTargets": {
     "lead": {
-      "provider": "claudeAgent",
-      "model": "claude-opus-5-5",
+      "provider": "codex",
+      "model": "gpt-6.3-astra",
       "options": {
-        "effort": "medium"
+        "reasoningEffort": "medium"
       },
-      "headroomPercent": 90,
+      "headroomPercent": 65,
       "routing": {
         "category": "planning",
         "mode": "consensus",
-        "score": 84.5,
-        "reason": "spread: leader busy, idle model within 12 pts"
+        "score": 91.4,
+        "reason": "primary"
       }
     },
     "builder": {
@@ -383,17 +383,17 @@
       }
     },
     "reviewer": {
-      "provider": "claudeAgent",
-      "model": "claude-opus-5-5",
+      "provider": "codex",
+      "model": "gpt-6.2-sol",
       "options": {
-        "effort": "medium"
+        "reasoningEffort": "medium"
       },
-      "headroomPercent": 90,
+      "headroomPercent": 65,
       "routing": {
         "category": "review_audit",
         "mode": "consensus",
-        "score": 82.5,
-        "reason": "spread: leader busy, idle model within 12 pts"
+        "score": 92.2,
+        "reason": "primary"
       }
     }
   },
@@ -737,9 +737,9 @@
     },
     "recommendedByCategory": {
       "planning": {
-        "provider": "claudeAgent",
-        "model": "claude-opus-5-5",
-        "reason": "spread: leader busy, idle model within 12 pts"
+        "provider": "codex",
+        "model": "gpt-6.3-astra",
+        "reason": "primary"
       },
       "feature_build": {
         "provider": "codex",
@@ -762,9 +762,9 @@
         "reason": "primary"
       },
       "review_audit": {
-        "provider": "claudeAgent",
-        "model": "claude-opus-5-5",
-        "reason": "spread: leader busy, idle model within 12 pts"
+        "provider": "codex",
+        "model": "gpt-6.2-sol",
+        "reason": "primary"
       },
       "tests": {
         "provider": "codex",
@@ -777,9 +777,9 @@
         "reason": "primary"
       },
       "risky_change": {
-        "provider": "claudeAgent",
-        "model": "claude-opus-5-5",
-        "reason": "spread: leader busy, idle model within 12 pts"
+        "provider": "codex",
+        "model": "gpt-6.3-astra",
+        "reason": "primary"
       }
     },
     "sources": [
@@ -2561,7 +2561,7 @@
         "branch": "chore/w014-worktree-cleanup",
         "worktreePath": "isolated",
         "isSubagent": false,
-        "updatedAt": "2026-12-16T19:06:57.527Z"
+        "updatedAt": "2026-12-16T19:09:25.793Z"
       },
       {
         "threadId": "mcp:launch:bf3b353b09451e746b76052dd2baf2d48b438149cebde4f214bb4cf1ebd52eda",
@@ -2570,12 +2570,12 @@
         "title": "W-078 merge – Astra merger (PR #26)",
         "providerInstanceId": "codex",
         "model": "gpt-6.3-astra",
-        "status": "running",
+        "status": "completed",
         "runCount": 1,
         "branch": "t3/merge-w078-ages-pr26",
         "worktreePath": "isolated",
         "isSubagent": false,
-        "updatedAt": "2026-12-16T19:06:56.094Z"
+        "updatedAt": "2026-12-16T19:07:00.259Z"
       },
       {
         "threadId": "mcp:launch:5e60ed115176beecd2d7e1fa7c500fc8e9f92acf43f7862ccde1f6a5c67d68b4",
@@ -3110,7 +3110,7 @@
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-16T19:04:59.450Z",
+      "fetchedAt": "2026-12-16T19:06:59.671Z",
       "commits": [
         {
           "shortSha": "7a00c8e",
