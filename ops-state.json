@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-16T12:04:50.427Z",
+  "generatedAt": "2026-12-16T13:00:51.458Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-16T12:02:51.007Z",
+      "lastPublishedAt": "2026-12-16T12:04:52.288Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 8.1,
+    "cpuAvgPercent": 8.9,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 2919,
+    "availableMemoryMb": 2537,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-16T12:04:48.835Z",
+    "sampledAt": "2026-12-16T13:00:45.260Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-16T12:02:48.118Z",
-    "lastTickAt": "2026-12-16T12:04:49.352Z",
-    "ticks": 5,
+    "lastTickAt": "2026-12-16T13:00:50.226Z",
+    "ticks": 117,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-16T12:04:52.289Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-16T12:02:51.007Z",
         "level": "info",
@@ -139,12 +145,6 @@
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
-      },
-      {
-        "at": "2026-12-16T08:31:26.822Z",
-        "level": "warn",
-        "event": "Rate limit detected on Grok Build",
-        "detail": ""
       }
     ]
   },
@@ -156,31 +156,31 @@
       "enabled": true,
       "status": "ready",
       "health": "ready",
-      "maxUsedPercent": 30,
-      "headroomPercent": 70,
-      "activeRunCount": 0,
+      "maxUsedPercent": 31,
+      "headroomPercent": 69,
+      "activeRunCount": 1,
       "windows": [
         {
           "id": "primary",
           "kind": "session",
           "label": "Session",
-          "usedPercent": 0,
-          "remainingPercent": 100,
+          "usedPercent": 2,
+          "remainingPercent": 98,
           "windowDurationMins": 300,
-          "resetsAt": "2026-12-16T16:04:08.000Z"
+          "resetsAt": "2026-12-16T18:00:09.000Z"
         },
         {
           "id": "secondary",
           "kind": "weekly",
           "label": "Weekly",
-          "usedPercent": 30,
-          "remainingPercent": 70,
+          "usedPercent": 31,
+          "remainingPercent": 69,
           "windowDurationMins": 10080,
           "resetsAt": "2026-12-20T17:08:12.000Z"
         }
       ],
-      "nextResetAt": "2026-12-16T16:04:08.000Z",
-      "checkedAt": "2026-12-16T11:04:06.460Z",
+      "nextResetAt": "2026-12-16T18:00:09.000Z",
+      "checkedAt": "2026-12-16T13:00:40.479Z",
       "allowedModels": [
         "gpt-6.3-astra",
         "gpt-6.2-sol",
@@ -260,11 +260,11 @@
           "usedPercent": 0,
           "remainingPercent": 100,
           "windowDurationMins": 300,
-          "resetsAt": "2026-12-16T17:03:51Z"
+          "resetsAt": "2026-12-16T17:59:52Z"
         }
       ],
-      "nextResetAt": "2026-12-16T17:03:51Z",
-      "checkedAt": "2026-12-16T12:03:50.916Z",
+      "nextResetAt": "2026-12-16T17:59:52Z",
+      "checkedAt": "2026-12-16T12:59:52.110Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -327,31 +327,31 @@
   ],
   "recommendedTargets": {
     "lead": {
-      "provider": "codex",
-      "model": "gpt-6.3-astra",
+      "provider": "antigravity",
+      "model": "gemini-4-neon",
       "options": {
-        "reasoningEffort": "medium"
+        "thought_level": "high"
       },
-      "headroomPercent": 70,
+      "headroomPercent": 47,
       "routing": {
         "category": "planning",
         "mode": "consensus",
-        "score": 91.4,
-        "reason": "primary"
+        "score": 90.6,
+        "reason": "spread: leader busy, idle model within 12 pts"
       }
     },
     "builder": {
-      "provider": "codex",
-      "model": "gpt-6.2-sol",
+      "provider": "antigravity",
+      "model": "gemini-4-neon",
       "options": {
-        "reasoningEffort": "medium"
+        "thought_level": "high"
       },
-      "headroomPercent": 70,
+      "headroomPercent": 47,
       "routing": {
         "category": "feature_build",
         "mode": "single",
-        "score": 91.1,
-        "reason": "primary"
+        "score": 80.9,
+        "reason": "spread: leader busy, idle model within 12 pts"
       }
     },
     "fast_builder": {
@@ -360,7 +360,7 @@
       "options": {
         "reasoningEffort": "medium"
       },
-      "headroomPercent": 70,
+      "headroomPercent": 69,
       "routing": {
         "category": "small_fix",
         "mode": "single",
@@ -374,7 +374,7 @@
       "options": {
         "reasoningEffort": "medium"
       },
-      "headroomPercent": 70,
+      "headroomPercent": 69,
       "routing": {
         "category": "data_research",
         "mode": "single",
@@ -383,17 +383,17 @@
       }
     },
     "reviewer": {
-      "provider": "codex",
-      "model": "gpt-6.2-sol",
+      "provider": "antigravity",
+      "model": "gemini-4-neon",
       "options": {
-        "reasoningEffort": "medium"
+        "thought_level": "high"
       },
-      "headroomPercent": 70,
+      "headroomPercent": 47,
       "routing": {
         "category": "review_audit",
         "mode": "consensus",
-        "score": 92.2,
-        "reason": "primary"
+        "score": 86,
+        "reason": "spread: leader busy, idle model within 12 pts"
       }
     }
   },
@@ -737,14 +737,14 @@
     },
     "recommendedByCategory": {
       "planning": {
-        "provider": "codex",
-        "model": "gpt-6.3-astra",
-        "reason": "primary"
+        "provider": "antigravity",
+        "model": "gemini-4-neon",
+        "reason": "spread: leader busy, idle model within 12 pts"
       },
       "feature_build": {
-        "provider": "codex",
-        "model": "gpt-6.2-sol",
-        "reason": "primary"
+        "provider": "antigravity",
+        "model": "gemini-4-neon",
+        "reason": "spread: leader busy, idle model within 12 pts"
       },
       "small_fix": {
         "provider": "codex",
@@ -762,9 +762,9 @@
         "reason": "primary"
       },
       "review_audit": {
-        "provider": "codex",
-        "model": "gpt-6.2-sol",
-        "reason": "primary"
+        "provider": "antigravity",
+        "model": "gemini-4-neon",
+        "reason": "spread: leader busy, idle model within 12 pts"
       },
       "tests": {
         "provider": "codex",
@@ -777,9 +777,9 @@
         "reason": "primary"
       },
       "risky_change": {
-        "provider": "codex",
-        "model": "gpt-6.3-astra",
-        "reason": "primary"
+        "provider": "antigravity",
+        "model": "gemini-4-carbon",
+        "reason": "spread: leader busy, idle model within 12 pts"
       }
     },
     "sources": [
@@ -2550,6 +2550,20 @@
     },
     "threads": [
       {
+        "threadId": "thread:project:3d54654f-60f3-4e91-aaea-c81da87b18b6:77a3749b-3cf2-4278-92ee-dad52499c8e3",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:project:3d54654f-60f3-4e91-aaea-c81da87b18b6:77a3749b-3cf2-4278-92ee-dad52499c8e3",
+        "projectTitle": "World",
+        "title": "World — daily agent orchestration research",
+        "providerInstanceId": "codex",
+        "model": "gpt-6.3-astra",
+        "status": "running",
+        "runCount": 3,
+        "branch": "t3/daily-orchestration-research",
+        "worktreePath": "isolated",
+        "isSubagent": false,
+        "updatedAt": "2026-12-16T13:00:50.338Z"
+      },
+      {
         "threadId": "mcp:launch:99cbfebd9fb829e70674758f1b39afbf13642c99f97b91afbd172500fc496326",
         "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:launch:99cbfebd9fb829e70674758f1b39afbf13642c99f97b91afbd172500fc496326",
         "projectTitle": "No project",
@@ -2590,20 +2604,6 @@
         "worktreePath": "isolated",
         "isSubagent": false,
         "updatedAt": "2026-12-15T19:47:08.288Z"
-      },
-      {
-        "threadId": "thread:project:3d54654f-60f3-4e91-aaea-c81da87b18b6:77a3749b-3cf2-4278-92ee-dad52499c8e3",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:project:3d54654f-60f3-4e91-aaea-c81da87b18b6:77a3749b-3cf2-4278-92ee-dad52499c8e3",
-        "projectTitle": "World",
-        "title": "World — daily agent orchestration research",
-        "providerInstanceId": "codex",
-        "model": "gpt-6.3-astra",
-        "status": "completed",
-        "runCount": 2,
-        "branch": "t3/daily-orchestration-research",
-        "worktreePath": "isolated",
-        "isSubagent": false,
-        "updatedAt": "2026-12-15T13:01:15.603Z"
       },
       {
         "threadId": "mcp:0058a3ec-d0be-4ddd-a09c-4eeea2e1f351",
@@ -2838,7 +2838,7 @@
           "instanceId": "codex",
           "model": "gpt-6.3-astra"
         },
-        "nextRunAt": "2026-12-16T13:00:00.000Z",
+        "nextRunAt": "2026-12-17T13:00:00.000Z",
         "lastRunStatus": "succeeded"
       }
     ]
@@ -3080,7 +3080,7 @@
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-16T12:02:49.991Z",
+      "fetchedAt": "2026-12-16T12:58:52.107Z",
       "commits": [
         {
           "shortSha": "7a00c8e",
