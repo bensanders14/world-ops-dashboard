@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-16T14:10:53.177Z",
+  "generatedAt": "2026-12-16T14:12:53.042Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-16T14:04:54.773Z",
+      "lastPublishedAt": "2026-12-16T14:10:54.846Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 8.4,
+    "cpuAvgPercent": 8.2,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 2014,
+    "availableMemoryMb": 2194,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-16T14:10:51.811Z",
+    "sampledAt": "2026-12-16T14:12:46.997Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-16T14:02:50.556Z",
-    "lastTickAt": "2026-12-16T14:10:51.943Z",
-    "ticks": 17,
+    "lastTickAt": "2026-12-16T14:12:51.948Z",
+    "ticks": 21,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-16T14:10:54.847Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-16T14:04:54.774Z",
         "level": "info",
@@ -138,12 +144,6 @@
         "at": "2026-12-16T12:02:48.677Z",
         "level": "warn",
         "event": "Rate limit detected on Grok Build",
-        "detail": ""
-      },
-      {
-        "at": "2026-12-16T11:04:51.493Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
       }
     ]
@@ -260,11 +260,11 @@
           "usedPercent": 0,
           "remainingPercent": 100,
           "windowDurationMins": 300,
-          "resetsAt": "2026-12-16T19:09:54Z"
+          "resetsAt": "2026-12-16T19:11:54Z"
         }
       ],
-      "nextResetAt": "2026-12-16T19:09:54Z",
-      "checkedAt": "2026-12-16T14:09:53.511Z",
+      "nextResetAt": "2026-12-16T19:11:54Z",
+      "checkedAt": "2026-12-16T14:11:53.670Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -3095,7 +3095,7 @@
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-16T14:08:53.789Z",
+      "fetchedAt": "2026-12-16T14:10:53.808Z",
       "commits": [
         {
           "shortSha": "7a00c8e",
@@ -3205,6 +3205,19 @@
       ],
       "pullRequests": [
         {
+          "number": 27,
+          "title": "World playback range (3000 BCE to present) in playback.ts (W-020)",
+          "state": "open",
+          "draft": false,
+          "author": "bensanders14",
+          "headRef": "feat/w020-world-playback-range",
+          "baseRef": "main",
+          "createdAt": "2026-12-16T14:02:36Z",
+          "updatedAt": "2026-12-16T14:09:10Z",
+          "mergedAt": null,
+          "url": "https://github.com/bensanders14/World/pull/27"
+        },
+        {
           "number": 26,
           "title": "Ages data: src/atlas/ages.ts (W-078)",
           "state": "open",
@@ -3216,19 +3229,6 @@
           "updatedAt": "2026-12-16T14:02:44Z",
           "mergedAt": null,
           "url": "https://github.com/bensanders14/World/pull/26"
-        },
-        {
-          "number": 27,
-          "title": "World playback range (3000 BCE to present) in playback.ts (W-020)",
-          "state": "open",
-          "draft": false,
-          "author": "bensanders14",
-          "headRef": "feat/w020-world-playback-range",
-          "baseRef": "main",
-          "createdAt": "2026-12-16T14:02:36Z",
-          "updatedAt": "2026-12-16T14:02:36Z",
-          "mergedAt": null,
-          "url": "https://github.com/bensanders14/World/pull/27"
         },
         {
           "number": 24,
