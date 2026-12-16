@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-16T14:12:53.042Z",
+  "generatedAt": "2026-12-16T14:14:53.166Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-16T14:10:54.846Z",
+      "lastPublishedAt": "2026-12-16T14:12:54.704Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 8.2,
+    "cpuAvgPercent": 8.9,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 2194,
+    "availableMemoryMb": 2271,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-16T14:12:46.997Z",
+    "sampledAt": "2026-12-16T14:14:48.181Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-16T14:02:50.556Z",
-    "lastTickAt": "2026-12-16T14:12:51.948Z",
-    "ticks": 21,
+    "lastTickAt": "2026-12-16T14:14:51.982Z",
+    "ticks": 25,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-16T14:12:54.705Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-16T14:10:54.847Z",
         "level": "info",
@@ -139,12 +145,6 @@
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
-      },
-      {
-        "at": "2026-12-16T12:02:48.677Z",
-        "level": "warn",
-        "event": "Rate limit detected on Grok Build",
-        "detail": ""
       }
     ]
   },
@@ -200,7 +200,7 @@
       "health": "ready",
       "maxUsedPercent": 10,
       "headroomPercent": 90,
-      "activeRunCount": 1,
+      "activeRunCount": 0,
       "windows": [
         {
           "id": "five_hour",
@@ -260,11 +260,11 @@
           "usedPercent": 0,
           "remainingPercent": 100,
           "windowDurationMins": 300,
-          "resetsAt": "2026-12-16T19:11:54Z"
+          "resetsAt": "2026-12-16T19:13:54Z"
         }
       ],
-      "nextResetAt": "2026-12-16T19:11:54Z",
-      "checkedAt": "2026-12-16T14:11:53.670Z",
+      "nextResetAt": "2026-12-16T19:13:54Z",
+      "checkedAt": "2026-12-16T14:13:53.696Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -2550,6 +2550,20 @@
     },
     "threads": [
       {
+        "threadId": "mcp:launch:5ff12465ed10fcb6bb979b6b78a06ae878c0bde7b223f64b7d5c2ef4e67015d9",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:launch:5ff12465ed10fcb6bb979b6b78a06ae878c0bde7b223f64b7d5c2ef4e67015d9",
+        "projectTitle": "World",
+        "title": "W-020 review – Claude reviewer (PR #27)",
+        "providerInstanceId": "claudeAgent",
+        "model": "claude-opus-5-5",
+        "status": "completed",
+        "runCount": 1,
+        "branch": "t3/review-world-playback-range",
+        "worktreePath": "isolated",
+        "isSubagent": false,
+        "updatedAt": "2026-12-16T14:14:04.333Z"
+      },
+      {
         "threadId": "mcp:launch:9961976a2b2d96f55e265f3e53d5aa8a14a91f9c8407199868aa9dc2b55951aa",
         "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:launch:9961976a2b2d96f55e265f3e53d5aa8a14a91f9c8407199868aa9dc2b55951aa",
         "projectTitle": "World",
@@ -2576,20 +2590,6 @@
         "worktreePath": "isolated",
         "isSubagent": false,
         "updatedAt": "2026-12-16T14:04:07.812Z"
-      },
-      {
-        "threadId": "mcp:launch:5ff12465ed10fcb6bb979b6b78a06ae878c0bde7b223f64b7d5c2ef4e67015d9",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:launch:5ff12465ed10fcb6bb979b6b78a06ae878c0bde7b223f64b7d5c2ef4e67015d9",
-        "projectTitle": "World",
-        "title": "W-020 review – Claude reviewer (PR #27)",
-        "providerInstanceId": "claudeAgent",
-        "model": "claude-opus-5-5",
-        "status": "running",
-        "runCount": 1,
-        "branch": "t3/review-world-playback-range",
-        "worktreePath": "isolated",
-        "isSubagent": false,
-        "updatedAt": "2026-12-16T14:03:56.018Z"
       },
       {
         "threadId": "mcp:357ef2fa-4258-4e27-a912-aba74618d6a5",
@@ -3095,7 +3095,7 @@
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-16T14:10:53.808Z",
+      "fetchedAt": "2026-12-16T14:12:53.673Z",
       "commits": [
         {
           "shortSha": "7a00c8e",
