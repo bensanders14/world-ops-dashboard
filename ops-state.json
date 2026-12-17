@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-17T20:11:34.357Z",
+  "generatedAt": "2026-12-17T20:13:34.058Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-17T20:09:35.945Z",
+      "lastPublishedAt": "2026-12-17T20:11:36.205Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 71.4,
+    "cpuAvgPercent": 25.2,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 2209,
+    "availableMemoryMb": 2791,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-17T20:11:30.012Z",
+    "sampledAt": "2026-12-17T20:13:30.223Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-17T20:03:31.014Z",
-    "lastTickAt": "2026-12-17T20:11:32.656Z",
-    "ticks": 17,
+    "lastTickAt": "2026-12-17T20:13:32.681Z",
+    "ticks": 21,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-17T20:11:36.206Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-17T20:09:35.945Z",
         "level": "info",
@@ -139,12 +145,6 @@
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
-      },
-      {
-        "at": "2026-12-17T19:43:29.523Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
       }
     ]
   },
@@ -156,16 +156,16 @@
       "enabled": true,
       "status": "ready",
       "health": "ready",
-      "maxUsedPercent": 20,
-      "headroomPercent": 80,
+      "maxUsedPercent": 24,
+      "headroomPercent": 76,
       "activeRunCount": 1,
       "windows": [
         {
           "id": "primary",
           "kind": "session",
           "label": "Session",
-          "usedPercent": 20,
-          "remainingPercent": 80,
+          "usedPercent": 24,
+          "remainingPercent": 76,
           "windowDurationMins": 300,
           "resetsAt": "2026-12-18T00:32:03.000Z"
         },
@@ -173,14 +173,14 @@
           "id": "secondary",
           "kind": "weekly",
           "label": "Weekly",
-          "usedPercent": 3,
-          "remainingPercent": 97,
+          "usedPercent": 4,
+          "remainingPercent": 96,
           "windowDurationMins": 10080,
           "resetsAt": "2026-12-24T19:32:03.000Z"
         }
       ],
       "nextResetAt": "2026-12-18T00:32:03.000Z",
-      "checkedAt": "2026-12-17T20:10:59.982Z",
+      "checkedAt": "2026-12-17T20:13:02.319Z",
       "allowedModels": [
         "gpt-6.3-astra",
         "gpt-6.2-sol",
@@ -200,7 +200,7 @@
       "health": "ready",
       "maxUsedPercent": 49,
       "headroomPercent": 51,
-      "activeRunCount": 1,
+      "activeRunCount": 2,
       "windows": [
         {
           "id": "five_hour",
@@ -239,17 +239,17 @@
       "planLabel": "Google Account OAuth",
       "enabled": true,
       "status": "ready",
-      "health": "warning",
-      "maxUsedPercent": 88,
-      "headroomPercent": 12,
+      "health": "ready",
+      "maxUsedPercent": 87,
+      "headroomPercent": 13,
       "activeRunCount": 1,
       "windows": [
         {
           "id": "weekly",
           "kind": "weekly",
           "label": "Weekly (7d)",
-          "usedPercent": 88,
-          "remainingPercent": 12,
+          "usedPercent": 87,
+          "remainingPercent": 13,
           "windowDurationMins": 10080,
           "resetsAt": "2026-12-20T18:58:45Z"
         },
@@ -257,14 +257,14 @@
           "id": "five_hour",
           "kind": "session",
           "label": "Session (5h)",
-          "usedPercent": 25,
-          "remainingPercent": 75,
+          "usedPercent": 26,
+          "remainingPercent": 74,
           "windowDurationMins": 300,
           "resetsAt": "2026-12-17T22:46:32Z"
         }
       ],
       "nextResetAt": "2026-12-17T22:46:32Z",
-      "checkedAt": "2026-12-17T20:10:34.525Z",
+      "checkedAt": "2026-12-17T20:12:34.276Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -332,7 +332,7 @@
       "options": {
         "reasoningEffort": "medium"
       },
-      "headroomPercent": 80,
+      "headroomPercent": 76,
       "routing": {
         "category": "planning",
         "mode": "consensus",
@@ -346,7 +346,7 @@
       "options": {
         "reasoningEffort": "medium"
       },
-      "headroomPercent": 80,
+      "headroomPercent": 76,
       "routing": {
         "category": "feature_build",
         "mode": "single",
@@ -360,7 +360,7 @@
       "options": {
         "reasoningEffort": "medium"
       },
-      "headroomPercent": 80,
+      "headroomPercent": 76,
       "routing": {
         "category": "small_fix",
         "mode": "single",
@@ -374,7 +374,7 @@
       "options": {
         "reasoningEffort": "medium"
       },
-      "headroomPercent": 80,
+      "headroomPercent": 76,
       "routing": {
         "category": "data_research",
         "mode": "single",
@@ -388,7 +388,7 @@
       "options": {
         "reasoningEffort": "medium"
       },
-      "headroomPercent": 80,
+      "headroomPercent": 76,
       "routing": {
         "category": "review_audit",
         "mode": "consensus",
@@ -2617,7 +2617,7 @@
         "title": "Anatolia close-zoom map tiles for the Hittite profile",
         "area": "map",
         "milestone": "data",
-        "status": "in_progress",
+        "status": "ready",
         "priority": 5,
         "size": "M",
         "owner": "Codex · gpt-6.3-astra",
@@ -2631,7 +2631,7 @@
         "links": [
           "https://github.com/bensanders14/World/blob/docs/w043-review-corrections/docs/CIVILIZATION-GAPS-BRIEF.md"
         ],
-        "notes": "Added Dec 17, 2026. Brief says Hittite and Indus profiles need their own tile builds. Astra base 03f6bad localq tiles, coverage tests/build then independent QA.",
+        "notes": "Added Dec 17, 2026. Brief says Hittite and Indus profiles need their own tile builds. Astra base 03f6bad localq tiles, coverage tests/build then independent QA. Astra feature/w094-anatolia db4e3e8 on 03f6bad partial only. Plan margins pass, 216 tests/build pass, no archive or registration. Original pin 404. Retry first with C:/Repos/_ops/localq/localq.cmd and new region-only pin https://build.protomaps.com/20261216.pmtiles (206), validate schema, credits, biomes and rendering before accepting.",
         "doneAt": null
       },
       {
@@ -2711,7 +2711,7 @@
         "title": "Refresh ROADMAP.md now that M1 and M2 are done",
         "area": "ops",
         "milestone": "ops",
-        "status": "ready",
+        "status": "in_progress",
         "priority": 6,
         "size": "S",
         "owner": "Codex · gpt-6.3-astra",
@@ -2726,7 +2726,7 @@
         "links": [
           "https://github.com/bensanders14/World/blob/main/ROADMAP.md"
         ],
-        "notes": "Added Dec 17, 2026.",
+        "notes": "Added Dec 17, 2026. Astra base 03f6bad roadmap docs tests/build pending. node:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A44857b14-0f9e-4ca2-9449-396fef98569c",
         "doneAt": null
       }
     ]
@@ -2739,20 +2739,6 @@
     },
     "threads": [
       {
-        "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A93ef340d-8109-4628-a9d4-2fdf020213a9",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A93ef340d-8109-4628-a9d4-2fdf020213a9",
-        "projectTitle": "World",
-        "title": "Act as the implementation sub-agent for this task.\n\nBRIEF FOR: codex/...",
-        "providerInstanceId": "codex",
-        "model": "gpt-6.3-astra",
-        "status": "running",
-        "runCount": 1,
-        "branch": "t3/anatolia-close-zoom-pmtiles",
-        "worktreePath": "isolated",
-        "isSubagent": true,
-        "updatedAt": "2026-12-17T20:11:32.336Z"
-      },
-      {
         "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Aa9b24ddc-544d-4e6d-a48b-21b5e349c9bd",
         "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Aa9b24ddc-544d-4e6d-a48b-21b5e349c9bd",
         "projectTitle": "World",
@@ -2764,7 +2750,63 @@
         "branch": "t3/research-kassite-babylonia",
         "worktreePath": "isolated",
         "isSubagent": true,
-        "updatedAt": "2026-12-17T20:11:27.118Z"
+        "updatedAt": "2026-12-17T20:13:30.332Z"
+      },
+      {
+        "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A1185192f-8148-4778-bcce-b79a179d4865",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A1185192f-8148-4778-bcce-b79a179d4865",
+        "projectTitle": "World",
+        "title": "Act as the implementation sub-agent for this task.\n\nBRIEF FOR: claude...",
+        "providerInstanceId": "claudeAgent",
+        "model": "claude-opus-5-5",
+        "status": "running",
+        "runCount": 2,
+        "branch": "feat/w030-globe-projection",
+        "worktreePath": "isolated",
+        "isSubagent": true,
+        "updatedAt": "2026-12-17T20:13:26.220Z"
+      },
+      {
+        "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A93ef340d-8109-4628-a9d4-2fdf020213a9",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A93ef340d-8109-4628-a9d4-2fdf020213a9",
+        "projectTitle": "World",
+        "title": "Act as the implementation sub-agent for this task.\n\nBRIEF FOR: codex/...",
+        "providerInstanceId": "codex",
+        "model": "gpt-6.3-astra",
+        "status": "completed",
+        "runCount": 1,
+        "branch": "feature/w094-anatolia",
+        "worktreePath": "isolated",
+        "isSubagent": true,
+        "updatedAt": "2026-12-17T20:13:22.887Z"
+      },
+      {
+        "threadId": "thread:project:3d54654f-60f3-4e91-aaea-c81da87b18b6:974f50f6-b8e7-4458-b1a0-3724ab26a280",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:project:3d54654f-60f3-4e91-aaea-c81da87b18b6:974f50f6-b8e7-4458-b1a0-3724ab26a280",
+        "projectTitle": "World",
+        "title": "World and Benvestment backlog dispatch",
+        "providerInstanceId": "codex",
+        "model": "gpt-6.3-astra",
+        "status": "completed",
+        "runCount": 58,
+        "branch": "t3/dispatch-approved-backlog-work",
+        "worktreePath": "isolated",
+        "isSubagent": false,
+        "updatedAt": "2026-12-17T20:13:13.485Z"
+      },
+      {
+        "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A44857b14-0f9e-4ca2-9449-396fef98569c",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A44857b14-0f9e-4ca2-9449-396fef98569c",
+        "projectTitle": "World",
+        "title": "Act as the implementation sub-agent for this task.\n\nBRIEF FOR: codex/...",
+        "providerInstanceId": "codex",
+        "model": "gpt-6.3-astra",
+        "status": "running",
+        "runCount": 1,
+        "branch": "t3/update-roadmap-milestones",
+        "worktreePath": "isolated",
+        "isSubagent": true,
+        "updatedAt": "2026-12-17T20:13:12.189Z"
       },
       {
         "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A8a3663e0-ab54-439b-b06f-46fa834fac6c",
@@ -2778,7 +2820,7 @@
         "branch": "t3/review-pages-map-play",
         "worktreePath": "isolated",
         "isSubagent": true,
-        "updatedAt": "2026-12-17T20:11:17.342Z"
+        "updatedAt": "2026-12-17T20:11:55.728Z"
       },
       {
         "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A89931933-594d-4e46-b92d-c7b164ec4c89",
@@ -2793,34 +2835,6 @@
         "worktreePath": "isolated",
         "isSubagent": true,
         "updatedAt": "2026-12-17T20:10:22.818Z"
-      },
-      {
-        "threadId": "thread:project:3d54654f-60f3-4e91-aaea-c81da87b18b6:974f50f6-b8e7-4458-b1a0-3724ab26a280",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:project:3d54654f-60f3-4e91-aaea-c81da87b18b6:974f50f6-b8e7-4458-b1a0-3724ab26a280",
-        "projectTitle": "World",
-        "title": "World and Benvestment backlog dispatch",
-        "providerInstanceId": "codex",
-        "model": "gpt-6.3-astra",
-        "status": "completed",
-        "runCount": 57,
-        "branch": "t3/dispatch-approved-backlog-work",
-        "worktreePath": "isolated",
-        "isSubagent": false,
-        "updatedAt": "2026-12-17T20:09:31.003Z"
-      },
-      {
-        "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A1185192f-8148-4778-bcce-b79a179d4865",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A1185192f-8148-4778-bcce-b79a179d4865",
-        "projectTitle": "World",
-        "title": "Act as the implementation sub-agent for this task.\n\nBRIEF FOR: claude...",
-        "providerInstanceId": "claudeAgent",
-        "model": "claude-opus-5-5",
-        "status": "completed",
-        "runCount": 1,
-        "branch": "feat/w030-globe-projection",
-        "worktreePath": "isolated",
-        "isSubagent": true,
-        "updatedAt": "2026-12-17T20:08:01.293Z"
       },
       {
         "threadId": "mcp:launch:1d6b951e37ac4e7dc6e1f7acc2739d8549d9c54e7fc0cbb1e02927d36cbaf0a4",
@@ -3003,20 +3017,6 @@
         "worktreePath": "isolated",
         "isSubagent": false,
         "updatedAt": "2026-12-17T19:58:16.516Z"
-      },
-      {
-        "threadId": "mcp:launch:d38817c3671c409d89142561a836a975de3b4d2b199718c8fbe872793541df32",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:launch:d38817c3671c409d89142561a836a975de3b4d2b199718c8fbe872793541df32",
-        "projectTitle": "World",
-        "title": "W-069 Opus reviewer (read-only): docs refresh",
-        "providerInstanceId": "claudeAgent",
-        "model": "claude-opus-5-5",
-        "status": "idle",
-        "runCount": 0,
-        "branch": "docs/roadmap-refresh",
-        "worktreePath": "isolated",
-        "isSubagent": false,
-        "updatedAt": "2026-12-17T19:56:14.973Z"
       }
     ],
     "scheduledTasks": [
@@ -3232,249 +3232,254 @@
         "path": "worktree #19"
       },
       {
+        "branch": "docs/w-098-roadmap",
+        "head": "03f6bad",
+        "path": "worktree #20"
+      },
+      {
         "branch": "t3/major-starter-events-research",
         "head": "f8c5ddf",
-        "path": "worktree #20"
+        "path": "worktree #21"
       },
       {
         "branch": "t3/re-review-w078-ages",
         "head": "c807479",
-        "path": "worktree #21"
+        "path": "worktree #22"
       },
       {
         "branch": "t3/review-w085-qa-cycle",
         "head": "16f8288",
-        "path": "worktree #22"
+        "path": "worktree #23"
       },
       {
         "branch": "t3/undated-mari-rulers",
         "head": "66da5b0",
-        "path": "worktree #23"
+        "path": "worktree #24"
       },
       {
         "branch": "t3/preserve-playback-hold-precision",
         "head": "e0395d0",
-        "path": "worktree #24"
+        "path": "worktree #25"
       },
       {
         "branch": "t3/responsive-settings-panel",
         "head": "28acac1",
-        "path": "worktree #25"
+        "path": "worktree #26"
       },
       {
         "branch": "t3/resolve-umma-qa-findings",
         "head": "5990092",
-        "path": "worktree #26"
+        "path": "worktree #27"
       },
       {
         "branch": "t3/source-transition-playback-stops",
         "head": "1fba27a",
-        "path": "worktree #27"
+        "path": "worktree #28"
       },
       {
         "branch": "t3/minoans-mycenae-ebla-mari-records",
         "head": "925cd6d",
-        "path": "worktree #28"
+        "path": "worktree #29"
       },
       {
         "branch": "t3/review-w024-playback-cycle1",
         "head": "e625658",
-        "path": "worktree #29"
+        "path": "worktree #30"
       },
       {
         "branch": "",
         "head": "f0cca95",
-        "path": "worktree #30"
+        "path": "worktree #31"
       },
       {
         "branch": "t3/review-mari-date-evidence",
         "head": "00309ce",
-        "path": "worktree #31"
+        "path": "worktree #32"
       },
       {
         "branch": "t3/coverage-transition-markers",
         "head": "1a5584b",
-        "path": "worktree #32"
+        "path": "worktree #33"
       },
       {
         "branch": "t3/review-w041-cycle-1",
         "head": "00309ce",
-        "path": "worktree #33"
+        "path": "worktree #34"
       },
       {
         "branch": "t3/w040-evidence-findings",
         "head": "a8f9867",
-        "path": "worktree #34"
+        "path": "worktree #35"
       },
       {
         "branch": "t3/review-w086-playback-qa",
         "head": "1fba27a",
-        "path": "worktree #35"
+        "path": "worktree #36"
       },
       {
         "branch": "t3/playback-active-civilizations",
         "head": "7d1882e",
-        "path": "worktree #36"
+        "path": "worktree #37"
       },
       {
         "branch": "t3/w085-tier-meanwhile-events",
         "head": "16f8288",
-        "path": "worktree #37"
+        "path": "worktree #38"
       },
       {
         "branch": "t3/sanitize-localq-publication",
         "head": "7862355",
-        "path": "worktree #38"
+        "path": "worktree #39"
       },
       {
         "branch": "t3/enable-world-playback",
         "head": "9365f0c",
-        "path": "worktree #39"
+        "path": "worktree #40"
       },
       {
         "branch": "t3/optional-milestone-ticks",
         "head": "e625658",
-        "path": "worktree #40"
+        "path": "worktree #41"
       },
       {
         "branch": "t3/sumerian-ruler-records",
         "head": "3c6d2fe",
-        "path": "worktree #41"
+        "path": "worktree #42"
       },
       {
         "branch": "feat/w030-globe-projection",
         "head": "f0cca95",
-        "path": "worktree #42"
+        "path": "worktree #43"
       },
       {
         "branch": "t3/responsive-age-bands",
         "head": "0798653",
-        "path": "worktree #43"
+        "path": "worktree #44"
       },
       {
         "branch": "w-013-live-pages-smoke",
         "head": "03f6bad",
-        "path": "worktree #44"
+        "path": "worktree #45"
       },
       {
         "branch": "t3/merge-world-playback-range",
         "head": "7a00c8e",
-        "path": "worktree #45"
+        "path": "worktree #46"
       },
       {
         "branch": "research/w091-kassite-babylonia",
         "head": "f0cca95",
-        "path": "worktree #46"
+        "path": "worktree #47"
       },
       {
         "branch": "t3/review-w084-events",
         "head": "00309ce",
-        "path": "worktree #47"
+        "path": "worktree #48"
       },
       {
         "branch": "feature/w094-anatolia",
-        "head": "03f6bad",
-        "path": "worktree #48"
+        "head": "db4e3e8",
+        "path": "worktree #49"
       },
       {
         "branch": "feat/w-089-local-heavy-jobs-panel",
         "head": "7a00c8e",
-        "path": "worktree #49"
+        "path": "worktree #50"
       },
       {
         "branch": "t3/daily-orchestration-research",
         "head": "35ff86f",
-        "path": "worktree #50"
+        "path": "worktree #51"
       },
       {
         "branch": "t3/dated-milestone-gaps",
         "head": "0084e39",
-        "path": "worktree #51"
+        "path": "worktree #52"
       },
       {
         "branch": "t3/no-selection-play-tick",
         "head": "a711d6c",
-        "path": "worktree #52"
+        "path": "worktree #53"
       },
       {
         "branch": "t3/bidirectional-world-stepping",
         "head": "c078f53",
-        "path": "worktree #53"
+        "path": "worktree #54"
       },
       {
         "branch": "t3/review-playback-qa",
         "head": "00309ce",
-        "path": "worktree #54"
+        "path": "worktree #55"
       },
       {
         "branch": "t3/timeline-merged-tap-fixes",
         "head": "262a89f",
-        "path": "worktree #55"
+        "path": "worktree #56"
       },
       {
         "branch": "t3/event-citation-fidelity",
         "head": "4f0fa39",
-        "path": "worktree #56"
+        "path": "worktree #57"
       },
       {
         "branch": "t3/review-w081-cycle-two",
         "head": "e0395d0",
-        "path": "worktree #57"
+        "path": "worktree #58"
       },
       {
         "branch": "t3/w042-cycle2-review",
         "head": "afc1d47",
-        "path": "worktree #58"
+        "path": "worktree #59"
       },
       {
         "branch": "t3/review-playback-boundary-controls",
         "head": "00309ce",
-        "path": "worktree #59"
+        "path": "worktree #60"
       },
       {
         "branch": "t3/w042-evidence-integration",
         "head": "afc1d47",
-        "path": "worktree #60"
+        "path": "worktree #61"
       },
       {
         "branch": "t3/localq-status-review",
         "head": "5c6ccdb",
-        "path": "worktree #61"
+        "path": "worktree #62"
       },
       {
         "branch": "t3/c1870012",
         "head": "44116ee",
-        "path": "worktree #62"
+        "path": "worktree #63"
       },
       {
         "branch": "t3/review-world-playback-range",
         "head": "44116ee",
-        "path": "worktree #63"
+        "path": "worktree #64"
       },
       {
         "branch": "",
         "head": "03f6bad",
-        "path": "worktree #64"
+        "path": "worktree #65"
       },
       {
         "branch": "t3/w080-playback-readout-fixes",
         "head": "5f9f654",
-        "path": "worktree #65"
+        "path": "worktree #66"
       },
       {
         "branch": "t3/w083-qa-cycle-one",
         "head": "00309ce",
-        "path": "worktree #66"
+        "path": "worktree #67"
       },
       {
         "branch": "t3/milestone-tiers-categories",
         "head": "1dd2c82",
-        "path": "worktree #67"
+        "path": "worktree #68"
       }
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-17T20:09:34.805Z",
+      "fetchedAt": "2026-12-17T20:11:35.086Z",
       "commits": [
         {
           "shortSha": "00309ce",
