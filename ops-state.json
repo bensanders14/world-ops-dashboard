@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-17T19:35:27.190Z",
+  "generatedAt": "2026-12-17T19:37:27.833Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-17T19:33:30.054Z",
+      "lastPublishedAt": "2026-12-17T19:35:28.701Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 35.4,
+    "cpuAvgPercent": 7.7,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 4277,
+    "availableMemoryMb": 4554,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-17T19:35:24.341Z",
+    "sampledAt": "2026-12-17T19:37:24.544Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-17T19:03:24.008Z",
-    "lastTickAt": "2026-12-17T19:35:26.534Z",
-    "ticks": 65,
+    "lastTickAt": "2026-12-17T19:37:26.546Z",
+    "ticks": 69,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-17T19:35:28.706Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-17T19:33:30.054Z",
         "level": "info",
@@ -139,12 +145,6 @@
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
-      },
-      {
-        "at": "2026-12-17T19:03:25.078Z",
-        "level": "warn",
-        "event": "Rate limit detected on Grok Build",
-        "detail": ""
       }
     ]
   },
@@ -156,16 +156,16 @@
       "enabled": true,
       "status": "ready",
       "health": "ready",
-      "maxUsedPercent": 6,
-      "headroomPercent": 94,
-      "activeRunCount": 1,
+      "maxUsedPercent": 7,
+      "headroomPercent": 93,
+      "activeRunCount": 0,
       "windows": [
         {
           "id": "primary",
           "kind": "session",
           "label": "Session",
-          "usedPercent": 6,
-          "remainingPercent": 94,
+          "usedPercent": 7,
+          "remainingPercent": 93,
           "windowDurationMins": 300,
           "resetsAt": "2026-12-18T00:32:03.000Z"
         },
@@ -180,7 +180,7 @@
         }
       ],
       "nextResetAt": "2026-12-18T00:32:03.000Z",
-      "checkedAt": "2026-12-17T19:34:56.086Z",
+      "checkedAt": "2026-12-17T19:35:40.995Z",
       "allowedModels": [
         "gpt-6.3-astra",
         "gpt-6.2-sol",
@@ -264,7 +264,7 @@
         }
       ],
       "nextResetAt": "2026-12-17T22:46:32Z",
-      "checkedAt": "2026-12-17T19:35:23.306Z",
+      "checkedAt": "2026-12-17T19:36:28.463Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -327,31 +327,31 @@
   ],
   "recommendedTargets": {
     "lead": {
-      "provider": "antigravity",
-      "model": "gemini-4-neon",
+      "provider": "codex",
+      "model": "gpt-6.3-astra",
       "options": {
-        "thought_level": "high"
+        "reasoningEffort": "medium"
       },
-      "headroomPercent": 14,
+      "headroomPercent": 93,
       "routing": {
         "category": "planning",
         "mode": "consensus",
-        "score": 90.6,
-        "reason": "spread: leader busy, idle model within 12 pts"
+        "score": 91.4,
+        "reason": "primary"
       }
     },
     "builder": {
-      "provider": "antigravity",
-      "model": "gemini-4-neon",
+      "provider": "codex",
+      "model": "gpt-6.2-sol",
       "options": {
-        "thought_level": "high"
+        "reasoningEffort": "medium"
       },
-      "headroomPercent": 14,
+      "headroomPercent": 93,
       "routing": {
         "category": "feature_build",
         "mode": "single",
-        "score": 80.9,
-        "reason": "spread: leader busy, idle model within 12 pts"
+        "score": 91.1,
+        "reason": "primary"
       }
     },
     "fast_builder": {
@@ -360,7 +360,7 @@
       "options": {
         "reasoningEffort": "medium"
       },
-      "headroomPercent": 94,
+      "headroomPercent": 93,
       "routing": {
         "category": "small_fix",
         "mode": "single",
@@ -374,7 +374,7 @@
       "options": {
         "reasoningEffort": "medium"
       },
-      "headroomPercent": 94,
+      "headroomPercent": 93,
       "routing": {
         "category": "data_research",
         "mode": "single",
@@ -383,17 +383,17 @@
       }
     },
     "reviewer": {
-      "provider": "antigravity",
-      "model": "gemini-4-neon",
+      "provider": "codex",
+      "model": "gpt-6.2-sol",
       "options": {
-        "thought_level": "high"
+        "reasoningEffort": "medium"
       },
-      "headroomPercent": 14,
+      "headroomPercent": 93,
       "routing": {
         "category": "review_audit",
         "mode": "consensus",
-        "score": 86,
-        "reason": "spread: leader busy, idle model within 12 pts"
+        "score": 92.2,
+        "reason": "primary"
       }
     }
   },
@@ -737,14 +737,14 @@
     },
     "recommendedByCategory": {
       "planning": {
-        "provider": "antigravity",
-        "model": "gemini-4-neon",
-        "reason": "spread: leader busy, idle model within 12 pts"
+        "provider": "codex",
+        "model": "gpt-6.3-astra",
+        "reason": "primary"
       },
       "feature_build": {
-        "provider": "antigravity",
-        "model": "gemini-4-neon",
-        "reason": "spread: leader busy, idle model within 12 pts"
+        "provider": "codex",
+        "model": "gpt-6.2-sol",
+        "reason": "primary"
       },
       "small_fix": {
         "provider": "codex",
@@ -762,9 +762,9 @@
         "reason": "primary"
       },
       "review_audit": {
-        "provider": "antigravity",
-        "model": "gemini-4-neon",
-        "reason": "spread: leader busy, idle model within 12 pts"
+        "provider": "codex",
+        "model": "gpt-6.2-sol",
+        "reason": "primary"
       },
       "tests": {
         "provider": "codex",
@@ -777,9 +777,9 @@
         "reason": "primary"
       },
       "risky_change": {
-        "provider": "antigravity",
-        "model": "gemini-4-carbon",
-        "reason": "spread: leader busy, idle model within 12 pts"
+        "provider": "codex",
+        "model": "gpt-6.3-astra",
+        "reason": "primary"
       }
     },
     "sources": [
@@ -1065,7 +1065,7 @@
         "title": "M1 landmark date verification against sources",
         "area": "data",
         "milestone": "M1",
-        "status": "in_progress",
+        "status": "done",
         "priority": 2,
         "size": "M",
         "owner": "Neon · gemini-4-neon",
@@ -1079,7 +1079,7 @@
         "links": [
           "https://github.com/bensanders14/World/blob/milestone-1-detail-view/ROADMAP.md"
         ],
-        "notes": "Worktree (local path), branch data/landmark-dates. Any disputed date becomes a new needs_decision item.",
+        "notes": "Worktree (local path), branch data/landmark-dates. Any disputed date becomes a new needs_decision item. Local completion recorded at f4ed9ac.",
         "doneAt": null
       },
       {
@@ -1152,7 +1152,7 @@
         "title": "Research brief: next highest-value civilization profile gaps",
         "area": "data",
         "milestone": "data",
-        "status": "in_progress",
+        "status": "done",
         "priority": 5,
         "size": "S",
         "owner": "Neon · gemini-4-neon",
@@ -1167,7 +1167,7 @@
           "https://github.com/bensanders14/World/blob/main/CIVILIZATION-CHECKLIST.md",
           "https://github.com/bensanders14/World/tree/research/w043-civilization-gaps"
         ],
-        "notes": "Read-only research brief written at docs/CIVILIZATION-GAPS-BRIEF.md on branch research/w043-civilization-gaps (commit 25621e8, pushed to origin, ready for PR and independent provider source review). Ranks 5 candidates (1. Kassite Babylonia, 2. Sukkalmah Period of Elam, 3. New Kingdom of Egypt, 4. Hittite Kingdom and Empire, 5. Indus Civilization) with dated phases, coordinates, close-zoom PMTiles audit, handoff boundaries, and verified academic citations. Zero data files edited.",
+        "notes": "Read-only research brief written at docs/CIVILIZATION-GAPS-BRIEF.md on branch research/w043-civilization-gaps (commit 25621e8, pushed to origin, ready for PR and independent provider source review). Ranks 5 candidates (1. Kassite Babylonia, 2. Sukkalmah Period of Elam, 3. New Kingdom of Egypt, 4. Hittite Kingdom and Empire, 5. Indus Civilization) with dated phases, coordinates, close-zoom PMTiles audit, handoff boundaries, and verified academic citations. Zero data files edited. Local completion recorded at e6014c7.",
         "doneAt": null
       },
       {
@@ -1299,7 +1299,7 @@
         "title": "Ruler records for the early Sumerian city-states",
         "area": "data",
         "milestone": "data",
-        "status": "next",
+        "status": "done",
         "priority": 3,
         "size": "L",
         "owner": "Neon · gemini-4-neon",
@@ -1316,7 +1316,7 @@
         "links": [
           "https://github.com/bensanders14/World/blob/milestone-1-detail-view/ROADMAP.md"
         ],
-        "notes": "16 of 30 territories had no ruler records as of M1. Neon used because Codex is at its 2-run cap tonight; data_research fallback.",
+        "notes": "16 of 30 territories had no ruler records as of M1. Neon used because Codex is at its 2-run cap tonight; data_research fallback. Local completion recorded at 8cf82f6.",
         "doneAt": null
       },
       {
@@ -1324,7 +1324,7 @@
         "title": "Ruler records: Minoan Crete, Mycenaean Greece, Ebla, early Mari",
         "area": "data",
         "milestone": "data",
-        "status": "next",
+        "status": "done",
         "priority": 4,
         "size": "M",
         "owner": "Codex · gpt-6.2-sol",
@@ -1340,7 +1340,7 @@
         "links": [
           "https://github.com/bensanders14/World/blob/milestone-1-detail-view/ROADMAP.md"
         ],
-        "notes": "Codex data_research is the top scorer (96.7).",
+        "notes": "Codex data_research is the top scorer (96.7). Local completion recorded at 66da5b0.",
         "doneAt": null
       },
       {
@@ -1348,7 +1348,7 @@
         "title": "World playback range (3000 BCE to present) in playback.ts",
         "area": "milestone",
         "milestone": "M2",
-        "status": "in_progress",
+        "status": "done",
         "priority": 2,
         "size": "M",
         "owner": "Neon · gemini-4-neon",
@@ -1366,7 +1366,7 @@
           "https://github.com/bensanders14/World/blob/milestone-1-detail-view/ROADMAP.md",
           "https://github.com/bensanders14/World/tree/feat/w020-world-playback-range"
         ],
-        "notes": "M2 = ROADMAP 'Priority 2: playthrough and rewind across all civilizations'. M1 explicitly left world playback out of scope. Implemented on branch feat/w020-world-playback-range (commit 44116ee, pushed to origin, ready for PR and independent review; no GH_TOKEN/gh CLI available in thread to open PR automatically). Exported WORLD_PLAYBACK_RANGE and worldPlayback() in src/atlas/playback.ts with unit tests in tests/playback.test.mjs. Verified via localq: npm test 79/79 pass (0 fail, 0 skipped), npm run build pass (tsc --noEmit && vite build).",
+        "notes": "M2 = ROADMAP 'Priority 2: playthrough and rewind across all civilizations'. M1 explicitly left world playback out of scope. Implemented on branch feat/w020-world-playback-range (commit 44116ee, pushed to origin, ready for PR and independent review; no GH_TOKEN/gh CLI available in thread to open PR automatically). Exported WORLD_PLAYBACK_RANGE and worldPlayback() in src/atlas/playback.ts with unit tests in tests/playback.test.mjs. Verified via localq: npm test 79/79 pass (0 fail, 0 skipped), npm run build pass (tsc --noEmit && vite build). Merged by 00309ce.",
         "doneAt": null
       },
       {
@@ -1374,7 +1374,7 @@
         "title": "Enable Play with nothing selected and label it world playback",
         "area": "milestone",
         "milestone": "M2",
-        "status": "next",
+        "status": "done",
         "priority": 2,
         "size": "S",
         "owner": "Codex · gpt-6.2-sol",
@@ -1390,7 +1390,7 @@
         "links": [
           "https://github.com/bensanders14/World/blob/milestone-1-detail-view/ROADMAP.md"
         ],
-        "notes": "Same owner as W-020/W-021 (sticky owner).",
+        "notes": "Same owner as W-020/W-021 (sticky owner). Local completion recorded at 9365f0c.",
         "doneAt": null
       },
       {
@@ -1398,7 +1398,7 @@
         "title": "Rewind: step-back control and consistent backward updates",
         "area": "milestone",
         "milestone": "M2",
-        "status": "next",
+        "status": "done",
         "priority": 2,
         "size": "M",
         "owner": "Codex · gpt-6.2-sol",
@@ -1415,7 +1415,7 @@
         "links": [
           "https://github.com/bensanders14/World/blob/milestone-1-detail-view/ROADMAP.md"
         ],
-        "notes": "",
+        "notes": "Local completion recorded at 62aca95.",
         "doneAt": null
       },
       {
@@ -1423,7 +1423,7 @@
         "title": "Show all civilizations active during world playback, with appear/disappear list",
         "area": "milestone",
         "milestone": "M2",
-        "status": "next",
+        "status": "done",
         "priority": 3,
         "size": "M",
         "owner": "Neon · gemini-4-neon",
@@ -1440,7 +1440,7 @@
         "links": [
           "https://github.com/bensanders14/World/blob/milestone-1-detail-view/ROADMAP.md"
         ],
-        "notes": "Neon takes it via the 12-point spread rule (feature_build 80.9 vs Codex 91.1).",
+        "notes": "Neon takes it via the 12-point spread rule (feature_build 80.9 vs Codex 91.1). Local completion recorded at 12bf918.",
         "doneAt": null
       },
       {
@@ -1448,7 +1448,7 @@
         "title": "Milestone ticks for all civilizations on the timeline track",
         "area": "milestone",
         "milestone": "M2",
-        "status": "next",
+        "status": "done",
         "priority": 3,
         "size": "M",
         "owner": "Neon · gemini-4-neon",
@@ -1465,7 +1465,7 @@
         "links": [
           "https://github.com/bensanders14/World/blob/milestone-1-detail-view/ROADMAP.md"
         ],
-        "notes": "",
+        "notes": "Local completion recorded at 262a89f.",
         "doneAt": null
       },
       {
@@ -1473,7 +1473,7 @@
         "title": "Dated milestones for civilizations that have none",
         "area": "data",
         "milestone": "M2",
-        "status": "next",
+        "status": "needs_decision",
         "priority": 3,
         "size": "L",
         "owner": "Neon · gemini-4-neon",
@@ -1489,7 +1489,7 @@
         "links": [
           "https://github.com/bensanders14/World/blob/milestone-1-detail-view/ROADMAP.md"
         ],
-        "notes": "",
+        "notes": "5990092 awaits Ben on Ur and Shuruppak phase-only coverage vs approximate stops before final QA.",
         "doneAt": null
       },
       {
@@ -1497,7 +1497,7 @@
         "title": "Play and tick work with no selection (state.ts)",
         "area": "milestone",
         "milestone": "M2",
-        "status": "blocked",
+        "status": "done",
         "priority": 2,
         "size": "M",
         "owner": "Codex · gpt-6.2-sol",
@@ -1513,7 +1513,7 @@
         "links": [
           "https://github.com/bensanders14/World/blob/milestone-1-detail-view/ROADMAP.md"
         ],
-        "notes": "Blocked on Ben's playback speed decision (W-027).",
+        "notes": "Blocked on Ben's playback speed decision (W-027). Local completion recorded at a711d6c.",
         "doneAt": null
       },
       {
@@ -2062,10 +2062,10 @@
         "title": "UI nits bundle from the PR #2 review (low priority)",
         "area": "milestone",
         "milestone": "M1",
-        "status": "next",
+        "status": "done",
         "priority": 6,
         "size": "S",
-        "owner": "Neon · Codex review",
+        "owner": "Claude Opus 5.5 / Codex Astra QA",
         "goal": "Small M1 UI polish items, fixed together in one PR.",
         "acceptance": [
           "Landmark card and story player no longer cover the ScaleControl",
@@ -2084,7 +2084,7 @@
         "links": [
           "https://github.com/bensanders14/World/pull/2"
         ],
-        "notes": "Low priority. Found in the PR #2 review.",
+        "notes": "Low priority. Found in the PR #2 review. Local completion recorded at f0cca95. 216 tests, build and 9 QA browser checks passed. Preview 8ed3d9b live.",
         "doneAt": null
       },
       {
@@ -2235,7 +2235,7 @@
         "title": "Ages data: src/atlas/ages.ts",
         "area": "milestone",
         "milestone": "M2",
-        "status": "next",
+        "status": "done",
         "priority": 2,
         "size": "S",
         "owner": "unassigned",
@@ -2249,7 +2249,7 @@
         "links": [
           "https://github.com/bensanders14/World/blob/main/docs/PLAYBACK-AGES.md"
         ],
-        "notes": "Spec section 3 and 5. No UI.",
+        "notes": "Spec section 3 and 5. No UI. Merged by 00309ce.",
         "doneAt": null
       },
       {
@@ -2257,7 +2257,7 @@
         "title": "Playback settings model and persistence",
         "area": "milestone",
         "milestone": "M2",
-        "status": "next",
+        "status": "done",
         "priority": 2,
         "size": "S",
         "owner": "unassigned",
@@ -2273,7 +2273,7 @@
         "links": [
           "https://github.com/bensanders14/World/blob/main/docs/PLAYBACK-AGES.md"
         ],
-        "notes": "Spec sections 7 and 9.",
+        "notes": "Spec sections 7 and 9. Local completion recorded at 782d9c4.",
         "doneAt": null
       },
       {
@@ -2281,7 +2281,7 @@
         "title": "Step engine and reducer: variable steps, milestone landing, holds, step back",
         "area": "milestone",
         "milestone": "M2",
-        "status": "next",
+        "status": "done",
         "priority": 2,
         "size": "M",
         "owner": "unassigned",
@@ -2299,7 +2299,7 @@
         "links": [
           "https://github.com/bensanders14/World/blob/main/docs/PLAYBACK-AGES.md"
         ],
-        "notes": "Spec section 7. W-025 step-back button builds on this.",
+        "notes": "Spec section 7. W-025 step-back button builds on this. Local completion recorded at 5f9f654.",
         "doneAt": null
       },
       {
@@ -2307,7 +2307,7 @@
         "title": "All settings panel UI",
         "area": "milestone",
         "milestone": "M2",
-        "status": "next",
+        "status": "done",
         "priority": 3,
         "size": "M",
         "owner": "unassigned",
@@ -2324,7 +2324,7 @@
         "links": [
           "https://github.com/bensanders14/World/blob/main/docs/PLAYBACK-AGES.md"
         ],
-        "notes": "Spec section 9.",
+        "notes": "Spec section 9. Local completion recorded at e0395d0.",
         "doneAt": null
       },
       {
@@ -2332,7 +2332,7 @@
         "title": "Timeline age bands and boundary markers",
         "area": "milestone",
         "milestone": "M2",
-        "status": "next",
+        "status": "done",
         "priority": 3,
         "size": "S",
         "owner": "unassigned",
@@ -2349,7 +2349,7 @@
         "links": [
           "https://github.com/bensanders14/World/blob/main/docs/PLAYBACK-AGES.md"
         ],
-        "notes": "Spec section 9.",
+        "notes": "Spec section 9. Local completion recorded at 0798653.",
         "doneAt": null
       },
       {
@@ -2357,7 +2357,7 @@
         "title": "Event tier and category fields; tag existing milestones",
         "area": "milestone",
         "milestone": "M2",
-        "status": "next",
+        "status": "done",
         "priority": 3,
         "size": "S",
         "owner": "unassigned",
@@ -2371,7 +2371,7 @@
         "links": [
           "https://github.com/bensanders14/World/blob/main/docs/PLAYBACK-AGES.md"
         ],
-        "notes": "Spec section 5. Ben's W-028 decision.",
+        "notes": "Spec section 5. Ben's W-028 decision. Local completion recorded at 1dd2c82.",
         "doneAt": null
       },
       {
@@ -2379,7 +2379,7 @@
         "title": "World-major starter events data",
         "area": "milestone",
         "milestone": "M2",
-        "status": "next",
+        "status": "done",
         "priority": 3,
         "size": "S",
         "owner": "unassigned",
@@ -2394,7 +2394,7 @@
         "links": [
           "https://github.com/bensanders14/World/blob/main/docs/PLAYBACK-AGES.md"
         ],
-        "notes": "Spec section 6. More events only with sources.",
+        "notes": "Spec section 6. More events only with sources. Local completion recorded at 4f0fa39.",
         "doneAt": null
       },
       {
@@ -2402,7 +2402,7 @@
         "title": "Tier visibility: ticks, Meanwhile strip, appear/disappear defaults",
         "area": "milestone",
         "milestone": "M2",
-        "status": "next",
+        "status": "done",
         "priority": 3,
         "size": "M",
         "owner": "unassigned",
@@ -2423,7 +2423,7 @@
         "links": [
           "https://github.com/bensanders14/World/blob/main/docs/PLAYBACK-AGES.md"
         ],
-        "notes": "Spec sections 7 and 8. Largest item; split the Meanwhile strip if it runs long.",
+        "notes": "Spec sections 7 and 8. Largest item; split the Meanwhile strip if it runs long. Local completion recorded at 1a5584b.",
         "doneAt": null
       },
       {
@@ -2431,7 +2431,7 @@
         "title": "Per-civilization transitions data and playback stops",
         "area": "milestone",
         "milestone": "M2",
-        "status": "next",
+        "status": "done",
         "priority": 3,
         "size": "S",
         "owner": "unassigned",
@@ -2446,7 +2446,7 @@
         "links": [
           "https://github.com/bensanders14/World/blob/main/docs/PLAYBACK-AGES.md"
         ],
-        "notes": "Spec sections 4 and 5.",
+        "notes": "Spec sections 4 and 5. Local completion recorded at 1a5584b.",
         "doneAt": null
       },
       {
@@ -2454,7 +2454,7 @@
         "title": "Transition markers on the coverage rail and in the detail chronology",
         "area": "milestone",
         "milestone": "M2",
-        "status": "next",
+        "status": "done",
         "priority": 4,
         "size": "S",
         "owner": "unassigned",
@@ -2471,7 +2471,7 @@
         "links": [
           "https://github.com/bensanders14/World/blob/main/docs/PLAYBACK-AGES.md"
         ],
-        "notes": "Spec section 9.",
+        "notes": "Spec section 9. Local completion recorded at 1a5584b.",
         "doneAt": null
       },
       {
@@ -2503,7 +2503,7 @@
         "title": "Ops dashboard: \"Local heavy jobs\" panel from the localq queue",
         "area": "ops",
         "milestone": "quality",
-        "status": "in_progress",
+        "status": "done",
         "priority": 4,
         "size": "S",
         "owner": "Neon · gemini-4-neon",
@@ -2517,7 +2517,7 @@
         ],
         "dependsOn": [],
         "links": [],
-        "notes": "Added Dec 14, 2026 at the noon check-in. New rule: heavy local jobs on VENGEANCE run through (local path) Started Dec 14 on branch feat/w-089-local-heavy-jobs-panel (worktree (local path)): code and unit tests implemented, blocked on localq RAM gate (free RAM ~2.05 GB < 3.0 GB min) before npm test, npm run build, and PR creation.",
+        "notes": "Added Dec 14, 2026 at the noon check-in. New rule: heavy local jobs on VENGEANCE run through (local path) Started Dec 14 on branch feat/w-089-local-heavy-jobs-panel (worktree (local path)): code and unit tests implemented, blocked on localq RAM gate (free RAM ~2.05 GB < 3.0 GB min) before npm test, npm run build, and PR creation. Local completion recorded at 7862355.",
         "doneAt": null
       },
       {
@@ -2525,7 +2525,7 @@
         "title": "Move the live ops dashboard (port 4180) from the stale backup/2026-12-13 checkout onto main",
         "area": "ops",
         "milestone": "quality",
-        "status": "ready",
+        "status": "blocked",
         "priority": 3,
         "size": "S",
         "owner": "unassigned",
@@ -2538,7 +2538,7 @@
         ],
         "dependsOn": [],
         "links": [],
-        "notes": "Added Dec 14, 2026 at the noon check-in. Changing the (local path) checkout needs care because it holds live uncommitted ops files.",
+        "notes": "Added Dec 14, 2026 at the noon check-in. Changing the (local path) checkout needs care because it holds live uncommitted ops files. Primary checkout migration excluded from dispatcher scope.",
         "doneAt": null
       }
     ]
@@ -2557,12 +2557,12 @@
         "title": "World and Benvestment backlog dispatch",
         "providerInstanceId": "codex",
         "model": "gpt-6.3-astra",
-        "status": "running",
+        "status": "completed",
         "runCount": 54,
         "branch": "t3/dispatch-approved-backlog-work",
         "worktreePath": "isolated",
         "isSubagent": false,
-        "updatedAt": "2026-12-17T19:35:23.079Z"
+        "updatedAt": "2026-12-17T19:35:44.167Z"
       },
       {
         "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A0c8a6968-f0dc-43e8-be96-3e0f8f0d4fe8",
