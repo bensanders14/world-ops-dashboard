@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-17T02:11:59.541Z",
+  "generatedAt": "2026-12-17T02:17:59.651Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-17T02:09:59.832Z",
+      "lastPublishedAt": "2026-12-17T02:12:01.179Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 6.7,
+    "cpuAvgPercent": 9.6,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 2136,
+    "availableMemoryMb": 3205,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-17T02:11:57.731Z",
+    "sampledAt": "2026-12-17T02:17:58.188Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-17T02:09:56.878Z",
-    "lastTickAt": "2026-12-17T02:11:58.240Z",
-    "ticks": 5,
+    "lastTickAt": "2026-12-17T02:17:58.342Z",
+    "ticks": 17,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-17T02:12:01.180Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-17T02:09:59.833Z",
         "level": "info",
@@ -136,12 +142,6 @@
       },
       {
         "at": "2026-12-17T00:23:05.630Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
-      },
-      {
-        "at": "2026-12-17T00:21:05.637Z",
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
@@ -264,7 +264,7 @@
         }
       ],
       "nextResetAt": "2026-12-17T05:06:47Z",
-      "checkedAt": "2026-12-17T02:10:59.868Z",
+      "checkedAt": "2026-12-17T02:16:59.826Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -2988,135 +2988,154 @@
         "path": "worktree #10"
       },
       {
+        "branch": "",
+        "head": "3d94db2",
+        "path": "worktree #11"
+      },
+      {
         "branch": "fix/touch-preview-persist",
         "head": "3a48a47",
-        "path": "worktree #11"
+        "path": "worktree #12"
       },
       {
         "branch": "fix/preview-layer-toggle",
         "head": "d848941",
-        "path": "worktree #12"
+        "path": "worktree #13"
       },
       {
         "branch": "docs/pr-template",
         "head": "532297f",
-        "path": "worktree #13"
+        "path": "worktree #14"
       },
       {
         "branch": "test/smoke-ci",
         "head": "41f3f8b",
-        "path": "worktree #14"
+        "path": "worktree #15"
       },
       {
         "branch": "test/smoke-extended",
         "head": "7441dfc",
-        "path": "worktree #15"
+        "path": "worktree #16"
       },
       {
         "branch": "fix/chronology-sources",
         "head": "0b93a15",
-        "path": "worktree #16"
+        "path": "worktree #17"
       },
       {
         "branch": "docs/test-plan",
         "head": "6edeb34",
-        "path": "worktree #17"
+        "path": "worktree #18"
       },
       {
         "branch": "test/unit-core",
         "head": "dfe6e97",
-        "path": "worktree #18"
+        "path": "worktree #19"
       },
       {
         "branch": "fix/w076-reduced-motion-outline",
         "head": "71af551",
-        "path": "worktree #19"
+        "path": "worktree #20"
       },
       {
         "branch": "feat/w078-ages-data",
         "head": "c807479",
-        "path": "worktree #20"
+        "path": "worktree #21"
       },
       {
         "branch": "",
         "head": "8b4ab0b",
-        "path": "worktree #21"
+        "path": "worktree #22"
       },
       {
         "branch": "chore/w014-worktree-cleanup",
         "head": "7a00c8e",
-        "path": "worktree #22"
+        "path": "worktree #23"
       },
       {
         "branch": "ops-desktop-widget",
         "head": "595b436",
-        "path": "worktree #23"
+        "path": "worktree #24"
       },
       {
         "branch": "ops-widget-expanded-view",
         "head": "8b4ab0b",
-        "path": "worktree #24"
+        "path": "worktree #25"
       },
       {
         "branch": "research/w043-civilization-gaps",
         "head": "25621e8",
-        "path": "worktree #25"
+        "path": "worktree #26"
       },
       {
         "branch": "feat/w020-world-playback-range",
         "head": "44116ee",
-        "path": "worktree #26"
+        "path": "worktree #27"
       },
       {
         "branch": "t3/merge-w078-ages-pr26",
         "head": "7a00c8e",
-        "path": "worktree #27"
+        "path": "worktree #28"
       },
       {
         "branch": "t3/re-review-w078-ages",
         "head": "c807479",
-        "path": "worktree #28"
+        "path": "worktree #29"
       },
       {
         "branch": "t3/review-reduced-motion-outline",
         "head": "71af551",
-        "path": "worktree #29"
+        "path": "worktree #30"
       },
       {
         "branch": "t3/merge-world-playback-range",
         "head": "7a00c8e",
-        "path": "worktree #30"
+        "path": "worktree #31"
       },
       {
         "branch": "feat/w-089-local-heavy-jobs-panel",
         "head": "7a00c8e",
-        "path": "worktree #31"
+        "path": "worktree #32"
       },
       {
         "branch": "t3/daily-orchestration-research",
         "head": "35ff86f",
-        "path": "worktree #32"
+        "path": "worktree #33"
       },
       {
         "branch": "t3/review-w076-motion-outline",
         "head": "71af551",
-        "path": "worktree #33"
+        "path": "worktree #34"
       },
       {
         "branch": "t3/c1870012",
         "head": "44116ee",
-        "path": "worktree #34"
+        "path": "worktree #35"
       },
       {
         "branch": "t3/review-world-playback-range",
         "head": "44116ee",
-        "path": "worktree #35"
+        "path": "worktree #36"
       }
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-17T02:09:58.807Z",
+      "fetchedAt": "2026-12-17T02:16:00.317Z",
       "commits": [
+        {
+          "shortSha": "432383a",
+          "message": "Merge pull request #26 from bensanders14/feat/w078-ages-data",
+          "author": "bensanders14",
+          "date": "2026-12-17T02:14:31Z",
+          "url": "https://github.com/bensanders14/World/commit/432383a797f5befd0bf59421741bfe7f92751416"
+        },
+        {
+          "shortSha": "c807479",
+          "message": "feat: ages data src/atlas/ages.ts (W-078)",
+          "author": "bensanders14",
+          "date": "2026-12-14T18:06:37Z",
+          "url": "https://github.com/bensanders14/World/commit/c807479aa44929c78bdde643641277c26b29c32f"
+        },
         {
           "shortSha": "7a00c8e",
           "message": "fix: landmark click keeps playback place and shows full info (W-065) (#24)",
@@ -3207,23 +3226,22 @@
           "author": "bensanders14",
           "date": "2026-12-14T07:42:37Z",
           "url": "https://github.com/bensanders14/World/commit/1916dc2e866db098c4c3fb5837e16c477edd963a"
-        },
-        {
-          "shortSha": "6ea2e46",
-          "message": "fix: keep touch preview open when detail, close basemap or overlay layers load (W-074) (#13)",
-          "author": "bensanders14",
-          "date": "2026-12-14T07:03:33Z",
-          "url": "https://github.com/bensanders14/World/commit/6ea2e464c36b45c02a10f0dae019bc0b204cd187"
-        },
-        {
-          "shortSha": "c08dd9e",
-          "message": "docs: refresh ROADMAP, task-queue statuses and test plan to match main (W-069) (#12)",
-          "author": "bensanders14",
-          "date": "2026-12-14T06:50:01Z",
-          "url": "https://github.com/bensanders14/World/commit/c08dd9ed5c1ed98b4e7d129070c04267e64571c7"
         }
       ],
       "pullRequests": [
+        {
+          "number": 26,
+          "title": "Ages data: src/atlas/ages.ts (W-078)",
+          "state": "merged",
+          "draft": false,
+          "author": "bensanders14",
+          "headRef": "feat/w078-ages-data",
+          "baseRef": "main",
+          "createdAt": "2026-12-14T18:59:44Z",
+          "updatedAt": "2026-12-17T02:14:32Z",
+          "mergedAt": "2026-12-17T02:14:31Z",
+          "url": "https://github.com/bensanders14/World/pull/26"
+        },
         {
           "number": 27,
           "title": "World playback range (3000 BCE to present) in playback.ts (W-020)",
@@ -3236,19 +3254,6 @@
           "updatedAt": "2026-12-16T14:09:10Z",
           "mergedAt": null,
           "url": "https://github.com/bensanders14/World/pull/27"
-        },
-        {
-          "number": 26,
-          "title": "Ages data: src/atlas/ages.ts (W-078)",
-          "state": "open",
-          "draft": false,
-          "author": "bensanders14",
-          "headRef": "feat/w078-ages-data",
-          "baseRef": "main",
-          "createdAt": "2026-12-14T18:59:44Z",
-          "updatedAt": "2026-12-16T14:02:44Z",
-          "mergedAt": null,
-          "url": "https://github.com/bensanders14/World/pull/26"
         },
         {
           "number": 24,
@@ -3498,7 +3503,7 @@
         },
         {
           "name": "main",
-          "sha": "7a00c8e",
+          "sha": "432383a",
           "protected": false
         },
         {
