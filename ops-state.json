@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-17T05:13:20.669Z",
+  "generatedAt": "2026-12-17T05:15:20.719Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-17T05:11:20.959Z",
+      "lastPublishedAt": "2026-12-17T05:13:22.452Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 7.6,
+    "cpuAvgPercent": 7.5,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 4398,
+    "availableMemoryMb": 4351,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-17T05:13:18.863Z",
+    "sampledAt": "2026-12-17T05:15:19.021Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-17T05:11:17.978Z",
-    "lastTickAt": "2026-12-17T05:13:19.402Z",
-    "ticks": 5,
+    "lastTickAt": "2026-12-17T05:15:19.438Z",
+    "ticks": 9,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-17T05:13:22.456Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-17T05:11:20.962Z",
         "level": "info",
@@ -139,12 +145,6 @@
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
-      },
-      {
-        "at": "2026-12-17T03:12:01.507Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
       }
     ]
   },
@@ -156,16 +156,16 @@
       "enabled": true,
       "status": "ready",
       "health": "ready",
-      "maxUsedPercent": 52,
-      "headroomPercent": 48,
+      "maxUsedPercent": 54,
+      "headroomPercent": 46,
       "activeRunCount": 0,
       "windows": [
         {
           "id": "primary",
           "kind": "session",
           "label": "Session",
-          "usedPercent": 52,
-          "remainingPercent": 48,
+          "usedPercent": 54,
+          "remainingPercent": 46,
           "windowDurationMins": 300,
           "resetsAt": "2026-12-17T06:36:29.000Z"
         },
@@ -180,7 +180,7 @@
         }
       ],
       "nextResetAt": "2026-12-17T06:36:29.000Z",
-      "checkedAt": "2026-12-17T04:00:25.930Z",
+      "checkedAt": "2026-12-17T05:13:51.363Z",
       "allowedModels": [
         "gpt-6.3-astra",
         "gpt-6.2-sol",
@@ -264,7 +264,7 @@
         }
       ],
       "nextResetAt": "2026-12-17T10:06:47Z",
-      "checkedAt": "2026-12-17T05:12:21.309Z",
+      "checkedAt": "2026-12-17T05:14:21.079Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -332,7 +332,7 @@
       "options": {
         "reasoningEffort": "medium"
       },
-      "headroomPercent": 48,
+      "headroomPercent": 46,
       "routing": {
         "category": "planning",
         "mode": "consensus",
@@ -346,7 +346,7 @@
       "options": {
         "reasoningEffort": "medium"
       },
-      "headroomPercent": 48,
+      "headroomPercent": 46,
       "routing": {
         "category": "feature_build",
         "mode": "single",
@@ -360,7 +360,7 @@
       "options": {
         "reasoningEffort": "medium"
       },
-      "headroomPercent": 48,
+      "headroomPercent": 46,
       "routing": {
         "category": "small_fix",
         "mode": "single",
@@ -374,7 +374,7 @@
       "options": {
         "reasoningEffort": "medium"
       },
-      "headroomPercent": 48,
+      "headroomPercent": 46,
       "routing": {
         "category": "data_research",
         "mode": "single",
@@ -388,7 +388,7 @@
       "options": {
         "reasoningEffort": "medium"
       },
-      "headroomPercent": 48,
+      "headroomPercent": 46,
       "routing": {
         "category": "review_audit",
         "mode": "consensus",
@@ -3120,7 +3120,7 @@
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-17T05:11:20.091Z",
+      "fetchedAt": "2026-12-17T05:13:21.381Z",
       "commits": [
         {
           "shortSha": "00309ce",
