@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-17T18:59:58.080Z",
+  "generatedAt": "2026-12-17T19:01:58.029Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-17T18:57:59.483Z",
+      "lastPublishedAt": "2026-12-17T18:59:59.923Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 31.7,
+    "cpuAvgPercent": 17,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 3981,
+    "availableMemoryMb": 4095,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-17T18:59:53.387Z",
+    "sampledAt": "2026-12-17T19:01:53.573Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,24 @@
   },
   "watchdog": {
     "startedAt": "2026-12-17T18:03:22.996Z",
-    "lastTickAt": "2026-12-17T18:59:56.658Z",
-    "ticks": 114,
+    "lastTickAt": "2026-12-17T19:01:56.689Z",
+    "ticks": 118,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-17T19:00:26.654Z",
+        "level": "warn",
+        "event": "Rate limit detected on Codex (ChatGPT Plus)",
+        "detail": ""
+      },
+      {
+        "at": "2026-12-17T18:59:59.924Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-17T18:57:59.483Z",
         "level": "info",
@@ -133,18 +145,6 @@
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
-      },
-      {
-        "at": "2026-12-17T18:05:27.170Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
-      },
-      {
-        "at": "2026-12-17T18:03:26.570Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
       }
     ]
   },
@@ -155,17 +155,17 @@
       "planLabel": "ChatGPT Plus Monthly",
       "enabled": true,
       "status": "ready",
-      "health": "warning",
-      "maxUsedPercent": 94,
-      "headroomPercent": 6,
+      "health": "rate_limited",
+      "maxUsedPercent": 98,
+      "headroomPercent": 2,
       "activeRunCount": 1,
       "windows": [
         {
           "id": "primary",
           "kind": "session",
           "label": "Session",
-          "usedPercent": 94,
-          "remainingPercent": 6,
+          "usedPercent": 98,
+          "remainingPercent": 2,
           "windowDurationMins": 300,
           "resetsAt": "2026-12-17T22:31:52.000Z"
         },
@@ -180,7 +180,7 @@
         }
       ],
       "nextResetAt": "2026-12-17T22:31:52.000Z",
-      "checkedAt": "2026-12-17T18:59:54.666Z",
+      "checkedAt": "2026-12-17T19:01:24.340Z",
       "allowedModels": [
         "gpt-6.3-astra",
         "gpt-6.2-sol",
@@ -257,14 +257,14 @@
           "id": "five_hour",
           "kind": "session",
           "label": "Session (5h)",
-          "usedPercent": 18,
-          "remainingPercent": 82,
+          "usedPercent": 19,
+          "remainingPercent": 81,
           "windowDurationMins": 300,
           "resetsAt": "2026-12-17T22:46:32Z"
         }
       ],
       "nextResetAt": "2026-12-17T22:46:32Z",
-      "checkedAt": "2026-12-17T18:59:28.463Z",
+      "checkedAt": "2026-12-17T19:01:28.393Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -2551,18 +2551,18 @@
     },
     "threads": [
       {
-        "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Aed103cdb-3963-49cc-aa82-a10efa360efe",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Aed103cdb-3963-49cc-aa82-a10efa360efe",
+        "threadId": "thread:project:3d54654f-60f3-4e91-aaea-c81da87b18b6:974f50f6-b8e7-4458-b1a0-3724ab26a280",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:project:3d54654f-60f3-4e91-aaea-c81da87b18b6:974f50f6-b8e7-4458-b1a0-3724ab26a280",
         "projectTitle": "World",
-        "title": "W-087 transition QA and W-085 range recheck",
+        "title": "World and Benvestment backlog dispatch",
         "providerInstanceId": "codex",
         "model": "gpt-6.3-astra",
-        "status": "completed",
-        "runCount": 1,
-        "branch": "t3/world-qa-timeline-markers",
+        "status": "running",
+        "runCount": 52,
+        "branch": "t3/dispatch-approved-backlog-work",
         "worktreePath": "isolated",
-        "isSubagent": true,
-        "updatedAt": "2026-12-17T18:59:55.208Z"
+        "isSubagent": false,
+        "updatedAt": "2026-12-17T19:01:55.481Z"
       },
       {
         "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Abf3f8aa3-a39e-4746-87ae-71cb2c1e319c",
@@ -2576,21 +2576,21 @@
         "branch": "t3/w071-dashboard-polish",
         "worktreePath": "isolated",
         "isSubagent": true,
-        "updatedAt": "2026-12-17T18:59:54.703Z"
+        "updatedAt": "2026-12-17T19:01:47.499Z"
       },
       {
-        "threadId": "thread:project:3d54654f-60f3-4e91-aaea-c81da87b18b6:974f50f6-b8e7-4458-b1a0-3724ab26a280",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:project:3d54654f-60f3-4e91-aaea-c81da87b18b6:974f50f6-b8e7-4458-b1a0-3724ab26a280",
+        "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Aed103cdb-3963-49cc-aa82-a10efa360efe",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Aed103cdb-3963-49cc-aa82-a10efa360efe",
         "projectTitle": "World",
-        "title": "World and Benvestment backlog dispatch",
+        "title": "W-087 transition QA and W-085 range recheck",
         "providerInstanceId": "codex",
         "model": "gpt-6.3-astra",
-        "status": "running",
-        "runCount": 51,
-        "branch": "t3/dispatch-approved-backlog-work",
+        "status": "completed",
+        "runCount": 1,
+        "branch": "t3/world-qa-timeline-markers",
         "worktreePath": "isolated",
-        "isSubagent": false,
-        "updatedAt": "2026-12-17T18:59:54.677Z"
+        "isSubagent": true,
+        "updatedAt": "2026-12-17T18:59:55.208Z"
       },
       {
         "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A3ae03f2c-3837-4da8-b34a-da0f5df0e505",
@@ -2839,7 +2839,7 @@
           "instanceId": "codex",
           "model": "gpt-6.3-astra"
         },
-        "nextRunAt": "2026-12-17T19:01:47.439Z",
+        "nextRunAt": "2026-12-17T19:31:50.158Z",
         "lastRunStatus": "succeeded"
       },
       {
@@ -3256,7 +3256,7 @@
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-17T18:57:58.498Z",
+      "fetchedAt": "2026-12-17T18:59:58.778Z",
       "commits": [
         {
           "shortSha": "00309ce",
