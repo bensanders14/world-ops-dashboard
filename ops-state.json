@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-17T13:55:21.363Z",
+  "generatedAt": "2026-12-17T13:57:21.385Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-17T13:53:22.956Z",
+      "lastPublishedAt": "2026-12-17T13:55:23.137Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 8.9,
+    "cpuAvgPercent": 11.4,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 3006,
+    "availableMemoryMb": 3235,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-17T13:55:15.199Z",
+    "sampledAt": "2026-12-17T13:57:16.564Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-17T13:03:17.805Z",
-    "lastTickAt": "2026-12-17T13:55:20.085Z",
-    "ticks": 105,
+    "lastTickAt": "2026-12-17T13:57:20.122Z",
+    "ticks": 109,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-17T13:55:23.142Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-17T13:53:22.957Z",
         "level": "info",
@@ -139,12 +145,6 @@
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
-      },
-      {
-        "at": "2026-12-17T13:25:22.276Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
       }
     ]
   },
@@ -158,7 +158,7 @@
       "health": "ready",
       "maxUsedPercent": 72,
       "headroomPercent": 28,
-      "activeRunCount": 0,
+      "activeRunCount": 1,
       "windows": [
         {
           "id": "primary",
@@ -200,7 +200,7 @@
       "health": "ready",
       "maxUsedPercent": 11,
       "headroomPercent": 89,
-      "activeRunCount": 1,
+      "activeRunCount": 0,
       "windows": [
         {
           "id": "five_hour",
@@ -257,14 +257,14 @@
           "id": "five_hour",
           "kind": "session",
           "label": "Session (5h)",
-          "usedPercent": 49,
-          "remainingPercent": 51,
+          "usedPercent": 50,
+          "remainingPercent": 50,
           "windowDurationMins": 300,
           "resetsAt": "2026-12-17T17:46:32Z"
         }
       ],
       "nextResetAt": "2026-12-17T17:46:32Z",
-      "checkedAt": "2026-12-17T13:54:21.816Z",
+      "checkedAt": "2026-12-17T13:56:21.660Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -327,17 +327,17 @@
   ],
   "recommendedTargets": {
     "lead": {
-      "provider": "codex",
-      "model": "gpt-6.3-astra",
+      "provider": "claudeAgent",
+      "model": "claude-opus-5-5",
       "options": {
-        "reasoningEffort": "medium"
+        "effort": "medium"
       },
-      "headroomPercent": 28,
+      "headroomPercent": 89,
       "routing": {
         "category": "planning",
         "mode": "consensus",
-        "score": 91.4,
-        "reason": "primary"
+        "score": 84.5,
+        "reason": "spread: leader busy, idle model within 12 pts"
       }
     },
     "builder": {
@@ -383,17 +383,17 @@
       }
     },
     "reviewer": {
-      "provider": "codex",
-      "model": "gpt-6.2-sol",
+      "provider": "claudeAgent",
+      "model": "claude-opus-5-5",
       "options": {
-        "reasoningEffort": "medium"
+        "effort": "medium"
       },
-      "headroomPercent": 28,
+      "headroomPercent": 89,
       "routing": {
         "category": "review_audit",
         "mode": "consensus",
-        "score": 92.2,
-        "reason": "primary"
+        "score": 82.5,
+        "reason": "spread: leader busy, idle model within 12 pts"
       }
     }
   },
@@ -737,9 +737,9 @@
     },
     "recommendedByCategory": {
       "planning": {
-        "provider": "codex",
-        "model": "gpt-6.3-astra",
-        "reason": "primary"
+        "provider": "claudeAgent",
+        "model": "claude-opus-5-5",
+        "reason": "spread: leader busy, idle model within 12 pts"
       },
       "feature_build": {
         "provider": "codex",
@@ -762,9 +762,9 @@
         "reason": "primary"
       },
       "review_audit": {
-        "provider": "codex",
-        "model": "gpt-6.2-sol",
-        "reason": "primary"
+        "provider": "claudeAgent",
+        "model": "claude-opus-5-5",
+        "reason": "spread: leader busy, idle model within 12 pts"
       },
       "tests": {
         "provider": "codex",
@@ -777,9 +777,9 @@
         "reason": "primary"
       },
       "risky_change": {
-        "provider": "codex",
-        "model": "gpt-6.3-astra",
-        "reason": "primary"
+        "provider": "claudeAgent",
+        "model": "claude-opus-5-5",
+        "reason": "spread: leader busy, idle model within 12 pts"
       }
     },
     "sources": [
@@ -2551,6 +2551,20 @@
     },
     "threads": [
       {
+        "threadId": "thread:project:3d54654f-60f3-4e91-aaea-c81da87b18b6:974f50f6-b8e7-4458-b1a0-3724ab26a280",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:project:3d54654f-60f3-4e91-aaea-c81da87b18b6:974f50f6-b8e7-4458-b1a0-3724ab26a280",
+        "projectTitle": "World",
+        "title": "World and Benvestment backlog dispatch",
+        "providerInstanceId": "codex",
+        "model": "gpt-6.3-astra",
+        "status": "running",
+        "runCount": 19,
+        "branch": "t3/dispatch-approved-backlog-work",
+        "worktreePath": "isolated",
+        "isSubagent": false,
+        "updatedAt": "2026-12-17T13:57:20.053Z"
+      },
+      {
         "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A48ac3398-c56a-45e1-bc3a-95cdfa9dfc6f",
         "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A48ac3398-c56a-45e1-bc3a-95cdfa9dfc6f",
         "projectTitle": "World",
@@ -2562,7 +2576,21 @@
         "branch": "t3/dated-milestone-gaps",
         "worktreePath": "isolated",
         "isSubagent": true,
-        "updatedAt": "2026-12-17T13:55:18.664Z"
+        "updatedAt": "2026-12-17T13:57:17.875Z"
+      },
+      {
+        "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Af9aac546-52bb-42e9-9510-ec3d577330fb",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Af9aac546-52bb-42e9-9510-ec3d577330fb",
+        "projectTitle": "World",
+        "title": "W-089 close path leaks and refresh queue snapshots",
+        "providerInstanceId": "claudeAgent",
+        "model": "claude-opus-5-5",
+        "status": "completed",
+        "runCount": 1,
+        "branch": "t3/sanitize-localq-publication",
+        "worktreePath": "isolated",
+        "isSubagent": true,
+        "updatedAt": "2026-12-17T13:57:07.417Z"
       },
       {
         "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A84814d64-bf28-4cef-b8c0-731740ce62ad",
@@ -2577,20 +2605,6 @@
         "worktreePath": "isolated",
         "isSubagent": true,
         "updatedAt": "2026-12-17T13:54:30.217Z"
-      },
-      {
-        "threadId": "thread:project:3d54654f-60f3-4e91-aaea-c81da87b18b6:974f50f6-b8e7-4458-b1a0-3724ab26a280",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:project:3d54654f-60f3-4e91-aaea-c81da87b18b6:974f50f6-b8e7-4458-b1a0-3724ab26a280",
-        "projectTitle": "World",
-        "title": "World and Benvestment backlog dispatch",
-        "providerInstanceId": "codex",
-        "model": "gpt-6.3-astra",
-        "status": "completed",
-        "runCount": 18,
-        "branch": "t3/dispatch-approved-backlog-work",
-        "worktreePath": "isolated",
-        "isSubagent": false,
-        "updatedAt": "2026-12-17T13:53:38.139Z"
       },
       {
         "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A8b7fbaef-d586-4334-9ef2-ac4ed3631632",
@@ -2619,20 +2633,6 @@
         "worktreePath": "isolated",
         "isSubagent": false,
         "updatedAt": "2026-12-17T13:52:08.911Z"
-      },
-      {
-        "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Af9aac546-52bb-42e9-9510-ec3d577330fb",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Af9aac546-52bb-42e9-9510-ec3d577330fb",
-        "projectTitle": "World",
-        "title": "W-089 close path leaks and refresh queue snapshots",
-        "providerInstanceId": "claudeAgent",
-        "model": "claude-opus-5-5",
-        "status": "running",
-        "runCount": 1,
-        "branch": "t3/sanitize-localq-publication",
-        "worktreePath": "isolated",
-        "isSubagent": true,
-        "updatedAt": "2026-12-17T13:51:17.660Z"
       },
       {
         "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Adaf41b44-f02e-4cf0-915f-9d75bf937a09",
@@ -3030,7 +3030,7 @@
       },
       {
         "branch": "t3/sanitize-localq-publication",
-        "head": "5c6ccdb",
+        "head": "7862355",
         "path": "worktree #17"
       },
       {
@@ -3091,7 +3091,7 @@
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-17T13:53:21.964Z",
+      "fetchedAt": "2026-12-17T13:55:22.118Z",
       "commits": [
         {
           "shortSha": "00309ce",
