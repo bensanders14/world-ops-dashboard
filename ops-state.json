@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-17T13:09:20.694Z",
+  "generatedAt": "2026-12-17T13:11:20.778Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-17T13:07:22.285Z",
+      "lastPublishedAt": "2026-12-17T13:09:22.273Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 60.5,
+    "cpuAvgPercent": 56.9,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 1832,
+    "availableMemoryMb": 1704,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-17T13:09:15.628Z",
+    "sampledAt": "2026-12-17T13:11:15.889Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-17T13:03:17.805Z",
-    "lastTickAt": "2026-12-17T13:09:19.300Z",
-    "ticks": 13,
+    "lastTickAt": "2026-12-17T13:11:19.344Z",
+    "ticks": 17,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-17T13:09:22.275Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-17T13:07:22.285Z",
         "level": "info",
@@ -136,12 +142,6 @@
       },
       {
         "at": "2026-12-17T12:43:51.797Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
-      },
-      {
-        "at": "2026-12-17T12:27:21.801Z",
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
@@ -240,16 +240,16 @@
       "enabled": true,
       "status": "ready",
       "health": "ready",
-      "maxUsedPercent": 59,
-      "headroomPercent": 41,
+      "maxUsedPercent": 60,
+      "headroomPercent": 40,
       "activeRunCount": 2,
       "windows": [
         {
           "id": "weekly",
           "kind": "weekly",
           "label": "Weekly (7d)",
-          "usedPercent": 59,
-          "remainingPercent": 41,
+          "usedPercent": 60,
+          "remainingPercent": 40,
           "windowDurationMins": 10080,
           "resetsAt": "2026-12-20T18:58:45Z"
         },
@@ -257,14 +257,14 @@
           "id": "five_hour",
           "kind": "session",
           "label": "Session (5h)",
-          "usedPercent": 10,
-          "remainingPercent": 90,
+          "usedPercent": 11,
+          "remainingPercent": 89,
           "windowDurationMins": 300,
           "resetsAt": "2026-12-17T17:46:32Z"
         }
       ],
       "nextResetAt": "2026-12-17T17:46:32Z",
-      "checkedAt": "2026-12-17T13:08:21.817Z",
+      "checkedAt": "2026-12-17T13:10:21.082Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -2562,7 +2562,7 @@
         "branch": "t3/dispatch-approved-backlog-work",
         "worktreePath": "isolated",
         "isSubagent": true,
-        "updatedAt": "2026-12-17T13:09:17.947Z"
+        "updatedAt": "2026-12-17T13:11:19.085Z"
       },
       {
         "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Aef7fdd34-b6b5-410d-a3bc-eac8975beb72",
@@ -2576,7 +2576,35 @@
         "branch": "t3/sumerian-ruler-records",
         "worktreePath": "isolated",
         "isSubagent": true,
-        "updatedAt": "2026-12-17T13:09:17.229Z"
+        "updatedAt": "2026-12-17T13:11:18.935Z"
+      },
+      {
+        "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A05ae3784-e9bc-47c6-9317-6d9de707cd26",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A05ae3784-e9bc-47c6-9317-6d9de707cd26",
+        "projectTitle": "World",
+        "title": "W-022 enable world Play and smoke test",
+        "providerInstanceId": "claudeAgent",
+        "model": "claude-opus-5-5",
+        "status": "running",
+        "runCount": 1,
+        "branch": "t3/enable-world-playback",
+        "worktreePath": "isolated",
+        "isSubagent": true,
+        "updatedAt": "2026-12-17T13:10:16.132Z"
+      },
+      {
+        "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A82a5d3f5-e25c-4e67-937d-b77d276d7a17",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A82a5d3f5-e25c-4e67-937d-b77d276d7a17",
+        "projectTitle": "World",
+        "title": "SPY tooltip and chart recheck",
+        "providerInstanceId": "claudeAgent",
+        "model": "claude-opus-5-5",
+        "status": "completed",
+        "runCount": 1,
+        "branch": "t3/dispatch-approved-backlog-work",
+        "worktreePath": "isolated",
+        "isSubagent": true,
+        "updatedAt": "2026-12-17T13:09:26.395Z"
       },
       {
         "threadId": "thread:project:3d54654f-60f3-4e91-aaea-c81da87b18b6:974f50f6-b8e7-4458-b1a0-3724ab26a280",
@@ -2605,34 +2633,6 @@
         "worktreePath": "isolated",
         "isSubagent": true,
         "updatedAt": "2026-12-17T13:08:26.361Z"
-      },
-      {
-        "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A82a5d3f5-e25c-4e67-937d-b77d276d7a17",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A82a5d3f5-e25c-4e67-937d-b77d276d7a17",
-        "projectTitle": "World",
-        "title": "SPY tooltip and chart recheck",
-        "providerInstanceId": "claudeAgent",
-        "model": "claude-opus-5-5",
-        "status": "completed",
-        "runCount": 1,
-        "branch": "t3/dispatch-approved-backlog-work",
-        "worktreePath": "isolated",
-        "isSubagent": true,
-        "updatedAt": "2026-12-17T13:08:12.497Z"
-      },
-      {
-        "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A05ae3784-e9bc-47c6-9317-6d9de707cd26",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A05ae3784-e9bc-47c6-9317-6d9de707cd26",
-        "projectTitle": "World",
-        "title": "W-022 enable world Play and smoke test",
-        "providerInstanceId": "claudeAgent",
-        "model": "claude-opus-5-5",
-        "status": "running",
-        "runCount": 1,
-        "branch": "t3/enable-world-playback",
-        "worktreePath": "isolated",
-        "isSubagent": true,
-        "updatedAt": "2026-12-17T13:08:01.119Z"
       },
       {
         "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Acb3dacdb-84da-49a9-ace6-41a4c44d28b9",
@@ -3056,7 +3056,7 @@
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-17T13:08:22.408Z",
+      "fetchedAt": "2026-12-17T13:09:21.323Z",
       "commits": [
         {
           "shortSha": "00309ce",
