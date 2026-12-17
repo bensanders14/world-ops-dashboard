@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-17T12:45:50.199Z",
+  "generatedAt": "2026-12-17T12:47:50.203Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-17T12:43:51.793Z",
+      "lastPublishedAt": "2026-12-17T12:45:51.873Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 7.9,
+    "cpuAvgPercent": 8.8,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 3659,
+    "availableMemoryMb": 3726,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-17T12:45:47.628Z",
+    "sampledAt": "2026-12-17T12:47:47.795Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-17T12:03:16.783Z",
-    "lastTickAt": "2026-12-17T12:45:48.936Z",
-    "ticks": 86,
+    "lastTickAt": "2026-12-17T12:47:48.952Z",
+    "ticks": 90,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-17T12:45:51.878Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-17T12:43:51.797Z",
         "level": "info",
@@ -138,12 +144,6 @@
         "at": "2026-12-17T09:11:37.802Z",
         "level": "warn",
         "event": "Rate limit detected on Grok Build",
-        "detail": ""
-      },
-      {
-        "at": "2026-12-17T08:13:37.215Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
       }
     ]
@@ -240,16 +240,16 @@
       "enabled": true,
       "status": "ready",
       "health": "ready",
-      "maxUsedPercent": 56,
-      "headroomPercent": 44,
+      "maxUsedPercent": 57,
+      "headroomPercent": 43,
       "activeRunCount": 2,
       "windows": [
         {
           "id": "weekly",
           "kind": "weekly",
           "label": "Weekly (7d)",
-          "usedPercent": 56,
-          "remainingPercent": 44,
+          "usedPercent": 57,
+          "remainingPercent": 43,
           "windowDurationMins": 10080,
           "resetsAt": "2026-12-20T18:58:45Z"
         },
@@ -257,14 +257,14 @@
           "id": "five_hour",
           "kind": "session",
           "label": "Session (5h)",
-          "usedPercent": 0,
-          "remainingPercent": 100,
+          "usedPercent": 2,
+          "remainingPercent": 98,
           "windowDurationMins": 300,
-          "resetsAt": "2026-12-17T17:45:21Z"
+          "resetsAt": "2026-12-17T17:46:32Z"
         }
       ],
-      "nextResetAt": "2026-12-17T17:45:21Z",
-      "checkedAt": "2026-12-17T12:45:20.533Z",
+      "nextResetAt": "2026-12-17T17:46:32Z",
+      "checkedAt": "2026-12-17T12:47:20.663Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -2550,6 +2550,20 @@
     },
     "threads": [
       {
+        "threadId": "mcp:launch:cb26fb064c157d2d0c3a447fef95ba0afaba2900d68d89e948715f99d7618ec9",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:launch:cb26fb064c157d2d0c3a447fef95ba0afaba2900d68d89e948715f99d7618ec9",
+        "projectTitle": "World",
+        "title": "W-014 cleanup stale worktrees – Neon builder",
+        "providerInstanceId": "antigravity",
+        "model": "gemini-4-neon",
+        "status": "running",
+        "runCount": 1,
+        "branch": "chore/w014-worktree-cleanup",
+        "worktreePath": "isolated",
+        "isSubagent": false,
+        "updatedAt": "2026-12-17T12:47:42.844Z"
+      },
+      {
         "threadId": "956fdb4d-9b8a-47ba-ae8e-7d67a835f85a",
         "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/956fdb4d-9b8a-47ba-ae8e-7d67a835f85a",
         "projectTitle": "No project",
@@ -2604,20 +2618,6 @@
         "worktreePath": "isolated",
         "isSubagent": false,
         "updatedAt": "2026-12-17T00:09:22.283Z"
-      },
-      {
-        "threadId": "mcp:launch:cb26fb064c157d2d0c3a447fef95ba0afaba2900d68d89e948715f99d7618ec9",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:launch:cb26fb064c157d2d0c3a447fef95ba0afaba2900d68d89e948715f99d7618ec9",
-        "projectTitle": "World",
-        "title": "W-014 cleanup stale worktrees – Neon builder",
-        "providerInstanceId": "antigravity",
-        "model": "gemini-4-neon",
-        "status": "running",
-        "runCount": 1,
-        "branch": "chore/w014-worktree-cleanup",
-        "worktreePath": "isolated",
-        "isSubagent": false,
-        "updatedAt": "2026-12-16T19:11:35.219Z"
       },
       {
         "threadId": "mcp:launch:bf3b353b09451e746b76052dd2baf2d48b438149cebde4f214bb4cf1ebd52eda",
@@ -2938,189 +2938,89 @@
         "path": "main checkout"
       },
       {
-        "branch": "docs/playback-ages",
-        "head": "7a942dd",
-        "path": "worktree #1"
-      },
-      {
-        "branch": "test/w077-milestoneless-360",
-        "head": "7ee469d",
-        "path": "worktree #2"
-      },
-      {
-        "branch": "test/data-integrity",
-        "head": "0a0177b",
-        "path": "worktree #3"
-      },
-      {
-        "branch": "docs/roadmap-refresh",
-        "head": "bb4d8b3",
-        "path": "worktree #4"
-      },
-      {
-        "branch": "test/gap-fill",
-        "head": "bd7746c",
-        "path": "worktree #5"
-      },
-      {
-        "branch": "fix/landmark-click-keeps-place",
-        "head": "086d29a",
-        "path": "worktree #6"
-      },
-      {
         "branch": "data/landmark-dates",
         "head": "567f863",
-        "path": "worktree #7"
-      },
-      {
-        "branch": "world-import",
-        "head": "7527654",
-        "path": "worktree #8"
-      },
-      {
-        "branch": "fix/loire-geometry",
-        "head": "9658c0a",
-        "path": "worktree #9"
+        "path": "worktree #1"
       },
       {
         "branch": "milestone-1-detail-view",
         "head": "a9da6fb",
-        "path": "worktree #10"
+        "path": "worktree #2"
       },
       {
         "branch": "",
         "head": "599e147",
-        "path": "worktree #11"
-      },
-      {
-        "branch": "fix/touch-preview-persist",
-        "head": "3a48a47",
-        "path": "worktree #12"
-      },
-      {
-        "branch": "fix/preview-layer-toggle",
-        "head": "d848941",
-        "path": "worktree #13"
-      },
-      {
-        "branch": "docs/pr-template",
-        "head": "532297f",
-        "path": "worktree #14"
+        "path": "worktree #3"
       },
       {
         "branch": "test/smoke-ci",
         "head": "41f3f8b",
-        "path": "worktree #15"
-      },
-      {
-        "branch": "test/smoke-extended",
-        "head": "7441dfc",
-        "path": "worktree #16"
-      },
-      {
-        "branch": "fix/chronology-sources",
-        "head": "0b93a15",
-        "path": "worktree #17"
-      },
-      {
-        "branch": "docs/test-plan",
-        "head": "6edeb34",
-        "path": "worktree #18"
-      },
-      {
-        "branch": "test/unit-core",
-        "head": "dfe6e97",
-        "path": "worktree #19"
-      },
-      {
-        "branch": "fix/w076-reduced-motion-outline",
-        "head": "71af551",
-        "path": "worktree #20"
+        "path": "worktree #4"
       },
       {
         "branch": "feat/w078-ages-data",
         "head": "c807479",
-        "path": "worktree #21"
-      },
-      {
-        "branch": "",
-        "head": "8b4ab0b",
-        "path": "worktree #22"
+        "path": "worktree #5"
       },
       {
         "branch": "chore/w014-worktree-cleanup",
         "head": "7a00c8e",
-        "path": "worktree #23"
-      },
-      {
-        "branch": "ops-desktop-widget",
-        "head": "595b436",
-        "path": "worktree #24"
+        "path": "worktree #6"
       },
       {
         "branch": "ops-widget-expanded-view",
         "head": "8b4ab0b",
-        "path": "worktree #25"
+        "path": "worktree #7"
       },
       {
         "branch": "research/w043-civilization-gaps",
         "head": "25621e8",
-        "path": "worktree #26"
+        "path": "worktree #8"
       },
       {
         "branch": "feat/w020-world-playback-range",
         "head": "44116ee",
-        "path": "worktree #27"
+        "path": "worktree #9"
       },
       {
         "branch": "t3/merge-w078-ages-pr26",
         "head": "7a00c8e",
-        "path": "worktree #28"
+        "path": "worktree #10"
       },
       {
         "branch": "t3/re-review-w078-ages",
         "head": "c807479",
-        "path": "worktree #29"
-      },
-      {
-        "branch": "t3/review-reduced-motion-outline",
-        "head": "71af551",
-        "path": "worktree #30"
+        "path": "worktree #11"
       },
       {
         "branch": "t3/merge-world-playback-range",
         "head": "7a00c8e",
-        "path": "worktree #31"
+        "path": "worktree #12"
       },
       {
         "branch": "feat/w-089-local-heavy-jobs-panel",
         "head": "7a00c8e",
-        "path": "worktree #32"
+        "path": "worktree #13"
       },
       {
         "branch": "t3/daily-orchestration-research",
         "head": "35ff86f",
-        "path": "worktree #33"
-      },
-      {
-        "branch": "t3/review-w076-motion-outline",
-        "head": "71af551",
-        "path": "worktree #34"
+        "path": "worktree #14"
       },
       {
         "branch": "t3/c1870012",
         "head": "44116ee",
-        "path": "worktree #35"
+        "path": "worktree #15"
       },
       {
         "branch": "t3/review-world-playback-range",
         "head": "44116ee",
-        "path": "worktree #36"
+        "path": "worktree #16"
       }
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-17T12:43:50.856Z",
+      "fetchedAt": "2026-12-17T12:45:50.912Z",
       "commits": [
         {
           "shortSha": "00309ce",
