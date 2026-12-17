@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-16T23:05:03.177Z",
+  "generatedAt": "2026-12-17T00:01:03.855Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-16T23:03:05.065Z",
+      "lastPublishedAt": "2026-12-16T23:05:04.982Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 8.4,
+    "cpuAvgPercent": 12,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 2252,
+    "availableMemoryMb": 2024,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-16T23:05:01.327Z",
+    "sampledAt": "2026-12-17T00:01:02.731Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-16T23:03:00.510Z",
-    "lastTickAt": "2026-12-16T23:05:01.920Z",
-    "ticks": 5,
+    "lastTickAt": "2026-12-17T00:01:02.851Z",
+    "ticks": 117,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-16T23:05:04.983Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-16T23:03:05.066Z",
         "level": "info",
@@ -136,12 +142,6 @@
       },
       {
         "at": "2026-12-16T19:05:00.494Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
-      },
-      {
-        "at": "2026-12-16T19:02:59.048Z",
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
@@ -242,7 +242,7 @@
       "health": "ready",
       "maxUsedPercent": 54,
       "headroomPercent": 46,
-      "activeRunCount": 1,
+      "activeRunCount": 2,
       "windows": [
         {
           "id": "weekly",
@@ -264,7 +264,7 @@
         }
       ],
       "nextResetAt": "2026-12-17T00:06:47Z",
-      "checkedAt": "2026-12-16T23:04:03.561Z",
+      "checkedAt": "2026-12-17T00:00:04.411Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -2550,6 +2550,20 @@
     },
     "threads": [
       {
+        "threadId": "mcp:launch:98507e11a73f54c814da33a0c54741739af9e969862c14bb170f47793c8e338b",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:launch:98507e11a73f54c814da33a0c54741739af9e969862c14bb170f47793c8e338b",
+        "projectTitle": "World",
+        "title": "W-043 research brief: civilization profile gaps – Neon builder",
+        "providerInstanceId": "antigravity",
+        "model": "gemini-4-neon",
+        "status": "running",
+        "runCount": 1,
+        "branch": "research/w043-civilization-gaps",
+        "worktreePath": "isolated",
+        "isSubagent": false,
+        "updatedAt": "2026-12-17T00:00:58.309Z"
+      },
+      {
         "threadId": "mcp:launch:cb26fb064c157d2d0c3a447fef95ba0afaba2900d68d89e948715f99d7618ec9",
         "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:launch:cb26fb064c157d2d0c3a447fef95ba0afaba2900d68d89e948715f99d7618ec9",
         "projectTitle": "World",
@@ -2814,20 +2828,6 @@
         "worktreePath": "isolated",
         "isSubagent": false,
         "updatedAt": "2026-12-14T13:28:40.218Z"
-      },
-      {
-        "threadId": "mcp:5011f1aa-cbf7-4eb3-89b9-c1ee8ee39553",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:5011f1aa-cbf7-4eb3-89b9-c1ee8ee39553",
-        "projectTitle": "World",
-        "title": "Review widget backlog + double-click fix (Codex read-only)",
-        "providerInstanceId": "codex",
-        "model": "gpt-6.2-sol",
-        "status": "completed",
-        "runCount": 4,
-        "branch": "ops/widget-backlog",
-        "worktreePath": "isolated",
-        "isSubagent": false,
-        "updatedAt": "2026-12-14T13:27:36.937Z"
       }
     ],
     "scheduledTasks": [
@@ -3058,59 +3058,64 @@
         "path": "worktree #24"
       },
       {
+        "branch": "research/w043-civilization-gaps",
+        "head": "7a00c8e",
+        "path": "worktree #25"
+      },
+      {
         "branch": "feat/w020-world-playback-range",
         "head": "44116ee",
-        "path": "worktree #25"
+        "path": "worktree #26"
       },
       {
         "branch": "t3/merge-w078-ages-pr26",
         "head": "7a00c8e",
-        "path": "worktree #26"
+        "path": "worktree #27"
       },
       {
         "branch": "t3/re-review-w078-ages",
         "head": "c807479",
-        "path": "worktree #27"
+        "path": "worktree #28"
       },
       {
         "branch": "t3/review-reduced-motion-outline",
         "head": "71af551",
-        "path": "worktree #28"
+        "path": "worktree #29"
       },
       {
         "branch": "t3/merge-world-playback-range",
         "head": "7a00c8e",
-        "path": "worktree #29"
+        "path": "worktree #30"
       },
       {
         "branch": "feat/w-089-local-heavy-jobs-panel",
         "head": "7a00c8e",
-        "path": "worktree #30"
+        "path": "worktree #31"
       },
       {
         "branch": "t3/daily-orchestration-research",
         "head": "35ff86f",
-        "path": "worktree #31"
+        "path": "worktree #32"
       },
       {
         "branch": "t3/review-w076-motion-outline",
         "head": "71af551",
-        "path": "worktree #32"
+        "path": "worktree #33"
       },
       {
         "branch": "t3/c1870012",
         "head": "44116ee",
-        "path": "worktree #33"
+        "path": "worktree #34"
       },
       {
         "branch": "t3/review-world-playback-range",
         "head": "44116ee",
-        "path": "worktree #34"
+        "path": "worktree #35"
       }
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-16T23:03:02.527Z",
+      "fetchedAt": "2026-12-16T23:59:04.747Z",
       "commits": [
         {
           "shortSha": "7a00c8e",
