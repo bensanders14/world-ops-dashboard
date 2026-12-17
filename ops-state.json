@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-17T19:55:28.064Z",
+  "generatedAt": "2026-12-17T19:57:28.278Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-17T19:53:29.674Z",
+      "lastPublishedAt": "2026-12-17T19:55:29.864Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 7.6,
+    "cpuAvgPercent": 7.5,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 4514,
+    "availableMemoryMb": 4469,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-17T19:55:26.402Z",
+    "sampledAt": "2026-12-17T19:57:26.609Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-17T19:03:24.008Z",
-    "lastTickAt": "2026-12-17T19:55:26.860Z",
-    "ticks": 105,
+    "lastTickAt": "2026-12-17T19:57:26.887Z",
+    "ticks": 109,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-17T19:55:29.866Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-17T19:53:29.679Z",
         "level": "info",
@@ -136,12 +142,6 @@
       },
       {
         "at": "2026-12-17T19:21:29.436Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
-      },
-      {
-        "at": "2026-12-17T19:19:29.323Z",
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
@@ -264,7 +264,7 @@
         }
       ],
       "nextResetAt": "2026-12-17T22:46:32Z",
-      "checkedAt": "2026-12-17T19:54:28.676Z",
+      "checkedAt": "2026-12-17T19:56:28.604Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -2551,6 +2551,62 @@
     },
     "threads": [
       {
+        "threadId": "mcp:launch:d38817c3671c409d89142561a836a975de3b4d2b199718c8fbe872793541df32",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:launch:d38817c3671c409d89142561a836a975de3b4d2b199718c8fbe872793541df32",
+        "projectTitle": "World",
+        "title": "W-069 Opus reviewer (read-only): docs refresh",
+        "providerInstanceId": "claudeAgent",
+        "model": "claude-opus-5-5",
+        "status": "idle",
+        "runCount": 0,
+        "branch": "docs/roadmap-refresh",
+        "worktreePath": "isolated",
+        "isSubagent": false,
+        "updatedAt": "2026-12-17T19:56:14.973Z"
+      },
+      {
+        "threadId": "mcp:launch:03d6498d8ca87f94b40da53e650d3894d6db3aab35ad577babf635d2f5a05193",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:launch:03d6498d8ca87f94b40da53e650d3894d6db3aab35ad577babf635d2f5a05193",
+        "projectTitle": "World",
+        "title": "W-074 review: touch preview persists (Codex)",
+        "providerInstanceId": "codex",
+        "model": "gpt-6.2-sol",
+        "status": "idle",
+        "runCount": 0,
+        "branch": "fix/touch-preview-persist",
+        "worktreePath": "isolated",
+        "isSubagent": false,
+        "updatedAt": "2026-12-17T19:56:14.970Z"
+      },
+      {
+        "threadId": "mcp:launch:42ff6bb3e4bdc3ebc790444baeb7553c2467100e74d9b3124effd1723e6aef82",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:launch:42ff6bb3e4bdc3ebc790444baeb7553c2467100e74d9b3124effd1723e6aef82",
+        "projectTitle": "World",
+        "title": "W-069 Neon builder: roadmap/docs refresh",
+        "providerInstanceId": "antigravity",
+        "model": "gemini-4-neon",
+        "status": "idle",
+        "runCount": 0,
+        "branch": "docs/roadmap-refresh",
+        "worktreePath": "isolated",
+        "isSubagent": false,
+        "updatedAt": "2026-12-17T19:56:14.963Z"
+      },
+      {
+        "threadId": "mcp:launch:0954ac056748878e03fb35c5a9769d744b7246ed98ce919ffb4e86af63e7de89",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:launch:0954ac056748878e03fb35c5a9769d744b7246ed98ce919ffb4e86af63e7de89",
+        "projectTitle": "World",
+        "title": "W-074 touch preview persists across layer loads (Neon build)",
+        "providerInstanceId": "antigravity",
+        "model": "gemini-4-neon",
+        "status": "idle",
+        "runCount": 0,
+        "branch": "fix/touch-preview-persist",
+        "worktreePath": "isolated",
+        "isSubagent": false,
+        "updatedAt": "2026-12-17T19:56:14.962Z"
+      },
+      {
         "threadId": "mcp:launch:0efe550672e7fa44775a2623157ad05b9544fd13b98b84784b83c881f40448d3",
         "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:launch:0efe550672e7fa44775a2623157ad05b9544fd13b98b84784b83c881f40448d3",
         "projectTitle": "World",
@@ -2773,62 +2829,6 @@
         "worktreePath": "isolated",
         "isSubagent": false,
         "updatedAt": "2026-12-17T19:20:03.799Z"
-      },
-      {
-        "threadId": "mcp:launch:10a8b3fe891146c6f35576ecd53c068948db7e0cdf0d061bf423c45b35299ebd",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:launch:10a8b3fe891146c6f35576ecd53c068948db7e0cdf0d061bf423c45b35299ebd",
-        "projectTitle": "World",
-        "title": "W-078 Ages data: src/atlas/ages.ts (Neon builder)",
-        "providerInstanceId": "antigravity",
-        "model": "gemini-4-neon",
-        "status": "idle",
-        "runCount": 0,
-        "branch": "feat/w078-ages-data",
-        "worktreePath": "isolated",
-        "isSubagent": false,
-        "updatedAt": "2026-12-17T19:18:23.043Z"
-      },
-      {
-        "threadId": "mcp:launch:cb26fb064c157d2d0c3a447fef95ba0afaba2900d68d89e948715f99d7618ec9",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:launch:cb26fb064c157d2d0c3a447fef95ba0afaba2900d68d89e948715f99d7618ec9",
-        "projectTitle": "World",
-        "title": "W-014 cleanup stale worktrees – Neon builder",
-        "providerInstanceId": "antigravity",
-        "model": "gemini-4-neon",
-        "status": "idle",
-        "runCount": 0,
-        "branch": "chore/w014-worktree-cleanup",
-        "worktreePath": "isolated",
-        "isSubagent": false,
-        "updatedAt": "2026-12-17T19:16:09.602Z"
-      },
-      {
-        "threadId": "mcp:9902e76a-64b9-4533-9da0-cc084c721f57",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:9902e76a-64b9-4533-9da0-cc084c721f57",
-        "projectTitle": "World",
-        "title": "W-076 reduced-motion outline 0.32 + backlog W-088 id fix – Codex builder",
-        "providerInstanceId": "codex",
-        "model": "gpt-6.2-sol",
-        "status": "idle",
-        "runCount": 0,
-        "branch": "fix/w076-reduced-motion-outline",
-        "worktreePath": "isolated",
-        "isSubagent": false,
-        "updatedAt": "2026-12-17T19:15:02.234Z"
-      },
-      {
-        "threadId": "mcp:launch:5645d08a981939d6c9dca6d71abbb5db77f200c79172c7a0e76dda2eb72c38ea",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:launch:5645d08a981939d6c9dca6d71abbb5db77f200c79172c7a0e76dda2eb72c38ea",
-        "projectTitle": "World",
-        "title": "W-065 panel review – Astra reviewer (PR #24)",
-        "providerInstanceId": "codex",
-        "model": "gpt-6.3-astra",
-        "status": "idle",
-        "runCount": 0,
-        "branch": "fix/landmark-click-keeps-place",
-        "worktreePath": "isolated",
-        "isSubagent": false,
-        "updatedAt": "2026-12-17T19:13:00.848Z"
       }
     ],
     "scheduledTasks": [
@@ -3261,7 +3261,7 @@
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-17T19:53:28.751Z",
+      "fetchedAt": "2026-12-17T19:55:28.879Z",
       "commits": [
         {
           "shortSha": "00309ce",
