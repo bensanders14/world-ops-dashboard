@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-17T14:17:51.599Z",
+  "generatedAt": "2026-12-17T14:19:51.973Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-17T14:15:53.589Z",
+      "lastPublishedAt": "2026-12-17T14:17:53.501Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 9,
+    "cpuAvgPercent": 41.6,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 3000,
+    "availableMemoryMb": 1668,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-17T14:17:47.579Z",
+    "sampledAt": "2026-12-17T14:19:47.787Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-17T14:03:18.858Z",
-    "lastTickAt": "2026-12-17T14:17:50.461Z",
-    "ticks": 30,
+    "lastTickAt": "2026-12-17T14:19:50.515Z",
+    "ticks": 34,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-17T14:17:53.505Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-17T14:15:53.591Z",
         "level": "info",
@@ -136,12 +142,6 @@
       },
       {
         "at": "2026-12-17T13:51:21.872Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
-      },
-      {
-        "at": "2026-12-17T13:49:22.843Z",
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
@@ -242,7 +242,7 @@
       "health": "ready",
       "maxUsedPercent": 74,
       "headroomPercent": 26,
-      "activeRunCount": 0,
+      "activeRunCount": 1,
       "windows": [
         {
           "id": "weekly",
@@ -257,14 +257,14 @@
           "id": "five_hour",
           "kind": "session",
           "label": "Session (5h)",
-          "usedPercent": 66,
-          "remainingPercent": 34,
+          "usedPercent": 67,
+          "remainingPercent": 33,
           "windowDurationMins": 300,
           "resetsAt": "2026-12-17T17:46:32Z"
         }
       ],
       "nextResetAt": "2026-12-17T17:46:32Z",
-      "checkedAt": "2026-12-17T14:17:22.212Z",
+      "checkedAt": "2026-12-17T14:19:22.202Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -752,9 +752,9 @@
         "reason": "fallback"
       },
       "ui_frontend": {
-        "provider": "antigravity",
-        "model": "gemini-4-neon",
-        "reason": "spread: leader busy, idle model within 12 pts"
+        "provider": "claudeAgent",
+        "model": "claude-opus-5-5",
+        "reason": "fallback"
       },
       "data_research": {
         "provider": "antigravity",
@@ -2551,6 +2551,34 @@
     },
     "threads": [
       {
+        "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A25a63678-7474-4977-9f52-82913319a3b0",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A25a63678-7474-4977-9f52-82913319a3b0",
+        "projectTitle": "World",
+        "title": "W-040 distinguish successive Uruk rulers",
+        "providerInstanceId": "antigravity",
+        "model": "gemini-4-neon",
+        "status": "running",
+        "runCount": 3,
+        "branch": "t3/sumer-succession-order",
+        "worktreePath": "isolated",
+        "isSubagent": true,
+        "updatedAt": "2026-12-17T14:19:44.029Z"
+      },
+      {
+        "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A8f2ab4ec-aec9-4fef-a690-253a72ee075a",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A8f2ab4ec-aec9-4fef-a690-253a72ee075a",
+        "projectTitle": "World",
+        "title": "W-081 playback settings panel",
+        "providerInstanceId": "claudeAgent",
+        "model": "claude-opus-5-5",
+        "status": "running",
+        "runCount": 1,
+        "branch": "t3/responsive-settings-panel",
+        "worktreePath": "isolated",
+        "isSubagent": true,
+        "updatedAt": "2026-12-17T14:19:07.432Z"
+      },
+      {
         "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A8f0c0ada-5334-4508-a65f-95125ac51c30",
         "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A8f0c0ada-5334-4508-a65f-95125ac51c30",
         "projectTitle": "World",
@@ -2577,34 +2605,6 @@
         "worktreePath": "isolated",
         "isSubagent": false,
         "updatedAt": "2026-12-17T14:16:43.158Z"
-      },
-      {
-        "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A8f2ab4ec-aec9-4fef-a690-253a72ee075a",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A8f2ab4ec-aec9-4fef-a690-253a72ee075a",
-        "projectTitle": "World",
-        "title": "W-081 playback settings panel",
-        "providerInstanceId": "claudeAgent",
-        "model": "claude-opus-5-5",
-        "status": "running",
-        "runCount": 1,
-        "branch": "t3/responsive-settings-panel",
-        "worktreePath": "isolated",
-        "isSubagent": true,
-        "updatedAt": "2026-12-17T14:16:38.326Z"
-      },
-      {
-        "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A25a63678-7474-4977-9f52-82913319a3b0",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A25a63678-7474-4977-9f52-82913319a3b0",
-        "projectTitle": "World",
-        "title": "W-040 distinguish successive Uruk rulers",
-        "providerInstanceId": "antigravity",
-        "model": "gemini-4-neon",
-        "status": "completed",
-        "runCount": 2,
-        "branch": "t3/sumer-succession-order",
-        "worktreePath": "isolated",
-        "isSubagent": true,
-        "updatedAt": "2026-12-17T14:16:10.250Z"
       },
       {
         "threadId": "thread:subagent:631cf73dbe1af3d9",
@@ -3106,7 +3106,7 @@
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-17T14:15:52.583Z",
+      "fetchedAt": "2026-12-17T14:17:52.344Z",
       "commits": [
         {
           "shortSha": "00309ce",
