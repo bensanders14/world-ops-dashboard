@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-17T19:13:27.535Z",
+  "generatedAt": "2026-12-17T19:15:27.579Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-17T19:11:29.160Z",
+      "lastPublishedAt": "2026-12-17T19:13:29.360Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 10.2,
+    "cpuAvgPercent": 8.1,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 4084,
+    "availableMemoryMb": 4164,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-17T19:13:25.957Z",
+    "sampledAt": "2026-12-17T19:15:26.148Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-17T19:03:24.008Z",
-    "lastTickAt": "2026-12-17T19:13:26.194Z",
-    "ticks": 21,
+    "lastTickAt": "2026-12-17T19:15:26.229Z",
+    "ticks": 25,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-17T19:13:29.360Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-17T19:11:29.163Z",
         "level": "info",
@@ -139,12 +145,6 @@
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
-      },
-      {
-        "at": "2026-12-17T18:33:29.204Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
       }
     ]
   },
@@ -200,7 +200,7 @@
       "health": "ready",
       "maxUsedPercent": 49,
       "headroomPercent": 51,
-      "activeRunCount": 1,
+      "activeRunCount": 0,
       "windows": [
         {
           "id": "five_hour",
@@ -264,7 +264,7 @@
         }
       ],
       "nextResetAt": "2026-12-17T22:46:32Z",
-      "checkedAt": "2026-12-17T19:12:27.871Z",
+      "checkedAt": "2026-12-17T19:14:28.086Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -752,9 +752,9 @@
         "reason": "fallback"
       },
       "ui_frontend": {
-        "provider": "antigravity",
-        "model": "gemini-4-neon",
-        "reason": "spread: leader busy, idle model within 12 pts"
+        "provider": "claudeAgent",
+        "model": "claude-opus-5-5",
+        "reason": "fallback"
       },
       "data_research": {
         "provider": "antigravity",
@@ -962,7 +962,7 @@
     }
   },
   "backlog": {
-    "updatedAt": "2026-12-17T12:49:02.292Z",
+    "updatedAt": "2026-12-17T19:15:02.058Z",
     "items": [
       {
         "id": "W-001",
@@ -1132,10 +1132,10 @@
         "title": "Clean up stale worktrees and merged branches",
         "area": "infra",
         "milestone": "ops",
-        "status": "ready",
+        "status": "done",
         "priority": 4,
         "size": "S",
-        "owner": "Codex · gpt-6.2-sol",
+        "owner": "Neon · gemini-4-neon",
         "goal": "Remove leftovers so branches and worktrees on VENGEANCE match what is actually in flight.",
         "acceptance": [
           "Removed only after confirming no uncommitted work: old ops-desktop-widget worktree (PR #3 merged), World-testplan (PR #5 merged), World-lfs and the world-import branch (PR #1 merged)",
@@ -1144,8 +1144,8 @@
         ],
         "dependsOn": [],
         "links": [],
-        "notes": "Do not touch World-m1, World-smoke, World-landmarks or ops-widget-expanded-view until their PRs merge.",
-        "doneAt": null
+        "notes": "Completed on 2026-12-17 by Neon: removed 20 verified-clean stale worktrees (including World-lfs, World-testplan, ops-desktop-widget-f43bd02cb3f6572f, plus 17 other merged-PR worktrees) using git worktree remove (no --force) and deleted 19 merged local branches (including world-import) using git branch -d (no -D). Left World-m1, World-smoke, World-landmarks, ops-widget-expanded-view, main checkout, open PR #26/#27 worktrees, in-flight/scheduled worktrees (W-089 dirty worktree, W-043, daily orchestration research, this thread), and 3 local branches declined by git branch -d (ops-desktop-widget, t3/review-reduced-motion-outline, t3/review-w076-motion-outline). No remote branches deleted.",
+        "doneAt": "2026-12-17"
       },
       {
         "id": "W-043",
@@ -2551,18 +2551,46 @@
     },
     "threads": [
       {
+        "threadId": "mcp:launch:cb26fb064c157d2d0c3a447fef95ba0afaba2900d68d89e948715f99d7618ec9",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:launch:cb26fb064c157d2d0c3a447fef95ba0afaba2900d68d89e948715f99d7618ec9",
+        "projectTitle": "World",
+        "title": "W-014 cleanup stale worktrees – Neon builder",
+        "providerInstanceId": "antigravity",
+        "model": "gemini-4-neon",
+        "status": "idle",
+        "runCount": 0,
+        "branch": "chore/w014-worktree-cleanup",
+        "worktreePath": "isolated",
+        "isSubagent": false,
+        "updatedAt": "2026-12-17T19:15:17.140Z"
+      },
+      {
+        "threadId": "mcp:9902e76a-64b9-4533-9da0-cc084c721f57",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:9902e76a-64b9-4533-9da0-cc084c721f57",
+        "projectTitle": "World",
+        "title": "W-076 reduced-motion outline 0.32 + backlog W-088 id fix – Codex builder",
+        "providerInstanceId": "codex",
+        "model": "gpt-6.2-sol",
+        "status": "idle",
+        "runCount": 0,
+        "branch": "fix/w076-reduced-motion-outline",
+        "worktreePath": "isolated",
+        "isSubagent": false,
+        "updatedAt": "2026-12-17T19:15:02.234Z"
+      },
+      {
         "threadId": "956fdb4d-9b8a-47ba-ae8e-7d67a835f85a",
         "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/956fdb4d-9b8a-47ba-ae8e-7d67a835f85a",
         "projectTitle": "No project",
         "title": "Status of Both Apps",
         "providerInstanceId": "claudeAgent",
         "model": "claude-opus-5-5",
-        "status": "running",
+        "status": "completed",
         "runCount": 14,
         "branch": null,
         "worktreePath": "isolated",
         "isSubagent": false,
-        "updatedAt": "2026-12-17T19:13:22.992Z"
+        "updatedAt": "2026-12-17T19:13:26.699Z"
       },
       {
         "threadId": "mcp:launch:5645d08a981939d6c9dca6d71abbb5db77f200c79172c7a0e76dda2eb72c38ea",
@@ -2801,34 +2829,6 @@
         "worktreePath": "isolated",
         "isSubagent": true,
         "updatedAt": "2026-12-17T18:09:52.922Z"
-      },
-      {
-        "threadId": "thread:subagent:08819e975dc67c05",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:subagent:08819e975dc67c05",
-        "projectTitle": "World",
-        "title": "Find Dec 26 dissolution source",
-        "providerInstanceId": "claudeAgent",
-        "model": "claude-haiku-5-5",
-        "status": "idle",
-        "runCount": 0,
-        "branch": "t3/event-citation-fidelity",
-        "worktreePath": "isolated",
-        "isSubagent": true,
-        "updatedAt": "2026-12-17T18:08:52.866Z"
-      },
-      {
-        "threadId": "thread:subagent:c7b214a5ca14bbe9",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:subagent:c7b214a5ca14bbe9",
-        "projectTitle": "World",
-        "title": "Verify Soviet dissolution sources",
-        "providerInstanceId": "claudeAgent",
-        "model": "claude-haiku-5-5",
-        "status": "idle",
-        "runCount": 0,
-        "branch": "t3/event-citation-fidelity",
-        "worktreePath": "isolated",
-        "isSubagent": true,
-        "updatedAt": "2026-12-17T18:08:27.448Z"
       }
     ],
     "scheduledTasks": [
@@ -3256,7 +3256,7 @@
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-17T19:11:28.130Z",
+      "fetchedAt": "2026-12-17T19:13:28.239Z",
       "commits": [
         {
           "shortSha": "00309ce",
