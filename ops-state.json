@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-17T13:45:21.386Z",
+  "generatedAt": "2026-12-17T13:47:21.180Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-17T13:43:22.840Z",
+      "lastPublishedAt": "2026-12-17T13:45:23.094Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 47.5,
+    "cpuAvgPercent": 9.4,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 1807,
+    "availableMemoryMb": 3042,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-17T13:45:19.177Z",
+    "sampledAt": "2026-12-17T13:47:19.385Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-17T13:03:17.805Z",
-    "lastTickAt": "2026-12-17T13:45:19.917Z",
-    "ticks": 85,
+    "lastTickAt": "2026-12-17T13:47:19.953Z",
+    "ticks": 89,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-17T13:45:23.095Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-17T13:43:22.841Z",
         "level": "info",
@@ -139,12 +145,6 @@
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
-      },
-      {
-        "at": "2026-12-17T13:15:22.456Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
       }
     ]
   },
@@ -156,16 +156,16 @@
       "enabled": true,
       "status": "ready",
       "health": "ready",
-      "maxUsedPercent": 55,
-      "headroomPercent": 45,
-      "activeRunCount": 0,
+      "maxUsedPercent": 60,
+      "headroomPercent": 40,
+      "activeRunCount": 1,
       "windows": [
         {
           "id": "primary",
           "kind": "session",
           "label": "Session",
-          "usedPercent": 55,
-          "remainingPercent": 45,
+          "usedPercent": 60,
+          "remainingPercent": 40,
           "windowDurationMins": 300,
           "resetsAt": "2026-12-17T17:25:57.000Z"
         },
@@ -173,14 +173,14 @@
           "id": "secondary",
           "kind": "weekly",
           "label": "Weekly",
-          "usedPercent": 52,
-          "remainingPercent": 48,
+          "usedPercent": 53,
+          "remainingPercent": 47,
           "windowDurationMins": 10080,
           "resetsAt": "2026-12-20T17:08:12.000Z"
         }
       ],
       "nextResetAt": "2026-12-17T17:25:57.000Z",
-      "checkedAt": "2026-12-17T13:38:08.706Z",
+      "checkedAt": "2026-12-17T13:47:00.791Z",
       "allowedModels": [
         "gpt-6.3-astra",
         "gpt-6.2-sol",
@@ -240,16 +240,16 @@
       "enabled": true,
       "status": "ready",
       "health": "ready",
-      "maxUsedPercent": 67,
-      "headroomPercent": 33,
+      "maxUsedPercent": 66,
+      "headroomPercent": 34,
       "activeRunCount": 2,
       "windows": [
         {
           "id": "weekly",
           "kind": "weekly",
           "label": "Weekly (7d)",
-          "usedPercent": 67,
-          "remainingPercent": 33,
+          "usedPercent": 66,
+          "remainingPercent": 34,
           "windowDurationMins": 10080,
           "resetsAt": "2026-12-20T18:58:45Z"
         },
@@ -257,14 +257,14 @@
           "id": "five_hour",
           "kind": "session",
           "label": "Session (5h)",
-          "usedPercent": 39,
-          "remainingPercent": 61,
+          "usedPercent": 38,
+          "remainingPercent": 62,
           "windowDurationMins": 300,
           "resetsAt": "2026-12-17T17:46:32Z"
         }
       ],
       "nextResetAt": "2026-12-17T17:46:32Z",
-      "checkedAt": "2026-12-17T13:44:21.500Z",
+      "checkedAt": "2026-12-17T13:46:21.523Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -332,7 +332,7 @@
       "options": {
         "reasoningEffort": "medium"
       },
-      "headroomPercent": 45,
+      "headroomPercent": 40,
       "routing": {
         "category": "planning",
         "mode": "consensus",
@@ -346,7 +346,7 @@
       "options": {
         "reasoningEffort": "medium"
       },
-      "headroomPercent": 45,
+      "headroomPercent": 40,
       "routing": {
         "category": "feature_build",
         "mode": "single",
@@ -360,7 +360,7 @@
       "options": {
         "reasoningEffort": "medium"
       },
-      "headroomPercent": 45,
+      "headroomPercent": 40,
       "routing": {
         "category": "small_fix",
         "mode": "single",
@@ -374,7 +374,7 @@
       "options": {
         "reasoningEffort": "medium"
       },
-      "headroomPercent": 45,
+      "headroomPercent": 40,
       "routing": {
         "category": "data_research",
         "mode": "single",
@@ -388,7 +388,7 @@
       "options": {
         "reasoningEffort": "medium"
       },
-      "headroomPercent": 45,
+      "headroomPercent": 40,
       "routing": {
         "category": "review_audit",
         "mode": "consensus",
@@ -2551,6 +2551,20 @@
     },
     "threads": [
       {
+        "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Af9aac546-52bb-42e9-9510-ec3d577330fb",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Af9aac546-52bb-42e9-9510-ec3d577330fb",
+        "projectTitle": "World",
+        "title": "W-089 close path leaks and refresh queue snapshots",
+        "providerInstanceId": "claudeAgent",
+        "model": "claude-opus-5-5",
+        "status": "running",
+        "runCount": 1,
+        "branch": "t3/sanitize-localq-publication",
+        "worktreePath": "isolated",
+        "isSubagent": true,
+        "updatedAt": "2026-12-17T13:47:19.767Z"
+      },
+      {
         "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A8b7fbaef-d586-4334-9ef2-ac4ed3631632",
         "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A8b7fbaef-d586-4334-9ef2-ac4ed3631632",
         "projectTitle": "World",
@@ -2562,7 +2576,35 @@
         "branch": "t3/w040-evidence-findings",
         "worktreePath": "isolated",
         "isSubagent": true,
-        "updatedAt": "2026-12-17T13:45:18.631Z"
+        "updatedAt": "2026-12-17T13:47:19.391Z"
+      },
+      {
+        "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Adaf41b44-f02e-4cf0-915f-9d75bf937a09",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Adaf41b44-f02e-4cf0-915f-9d75bf937a09",
+        "projectTitle": "World",
+        "title": "W-025 rewind and W-080 readout recheck",
+        "providerInstanceId": "codex",
+        "model": "gpt-6.3-astra",
+        "status": "running",
+        "runCount": 1,
+        "branch": "t3/dispatch-approved-backlog-work",
+        "worktreePath": "isolated",
+        "isSubagent": true,
+        "updatedAt": "2026-12-17T13:47:19.012Z"
+      },
+      {
+        "threadId": "thread:project:3d54654f-60f3-4e91-aaea-c81da87b18b6:974f50f6-b8e7-4458-b1a0-3724ab26a280",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:project:3d54654f-60f3-4e91-aaea-c81da87b18b6:974f50f6-b8e7-4458-b1a0-3724ab26a280",
+        "projectTitle": "World",
+        "title": "World and Benvestment backlog dispatch",
+        "providerInstanceId": "codex",
+        "model": "gpt-6.3-astra",
+        "status": "completed",
+        "runCount": 15,
+        "branch": "t3/dispatch-approved-backlog-work",
+        "worktreePath": "isolated",
+        "isSubagent": false,
+        "updatedAt": "2026-12-17T13:46:46.884Z"
       },
       {
         "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A93c59860-647b-44b5-b8e5-26876dae8c1d",
@@ -2571,12 +2613,12 @@
         "title": "W-025 step back and preserve milestone readouts",
         "providerInstanceId": "claudeAgent",
         "model": "claude-opus-5-5",
-        "status": "running",
+        "status": "completed",
         "runCount": 1,
         "branch": "t3/step-back-playback-fixes",
         "worktreePath": "isolated",
         "isSubagent": true,
-        "updatedAt": "2026-12-17T13:43:15.486Z"
+        "updatedAt": "2026-12-17T13:45:56.571Z"
       },
       {
         "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A5314a106-6428-47e0-848d-19c164075086",
@@ -2591,20 +2633,6 @@
         "worktreePath": "isolated",
         "isSubagent": true,
         "updatedAt": "2026-12-17T13:38:28.884Z"
-      },
-      {
-        "threadId": "thread:project:3d54654f-60f3-4e91-aaea-c81da87b18b6:974f50f6-b8e7-4458-b1a0-3724ab26a280",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:project:3d54654f-60f3-4e91-aaea-c81da87b18b6:974f50f6-b8e7-4458-b1a0-3724ab26a280",
-        "projectTitle": "World",
-        "title": "World and Benvestment backlog dispatch",
-        "providerInstanceId": "codex",
-        "model": "gpt-6.3-astra",
-        "status": "completed",
-        "runCount": 14,
-        "branch": "t3/dispatch-approved-backlog-work",
-        "worktreePath": "isolated",
-        "isSubagent": false,
-        "updatedAt": "2026-12-17T13:38:12.915Z"
       },
       {
         "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A0988c078-f116-4008-9456-4350a8c0a0f2",
@@ -2801,34 +2829,6 @@
         "worktreePath": "isolated",
         "isSubagent": true,
         "updatedAt": "2026-12-17T13:06:26.313Z"
-      },
-      {
-        "threadId": "thread:project:3d54654f-60f3-4e91-aaea-c81da87b18b6:77a3749b-3cf2-4278-92ee-dad52499c8e3",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:project:3d54654f-60f3-4e91-aaea-c81da87b18b6:77a3749b-3cf2-4278-92ee-dad52499c8e3",
-        "projectTitle": "World",
-        "title": "World — daily agent orchestration research",
-        "providerInstanceId": "codex",
-        "model": "gpt-6.3-astra",
-        "status": "completed",
-        "runCount": 4,
-        "branch": "t3/daily-orchestration-research",
-        "worktreePath": "isolated",
-        "isSubagent": false,
-        "updatedAt": "2026-12-17T13:01:27.404Z"
-      },
-      {
-        "threadId": "thread:delegated-task:command%3Amcp%3A6789dbf8-421d-45de-87b4-28e152c12305%3Adelegate-task%3Ade3cb95e-5bc9-46b6-9257-863f0d0e15e2",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:delegated-task:command%3Amcp%3A6789dbf8-421d-45de-87b4-28e152c12305%3Adelegate-task%3Ade3cb95e-5bc9-46b6-9257-863f0d0e15e2",
-        "projectTitle": "No project",
-        "title": "World W-079 · Implement saved playback settings and tests",
-        "providerInstanceId": "claudeAgent",
-        "model": "claude-opus-5-5",
-        "status": "completed",
-        "runCount": 1,
-        "branch": null,
-        "worktreePath": "isolated",
-        "isSubagent": true,
-        "updatedAt": "2026-12-17T12:57:25.256Z"
       }
     ],
     "scheduledTasks": [
@@ -3015,7 +3015,7 @@
       },
       {
         "branch": "t3/step-back-playback-fixes",
-        "head": "2c833ae",
+        "head": "62aca95",
         "path": "worktree #14"
       },
       {
@@ -3029,59 +3029,64 @@
         "path": "worktree #16"
       },
       {
+        "branch": "t3/sanitize-localq-publication",
+        "head": "5c6ccdb",
+        "path": "worktree #17"
+      },
+      {
         "branch": "t3/enable-world-playback",
         "head": "9365f0c",
-        "path": "worktree #17"
+        "path": "worktree #18"
       },
       {
         "branch": "t3/sumerian-ruler-records",
         "head": "3c6d2fe",
-        "path": "worktree #18"
+        "path": "worktree #19"
       },
       {
         "branch": "t3/merge-world-playback-range",
         "head": "7a00c8e",
-        "path": "worktree #19"
+        "path": "worktree #20"
       },
       {
         "branch": "feat/w-089-local-heavy-jobs-panel",
         "head": "7a00c8e",
-        "path": "worktree #20"
+        "path": "worktree #21"
       },
       {
         "branch": "t3/daily-orchestration-research",
         "head": "35ff86f",
-        "path": "worktree #21"
+        "path": "worktree #22"
       },
       {
         "branch": "t3/no-selection-play-tick",
         "head": "a711d6c",
-        "path": "worktree #22"
+        "path": "worktree #23"
       },
       {
         "branch": "t3/bidirectional-world-stepping",
         "head": "c078f53",
-        "path": "worktree #23"
+        "path": "worktree #24"
       },
       {
         "branch": "t3/localq-status-review",
         "head": "5c6ccdb",
-        "path": "worktree #24"
+        "path": "worktree #25"
       },
       {
         "branch": "t3/c1870012",
         "head": "44116ee",
-        "path": "worktree #25"
+        "path": "worktree #26"
       },
       {
         "branch": "t3/review-world-playback-range",
         "head": "44116ee",
-        "path": "worktree #26"
+        "path": "worktree #27"
       }
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-17T13:43:21.926Z",
+      "fetchedAt": "2026-12-17T13:46:11.147Z",
       "commits": [
         {
           "shortSha": "00309ce",
