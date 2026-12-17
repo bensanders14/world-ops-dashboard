@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-17T20:43:34.015Z",
+  "generatedAt": "2026-12-17T20:45:34.843Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,31 +31,39 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-17T20:41:15.131Z",
+      "lastPublishedAt": "2026-12-17T20:43:35.565Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 62.5,
+    "cpuAvgPercent": 87,
     "cpuWindowSeconds": 46,
-    "availableMemoryMb": 4197,
+    "availableMemoryMb": 4001,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-17T20:43:32.995Z",
+    "sampledAt": "2026-12-17T20:45:28.842Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
-    "guardOk": true,
-    "guardReasons": []
+    "guardOk": false,
+    "guardReasons": [
+      "CPU 87% (avg over 46s) is at or above 80%"
+    ]
   },
   "watchdog": {
     "startedAt": "2026-12-17T20:03:31.014Z",
-    "lastTickAt": "2026-12-17T20:43:33.177Z",
-    "ticks": 81,
+    "lastTickAt": "2026-12-17T20:45:33.231Z",
+    "ticks": 85,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-17T20:43:35.566Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-17T20:41:15.133Z",
         "level": "info",
@@ -139,12 +147,6 @@
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
-      },
-      {
-        "at": "2026-12-17T20:11:36.206Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
       }
     ]
   },
@@ -156,16 +158,16 @@
       "enabled": true,
       "status": "ready",
       "health": "ready",
-      "maxUsedPercent": 82,
-      "headroomPercent": 18,
-      "activeRunCount": 1,
+      "maxUsedPercent": 83,
+      "headroomPercent": 17,
+      "activeRunCount": 0,
       "windows": [
         {
           "id": "primary",
           "kind": "session",
           "label": "Session",
-          "usedPercent": 82,
-          "remainingPercent": 18,
+          "usedPercent": 83,
+          "remainingPercent": 17,
           "windowDurationMins": 300,
           "resetsAt": "2026-12-18T00:32:03.000Z"
         },
@@ -180,7 +182,7 @@
         }
       ],
       "nextResetAt": "2026-12-18T00:32:03.000Z",
-      "checkedAt": "2026-12-17T20:43:18.025Z",
+      "checkedAt": "2026-12-17T20:43:39.493Z",
       "allowedModels": [
         "gpt-6.3-astra",
         "gpt-6.2-sol",
@@ -200,7 +202,7 @@
       "health": "ready",
       "maxUsedPercent": 49,
       "headroomPercent": 51,
-      "activeRunCount": 2,
+      "activeRunCount": 3,
       "windows": [
         {
           "id": "five_hour",
@@ -240,16 +242,16 @@
       "enabled": true,
       "status": "ready",
       "health": "warning",
-      "maxUsedPercent": 88,
-      "headroomPercent": 12,
+      "maxUsedPercent": 89,
+      "headroomPercent": 11,
       "activeRunCount": 0,
       "windows": [
         {
           "id": "weekly",
           "kind": "weekly",
           "label": "Weekly (7d)",
-          "usedPercent": 88,
-          "remainingPercent": 12,
+          "usedPercent": 89,
+          "remainingPercent": 11,
           "windowDurationMins": 10080,
           "resetsAt": "2026-12-20T18:58:45Z"
         },
@@ -257,14 +259,14 @@
           "id": "five_hour",
           "kind": "session",
           "label": "Session (5h)",
-          "usedPercent": 32,
-          "remainingPercent": 68,
+          "usedPercent": 33,
+          "remainingPercent": 67,
           "windowDurationMins": 300,
           "resetsAt": "2026-12-17T22:46:32Z"
         }
       ],
       "nextResetAt": "2026-12-17T22:46:32Z",
-      "checkedAt": "2026-12-17T20:42:34.957Z",
+      "checkedAt": "2026-12-17T20:44:36.045Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -332,7 +334,7 @@
       "options": {
         "reasoningEffort": "medium"
       },
-      "headroomPercent": 18,
+      "headroomPercent": 17,
       "routing": {
         "category": "planning",
         "mode": "consensus",
@@ -346,7 +348,7 @@
       "options": {
         "reasoningEffort": "medium"
       },
-      "headroomPercent": 18,
+      "headroomPercent": 17,
       "routing": {
         "category": "feature_build",
         "mode": "single",
@@ -360,7 +362,7 @@
       "options": {
         "reasoningEffort": "medium"
       },
-      "headroomPercent": 18,
+      "headroomPercent": 17,
       "routing": {
         "category": "small_fix",
         "mode": "single",
@@ -374,7 +376,7 @@
       "options": {
         "reasoningEffort": "medium"
       },
-      "headroomPercent": 18,
+      "headroomPercent": 17,
       "routing": {
         "category": "data_research",
         "mode": "single",
@@ -388,7 +390,7 @@
       "options": {
         "reasoningEffort": "medium"
       },
-      "headroomPercent": 18,
+      "headroomPercent": 17,
       "routing": {
         "category": "review_audit",
         "mode": "consensus",
@@ -1609,7 +1611,7 @@
         "links": [
           "https://github.com/bensanders14/World/blob/milestone-1-detail-view/ROADMAP.md"
         ],
-        "notes": "M2 finished (W-020 to W-029, W-078 to W-087 done) and W-034 decided, so M3 can start. Updated Dec 17, 2026 at Ben's request to refill the backlog. Assigned from f0cca95. Tests and build pending, then independent review. Opus feat/w030-globe-projection cede768 on f0cca95. 222 tests/build pass. Browser 93 passed, Khufu paused landmark failed then passed 3/3 isolated. Await Astra QA 1 when reviewer free. Hold preview until W-031 label fix and combined verification. Astra QA 1 on cede768 vs f0cca95, tests/build/Khufu and mobile pending.",
+        "notes": "M2 finished (W-020 to W-029, W-078 to W-087 done) and W-034 decided, so M3 can start. Updated Dec 17, 2026 at Ben's request to refill the backlog. Assigned from f0cca95. Tests and build pending, then independent review. Opus feat/w030-globe-projection cede768 on f0cca95. 222 tests/build pass. Browser 93 passed, Khufu paused landmark failed then passed 3/3 isolated. Await Astra QA 1 when reviewer free. Hold preview until W-031 label fix and combined verification. Astra QA 1 on cede768 vs f0cca95, tests/build/Khufu and mobile pending. Astra QA 1 hold. Projection passes 222/build but Memphis opened instead of Khufu 1/5. Opus fix on cede768 red/green, repeats, tests/build then QA 2. Coordinate with W-031 before export.",
         "doneAt": null
       },
       {
@@ -2548,7 +2550,7 @@
         "title": "Kassite Babylonia profile",
         "area": "data",
         "milestone": "data",
-        "status": "in_progress",
+        "status": "done",
         "priority": 2,
         "size": "L",
         "owner": "Neon · gemini-4-neon",
@@ -2563,7 +2565,7 @@
         "links": [
           "https://github.com/bensanders14/World/blob/docs/w043-review-corrections/docs/CIVILIZATION-GAPS-BRIEF.md"
         ],
-        "notes": "Added Dec 17, 2026 from the W-043 ranked shortlist. Assigned from f0cca95. Tests and build pending, then independent review. Neon research/w091-kassite-babylonia 89f7453 on f0cca95. Isolated 219 tests, Pages build (chunk warning), 4 Chromium desktop/mobile smoke pass. Opus QA 1 pending source and visual checks. Preview 2e80354 pushed, cached assets retained. Opus QA 1 approved 89f7453, 219 tests/build and desktop/emulated mobile pass. All 19 reigns confirmed. Pleiades bot check. Lead followup e94f299 corrected four minor accuracy notes, regression red/green and 8 playback tests pass. Combined build pending.",
+        "notes": "Added Dec 17, 2026 from the W-043 ranked shortlist. Assigned from f0cca95. Tests and build pending, then independent review. Neon research/w091-kassite-babylonia 89f7453 on f0cca95. Isolated 219 tests, Pages build (chunk warning), 4 Chromium desktop/mobile smoke pass. Opus QA 1 pending source and visual checks. Preview 2e80354 pushed, cached assets retained. Opus QA 1 approved 89f7453, 219 tests/build and desktop/emulated mobile pass. All 19 reigns confirmed. Pleiades bot check. Lead followup e94f299 corrected four minor accuracy notes, regression red/green and 8 playback tests pass. Combined build pending. Combined 220 tests, Pages build and 3 browser checks pass. Corrected profile live 96a323c.",
         "doneAt": null
       },
       {
@@ -2631,7 +2633,7 @@
         "links": [
           "https://github.com/bensanders14/World/blob/docs/w043-review-corrections/docs/CIVILIZATION-GAPS-BRIEF.md"
         ],
-        "notes": "Added Dec 17, 2026. Brief says Hittite and Indus profiles need their own tile builds. Astra base 03f6bad localq tiles, coverage tests/build then independent QA. Astra feature/w094-anatolia db4e3e8 on 03f6bad partial only. Plan margins pass, 216 tests/build pass, no archive or registration. Original pin 404. Retry first with C:/Repos/_ops/localq/localq.cmd and new region-only pin https://build.protomaps.com/20261216.pmtiles (206), validate schema, credits, biomes and rendering before accepting. Astra feat/w094-anatolia-finish retry from db4e3e8 localq new pin validation tests/build pending then QA. Astra feat/w094-anatolia-finish 71e0a44 on db4e3e8. 3440 tiles 7632756 bytes, six biomes. 216 tests/build desktop/emulated mobile smoke pass. Historical geometry at Mycenae only. Opus QA pending when slot opens.",
+        "notes": "Added Dec 17, 2026. Brief says Hittite and Indus profiles need their own tile builds. Astra base 03f6bad localq tiles, coverage tests/build then independent QA. Astra feature/w094-anatolia db4e3e8 on 03f6bad partial only. Plan margins pass, 216 tests/build pass, no archive or registration. Original pin 404. Retry first with C:/Repos/_ops/localq/localq.cmd and new region-only pin https://build.protomaps.com/20261216.pmtiles (206), validate schema, credits, biomes and rendering before accepting. Astra feat/w094-anatolia-finish retry from db4e3e8 localq new pin validation tests/build pending then QA. Astra feat/w094-anatolia-finish 71e0a44 on db4e3e8. 3440 tiles 7632756 bytes, six biomes. 216 tests/build desktop/emulated mobile smoke pass. Historical geometry at Mycenae only. Opus QA pending when slot opens. Opus QA 1 assigned 49637df vs 03f6bad archive checks, desktop/mobile tests and build pending.",
         "doneAt": null
       },
       {
@@ -2678,7 +2680,7 @@
         "links": [
           "https://github.com/bensanders14/World/blob/docs/w043-review-corrections/docs/CIVILIZATION-GAPS-BRIEF.md"
         ],
-        "notes": "Added Dec 17, 2026. First coverage outside West Asia, Egypt and the Aegean. Astra assigned on 71e0a44 via localq. Indus tiles and biomes, viewport checks, tests/build and desktop/mobile then independent QA. Astra feat/w096-indus 49637df on 71e0a44. 4531 tiles 10895375 bytes, eleven biomes. 216 tests/build desktop/emulated mobile smoke pass. Historical geometry at Ur only. Opus QA pending with W-094 after globe review.",
+        "notes": "Added Dec 17, 2026. First coverage outside West Asia, Egypt and the Aegean. Astra assigned on 71e0a44 via localq. Indus tiles and biomes, viewport checks, tests/build and desktop/mobile then independent QA. Astra feat/w096-indus 49637df on 71e0a44. 4531 tiles 10895375 bytes, eleven biomes. 216 tests/build desktop/emulated mobile smoke pass. Historical geometry at Ur only. Opus QA pending with W-094 after globe review. Opus QA 1 assigned 49637df vs 03f6bad archive checks, desktop/mobile tests and build pending.",
         "doneAt": null
       },
       {
@@ -2739,6 +2741,20 @@
     },
     "threads": [
       {
+        "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Aafd34205-3209-4dd6-ad75-fdcaa63a3d55",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Aafd34205-3209-4dd6-ad75-fdcaa63a3d55",
+        "projectTitle": "World",
+        "title": "Act as the implementation sub-agent for this task.\n\nBRIEF FOR: claude...",
+        "providerInstanceId": "claudeAgent",
+        "model": "claude-opus-5-5",
+        "status": "running",
+        "runCount": 1,
+        "branch": "t3/fix-khufu-globe-selection",
+        "worktreePath": "isolated",
+        "isSubagent": true,
+        "updatedAt": "2026-12-17T20:45:33.464Z"
+      },
+      {
         "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A18d26621-1d5c-45d9-a529-d47be7e9984d",
         "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A18d26621-1d5c-45d9-a529-d47be7e9984d",
         "projectTitle": "World",
@@ -2750,7 +2766,21 @@
         "branch": "t3/review-regional-tile-additions",
         "worktreePath": "isolated",
         "isSubagent": true,
-        "updatedAt": "2026-12-17T20:43:33.260Z"
+        "updatedAt": "2026-12-17T20:45:19.600Z"
+      },
+      {
+        "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Ab8f0e441-2b6b-4959-9222-34c1ab144ea4",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Ab8f0e441-2b6b-4959-9222-34c1ab144ea4",
+        "projectTitle": "World",
+        "title": "Act as the implementation sub-agent for this task.\n\nBRIEF FOR: codex/...",
+        "providerInstanceId": "codex",
+        "model": "gpt-6.3-astra",
+        "status": "completed",
+        "runCount": 1,
+        "branch": "feat/w096-indus",
+        "worktreePath": "isolated",
+        "isSubagent": true,
+        "updatedAt": "2026-12-17T20:44:06.879Z"
       },
       {
         "threadId": "thread:project:3d54654f-60f3-4e91-aaea-c81da87b18b6:974f50f6-b8e7-4458-b1a0-3724ab26a280",
@@ -2759,12 +2789,12 @@
         "title": "World and Benvestment backlog dispatch",
         "providerInstanceId": "codex",
         "model": "gpt-6.3-astra",
-        "status": "running",
+        "status": "completed",
         "runCount": 65,
         "branch": "t3/dispatch-approved-backlog-work",
         "worktreePath": "isolated",
         "isSubagent": false,
-        "updatedAt": "2026-12-17T20:43:28.523Z"
+        "updatedAt": "2026-12-17T20:44:00.779Z"
       },
       {
         "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A418e7a8d-ca6f-48fb-8cce-165446b5695f",
@@ -2807,20 +2837,6 @@
         "worktreePath": "isolated",
         "isSubagent": true,
         "updatedAt": "2026-12-17T20:38:53.070Z"
-      },
-      {
-        "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Ab8f0e441-2b6b-4959-9222-34c1ab144ea4",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Ab8f0e441-2b6b-4959-9222-34c1ab144ea4",
-        "projectTitle": "World",
-        "title": "Act as the implementation sub-agent for this task.\n\nBRIEF FOR: codex/...",
-        "providerInstanceId": "codex",
-        "model": "gpt-6.3-astra",
-        "status": "completed",
-        "runCount": 1,
-        "branch": "feat/w096-indus",
-        "worktreePath": "isolated",
-        "isSubagent": true,
-        "updatedAt": "2026-12-17T20:36:07.126Z"
       },
       {
         "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Aae5b15d0-8bec-4e1a-bc19-ee6d668837a5",
@@ -3003,20 +3019,6 @@
         "worktreePath": "isolated",
         "isSubagent": false,
         "updatedAt": "2026-12-17T20:06:22.720Z"
-      },
-      {
-        "threadId": "956fdb4d-9b8a-47ba-ae8e-7d67a835f85a",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/956fdb4d-9b8a-47ba-ae8e-7d67a835f85a",
-        "projectTitle": "No project",
-        "title": "Status of Both Apps",
-        "providerInstanceId": "claudeAgent",
-        "model": "claude-opus-5-5",
-        "status": "completed",
-        "runCount": 17,
-        "branch": null,
-        "worktreePath": "isolated",
-        "isSubagent": false,
-        "updatedAt": "2026-12-17T20:04:10.392Z"
       }
     ],
     "scheduledTasks": [
@@ -3477,39 +3479,44 @@
         "path": "worktree #68"
       },
       {
+        "branch": "fix/w030-khufu-globe-selection",
+        "head": "cede768",
+        "path": "worktree #69"
+      },
+      {
         "branch": "feat/w094-anatolia-finish",
         "head": "71e0a44",
-        "path": "worktree #69"
+        "path": "worktree #70"
       },
       {
         "branch": "",
         "head": "03f6bad",
-        "path": "worktree #70"
+        "path": "worktree #71"
       },
       {
         "branch": "t3/w080-playback-readout-fixes",
         "head": "5f9f654",
-        "path": "worktree #71"
+        "path": "worktree #72"
       },
       {
         "branch": "",
         "head": "89f7453",
-        "path": "worktree #72"
+        "path": "worktree #73"
       },
       {
         "branch": "t3/w083-qa-cycle-one",
         "head": "00309ce",
-        "path": "worktree #73"
+        "path": "worktree #74"
       },
       {
         "branch": "",
         "head": "49637df",
-        "path": "worktree #74"
+        "path": "worktree #75"
       },
       {
         "branch": "t3/milestone-tiers-categories",
         "head": "1dd2c82",
-        "path": "worktree #75"
+        "path": "worktree #76"
       }
     ],
     "github": {
