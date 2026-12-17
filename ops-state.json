@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-17T19:09:27.428Z",
+  "generatedAt": "2026-12-17T19:11:27.493Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-17T19:07:29.031Z",
+      "lastPublishedAt": "2026-12-17T19:09:28.996Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 7,
+    "cpuAvgPercent": 7.5,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 4181,
+    "availableMemoryMb": 4245,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-17T19:09:25.585Z",
+    "sampledAt": "2026-12-17T19:11:25.788Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-17T19:03:24.008Z",
-    "lastTickAt": "2026-12-17T19:09:26.109Z",
-    "ticks": 13,
+    "lastTickAt": "2026-12-17T19:11:26.148Z",
+    "ticks": 17,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-17T19:09:28.996Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-17T19:07:29.032Z",
         "level": "info",
@@ -136,12 +142,6 @@
       },
       {
         "at": "2026-12-17T18:31:29.580Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
-      },
-      {
-        "at": "2026-12-17T18:29:28.516Z",
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
@@ -264,7 +264,7 @@
         }
       ],
       "nextResetAt": "2026-12-17T22:46:32Z",
-      "checkedAt": "2026-12-17T19:08:27.630Z",
+      "checkedAt": "2026-12-17T19:10:27.692Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -2551,6 +2551,20 @@
     },
     "threads": [
       {
+        "threadId": "956fdb4d-9b8a-47ba-ae8e-7d67a835f85a",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/956fdb4d-9b8a-47ba-ae8e-7d67a835f85a",
+        "projectTitle": "No project",
+        "title": "Status of Both Apps",
+        "providerInstanceId": "claudeAgent",
+        "model": "claude-opus-5-5",
+        "status": "completed",
+        "runCount": 13,
+        "branch": null,
+        "worktreePath": "isolated",
+        "isSubagent": false,
+        "updatedAt": "2026-12-17T19:10:04.460Z"
+      },
+      {
         "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Abf3f8aa3-a39e-4746-87ae-71cb2c1e319c",
         "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Abf3f8aa3-a39e-4746-87ae-71cb2c1e319c",
         "projectTitle": "World",
@@ -2577,20 +2591,6 @@
         "worktreePath": "isolated",
         "isSubagent": false,
         "updatedAt": "2026-12-17T19:08:33.501Z"
-      },
-      {
-        "threadId": "956fdb4d-9b8a-47ba-ae8e-7d67a835f85a",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/956fdb4d-9b8a-47ba-ae8e-7d67a835f85a",
-        "projectTitle": "No project",
-        "title": "Status of Both Apps",
-        "providerInstanceId": "claudeAgent",
-        "model": "claude-opus-5-5",
-        "status": "completed",
-        "runCount": 12,
-        "branch": null,
-        "worktreePath": "isolated",
-        "isSubagent": false,
-        "updatedAt": "2026-12-17T19:08:28.463Z"
       },
       {
         "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A3ae03f2c-3837-4da8-b34a-da0f5df0e505",
@@ -3256,7 +3256,7 @@
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-17T19:07:28.171Z",
+      "fetchedAt": "2026-12-17T19:09:28.041Z",
       "commits": [
         {
           "shortSha": "00309ce",
