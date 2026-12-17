@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-17T19:29:27.724Z",
+  "generatedAt": "2026-12-17T19:33:27.856Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-17T19:25:29.608Z",
+      "lastPublishedAt": "2026-12-17T19:29:29.417Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 7.4,
+    "cpuAvgPercent": 14.4,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 4559,
+    "availableMemoryMb": 4154,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-17T19:29:23.739Z",
+    "sampledAt": "2026-12-17T19:33:24.151Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-17T19:03:24.008Z",
-    "lastTickAt": "2026-12-17T19:29:26.420Z",
-    "ticks": 53,
+    "lastTickAt": "2026-12-17T19:33:26.508Z",
+    "ticks": 61,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-17T19:29:29.422Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-17T19:25:29.613Z",
         "level": "info",
@@ -139,12 +145,6 @@
         "level": "warn",
         "event": "Rate limit detected on Codex (ChatGPT Plus)",
         "detail": ""
-      },
-      {
-        "at": "2026-12-17T19:01:59.778Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
       }
     ]
   },
@@ -155,32 +155,32 @@
       "planLabel": "ChatGPT Plus Monthly",
       "enabled": true,
       "status": "ready",
-      "health": "rate_limited",
-      "maxUsedPercent": 100,
-      "headroomPercent": 0,
-      "activeRunCount": 0,
+      "health": "ready",
+      "maxUsedPercent": 2,
+      "headroomPercent": 98,
+      "activeRunCount": 1,
       "windows": [
         {
           "id": "primary",
           "kind": "session",
           "label": "Session",
-          "usedPercent": 100,
-          "remainingPercent": 0,
+          "usedPercent": 2,
+          "remainingPercent": 98,
           "windowDurationMins": 300,
-          "resetsAt": "2026-12-17T22:31:52.000Z"
+          "resetsAt": "2026-12-18T00:32:03.000Z"
         },
         {
           "id": "secondary",
           "kind": "weekly",
           "label": "Weekly",
-          "usedPercent": 74,
-          "remainingPercent": 26,
+          "usedPercent": 0,
+          "remainingPercent": 100,
           "windowDurationMins": 10080,
-          "resetsAt": "2026-12-20T17:08:12.000Z"
+          "resetsAt": "2026-12-24T19:32:03.000Z"
         }
       ],
-      "nextResetAt": "2026-12-17T22:31:52.000Z",
-      "checkedAt": "2026-12-17T19:08:33.490Z",
+      "nextResetAt": "2026-12-18T00:32:03.000Z",
+      "checkedAt": "2026-12-17T19:33:02.261Z",
       "allowedModels": [
         "gpt-6.3-astra",
         "gpt-6.2-sol",
@@ -264,7 +264,7 @@
         }
       ],
       "nextResetAt": "2026-12-17T22:46:32Z",
-      "checkedAt": "2026-12-17T19:28:28.253Z",
+      "checkedAt": "2026-12-17T19:32:28.062Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -337,7 +337,7 @@
         "category": "planning",
         "mode": "consensus",
         "score": 90.6,
-        "reason": "fallback"
+        "reason": "spread: leader busy, idle model within 12 pts"
       }
     },
     "builder": {
@@ -351,35 +351,35 @@
         "category": "feature_build",
         "mode": "single",
         "score": 80.9,
-        "reason": "fallback"
+        "reason": "spread: leader busy, idle model within 12 pts"
       }
     },
     "fast_builder": {
-      "provider": "antigravity",
-      "model": "gemini-4-neon",
+      "provider": "codex",
+      "model": "gpt-6.2-sol",
       "options": {
-        "thought_level": "high"
+        "reasoningEffort": "medium"
       },
-      "headroomPercent": 15,
+      "headroomPercent": 98,
       "routing": {
         "category": "small_fix",
         "mode": "single",
-        "score": 72.1,
-        "reason": "fallback"
+        "score": 95.6,
+        "reason": "primary"
       }
     },
     "research": {
-      "provider": "antigravity",
-      "model": "gemini-4-neon",
+      "provider": "codex",
+      "model": "gpt-6.2-sol",
       "options": {
-        "thought_level": "high"
+        "reasoningEffort": "medium"
       },
-      "headroomPercent": 15,
+      "headroomPercent": 98,
       "routing": {
         "category": "data_research",
         "mode": "single",
-        "score": 79.2,
-        "reason": "fallback"
+        "score": 96.7,
+        "reason": "primary"
       }
     },
     "reviewer": {
@@ -393,7 +393,7 @@
         "category": "review_audit",
         "mode": "consensus",
         "score": 86,
-        "reason": "fallback"
+        "reason": "spread: leader busy, idle model within 12 pts"
       }
     }
   },
@@ -739,47 +739,47 @@
       "planning": {
         "provider": "antigravity",
         "model": "gemini-4-neon",
-        "reason": "fallback"
+        "reason": "spread: leader busy, idle model within 12 pts"
       },
       "feature_build": {
         "provider": "antigravity",
         "model": "gemini-4-neon",
-        "reason": "fallback"
+        "reason": "spread: leader busy, idle model within 12 pts"
       },
       "small_fix": {
-        "provider": "antigravity",
-        "model": "gemini-4-neon",
-        "reason": "fallback"
+        "provider": "codex",
+        "model": "gpt-6.2-sol",
+        "reason": "primary"
       },
       "ui_frontend": {
-        "provider": "claudeAgent",
-        "model": "claude-opus-5-5",
-        "reason": "fallback"
+        "provider": "codex",
+        "model": "gpt-6.3-astra",
+        "reason": "primary"
       },
       "data_research": {
-        "provider": "antigravity",
-        "model": "gemini-4-neon",
-        "reason": "fallback"
+        "provider": "codex",
+        "model": "gpt-6.2-sol",
+        "reason": "primary"
       },
       "review_audit": {
         "provider": "antigravity",
         "model": "gemini-4-neon",
-        "reason": "fallback"
+        "reason": "spread: leader busy, idle model within 12 pts"
       },
       "tests": {
-        "provider": "antigravity",
-        "model": "gemini-4-carbon",
-        "reason": "fallback"
+        "provider": "codex",
+        "model": "gpt-6.2-sol",
+        "reason": "primary"
       },
       "docs": {
-        "provider": "antigravity",
-        "model": "gemini-4-neon",
-        "reason": "fallback"
+        "provider": "codex",
+        "model": "gpt-6.2-sol",
+        "reason": "primary"
       },
       "risky_change": {
         "provider": "antigravity",
         "model": "gemini-4-carbon",
-        "reason": "fallback"
+        "reason": "spread: leader busy, idle model within 12 pts"
       }
     },
     "sources": [
@@ -2551,6 +2551,76 @@
     },
     "threads": [
       {
+        "threadId": "thread:project:3d54654f-60f3-4e91-aaea-c81da87b18b6:974f50f6-b8e7-4458-b1a0-3724ab26a280",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:project:3d54654f-60f3-4e91-aaea-c81da87b18b6:974f50f6-b8e7-4458-b1a0-3724ab26a280",
+        "projectTitle": "World",
+        "title": "World and Benvestment backlog dispatch",
+        "providerInstanceId": "codex",
+        "model": "gpt-6.3-astra",
+        "status": "running",
+        "runCount": 54,
+        "branch": "t3/dispatch-approved-backlog-work",
+        "worktreePath": "isolated",
+        "isSubagent": false,
+        "updatedAt": "2026-12-17T19:33:23.428Z"
+      },
+      {
+        "threadId": "mcp:5b1678ff-a406-47aa-8bb5-77be5d687ae2",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:5b1678ff-a406-47aa-8bb5-77be5d687ae2",
+        "projectTitle": "World",
+        "title": "W-077 Codex reviewer (read-only): 360px milestone-less smoke",
+        "providerInstanceId": "codex",
+        "model": "gpt-6.2-sol",
+        "status": "idle",
+        "runCount": 0,
+        "branch": "test/w077-milestoneless-360",
+        "worktreePath": "isolated",
+        "isSubagent": false,
+        "updatedAt": "2026-12-17T19:32:06.937Z"
+      },
+      {
+        "threadId": "mcp:49ec8753-87e5-448f-953e-723407476ed6",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:49ec8753-87e5-448f-953e-723407476ed6",
+        "projectTitle": "World",
+        "title": "W-077 Neon builder: 360px smoke coverage for milestone-less selector",
+        "providerInstanceId": "antigravity",
+        "model": "gemini-4-neon",
+        "status": "idle",
+        "runCount": 0,
+        "branch": "test/w077-milestoneless-360",
+        "worktreePath": "isolated",
+        "isSubagent": false,
+        "updatedAt": "2026-12-17T19:32:06.933Z"
+      },
+      {
+        "threadId": "mcp:cc0fcbaf-005a-4583-91cb-835bb055be49",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:cc0fcbaf-005a-4583-91cb-835bb055be49",
+        "projectTitle": "World",
+        "title": "W-067 Codex reviewer (read-only): milestone-less playback selector",
+        "providerInstanceId": "codex",
+        "model": "gpt-6.2-sol",
+        "status": "idle",
+        "runCount": 0,
+        "branch": "test/w077-milestoneless-360",
+        "worktreePath": "isolated",
+        "isSubagent": false,
+        "updatedAt": "2026-12-17T19:32:06.930Z"
+      },
+      {
+        "threadId": "mcp:a6161db1-eb15-4978-a64e-59dfcdf2c3f7",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:a6161db1-eb15-4978-a64e-59dfcdf2c3f7",
+        "projectTitle": "World",
+        "title": "W-067 Neon builder: milestone-less territories playback selector",
+        "providerInstanceId": "antigravity",
+        "model": "gemini-4-neon",
+        "status": "idle",
+        "runCount": 0,
+        "branch": "test/w077-milestoneless-360",
+        "worktreePath": "isolated",
+        "isSubagent": false,
+        "updatedAt": "2026-12-17T19:32:06.924Z"
+      },
+      {
         "threadId": "956fdb4d-9b8a-47ba-ae8e-7d67a835f85a",
         "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/956fdb4d-9b8a-47ba-ae8e-7d67a835f85a",
         "projectTitle": "No project",
@@ -2705,20 +2775,6 @@
         "updatedAt": "2026-12-17T19:08:59.028Z"
       },
       {
-        "threadId": "thread:project:3d54654f-60f3-4e91-aaea-c81da87b18b6:974f50f6-b8e7-4458-b1a0-3724ab26a280",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:project:3d54654f-60f3-4e91-aaea-c81da87b18b6:974f50f6-b8e7-4458-b1a0-3724ab26a280",
-        "projectTitle": "World",
-        "title": "World and Benvestment backlog dispatch",
-        "providerInstanceId": "codex",
-        "model": "gpt-6.3-astra",
-        "status": "failed",
-        "runCount": 53,
-        "branch": "t3/dispatch-approved-backlog-work",
-        "worktreePath": "isolated",
-        "isSubagent": false,
-        "updatedAt": "2026-12-17T19:08:33.501Z"
-      },
-      {
         "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A3ae03f2c-3837-4da8-b34a-da0f5df0e505",
         "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A3ae03f2c-3837-4da8-b34a-da0f5df0e505",
         "projectTitle": "World",
@@ -2773,62 +2829,6 @@
         "worktreePath": "isolated",
         "isSubagent": true,
         "updatedAt": "2026-12-17T18:50:13.014Z"
-      },
-      {
-        "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Ab19e56b1-1a5e-4ca8-a120-2956fb08c140",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Ab19e56b1-1a5e-4ca8-a120-2956fb08c140",
-        "projectTitle": "World",
-        "title": "W-024 repair merged tick interactions and filtering",
-        "providerInstanceId": "claudeAgent",
-        "model": "claude-opus-5-5",
-        "status": "completed",
-        "runCount": 1,
-        "branch": "t3/timeline-merged-tap-fixes",
-        "worktreePath": "isolated",
-        "isSubagent": true,
-        "updatedAt": "2026-12-17T18:29:55.461Z"
-      },
-      {
-        "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A0f915d27-1899-4348-aa68-fb5ad836fdae",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A0f915d27-1899-4348-aa68-fb5ad836fdae",
-        "projectTitle": "World",
-        "title": "W-024 tick repair QA cycle 2",
-        "providerInstanceId": "codex",
-        "model": "gpt-6.3-astra",
-        "status": "completed",
-        "runCount": 1,
-        "branch": "t3/qa-merged-list-badges",
-        "worktreePath": "isolated",
-        "isSubagent": true,
-        "updatedAt": "2026-12-17T18:28:36.229Z"
-      },
-      {
-        "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A20c74f84-8c0d-4550-974e-755a8ddad2e7",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A20c74f84-8c0d-4550-974e-755a8ddad2e7",
-        "projectTitle": "World",
-        "title": "W-084 citation fidelity QA cycle 2",
-        "providerInstanceId": "codex",
-        "model": "gpt-6.3-astra",
-        "status": "completed",
-        "runCount": 1,
-        "branch": "t3/review-citation-corrections",
-        "worktreePath": "isolated",
-        "isSubagent": true,
-        "updatedAt": "2026-12-17T18:14:53.028Z"
-      },
-      {
-        "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A2ab71f1c-23ba-47aa-95cb-0462ea31f2b5",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A2ab71f1c-23ba-47aa-95cb-0462ea31f2b5",
-        "projectTitle": "World",
-        "title": "W-086 independent transition playback review",
-        "providerInstanceId": "codex",
-        "model": "gpt-6.3-astra",
-        "status": "completed",
-        "runCount": 1,
-        "branch": "t3/review-w086-playback-qa",
-        "worktreePath": "isolated",
-        "isSubagent": true,
-        "updatedAt": "2026-12-17T18:13:06.902Z"
       }
     ],
     "scheduledTasks": [
@@ -2839,7 +2839,7 @@
           "instanceId": "codex",
           "model": "gpt-6.3-astra"
         },
-        "nextRunAt": "2026-12-17T19:31:50.158Z",
+        "nextRunAt": "2026-12-17T20:01:53.135Z",
         "lastRunStatus": "succeeded"
       },
       {
@@ -3256,7 +3256,7 @@
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-17T19:27:28.408Z",
+      "fetchedAt": "2026-12-17T19:31:28.978Z",
       "commits": [
         {
           "shortSha": "00309ce",
