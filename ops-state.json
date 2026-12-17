@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-17T20:17:34.376Z",
+  "generatedAt": "2026-12-17T20:19:33.634Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-17T20:15:35.955Z",
+      "lastPublishedAt": "2026-12-17T20:17:36.107Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 65.1,
-    "cpuWindowSeconds": 45,
-    "availableMemoryMb": 1975,
+    "cpuAvgPercent": 66.8,
+    "cpuWindowSeconds": 46,
+    "availableMemoryMb": 2046,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-17T20:17:31.480Z",
+    "sampledAt": "2026-12-17T20:19:27.743Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-17T20:03:31.014Z",
-    "lastTickAt": "2026-12-17T20:17:32.748Z",
-    "ticks": 29,
+    "lastTickAt": "2026-12-17T20:19:32.785Z",
+    "ticks": 33,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-17T20:17:36.108Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-17T20:15:35.956Z",
         "level": "info",
@@ -139,12 +145,6 @@
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
-      },
-      {
-        "at": "2026-12-17T19:51:29.924Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
       }
     ]
   },
@@ -156,16 +156,16 @@
       "enabled": true,
       "status": "ready",
       "health": "ready",
-      "maxUsedPercent": 33,
-      "headroomPercent": 67,
-      "activeRunCount": 1,
+      "maxUsedPercent": 37,
+      "headroomPercent": 63,
+      "activeRunCount": 2,
       "windows": [
         {
           "id": "primary",
           "kind": "session",
           "label": "Session",
-          "usedPercent": 33,
-          "remainingPercent": 67,
+          "usedPercent": 37,
+          "remainingPercent": 63,
           "windowDurationMins": 300,
           "resetsAt": "2026-12-18T00:32:03.000Z"
         },
@@ -173,14 +173,14 @@
           "id": "secondary",
           "kind": "weekly",
           "label": "Weekly",
-          "usedPercent": 5,
-          "remainingPercent": 95,
+          "usedPercent": 6,
+          "remainingPercent": 94,
           "windowDurationMins": 10080,
           "resetsAt": "2026-12-24T19:32:03.000Z"
         }
       ],
       "nextResetAt": "2026-12-18T00:32:03.000Z",
-      "checkedAt": "2026-12-17T20:16:49.148Z",
+      "checkedAt": "2026-12-17T20:19:32.987Z",
       "allowedModels": [
         "gpt-6.3-astra",
         "gpt-6.2-sol",
@@ -240,16 +240,16 @@
       "enabled": true,
       "status": "ready",
       "health": "warning",
-      "maxUsedPercent": 89,
-      "headroomPercent": 11,
-      "activeRunCount": 1,
+      "maxUsedPercent": 88,
+      "headroomPercent": 12,
+      "activeRunCount": 0,
       "windows": [
         {
           "id": "weekly",
           "kind": "weekly",
           "label": "Weekly (7d)",
-          "usedPercent": 89,
-          "remainingPercent": 11,
+          "usedPercent": 88,
+          "remainingPercent": 12,
           "windowDurationMins": 10080,
           "resetsAt": "2026-12-20T18:58:45Z"
         },
@@ -257,14 +257,14 @@
           "id": "five_hour",
           "kind": "session",
           "label": "Session (5h)",
-          "usedPercent": 29,
-          "remainingPercent": 71,
+          "usedPercent": 32,
+          "remainingPercent": 68,
           "windowDurationMins": 300,
           "resetsAt": "2026-12-17T22:46:32Z"
         }
       ],
       "nextResetAt": "2026-12-17T22:46:32Z",
-      "checkedAt": "2026-12-17T20:16:34.373Z",
+      "checkedAt": "2026-12-17T20:18:34.597Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -327,73 +327,73 @@
   ],
   "recommendedTargets": {
     "lead": {
-      "provider": "codex",
-      "model": "gpt-6.3-astra",
+      "provider": "claudeAgent",
+      "model": "claude-opus-5-5",
       "options": {
-        "reasoningEffort": "medium"
+        "effort": "medium"
       },
-      "headroomPercent": 67,
+      "headroomPercent": 51,
       "routing": {
         "category": "planning",
         "mode": "consensus",
-        "score": 91.4,
-        "reason": "primary"
+        "score": 84.5,
+        "reason": "fallback"
       }
     },
     "builder": {
-      "provider": "codex",
-      "model": "gpt-6.2-sol",
+      "provider": "claudeAgent",
+      "model": "claude-opus-5-5",
       "options": {
-        "reasoningEffort": "medium"
+        "effort": "medium"
       },
-      "headroomPercent": 67,
+      "headroomPercent": 51,
       "routing": {
         "category": "feature_build",
         "mode": "single",
-        "score": 91.1,
-        "reason": "primary"
+        "score": 76.3,
+        "reason": "fallback"
       }
     },
     "fast_builder": {
-      "provider": "codex",
-      "model": "gpt-6.2-sol",
+      "provider": "claudeAgent",
+      "model": "claude-opus-5-5",
       "options": {
-        "reasoningEffort": "medium"
+        "effort": "medium"
       },
-      "headroomPercent": 67,
+      "headroomPercent": 51,
       "routing": {
         "category": "small_fix",
         "mode": "single",
-        "score": 95.6,
-        "reason": "primary"
+        "score": 65.2,
+        "reason": "fallback"
       }
     },
     "research": {
-      "provider": "codex",
-      "model": "gpt-6.2-sol",
+      "provider": "claudeAgent",
+      "model": "claude-opus-5-5",
       "options": {
-        "reasoningEffort": "medium"
+        "effort": "medium"
       },
-      "headroomPercent": 67,
+      "headroomPercent": 51,
       "routing": {
         "category": "data_research",
         "mode": "single",
-        "score": 96.7,
-        "reason": "primary"
+        "score": 69.8,
+        "reason": "fallback"
       }
     },
     "reviewer": {
-      "provider": "codex",
-      "model": "gpt-6.2-sol",
+      "provider": "claudeAgent",
+      "model": "claude-opus-5-5",
       "options": {
-        "reasoningEffort": "medium"
+        "effort": "medium"
       },
-      "headroomPercent": 67,
+      "headroomPercent": 51,
       "routing": {
         "category": "review_audit",
         "mode": "consensus",
-        "score": 92.2,
-        "reason": "primary"
+        "score": 82.5,
+        "reason": "fallback"
       }
     }
   },
@@ -737,49 +737,49 @@
     },
     "recommendedByCategory": {
       "planning": {
-        "provider": "codex",
-        "model": "gpt-6.3-astra",
-        "reason": "primary"
+        "provider": "claudeAgent",
+        "model": "claude-opus-5-5",
+        "reason": "fallback"
       },
       "feature_build": {
-        "provider": "codex",
-        "model": "gpt-6.2-sol",
-        "reason": "primary"
+        "provider": "claudeAgent",
+        "model": "claude-opus-5-5",
+        "reason": "fallback"
       },
       "small_fix": {
-        "provider": "codex",
-        "model": "gpt-6.2-sol",
-        "reason": "primary"
+        "provider": "claudeAgent",
+        "model": "claude-opus-5-5",
+        "reason": "fallback"
       },
       "ui_frontend": {
-        "provider": "codex",
-        "model": "gpt-6.3-astra",
-        "reason": "primary"
+        "provider": "claudeAgent",
+        "model": "claude-opus-5-5",
+        "reason": "fallback"
       },
       "data_research": {
-        "provider": "codex",
-        "model": "gpt-6.2-sol",
-        "reason": "primary"
+        "provider": "claudeAgent",
+        "model": "claude-opus-5-5",
+        "reason": "fallback"
       },
       "review_audit": {
-        "provider": "codex",
-        "model": "gpt-6.2-sol",
-        "reason": "primary"
+        "provider": "claudeAgent",
+        "model": "claude-opus-5-5",
+        "reason": "fallback"
       },
       "tests": {
-        "provider": "codex",
-        "model": "gpt-6.2-sol",
-        "reason": "primary"
+        "provider": "claudeAgent",
+        "model": "claude-opus-5-5",
+        "reason": "fallback"
       },
       "docs": {
-        "provider": "codex",
-        "model": "gpt-6.2-sol",
-        "reason": "primary"
+        "provider": "claudeAgent",
+        "model": "claude-opus-5-5",
+        "reason": "fallback"
       },
       "risky_change": {
-        "provider": "codex",
-        "model": "gpt-6.3-astra",
-        "reason": "primary"
+        "provider": "claudeAgent",
+        "model": "claude-opus-5-5",
+        "reason": "fallback"
       }
     },
     "sources": [
@@ -1567,7 +1567,7 @@
         "title": "Post-deploy smoke against the Pages URL",
         "area": "testing",
         "milestone": "infra",
-        "status": "in_progress",
+        "status": "done",
         "priority": 4,
         "size": "S",
         "owner": "Codex Astra",
@@ -1584,7 +1584,7 @@
         "links": [
           "https://github.com/bensanders14/World/blob/main/docs/TEST-PLAN.md"
         ],
-        "notes": "Target is the World-preview Pages site that the dispatcher deploys to. Updated Dec 17, 2026 at Ben's request to refill the backlog. Assigned from f0cca95. Tests and build pending, then independent review. Astra w-013-live-pages-smoke 03f6bad on f0cca95. 216 tests/build pass (chunk warning), live test:pages JS CSS 200 terrain 206 map + Play -2999 to -2989 passed. Opus QA 1 pending. Opus QA 1 pass two minors fixed Astra w-013-live-pages-smoke 6c80b69 on 03f6bad. Three offline browser regressions red then green, live Play -2999 to -2979, 216 tests/build pass chunk warning. Opus QA 2 pending.",
+        "notes": "Target is the World-preview Pages site that the dispatcher deploys to. Updated Dec 17, 2026 at Ben's request to refill the backlog. Assigned from f0cca95. Tests and build pending, then independent review. Astra w-013-live-pages-smoke 03f6bad on f0cca95. 216 tests/build pass (chunk warning), live test:pages JS CSS 200 terrain 206 map + Play -2999 to -2989 passed. Opus QA 1 pending. Opus QA 1 pass two minors fixed Astra w-013-live-pages-smoke 6c80b69 on 03f6bad. Three offline browser regressions red then green, live Play -2999 to -2979, 216 tests/build pass chunk warning. Opus QA 2 pending. Opus QA 2 approved 6c80b69. 3 regressions red/green separately from CI. Live test:pages passed three times, 216 tests/build pass with chunk warning. Use after preview deploys.",
         "doneAt": null
       },
       {
@@ -2711,7 +2711,7 @@
         "title": "Refresh ROADMAP.md now that M1 and M2 are done",
         "area": "ops",
         "milestone": "ops",
-        "status": "in_progress",
+        "status": "done",
         "priority": 6,
         "size": "S",
         "owner": "Codex · gpt-6.3-astra",
@@ -2726,7 +2726,7 @@
         "links": [
           "https://github.com/bensanders14/World/blob/main/ROADMAP.md"
         ],
-        "notes": "Added Dec 17, 2026. Astra base 03f6bad roadmap docs tests/build pending. node:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A44857b14-0f9e-4ca2-9449-396fef98569c Astra docs/w-098-roadmap 89163e8 on 03f6bad 216 tests/build/diff pass. Opus QA 1 pending.",
+        "notes": "Added Dec 17, 2026. Astra base 03f6bad roadmap docs tests/build pending. node:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A44857b14-0f9e-4ca2-9449-396fef98569c Astra docs/w-098-roadmap 89163e8 on 03f6bad 216 tests/build/diff pass. Opus QA 1 pending. Opus QA 1 approved 89163e8. Confirmed W-005 done at ancestor f4ed9ac. Docs-only follow-up b16ff8e corrected test plan, local build and Globe wording. Diff check passed.",
         "doneAt": null
       }
     ]
@@ -2739,18 +2739,46 @@
     },
     "threads": [
       {
+        "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Ae3215d56-c04e-48a3-8eba-0f0b985f374e",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Ae3215d56-c04e-48a3-8eba-0f0b985f374e",
+        "projectTitle": "World",
+        "title": "Act as the review sub-agent for this task.\n\nBRIEF FOR: claudeAgent/cl...",
+        "providerInstanceId": "claudeAgent",
+        "model": "claude-opus-5-5",
+        "status": "preparing",
+        "runCount": 1,
+        "branch": null,
+        "worktreePath": null,
+        "isSubagent": true,
+        "updatedAt": "2026-12-17T20:19:33.069Z"
+      },
+      {
+        "threadId": "thread:project:3d54654f-60f3-4e91-aaea-c81da87b18b6:974f50f6-b8e7-4458-b1a0-3724ab26a280",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:project:3d54654f-60f3-4e91-aaea-c81da87b18b6:974f50f6-b8e7-4458-b1a0-3724ab26a280",
+        "projectTitle": "World",
+        "title": "World and Benvestment backlog dispatch",
+        "providerInstanceId": "codex",
+        "model": "gpt-6.3-astra",
+        "status": "running",
+        "runCount": 61,
+        "branch": "t3/dispatch-approved-backlog-work",
+        "worktreePath": "isolated",
+        "isSubagent": false,
+        "updatedAt": "2026-12-17T20:19:32.989Z"
+      },
+      {
         "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A4113b95f-7dfa-4cb2-9f80-069aa0eac9ab",
         "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A4113b95f-7dfa-4cb2-9f80-069aa0eac9ab",
         "projectTitle": "World",
         "title": "Act as the review sub-agent for this task.\n\nBRIEF FOR: claudeAgent/cl...",
         "providerInstanceId": "claudeAgent",
         "model": "claude-opus-5-5",
-        "status": "running",
+        "status": "completed",
         "runCount": 1,
         "branch": "t3/qa-minor-fixes-docs",
         "worktreePath": "isolated",
         "isSubagent": true,
-        "updatedAt": "2026-12-17T20:17:31.912Z"
+        "updatedAt": "2026-12-17T20:19:25.038Z"
       },
       {
         "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Aa9b24ddc-544d-4e6d-a48b-21b5e349c9bd",
@@ -2759,12 +2787,12 @@
         "title": "Act as the research sub-agent for this task.\n\nBRIEF FOR: antigravity/...",
         "providerInstanceId": "antigravity",
         "model": "gemini-4-neon",
-        "status": "running",
+        "status": "completed",
         "runCount": 1,
-        "branch": "t3/research-kassite-babylonia",
+        "branch": "research/w091-kassite-babylonia",
         "worktreePath": "isolated",
         "isSubagent": true,
-        "updatedAt": "2026-12-17T20:17:31.812Z"
+        "updatedAt": "2026-12-17T20:19:11.369Z"
       },
       {
         "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Aae5b15d0-8bec-4e1a-bc19-ee6d668837a5",
@@ -2778,7 +2806,7 @@
         "branch": "t3/anatolia-pmtiles-biome",
         "worktreePath": "isolated",
         "isSubagent": true,
-        "updatedAt": "2026-12-17T20:17:20.881Z"
+        "updatedAt": "2026-12-17T20:19:04.647Z"
       },
       {
         "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A1185192f-8148-4778-bcce-b79a179d4865",
@@ -2807,20 +2835,6 @@
         "worktreePath": "isolated",
         "isSubagent": true,
         "updatedAt": "2026-12-17T20:16:18.265Z"
-      },
-      {
-        "threadId": "thread:project:3d54654f-60f3-4e91-aaea-c81da87b18b6:974f50f6-b8e7-4458-b1a0-3724ab26a280",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:project:3d54654f-60f3-4e91-aaea-c81da87b18b6:974f50f6-b8e7-4458-b1a0-3724ab26a280",
-        "projectTitle": "World",
-        "title": "World and Benvestment backlog dispatch",
-        "providerInstanceId": "codex",
-        "model": "gpt-6.3-astra",
-        "status": "completed",
-        "runCount": 59,
-        "branch": "t3/dispatch-approved-backlog-work",
-        "worktreePath": "isolated",
-        "isSubagent": false,
-        "updatedAt": "2026-12-17T20:16:18.080Z"
       },
       {
         "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A8a3663e0-ab54-439b-b06f-46fa834fac6c",
@@ -3003,20 +3017,6 @@
         "worktreePath": "isolated",
         "isSubagent": false,
         "updatedAt": "2026-12-17T20:00:18.199Z"
-      },
-      {
-        "threadId": "mcp:7d41556d-16bc-488e-8321-17b9d9feb9d3",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:7d41556d-16bc-488e-8321-17b9d9feb9d3",
-        "projectTitle": "World",
-        "title": "W-009 Neon builder: extended smoke suite",
-        "providerInstanceId": "antigravity",
-        "model": "gemini-4-neon",
-        "status": "idle",
-        "runCount": 0,
-        "branch": "test/smoke-extended",
-        "worktreePath": "isolated",
-        "isSubagent": false,
-        "updatedAt": "2026-12-17T20:00:18.195Z"
       }
     ],
     "scheduledTasks": [
@@ -3233,7 +3233,7 @@
       },
       {
         "branch": "docs/w-098-roadmap",
-        "head": "89163e8",
+        "head": "b16ff8e",
         "path": "worktree #20"
       },
       {
@@ -3373,7 +3373,7 @@
       },
       {
         "branch": "research/w091-kassite-babylonia",
-        "head": "f0cca95",
+        "head": "89f7453",
         "path": "worktree #48"
       },
       {
@@ -3489,7 +3489,7 @@
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-17T20:15:34.950Z",
+      "fetchedAt": "2026-12-17T20:19:23.404Z",
       "commits": [
         {
           "shortSha": "00309ce",
