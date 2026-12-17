@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-17T19:17:27.555Z",
+  "generatedAt": "2026-12-17T19:19:27.577Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-17T19:15:29.220Z",
+      "lastPublishedAt": "2026-12-17T19:17:29.384Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 8.2,
+    "cpuAvgPercent": 7.5,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 4113,
+    "availableMemoryMb": 4495,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-17T19:17:21.328Z",
+    "sampledAt": "2026-12-17T19:19:22.719Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-17T19:03:24.008Z",
-    "lastTickAt": "2026-12-17T19:17:26.250Z",
-    "ticks": 29,
+    "lastTickAt": "2026-12-17T19:19:26.274Z",
+    "ticks": 33,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-17T19:17:29.385Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-17T19:15:29.220Z",
         "level": "info",
@@ -139,12 +145,6 @@
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
-      },
-      {
-        "at": "2026-12-17T18:51:59.626Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
       }
     ]
   },
@@ -200,7 +200,7 @@
       "health": "ready",
       "maxUsedPercent": 49,
       "headroomPercent": 51,
-      "activeRunCount": 0,
+      "activeRunCount": 1,
       "windows": [
         {
           "id": "five_hour",
@@ -240,16 +240,16 @@
       "enabled": true,
       "status": "ready",
       "health": "ready",
-      "maxUsedPercent": 85,
-      "headroomPercent": 15,
+      "maxUsedPercent": 86,
+      "headroomPercent": 14,
       "activeRunCount": 0,
       "windows": [
         {
           "id": "weekly",
           "kind": "weekly",
           "label": "Weekly (7d)",
-          "usedPercent": 85,
-          "remainingPercent": 15,
+          "usedPercent": 86,
+          "remainingPercent": 14,
           "windowDurationMins": 10080,
           "resetsAt": "2026-12-20T18:58:45Z"
         },
@@ -257,14 +257,14 @@
           "id": "five_hour",
           "kind": "session",
           "label": "Session (5h)",
-          "usedPercent": 20,
-          "remainingPercent": 80,
+          "usedPercent": 21,
+          "remainingPercent": 79,
           "windowDurationMins": 300,
           "resetsAt": "2026-12-17T22:46:32Z"
         }
       ],
       "nextResetAt": "2026-12-17T22:46:32Z",
-      "checkedAt": "2026-12-17T19:16:27.743Z",
+      "checkedAt": "2026-12-17T19:18:27.896Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -332,7 +332,7 @@
       "options": {
         "thought_level": "high"
       },
-      "headroomPercent": 15,
+      "headroomPercent": 14,
       "routing": {
         "category": "planning",
         "mode": "consensus",
@@ -346,7 +346,7 @@
       "options": {
         "thought_level": "high"
       },
-      "headroomPercent": 15,
+      "headroomPercent": 14,
       "routing": {
         "category": "feature_build",
         "mode": "single",
@@ -360,7 +360,7 @@
       "options": {
         "thought_level": "high"
       },
-      "headroomPercent": 15,
+      "headroomPercent": 14,
       "routing": {
         "category": "small_fix",
         "mode": "single",
@@ -374,7 +374,7 @@
       "options": {
         "thought_level": "high"
       },
-      "headroomPercent": 15,
+      "headroomPercent": 14,
       "routing": {
         "category": "data_research",
         "mode": "single",
@@ -388,7 +388,7 @@
       "options": {
         "thought_level": "high"
       },
-      "headroomPercent": 15,
+      "headroomPercent": 14,
       "routing": {
         "category": "review_audit",
         "mode": "consensus",
@@ -752,9 +752,9 @@
         "reason": "fallback"
       },
       "ui_frontend": {
-        "provider": "claudeAgent",
-        "model": "claude-opus-5-5",
-        "reason": "fallback"
+        "provider": "antigravity",
+        "model": "gemini-4-neon",
+        "reason": "spread: leader busy, idle model within 12 pts"
       },
       "data_research": {
         "provider": "antigravity",
@@ -2557,12 +2557,26 @@
         "title": "Status of Both Apps",
         "providerInstanceId": "claudeAgent",
         "model": "claude-opus-5-5",
-        "status": "completed",
-        "runCount": 15,
+        "status": "running",
+        "runCount": 16,
         "branch": null,
         "worktreePath": "isolated",
         "isSubagent": false,
-        "updatedAt": "2026-12-17T19:16:55.418Z"
+        "updatedAt": "2026-12-17T19:19:25.982Z"
+      },
+      {
+        "threadId": "mcp:launch:10a8b3fe891146c6f35576ecd53c068948db7e0cdf0d061bf423c45b35299ebd",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:launch:10a8b3fe891146c6f35576ecd53c068948db7e0cdf0d061bf423c45b35299ebd",
+        "projectTitle": "World",
+        "title": "W-078 Ages data: src/atlas/ages.ts (Neon builder)",
+        "providerInstanceId": "antigravity",
+        "model": "gemini-4-neon",
+        "status": "idle",
+        "runCount": 0,
+        "branch": "feat/w078-ages-data",
+        "worktreePath": "isolated",
+        "isSubagent": false,
+        "updatedAt": "2026-12-17T19:18:23.043Z"
       },
       {
         "threadId": "mcp:launch:cb26fb064c157d2d0c3a447fef95ba0afaba2900d68d89e948715f99d7618ec9",
@@ -2815,20 +2829,6 @@
         "worktreePath": "isolated",
         "isSubagent": true,
         "updatedAt": "2026-12-17T18:11:13.990Z"
-      },
-      {
-        "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Ac3140f27-8cc2-4045-aa32-5e92c8e39736",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Ac3140f27-8cc2-4045-aa32-5e92c8e39736",
-        "projectTitle": "World",
-        "title": "W-084 independent event data review",
-        "providerInstanceId": "codex",
-        "model": "gpt-6.3-astra",
-        "status": "completed",
-        "runCount": 1,
-        "branch": "t3/review-w084-events",
-        "worktreePath": "isolated",
-        "isSubagent": true,
-        "updatedAt": "2026-12-17T18:09:52.922Z"
       }
     ],
     "scheduledTasks": [
@@ -3256,7 +3256,7 @@
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-17T19:15:28.196Z",
+      "fetchedAt": "2026-12-17T19:17:28.269Z",
       "commits": [
         {
           "shortSha": "00309ce",
