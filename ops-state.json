@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-17T19:59:28.231Z",
+  "generatedAt": "2026-12-17T20:01:28.270Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-17T19:57:30.007Z",
+      "lastPublishedAt": "2026-12-17T19:59:30.448Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 7.5,
+    "cpuAvgPercent": 7.8,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 4482,
+    "availableMemoryMb": 4430,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-17T19:59:26.833Z",
+    "sampledAt": "2026-12-17T20:01:22.085Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-17T19:03:24.008Z",
-    "lastTickAt": "2026-12-17T19:59:26.924Z",
-    "ticks": 113,
+    "lastTickAt": "2026-12-17T20:01:26.956Z",
+    "ticks": 117,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-17T19:59:30.452Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-17T19:57:30.012Z",
         "level": "info",
@@ -136,12 +142,6 @@
       },
       {
         "at": "2026-12-17T19:25:29.613Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
-      },
-      {
-        "at": "2026-12-17T19:23:29.384Z",
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
@@ -264,7 +264,7 @@
         }
       ],
       "nextResetAt": "2026-12-17T22:46:32Z",
-      "checkedAt": "2026-12-17T19:58:28.493Z",
+      "checkedAt": "2026-12-17T20:00:28.575Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -2551,6 +2551,90 @@
     },
     "threads": [
       {
+        "threadId": "mcp:launch:832dd0e05bfe5b54422cdd46da5ee764689ca94163ca28004c60c056e2a24ded",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:launch:832dd0e05bfe5b54422cdd46da5ee764689ca94163ca28004c60c056e2a24ded",
+        "projectTitle": "World",
+        "title": "W-068 Codex reviewer (read-only): chronology sources",
+        "providerInstanceId": "codex",
+        "model": "gpt-6.2-sol",
+        "status": "idle",
+        "runCount": 0,
+        "branch": "fix/chronology-sources",
+        "worktreePath": "isolated",
+        "isSubagent": false,
+        "updatedAt": "2026-12-17T20:01:19.617Z"
+      },
+      {
+        "threadId": "mcp:launch:1b37b13333091f3414d6571e41e0d80a000cdb4930c0bc952c1da10ca60300a9",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:launch:1b37b13333091f3414d6571e41e0d80a000cdb4930c0bc952c1da10ca60300a9",
+        "projectTitle": "World",
+        "title": "W-068 Neon builder: chronology sources links + drawer",
+        "providerInstanceId": "antigravity",
+        "model": "gemini-4-neon",
+        "status": "idle",
+        "runCount": 0,
+        "branch": "fix/chronology-sources",
+        "worktreePath": "isolated",
+        "isSubagent": false,
+        "updatedAt": "2026-12-17T20:01:19.611Z"
+      },
+      {
+        "threadId": "mcp:77436823-d032-4cc1-bebc-41fd07845dee",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:77436823-d032-4cc1-bebc-41fd07845dee",
+        "projectTitle": "World",
+        "title": "W-009 Opus re-review of CI hardening commit (read-only)",
+        "providerInstanceId": "claudeAgent",
+        "model": "claude-opus-5-5",
+        "status": "idle",
+        "runCount": 0,
+        "branch": "test/smoke-extended",
+        "worktreePath": "isolated",
+        "isSubagent": false,
+        "updatedAt": "2026-12-17T20:00:18.199Z"
+      },
+      {
+        "threadId": "mcp:7d41556d-16bc-488e-8321-17b9d9feb9d3",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:7d41556d-16bc-488e-8321-17b9d9feb9d3",
+        "projectTitle": "World",
+        "title": "W-009 Neon builder: extended smoke suite",
+        "providerInstanceId": "antigravity",
+        "model": "gemini-4-neon",
+        "status": "idle",
+        "runCount": 0,
+        "branch": "test/smoke-extended",
+        "worktreePath": "isolated",
+        "isSubagent": false,
+        "updatedAt": "2026-12-17T20:00:18.195Z"
+      },
+      {
+        "threadId": "mcp:475300ff-d949-44f1-91a2-e28fadc62558",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:475300ff-d949-44f1-91a2-e28fadc62558",
+        "projectTitle": "World",
+        "title": "W-009 Opus re-review of fix commit (read-only)",
+        "providerInstanceId": "claudeAgent",
+        "model": "claude-opus-5-5",
+        "status": "idle",
+        "runCount": 0,
+        "branch": "test/smoke-extended",
+        "worktreePath": "isolated",
+        "isSubagent": false,
+        "updatedAt": "2026-12-17T20:00:18.191Z"
+      },
+      {
+        "threadId": "mcp:a721cd41-b74e-48ce-816d-0873c70508c7",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:a721cd41-b74e-48ce-816d-0873c70508c7",
+        "projectTitle": "World",
+        "title": "W-009 Opus reviewer: extended smoke suite (read-only)",
+        "providerInstanceId": "claudeAgent",
+        "model": "claude-opus-5-5",
+        "status": "idle",
+        "runCount": 0,
+        "branch": "test/smoke-extended",
+        "worktreePath": "isolated",
+        "isSubagent": false,
+        "updatedAt": "2026-12-17T20:00:18.185Z"
+      },
+      {
         "threadId": "mcp:launch:9f35cc8d6623ee1cc6831ab0586d49c41f06feb71a3d36fc3f1cbccdd07ebd17",
         "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:launch:9f35cc8d6623ee1cc6831ab0586d49c41f06feb71a3d36fc3f1cbccdd07ebd17",
         "projectTitle": "World",
@@ -2745,90 +2829,6 @@
         "worktreePath": "isolated",
         "isSubagent": false,
         "updatedAt": "2026-12-17T19:47:09.731Z"
-      },
-      {
-        "threadId": "thread:project:3d54654f-60f3-4e91-aaea-c81da87b18b6:974f50f6-b8e7-4458-b1a0-3724ab26a280",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:project:3d54654f-60f3-4e91-aaea-c81da87b18b6:974f50f6-b8e7-4458-b1a0-3724ab26a280",
-        "projectTitle": "World",
-        "title": "World and Benvestment backlog dispatch",
-        "providerInstanceId": "codex",
-        "model": "gpt-6.3-astra",
-        "status": "completed",
-        "runCount": 54,
-        "branch": "t3/dispatch-approved-backlog-work",
-        "worktreePath": "isolated",
-        "isSubagent": false,
-        "updatedAt": "2026-12-17T19:35:44.167Z"
-      },
-      {
-        "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A0c8a6968-f0dc-43e8-be96-3e0f8f0d4fe8",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A0c8a6968-f0dc-43e8-be96-3e0f8f0d4fe8",
-        "projectTitle": "World",
-        "title": "W-071 independent UI review",
-        "providerInstanceId": "codex",
-        "model": "gpt-6.3-astra",
-        "status": "completed",
-        "runCount": 1,
-        "branch": "t3/w071-ui-qa-review",
-        "worktreePath": "isolated",
-        "isSubagent": true,
-        "updatedAt": "2026-12-17T19:35:12.812Z"
-      },
-      {
-        "threadId": "mcp:5b1678ff-a406-47aa-8bb5-77be5d687ae2",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:5b1678ff-a406-47aa-8bb5-77be5d687ae2",
-        "projectTitle": "World",
-        "title": "W-077 Codex reviewer (read-only): 360px milestone-less smoke",
-        "providerInstanceId": "codex",
-        "model": "gpt-6.2-sol",
-        "status": "idle",
-        "runCount": 0,
-        "branch": "test/w077-milestoneless-360",
-        "worktreePath": "isolated",
-        "isSubagent": false,
-        "updatedAt": "2026-12-17T19:32:06.937Z"
-      },
-      {
-        "threadId": "mcp:49ec8753-87e5-448f-953e-723407476ed6",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:49ec8753-87e5-448f-953e-723407476ed6",
-        "projectTitle": "World",
-        "title": "W-077 Neon builder: 360px smoke coverage for milestone-less selector",
-        "providerInstanceId": "antigravity",
-        "model": "gemini-4-neon",
-        "status": "idle",
-        "runCount": 0,
-        "branch": "test/w077-milestoneless-360",
-        "worktreePath": "isolated",
-        "isSubagent": false,
-        "updatedAt": "2026-12-17T19:32:06.933Z"
-      },
-      {
-        "threadId": "mcp:cc0fcbaf-005a-4583-91cb-835bb055be49",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:cc0fcbaf-005a-4583-91cb-835bb055be49",
-        "projectTitle": "World",
-        "title": "W-067 Codex reviewer (read-only): milestone-less playback selector",
-        "providerInstanceId": "codex",
-        "model": "gpt-6.2-sol",
-        "status": "idle",
-        "runCount": 0,
-        "branch": "test/w077-milestoneless-360",
-        "worktreePath": "isolated",
-        "isSubagent": false,
-        "updatedAt": "2026-12-17T19:32:06.930Z"
-      },
-      {
-        "threadId": "mcp:a6161db1-eb15-4978-a64e-59dfcdf2c3f7",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:a6161db1-eb15-4978-a64e-59dfcdf2c3f7",
-        "projectTitle": "World",
-        "title": "W-067 Neon builder: milestone-less territories playback selector",
-        "providerInstanceId": "antigravity",
-        "model": "gemini-4-neon",
-        "status": "idle",
-        "runCount": 0,
-        "branch": "test/w077-milestoneless-360",
-        "worktreePath": "isolated",
-        "isSubagent": false,
-        "updatedAt": "2026-12-17T19:32:06.924Z"
       }
     ],
     "scheduledTasks": [
@@ -3261,7 +3261,7 @@
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-17T19:57:28.974Z",
+      "fetchedAt": "2026-12-17T19:59:29.353Z",
       "commits": [
         {
           "shortSha": "00309ce",
