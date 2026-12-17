@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-17T14:35:51.784Z",
+  "generatedAt": "2026-12-17T14:37:51.797Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-17T14:33:53.798Z",
+      "lastPublishedAt": "2026-12-17T14:35:53.437Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 8.2,
+    "cpuAvgPercent": 8.3,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 2855,
+    "availableMemoryMb": 2977,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-17T14:35:49.361Z",
+    "sampledAt": "2026-12-17T14:37:49.554Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-17T14:03:18.858Z",
-    "lastTickAt": "2026-12-17T14:35:50.722Z",
-    "ticks": 66,
+    "lastTickAt": "2026-12-17T14:37:50.750Z",
+    "ticks": 70,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-17T14:35:53.437Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-17T14:33:53.799Z",
         "level": "info",
@@ -136,12 +142,6 @@
       },
       {
         "at": "2026-12-17T14:09:23.542Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
-      },
-      {
-        "at": "2026-12-17T14:07:23.457Z",
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
@@ -264,7 +264,7 @@
         }
       ],
       "nextResetAt": "2026-12-17T17:46:32Z",
-      "checkedAt": "2026-12-17T14:35:22.361Z",
+      "checkedAt": "2026-12-17T14:37:22.382Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -2558,11 +2558,11 @@
         "providerInstanceId": "antigravity",
         "model": "gemini-4-neon",
         "status": "completed",
-        "runCount": 1,
+        "runCount": 2,
         "branch": "t3/w042-evidence-integration",
         "worktreePath": "isolated",
         "isSubagent": true,
-        "updatedAt": "2026-12-17T14:34:00.993Z"
+        "updatedAt": "2026-12-17T14:37:02.222Z"
       },
       {
         "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Ab9c1fff1-fe29-4a94-ba34-8ff6fa4a1617",
@@ -3116,7 +3116,7 @@
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-17T14:33:52.782Z",
+      "fetchedAt": "2026-12-17T14:35:52.430Z",
       "commits": [
         {
           "shortSha": "00309ce",
