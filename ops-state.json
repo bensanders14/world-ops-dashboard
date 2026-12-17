@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-17T19:47:28.065Z",
+  "generatedAt": "2026-12-17T19:51:28.158Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-17T19:45:29.550Z",
+      "lastPublishedAt": "2026-12-17T19:47:29.776Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 7.6,
+    "cpuAvgPercent": 7.4,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 4587,
+    "availableMemoryMb": 4537,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-17T19:47:25.635Z",
+    "sampledAt": "2026-12-17T19:51:26.009Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-17T19:03:24.008Z",
-    "lastTickAt": "2026-12-17T19:47:26.733Z",
-    "ticks": 89,
+    "lastTickAt": "2026-12-17T19:51:26.803Z",
+    "ticks": 97,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-17T19:47:29.778Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-17T19:45:29.551Z",
         "level": "info",
@@ -136,12 +142,6 @@
       },
       {
         "at": "2026-12-17T19:15:29.220Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
-      },
-      {
-        "at": "2026-12-17T19:13:29.360Z",
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
@@ -240,16 +240,16 @@
       "enabled": true,
       "status": "ready",
       "health": "ready",
-      "maxUsedPercent": 86,
-      "headroomPercent": 14,
+      "maxUsedPercent": 85,
+      "headroomPercent": 15,
       "activeRunCount": 0,
       "windows": [
         {
           "id": "weekly",
           "kind": "weekly",
           "label": "Weekly (7d)",
-          "usedPercent": 86,
-          "remainingPercent": 14,
+          "usedPercent": 85,
+          "remainingPercent": 15,
           "windowDurationMins": 10080,
           "resetsAt": "2026-12-20T18:58:45Z"
         },
@@ -264,7 +264,7 @@
         }
       ],
       "nextResetAt": "2026-12-17T22:46:32Z",
-      "checkedAt": "2026-12-17T19:46:28.386Z",
+      "checkedAt": "2026-12-17T19:50:28.604Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -2551,6 +2551,48 @@
     },
     "threads": [
       {
+        "threadId": "mcp:8ee2f15d-f5ee-43d0-a751-b655b295d279",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:8ee2f15d-f5ee-43d0-a751-b655b295d279",
+        "projectTitle": "World",
+        "title": "W-070 Opus reviewer (read-only): test gap fill",
+        "providerInstanceId": "claudeAgent",
+        "model": "claude-opus-5-5",
+        "status": "idle",
+        "runCount": 0,
+        "branch": "test/gap-fill",
+        "worktreePath": "isolated",
+        "isSubagent": false,
+        "updatedAt": "2026-12-17T19:50:11.452Z"
+      },
+      {
+        "threadId": "mcp:4597168f-d16e-4ed3-92e7-eaae10439222",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:4597168f-d16e-4ed3-92e7-eaae10439222",
+        "projectTitle": "World",
+        "title": "W-070 Codex builder (takeover from Neon quota): test gap fill",
+        "providerInstanceId": "codex",
+        "model": "gpt-6.2-sol",
+        "status": "idle",
+        "runCount": 0,
+        "branch": "test/gap-fill",
+        "worktreePath": "isolated",
+        "isSubagent": false,
+        "updatedAt": "2026-12-17T19:50:11.448Z"
+      },
+      {
+        "threadId": "mcp:f864216a-b001-44b0-897e-b2ebcb36ae4b",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:f864216a-b001-44b0-897e-b2ebcb36ae4b",
+        "projectTitle": "World",
+        "title": "W-070 Neon builder: test gap fill (test/gap-fill)",
+        "providerInstanceId": "antigravity",
+        "model": "gemini-4-neon",
+        "status": "idle",
+        "runCount": 0,
+        "branch": "test/gap-fill",
+        "worktreePath": "isolated",
+        "isSubagent": false,
+        "updatedAt": "2026-12-17T19:50:11.440Z"
+      },
+      {
         "threadId": "mcp:launch:fae381570b3214701b35a8012f19792391be9b4b214f5f5f79a42b50c37c56dd",
         "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:launch:fae381570b3214701b35a8012f19792391be9b4b214f5f5f79a42b50c37c56dd",
         "projectTitle": "World",
@@ -2787,48 +2829,6 @@
         "worktreePath": "isolated",
         "isSubagent": false,
         "updatedAt": "2026-12-17T19:13:00.840Z"
-      },
-      {
-        "threadId": "mcp:launch:29c203307ca7c27e34f2557490f05d4e42716851159d01c675941f6674ba2b8f",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:launch:29c203307ca7c27e34f2557490f05d4e42716851159d01c675941f6674ba2b8f",
-        "projectTitle": "World",
-        "title": "W-065 review round 2 – Codex reviewer",
-        "providerInstanceId": "codex",
-        "model": "gpt-6.2-sol",
-        "status": "idle",
-        "runCount": 0,
-        "branch": "fix/landmark-click-keeps-place",
-        "worktreePath": "isolated",
-        "isSubagent": false,
-        "updatedAt": "2026-12-17T19:13:00.835Z"
-      },
-      {
-        "threadId": "mcp:launch:dbe262c6e5fce96bc471665509c5d833edc7a96f44338307c82156c8ee36835c",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:launch:dbe262c6e5fce96bc471665509c5d833edc7a96f44338307c82156c8ee36835c",
-        "projectTitle": "World",
-        "title": "W-065 review – Codex reviewer",
-        "providerInstanceId": "codex",
-        "model": "gpt-6.2-sol",
-        "status": "idle",
-        "runCount": 0,
-        "branch": "fix/landmark-click-keeps-place",
-        "worktreePath": "isolated",
-        "isSubagent": false,
-        "updatedAt": "2026-12-17T19:13:00.829Z"
-      },
-      {
-        "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Abf3f8aa3-a39e-4746-87ae-71cb2c1e319c",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Abf3f8aa3-a39e-4746-87ae-71cb2c1e319c",
-        "projectTitle": "World",
-        "title": "W-071 landmark and map accessibility polish",
-        "providerInstanceId": "claudeAgent",
-        "model": "claude-opus-5-5",
-        "status": "completed",
-        "runCount": 2,
-        "branch": "t3/w071-dashboard-polish",
-        "worktreePath": "isolated",
-        "isSubagent": true,
-        "updatedAt": "2026-12-17T19:08:59.028Z"
       }
     ],
     "scheduledTasks": [
@@ -3261,7 +3261,7 @@
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-17T19:45:28.638Z",
+      "fetchedAt": "2026-12-17T19:49:28.831Z",
       "commits": [
         {
           "shortSha": "00309ce",
