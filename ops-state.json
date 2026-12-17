@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-17T17:50:25.171Z",
+  "generatedAt": "2026-12-17T17:52:25.120Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-17T17:48:26.785Z",
+      "lastPublishedAt": "2026-12-17T17:50:26.883Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 13.4,
+    "cpuAvgPercent": 28.3,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 3026,
+    "availableMemoryMb": 3233,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-17T17:50:23.349Z",
+    "sampledAt": "2026-12-17T17:52:23.571Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-17T17:03:21.782Z",
-    "lastTickAt": "2026-12-17T17:50:23.813Z",
-    "ticks": 95,
+    "lastTickAt": "2026-12-17T17:52:23.832Z",
+    "ticks": 99,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-17T17:50:26.885Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-17T17:48:26.786Z",
         "level": "info",
@@ -138,12 +144,6 @@
         "at": "2026-12-17T17:03:22.382Z",
         "level": "warn",
         "event": "Rate limit detected on Grok Build",
-        "detail": ""
-      },
-      {
-        "at": "2026-12-17T17:03:22.380Z",
-        "level": "warn",
-        "event": "Rate limit detected on Codex (ChatGPT Plus)",
         "detail": ""
       }
     ]
@@ -240,16 +240,16 @@
       "enabled": true,
       "status": "ready",
       "health": "ready",
-      "maxUsedPercent": 80,
-      "headroomPercent": 20,
+      "maxUsedPercent": 82,
+      "headroomPercent": 18,
       "activeRunCount": 1,
       "windows": [
         {
           "id": "weekly",
           "kind": "weekly",
           "label": "Weekly (7d)",
-          "usedPercent": 80,
-          "remainingPercent": 20,
+          "usedPercent": 82,
+          "remainingPercent": 18,
           "windowDurationMins": 10080,
           "resetsAt": "2026-12-20T18:58:45Z"
         },
@@ -257,14 +257,14 @@
           "id": "five_hour",
           "kind": "session",
           "label": "Session (5h)",
-          "usedPercent": 0,
-          "remainingPercent": 100,
+          "usedPercent": 2,
+          "remainingPercent": 98,
           "windowDurationMins": 300,
           "resetsAt": "2026-12-17T22:46:32Z"
         }
       ],
       "nextResetAt": "2026-12-17T22:46:32Z",
-      "checkedAt": "2026-12-17T17:49:25.671Z",
+      "checkedAt": "2026-12-17T17:51:25.896Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -2562,7 +2562,7 @@
         "branch": "t3/playback-active-civilizations",
         "worktreePath": "isolated",
         "isSubagent": true,
-        "updatedAt": "2026-12-17T17:50:21.230Z"
+        "updatedAt": "2026-12-17T17:52:23.930Z"
       },
       {
         "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A1932c192-54d8-4617-b2c6-93693bcf7680",
@@ -2576,7 +2576,21 @@
         "branch": "t3/undated-mari-rulers",
         "worktreePath": "isolated",
         "isSubagent": true,
-        "updatedAt": "2026-12-17T17:50:20.054Z"
+        "updatedAt": "2026-12-17T17:52:23.620Z"
+      },
+      {
+        "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Aac375584-29d4-404f-8d85-83e9c202d4c4",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Aac375584-29d4-404f-8d85-83e9c202d4c4",
+        "projectTitle": "World",
+        "title": "W-041 independent ruler evidence and UI review",
+        "providerInstanceId": "codex",
+        "model": "gpt-6.3-astra",
+        "status": "completed",
+        "runCount": 1,
+        "branch": "t3/review-w041-cycle-1",
+        "worktreePath": "isolated",
+        "isSubagent": true,
+        "updatedAt": "2026-12-17T17:50:49.746Z"
       },
       {
         "threadId": "thread:project:3d54654f-60f3-4e91-aaea-c81da87b18b6:974f50f6-b8e7-4458-b1a0-3724ab26a280",
@@ -2605,20 +2619,6 @@
         "worktreePath": "isolated",
         "isSubagent": true,
         "updatedAt": "2026-12-17T17:49:49.279Z"
-      },
-      {
-        "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Aac375584-29d4-404f-8d85-83e9c202d4c4",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Aac375584-29d4-404f-8d85-83e9c202d4c4",
-        "projectTitle": "World",
-        "title": "W-041 independent ruler evidence and UI review",
-        "providerInstanceId": "codex",
-        "model": "gpt-6.3-astra",
-        "status": "completed",
-        "runCount": 1,
-        "branch": "t3/review-w041-cycle-1",
-        "worktreePath": "isolated",
-        "isSubagent": true,
-        "updatedAt": "2026-12-17T17:49:20.501Z"
       },
       {
         "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Af69894a4-eb35-4ff5-abbc-3a11424a5196",
@@ -3171,7 +3171,7 @@
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-17T17:49:33.825Z",
+      "fetchedAt": "2026-12-17T17:50:25.847Z",
       "commits": [
         {
           "shortSha": "00309ce",
