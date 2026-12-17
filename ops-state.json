@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-17T12:47:50.203Z",
+  "generatedAt": "2026-12-17T12:49:50.253Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-17T12:45:51.873Z",
+      "lastPublishedAt": "2026-12-17T12:47:51.923Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 8.8,
+    "cpuAvgPercent": 9.5,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 3726,
+    "availableMemoryMb": 3457,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-17T12:47:47.795Z",
+    "sampledAt": "2026-12-17T12:49:47.975Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-17T12:03:16.783Z",
-    "lastTickAt": "2026-12-17T12:47:48.952Z",
-    "ticks": 90,
+    "lastTickAt": "2026-12-17T12:49:48.961Z",
+    "ticks": 94,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-17T12:47:51.924Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-17T12:45:51.878Z",
         "level": "info",
@@ -139,12 +145,6 @@
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
-      },
-      {
-        "at": "2026-12-17T09:11:37.802Z",
-        "level": "warn",
-        "event": "Rate limit detected on Grok Build",
-        "detail": ""
       }
     ]
   },
@@ -158,7 +158,7 @@
       "health": "ready",
       "maxUsedPercent": 44,
       "headroomPercent": 56,
-      "activeRunCount": 0,
+      "activeRunCount": 1,
       "windows": [
         {
           "id": "primary",
@@ -240,31 +240,12 @@
       "enabled": true,
       "status": "ready",
       "health": "ready",
-      "maxUsedPercent": 57,
-      "headroomPercent": 43,
-      "activeRunCount": 2,
-      "windows": [
-        {
-          "id": "weekly",
-          "kind": "weekly",
-          "label": "Weekly (7d)",
-          "usedPercent": 57,
-          "remainingPercent": 43,
-          "windowDurationMins": 10080,
-          "resetsAt": "2026-12-20T18:58:45Z"
-        },
-        {
-          "id": "five_hour",
-          "kind": "session",
-          "label": "Session (5h)",
-          "usedPercent": 2,
-          "remainingPercent": 98,
-          "windowDurationMins": 300,
-          "resetsAt": "2026-12-17T17:46:32Z"
-        }
-      ],
-      "nextResetAt": "2026-12-17T17:46:32Z",
-      "checkedAt": "2026-12-17T12:47:20.663Z",
+      "maxUsedPercent": 0,
+      "headroomPercent": 100,
+      "activeRunCount": 1,
+      "windows": [],
+      "nextResetAt": null,
+      "checkedAt": "2026-12-17T12:49:20.514Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -327,17 +308,17 @@
   ],
   "recommendedTargets": {
     "lead": {
-      "provider": "codex",
-      "model": "gpt-6.3-astra",
+      "provider": "claudeAgent",
+      "model": "claude-opus-5-5",
       "options": {
-        "reasoningEffort": "medium"
+        "effort": "medium"
       },
-      "headroomPercent": 56,
+      "headroomPercent": 89,
       "routing": {
         "category": "planning",
         "mode": "consensus",
-        "score": 91.4,
-        "reason": "primary"
+        "score": 84.5,
+        "reason": "spread: leader busy, idle model within 12 pts"
       }
     },
     "builder": {
@@ -383,17 +364,17 @@
       }
     },
     "reviewer": {
-      "provider": "codex",
-      "model": "gpt-6.2-sol",
+      "provider": "claudeAgent",
+      "model": "claude-opus-5-5",
       "options": {
-        "reasoningEffort": "medium"
+        "effort": "medium"
       },
-      "headroomPercent": 56,
+      "headroomPercent": 89,
       "routing": {
         "category": "review_audit",
         "mode": "consensus",
-        "score": 92.2,
-        "reason": "primary"
+        "score": 82.5,
+        "reason": "spread: leader busy, idle model within 12 pts"
       }
     }
   },
@@ -737,9 +718,9 @@
     },
     "recommendedByCategory": {
       "planning": {
-        "provider": "codex",
-        "model": "gpt-6.3-astra",
-        "reason": "primary"
+        "provider": "claudeAgent",
+        "model": "claude-opus-5-5",
+        "reason": "spread: leader busy, idle model within 12 pts"
       },
       "feature_build": {
         "provider": "codex",
@@ -762,9 +743,9 @@
         "reason": "primary"
       },
       "review_audit": {
-        "provider": "codex",
-        "model": "gpt-6.2-sol",
-        "reason": "primary"
+        "provider": "claudeAgent",
+        "model": "claude-opus-5-5",
+        "reason": "spread: leader busy, idle model within 12 pts"
       },
       "tests": {
         "provider": "codex",
@@ -777,9 +758,9 @@
         "reason": "primary"
       },
       "risky_change": {
-        "provider": "codex",
-        "model": "gpt-6.3-astra",
-        "reason": "primary"
+        "provider": "claudeAgent",
+        "model": "claude-opus-5-5",
+        "reason": "spread: leader busy, idle model within 12 pts"
       }
     },
     "sources": [
@@ -962,7 +943,7 @@
     }
   },
   "backlog": {
-    "updatedAt": "2026-12-15T19:46:00.000Z",
+    "updatedAt": "2026-12-17T12:49:02.292Z",
     "items": [
       {
         "id": "W-001",
@@ -1152,10 +1133,10 @@
         "title": "Research brief: next highest-value civilization profile gaps",
         "area": "data",
         "milestone": "data",
-        "status": "ready",
+        "status": "in_progress",
         "priority": 5,
         "size": "S",
-        "owner": "Grok · grok-4.7",
+        "owner": "Neon · gemini-4-neon",
         "goal": "Produce a sourced, read-only brief naming the best next civilization expansion from CIVILIZATION-CHECKLIST.md (queue task task-research-03).",
         "acceptance": [
           "Brief ranks at least 3 candidates with dated phases, rough coordinates, handoff boundaries and academic citations",
@@ -1164,9 +1145,10 @@
         ],
         "dependsOn": [],
         "links": [
-          "https://github.com/bensanders14/World/blob/main/CIVILIZATION-CHECKLIST.md"
+          "https://github.com/bensanders14/World/blob/main/CIVILIZATION-CHECKLIST.md",
+          "https://github.com/bensanders14/World/tree/research/w043-civilization-gaps"
         ],
-        "notes": "Grok data_research score 69.7 (above the 50 floor); used to spread load. Brief only, never data edits.",
+        "notes": "Read-only research brief written at docs/CIVILIZATION-GAPS-BRIEF.md on branch research/w043-civilization-gaps (commit 25621e8, pushed to origin, ready for PR and independent provider source review). Ranks 5 candidates (1. Kassite Babylonia, 2. Sukkalmah Period of Elam, 3. New Kingdom of Egypt, 4. Hittite Kingdom and Empire, 5. Indus Civilization) with dated phases, coordinates, close-zoom PMTiles audit, handoff boundaries, and verified academic citations. Zero data files edited.",
         "doneAt": null
       },
       {
@@ -2550,6 +2532,34 @@
     },
     "threads": [
       {
+        "threadId": "956fdb4d-9b8a-47ba-ae8e-7d67a835f85a",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/956fdb4d-9b8a-47ba-ae8e-7d67a835f85a",
+        "projectTitle": "No project",
+        "title": "Status of Both Apps",
+        "providerInstanceId": "codex",
+        "model": "gpt-6.3-astra",
+        "status": "running",
+        "runCount": 3,
+        "branch": null,
+        "worktreePath": "isolated",
+        "isSubagent": false,
+        "updatedAt": "2026-12-17T12:49:47.242Z"
+      },
+      {
+        "threadId": "mcp:launch:98507e11a73f54c814da33a0c54741739af9e969862c14bb170f47793c8e338b",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:launch:98507e11a73f54c814da33a0c54741739af9e969862c14bb170f47793c8e338b",
+        "projectTitle": "World",
+        "title": "W-043 research brief: civilization profile gaps – Neon builder",
+        "providerInstanceId": "antigravity",
+        "model": "gemini-4-neon",
+        "status": "completed",
+        "runCount": 1,
+        "branch": "research/w043-civilization-gaps",
+        "worktreePath": "isolated",
+        "isSubagent": false,
+        "updatedAt": "2026-12-17T12:49:32.866Z"
+      },
+      {
         "threadId": "mcp:launch:cb26fb064c157d2d0c3a447fef95ba0afaba2900d68d89e948715f99d7618ec9",
         "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:launch:cb26fb064c157d2d0c3a447fef95ba0afaba2900d68d89e948715f99d7618ec9",
         "projectTitle": "World",
@@ -2561,21 +2571,7 @@
         "branch": "chore/w014-worktree-cleanup",
         "worktreePath": "isolated",
         "isSubagent": false,
-        "updatedAt": "2026-12-17T12:47:42.844Z"
-      },
-      {
-        "threadId": "956fdb4d-9b8a-47ba-ae8e-7d67a835f85a",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/956fdb4d-9b8a-47ba-ae8e-7d67a835f85a",
-        "projectTitle": "No project",
-        "title": "Status of Both Apps",
-        "providerInstanceId": "codex",
-        "model": "gpt-6.3-astra",
-        "status": "completed",
-        "runCount": 2,
-        "branch": null,
-        "worktreePath": "isolated",
-        "isSubagent": false,
-        "updatedAt": "2026-12-17T12:45:38.655Z"
+        "updatedAt": "2026-12-17T12:49:12.602Z"
       },
       {
         "threadId": "2154c407-b2b4-441f-8d0b-ca6d75713115",
@@ -2604,20 +2600,6 @@
         "worktreePath": "isolated",
         "isSubagent": false,
         "updatedAt": "2026-12-17T04:00:34.591Z"
-      },
-      {
-        "threadId": "mcp:launch:98507e11a73f54c814da33a0c54741739af9e969862c14bb170f47793c8e338b",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:launch:98507e11a73f54c814da33a0c54741739af9e969862c14bb170f47793c8e338b",
-        "projectTitle": "World",
-        "title": "W-043 research brief: civilization profile gaps – Neon builder",
-        "providerInstanceId": "antigravity",
-        "model": "gemini-4-neon",
-        "status": "running",
-        "runCount": 1,
-        "branch": "research/w043-civilization-gaps",
-        "worktreePath": "isolated",
-        "isSubagent": false,
-        "updatedAt": "2026-12-17T00:09:22.283Z"
       },
       {
         "threadId": "mcp:launch:bf3b353b09451e746b76052dd2baf2d48b438149cebde4f214bb4cf1ebd52eda",
@@ -3020,7 +3002,7 @@
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-17T12:45:50.912Z",
+      "fetchedAt": "2026-12-17T12:47:50.896Z",
       "commits": [
         {
           "shortSha": "00309ce",
