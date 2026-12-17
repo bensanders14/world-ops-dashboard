@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-17T00:09:03.830Z",
+  "generatedAt": "2026-12-17T00:15:03.897Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-17T00:05:12.640Z",
+      "lastPublishedAt": "2026-12-17T00:09:05.615Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 8.7,
+    "cpuAvgPercent": 7.3,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 1965,
+    "availableMemoryMb": 2037,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-17T00:09:02.468Z",
+    "sampledAt": "2026-12-17T00:14:59.017Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-17T00:03:01.396Z",
-    "lastTickAt": "2026-12-17T00:09:02.759Z",
-    "ticks": 13,
+    "lastTickAt": "2026-12-17T00:15:02.851Z",
+    "ticks": 25,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-17T00:09:05.616Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-17T00:05:12.641Z",
         "level": "info",
@@ -136,12 +142,6 @@
       },
       {
         "at": "2026-12-16T20:05:01.732Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
-      },
-      {
-        "at": "2026-12-16T20:03:00.357Z",
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
@@ -240,16 +240,16 @@
       "enabled": true,
       "status": "ready",
       "health": "ready",
-      "maxUsedPercent": 57,
-      "headroomPercent": 43,
+      "maxUsedPercent": 56,
+      "headroomPercent": 44,
       "activeRunCount": 2,
       "windows": [
         {
           "id": "weekly",
           "kind": "weekly",
           "label": "Weekly (7d)",
-          "usedPercent": 57,
-          "remainingPercent": 43,
+          "usedPercent": 56,
+          "remainingPercent": 44,
           "windowDurationMins": 10080,
           "resetsAt": "2026-12-20T18:58:45Z"
         },
@@ -257,14 +257,14 @@
           "id": "five_hour",
           "kind": "session",
           "label": "Session (5h)",
-          "usedPercent": 2,
-          "remainingPercent": 98,
+          "usedPercent": 4,
+          "remainingPercent": 96,
           "windowDurationMins": 300,
           "resetsAt": "2026-12-17T05:06:47Z"
         }
       ],
       "nextResetAt": "2026-12-17T05:06:47Z",
-      "checkedAt": "2026-12-17T00:08:04.016Z",
+      "checkedAt": "2026-12-17T00:14:04.409Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -2561,7 +2561,7 @@
         "branch": "research/w043-civilization-gaps",
         "worktreePath": "isolated",
         "isSubagent": false,
-        "updatedAt": "2026-12-17T00:08:49.325Z"
+        "updatedAt": "2026-12-17T00:09:22.283Z"
       },
       {
         "threadId": "mcp:launch:cb26fb064c157d2d0c3a447fef95ba0afaba2900d68d89e948715f99d7618ec9",
@@ -3115,7 +3115,7 @@
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-17T00:07:04.425Z",
+      "fetchedAt": "2026-12-17T00:13:04.498Z",
       "commits": [
         {
           "shortSha": "7a00c8e",
