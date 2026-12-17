@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-17T13:53:21.306Z",
+  "generatedAt": "2026-12-17T13:55:21.363Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-17T13:51:21.871Z",
+      "lastPublishedAt": "2026-12-17T13:53:22.956Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 10.8,
+    "cpuAvgPercent": 8.9,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 2819,
+    "availableMemoryMb": 3006,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-17T13:53:19.981Z",
+    "sampledAt": "2026-12-17T13:55:15.199Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-17T13:03:17.805Z",
-    "lastTickAt": "2026-12-17T13:53:20.051Z",
-    "ticks": 101,
+    "lastTickAt": "2026-12-17T13:55:20.085Z",
+    "ticks": 105,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-17T13:53:22.957Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-17T13:51:21.872Z",
         "level": "info",
@@ -139,12 +145,6 @@
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
-      },
-      {
-        "at": "2026-12-17T13:23:21.742Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
       }
     ]
   },
@@ -156,16 +156,16 @@
       "enabled": true,
       "status": "ready",
       "health": "ready",
-      "maxUsedPercent": 71,
-      "headroomPercent": 29,
-      "activeRunCount": 1,
+      "maxUsedPercent": 72,
+      "headroomPercent": 28,
+      "activeRunCount": 0,
       "windows": [
         {
           "id": "primary",
           "kind": "session",
           "label": "Session",
-          "usedPercent": 71,
-          "remainingPercent": 29,
+          "usedPercent": 72,
+          "remainingPercent": 28,
           "windowDurationMins": 300,
           "resetsAt": "2026-12-17T17:25:57.000Z"
         },
@@ -180,7 +180,7 @@
         }
       ],
       "nextResetAt": "2026-12-17T17:25:57.000Z",
-      "checkedAt": "2026-12-17T13:52:36.918Z",
+      "checkedAt": "2026-12-17T13:53:33.670Z",
       "allowedModels": [
         "gpt-6.3-astra",
         "gpt-6.2-sol",
@@ -257,14 +257,14 @@
           "id": "five_hour",
           "kind": "session",
           "label": "Session (5h)",
-          "usedPercent": 47,
-          "remainingPercent": 53,
+          "usedPercent": 49,
+          "remainingPercent": 51,
           "windowDurationMins": 300,
           "resetsAt": "2026-12-17T17:46:32Z"
         }
       ],
       "nextResetAt": "2026-12-17T17:46:32Z",
-      "checkedAt": "2026-12-17T13:52:21.703Z",
+      "checkedAt": "2026-12-17T13:54:21.816Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -332,7 +332,7 @@
       "options": {
         "reasoningEffort": "medium"
       },
-      "headroomPercent": 29,
+      "headroomPercent": 28,
       "routing": {
         "category": "planning",
         "mode": "consensus",
@@ -346,7 +346,7 @@
       "options": {
         "reasoningEffort": "medium"
       },
-      "headroomPercent": 29,
+      "headroomPercent": 28,
       "routing": {
         "category": "feature_build",
         "mode": "single",
@@ -360,7 +360,7 @@
       "options": {
         "reasoningEffort": "medium"
       },
-      "headroomPercent": 29,
+      "headroomPercent": 28,
       "routing": {
         "category": "small_fix",
         "mode": "single",
@@ -374,7 +374,7 @@
       "options": {
         "reasoningEffort": "medium"
       },
-      "headroomPercent": 29,
+      "headroomPercent": 28,
       "routing": {
         "category": "data_research",
         "mode": "single",
@@ -388,7 +388,7 @@
       "options": {
         "reasoningEffort": "medium"
       },
-      "headroomPercent": 29,
+      "headroomPercent": 28,
       "routing": {
         "category": "review_audit",
         "mode": "consensus",
@@ -2562,21 +2562,7 @@
         "branch": "t3/dated-milestone-gaps",
         "worktreePath": "isolated",
         "isSubagent": true,
-        "updatedAt": "2026-12-17T13:53:17.000Z"
-      },
-      {
-        "threadId": "thread:project:3d54654f-60f3-4e91-aaea-c81da87b18b6:974f50f6-b8e7-4458-b1a0-3724ab26a280",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:project:3d54654f-60f3-4e91-aaea-c81da87b18b6:974f50f6-b8e7-4458-b1a0-3724ab26a280",
-        "projectTitle": "World",
-        "title": "World and Benvestment backlog dispatch",
-        "providerInstanceId": "codex",
-        "model": "gpt-6.3-astra",
-        "status": "running",
-        "runCount": 18,
-        "branch": "t3/dispatch-approved-backlog-work",
-        "worktreePath": "isolated",
-        "isSubagent": false,
-        "updatedAt": "2026-12-17T13:53:15.975Z"
+        "updatedAt": "2026-12-17T13:55:18.664Z"
       },
       {
         "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A84814d64-bf28-4cef-b8c0-731740ce62ad",
@@ -2590,7 +2576,21 @@
         "branch": "t3/dispatch-approved-backlog-work",
         "worktreePath": "isolated",
         "isSubagent": true,
-        "updatedAt": "2026-12-17T13:53:12.447Z"
+        "updatedAt": "2026-12-17T13:54:30.217Z"
+      },
+      {
+        "threadId": "thread:project:3d54654f-60f3-4e91-aaea-c81da87b18b6:974f50f6-b8e7-4458-b1a0-3724ab26a280",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:project:3d54654f-60f3-4e91-aaea-c81da87b18b6:974f50f6-b8e7-4458-b1a0-3724ab26a280",
+        "projectTitle": "World",
+        "title": "World and Benvestment backlog dispatch",
+        "providerInstanceId": "codex",
+        "model": "gpt-6.3-astra",
+        "status": "completed",
+        "runCount": 18,
+        "branch": "t3/dispatch-approved-backlog-work",
+        "worktreePath": "isolated",
+        "isSubagent": false,
+        "updatedAt": "2026-12-17T13:53:38.139Z"
       },
       {
         "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A8b7fbaef-d586-4334-9ef2-ac4ed3631632",
@@ -3091,7 +3091,7 @@
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-17T13:51:20.720Z",
+      "fetchedAt": "2026-12-17T13:53:21.964Z",
       "commits": [
         {
           "shortSha": "00309ce",
