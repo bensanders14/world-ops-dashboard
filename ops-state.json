@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-17T12:55:50.275Z",
+  "generatedAt": "2026-12-17T12:57:50.333Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-17T12:53:51.957Z",
+      "lastPublishedAt": "2026-12-17T12:55:51.901Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 11.6,
+    "cpuAvgPercent": 6.9,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 3451,
+    "availableMemoryMb": 3634,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-17T12:55:48.519Z",
+    "sampledAt": "2026-12-17T12:57:48.720Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-17T12:03:16.783Z",
-    "lastTickAt": "2026-12-17T12:55:49.043Z",
-    "ticks": 106,
+    "lastTickAt": "2026-12-17T12:57:49.113Z",
+    "ticks": 110,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-17T12:55:51.902Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-17T12:53:51.958Z",
         "level": "info",
@@ -139,12 +145,6 @@
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
-      },
-      {
-        "at": "2026-12-17T10:04:43.895Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
       }
     ]
   },
@@ -156,16 +156,16 @@
       "enabled": true,
       "status": "ready",
       "health": "ready",
-      "maxUsedPercent": 44,
-      "headroomPercent": 56,
+      "maxUsedPercent": 45,
+      "headroomPercent": 55,
       "activeRunCount": 0,
       "windows": [
         {
           "id": "primary",
           "kind": "session",
           "label": "Session",
-          "usedPercent": 8,
-          "remainingPercent": 92,
+          "usedPercent": 9,
+          "remainingPercent": 91,
           "windowDurationMins": 300,
           "resetsAt": "2026-12-17T17:25:57.000Z"
         },
@@ -173,14 +173,14 @@
           "id": "secondary",
           "kind": "weekly",
           "label": "Weekly",
-          "usedPercent": 44,
-          "remainingPercent": 56,
+          "usedPercent": 45,
+          "remainingPercent": 55,
           "windowDurationMins": 10080,
           "resetsAt": "2026-12-20T17:08:12.000Z"
         }
       ],
       "nextResetAt": "2026-12-17T17:25:57.000Z",
-      "checkedAt": "2026-12-17T12:53:11.532Z",
+      "checkedAt": "2026-12-17T12:56:33.490Z",
       "allowedModels": [
         "gpt-6.3-astra",
         "gpt-6.2-sol",
@@ -200,7 +200,7 @@
       "health": "ready",
       "maxUsedPercent": 11,
       "headroomPercent": 89,
-      "activeRunCount": 1,
+      "activeRunCount": 0,
       "windows": [
         {
           "id": "five_hour",
@@ -264,7 +264,7 @@
         }
       ],
       "nextResetAt": "2026-12-17T17:46:32Z",
-      "checkedAt": "2026-12-17T12:55:20.967Z",
+      "checkedAt": "2026-12-17T12:57:20.701Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -332,7 +332,7 @@
       "options": {
         "reasoningEffort": "medium"
       },
-      "headroomPercent": 56,
+      "headroomPercent": 55,
       "routing": {
         "category": "planning",
         "mode": "consensus",
@@ -346,7 +346,7 @@
       "options": {
         "reasoningEffort": "medium"
       },
-      "headroomPercent": 56,
+      "headroomPercent": 55,
       "routing": {
         "category": "feature_build",
         "mode": "single",
@@ -360,7 +360,7 @@
       "options": {
         "reasoningEffort": "medium"
       },
-      "headroomPercent": 56,
+      "headroomPercent": 55,
       "routing": {
         "category": "small_fix",
         "mode": "single",
@@ -374,7 +374,7 @@
       "options": {
         "reasoningEffort": "medium"
       },
-      "headroomPercent": 56,
+      "headroomPercent": 55,
       "routing": {
         "category": "data_research",
         "mode": "single",
@@ -388,7 +388,7 @@
       "options": {
         "reasoningEffort": "medium"
       },
-      "headroomPercent": 56,
+      "headroomPercent": 55,
       "routing": {
         "category": "review_audit",
         "mode": "consensus",
@@ -2557,12 +2557,12 @@
         "title": "World W-079 · Implement saved playback settings and tests",
         "providerInstanceId": "claudeAgent",
         "model": "claude-opus-5-5",
-        "status": "running",
+        "status": "completed",
         "runCount": 1,
         "branch": null,
         "worktreePath": "isolated",
         "isSubagent": true,
-        "updatedAt": "2026-12-17T12:55:45.184Z"
+        "updatedAt": "2026-12-17T12:57:25.256Z"
       },
       {
         "threadId": "956fdb4d-9b8a-47ba-ae8e-7d67a835f85a",
@@ -2572,11 +2572,11 @@
         "providerInstanceId": "codex",
         "model": "gpt-6.3-astra",
         "status": "completed",
-        "runCount": 6,
+        "runCount": 7,
         "branch": null,
         "worktreePath": "isolated",
         "isSubagent": false,
-        "updatedAt": "2026-12-17T12:53:46.538Z"
+        "updatedAt": "2026-12-17T12:56:47.366Z"
       },
       {
         "threadId": "mcp:launch:98507e11a73f54c814da33a0c54741739af9e969862c14bb170f47793c8e338b",
@@ -2964,64 +2964,69 @@
         "path": "worktree #5"
       },
       {
+        "branch": "feat/w079-playback-settings",
+        "head": "782d9c4",
+        "path": "worktree #6"
+      },
+      {
         "branch": "chore/w014-worktree-cleanup",
         "head": "7a00c8e",
-        "path": "worktree #6"
+        "path": "worktree #7"
       },
       {
         "branch": "ops-widget-expanded-view",
         "head": "8b4ab0b",
-        "path": "worktree #7"
+        "path": "worktree #8"
       },
       {
         "branch": "research/w043-civilization-gaps",
         "head": "25621e8",
-        "path": "worktree #8"
+        "path": "worktree #9"
       },
       {
         "branch": "feat/w020-world-playback-range",
         "head": "44116ee",
-        "path": "worktree #9"
+        "path": "worktree #10"
       },
       {
         "branch": "t3/merge-w078-ages-pr26",
         "head": "7a00c8e",
-        "path": "worktree #10"
+        "path": "worktree #11"
       },
       {
         "branch": "t3/re-review-w078-ages",
         "head": "c807479",
-        "path": "worktree #11"
+        "path": "worktree #12"
       },
       {
         "branch": "t3/merge-world-playback-range",
         "head": "7a00c8e",
-        "path": "worktree #12"
+        "path": "worktree #13"
       },
       {
         "branch": "feat/w-089-local-heavy-jobs-panel",
         "head": "7a00c8e",
-        "path": "worktree #13"
+        "path": "worktree #14"
       },
       {
         "branch": "t3/daily-orchestration-research",
         "head": "35ff86f",
-        "path": "worktree #14"
+        "path": "worktree #15"
       },
       {
         "branch": "t3/c1870012",
         "head": "44116ee",
-        "path": "worktree #15"
+        "path": "worktree #16"
       },
       {
         "branch": "t3/review-world-playback-range",
         "head": "44116ee",
-        "path": "worktree #16"
+        "path": "worktree #17"
       }
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-17T12:53:50.837Z",
+      "fetchedAt": "2026-12-17T12:55:50.906Z",
       "commits": [
         {
           "shortSha": "00309ce",
