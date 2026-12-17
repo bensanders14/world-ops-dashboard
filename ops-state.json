@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-17T21:15:53.762Z",
+  "generatedAt": "2026-12-17T21:17:53.787Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-17T21:13:55.670Z",
+      "lastPublishedAt": "2026-12-17T21:15:55.716Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 34.8,
+    "cpuAvgPercent": 26.3,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 4554,
+    "availableMemoryMb": 5902,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-17T21:15:49.567Z",
+    "sampledAt": "2026-12-17T21:17:49.748Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-17T21:03:50.436Z",
-    "lastTickAt": "2026-12-17T21:15:52.376Z",
-    "ticks": 25,
+    "lastTickAt": "2026-12-17T21:17:52.386Z",
+    "ticks": 29,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-17T21:15:55.717Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-17T21:13:55.672Z",
         "level": "info",
@@ -139,12 +145,6 @@
         "level": "warn",
         "event": "Rate limit detected on Claude (Pro)",
         "detail": ""
-      },
-      {
-        "at": "2026-12-17T20:54:36.412Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
       }
     ]
   },
@@ -180,7 +180,7 @@
         }
       ],
       "nextResetAt": "2026-12-18T00:32:03.000Z",
-      "checkedAt": "2026-12-17T21:05:03.064Z",
+      "checkedAt": "2026-12-17T21:17:50.479Z",
       "allowedModels": [
         "gpt-6.3-astra",
         "gpt-6.2-sol",
@@ -198,16 +198,16 @@
       "enabled": true,
       "status": "ready",
       "health": "rate_limited",
-      "maxUsedPercent": 98,
-      "headroomPercent": 2,
-      "activeRunCount": 1,
+      "maxUsedPercent": 99,
+      "headroomPercent": 1,
+      "activeRunCount": 0,
       "windows": [
         {
           "id": "five_hour",
           "kind": "session",
           "label": "Session",
-          "usedPercent": 98,
-          "remainingPercent": 2,
+          "usedPercent": 99,
+          "remainingPercent": 1,
           "windowDurationMins": 300,
           "resetsAt": "2026-12-17T22:50:00.000Z"
         },
@@ -222,7 +222,7 @@
         }
       ],
       "nextResetAt": "2026-12-17T22:50:00.000Z",
-      "checkedAt": "2026-12-17T21:03:12.138Z",
+      "checkedAt": "2026-12-17T21:16:37.521Z",
       "allowedModels": [
         "claude-opus-5-5",
         "claude-sonnet-5-5",
@@ -264,7 +264,7 @@
         }
       ],
       "nextResetAt": "2026-12-17T22:46:32Z",
-      "checkedAt": "2026-12-17T21:14:54.156Z",
+      "checkedAt": "2026-12-17T21:16:54.100Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -2739,18 +2739,32 @@
     },
     "threads": [
       {
+        "threadId": "thread:project:3d54654f-60f3-4e91-aaea-c81da87b18b6:974f50f6-b8e7-4458-b1a0-3724ab26a280",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:project:3d54654f-60f3-4e91-aaea-c81da87b18b6:974f50f6-b8e7-4458-b1a0-3724ab26a280",
+        "projectTitle": "World",
+        "title": "World and Benvestment backlog dispatch",
+        "providerInstanceId": "codex",
+        "model": "gpt-6.3-astra",
+        "status": "failed",
+        "runCount": 70,
+        "branch": "t3/dispatch-approved-backlog-work",
+        "worktreePath": "isolated",
+        "isSubagent": false,
+        "updatedAt": "2026-12-17T21:17:49.961Z"
+      },
+      {
         "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Aafd34205-3209-4dd6-ad75-fdcaa63a3d55",
         "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Aafd34205-3209-4dd6-ad75-fdcaa63a3d55",
         "projectTitle": "World",
         "title": "Act as the implementation sub-agent for this task.\n\nBRIEF FOR: claude...",
         "providerInstanceId": "claudeAgent",
         "model": "claude-opus-5-5",
-        "status": "running",
+        "status": "completed",
         "runCount": 2,
         "branch": "fix/w030-khufu-globe-selection",
         "worktreePath": "isolated",
         "isSubagent": true,
-        "updatedAt": "2026-12-17T21:13:02.988Z"
+        "updatedAt": "2026-12-17T21:17:46.547Z"
       },
       {
         "threadId": "mcp:5011f1aa-cbf7-4eb3-89b9-c1ee8ee39553",
@@ -2779,20 +2793,6 @@
         "worktreePath": "isolated",
         "isSubagent": false,
         "updatedAt": "2026-12-17T21:10:33.288Z"
-      },
-      {
-        "threadId": "thread:project:3d54654f-60f3-4e91-aaea-c81da87b18b6:974f50f6-b8e7-4458-b1a0-3724ab26a280",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:project:3d54654f-60f3-4e91-aaea-c81da87b18b6:974f50f6-b8e7-4458-b1a0-3724ab26a280",
-        "projectTitle": "World",
-        "title": "World and Benvestment backlog dispatch",
-        "providerInstanceId": "codex",
-        "model": "gpt-6.3-astra",
-        "status": "failed",
-        "runCount": 69,
-        "branch": "t3/dispatch-approved-backlog-work",
-        "worktreePath": "isolated",
-        "isSubagent": false,
-        "updatedAt": "2026-12-17T21:05:03.089Z"
       },
       {
         "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A18d26621-1d5c-45d9-a529-d47be7e9984d",
@@ -3483,7 +3483,7 @@
       },
       {
         "branch": "fix/w030-khufu-globe-selection",
-        "head": "cede768",
+        "head": "1b2859a",
         "path": "worktree #70"
       },
       {
@@ -3524,7 +3524,7 @@
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-17T21:13:54.753Z",
+      "fetchedAt": "2026-12-17T21:15:54.394Z",
       "commits": [
         {
           "shortSha": "00309ce",
