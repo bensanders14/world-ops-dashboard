@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-17T14:51:52.221Z",
+  "generatedAt": "2026-12-17T14:55:52.092Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-17T14:49:54.193Z",
+      "lastPublishedAt": "2026-12-17T14:51:53.987Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 24.3,
+    "cpuAvgPercent": 7.1,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 1968,
+    "availableMemoryMb": 3495,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-17T14:51:50.827Z",
+    "sampledAt": "2026-12-17T14:55:47.234Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-17T14:03:18.858Z",
-    "lastTickAt": "2026-12-17T14:51:50.975Z",
-    "ticks": 98,
+    "lastTickAt": "2026-12-17T14:55:51.047Z",
+    "ticks": 106,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-17T14:51:53.988Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-17T14:49:54.194Z",
         "level": "info",
@@ -139,12 +145,6 @@
         "level": "warn",
         "event": "Rate limit detected on Codex (ChatGPT Plus)",
         "detail": ""
-      },
-      {
-        "at": "2026-12-17T14:21:53.324Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
       }
     ]
   },
@@ -180,7 +180,7 @@
         }
       ],
       "nextResetAt": "2026-12-17T17:25:57.000Z",
-      "checkedAt": "2026-12-17T14:45:37.651Z",
+      "checkedAt": "2026-12-17T14:54:35.512Z",
       "allowedModels": [
         "gpt-6.3-astra",
         "gpt-6.2-sol",
@@ -240,9 +240,9 @@
       "enabled": true,
       "status": "ready",
       "health": "ready",
-      "maxUsedPercent": 86,
-      "headroomPercent": 14,
-      "activeRunCount": 1,
+      "maxUsedPercent": 87,
+      "headroomPercent": 13,
+      "activeRunCount": 0,
       "windows": [
         {
           "id": "weekly",
@@ -257,14 +257,14 @@
           "id": "five_hour",
           "kind": "session",
           "label": "Session (5h)",
-          "usedPercent": 86,
-          "remainingPercent": 14,
+          "usedPercent": 87,
+          "remainingPercent": 13,
           "windowDurationMins": 300,
           "resetsAt": "2026-12-17T17:46:32Z"
         }
       ],
       "nextResetAt": "2026-12-17T17:46:32Z",
-      "checkedAt": "2026-12-17T14:51:22.656Z",
+      "checkedAt": "2026-12-17T14:55:22.521Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -327,73 +327,73 @@
   ],
   "recommendedTargets": {
     "lead": {
-      "provider": "claudeAgent",
-      "model": "claude-opus-5-5",
+      "provider": "antigravity",
+      "model": "gemini-4-neon",
       "options": {
-        "effort": "medium"
+        "thought_level": "high"
       },
-      "headroomPercent": 89,
+      "headroomPercent": 13,
       "routing": {
         "category": "planning",
         "mode": "consensus",
-        "score": 84.5,
-        "reason": "spread: leader busy, idle model within 12 pts"
+        "score": 90.6,
+        "reason": "fallback"
       }
     },
     "builder": {
-      "provider": "claudeAgent",
-      "model": "claude-opus-5-5",
+      "provider": "antigravity",
+      "model": "gemini-4-neon",
       "options": {
-        "effort": "medium"
+        "thought_level": "high"
       },
-      "headroomPercent": 89,
+      "headroomPercent": 13,
       "routing": {
         "category": "feature_build",
         "mode": "single",
-        "score": 76.3,
-        "reason": "spread: leader busy, idle model within 12 pts"
+        "score": 80.9,
+        "reason": "fallback"
       }
     },
     "fast_builder": {
-      "provider": "claudeAgent",
-      "model": "claude-opus-5-5",
+      "provider": "antigravity",
+      "model": "gemini-4-neon",
       "options": {
-        "effort": "medium"
+        "thought_level": "high"
       },
-      "headroomPercent": 89,
+      "headroomPercent": 13,
       "routing": {
         "category": "small_fix",
         "mode": "single",
-        "score": 65.2,
-        "reason": "spread: leader busy, idle model within 12 pts"
+        "score": 72.1,
+        "reason": "fallback"
       }
     },
     "research": {
-      "provider": "claudeAgent",
-      "model": "claude-opus-5-5",
+      "provider": "antigravity",
+      "model": "gemini-4-neon",
       "options": {
-        "effort": "medium"
+        "thought_level": "high"
       },
-      "headroomPercent": 89,
+      "headroomPercent": 13,
       "routing": {
         "category": "data_research",
         "mode": "single",
-        "score": 69.8,
-        "reason": "spread: leader busy, idle model within 12 pts"
+        "score": 79.2,
+        "reason": "fallback"
       }
     },
     "reviewer": {
-      "provider": "claudeAgent",
-      "model": "claude-opus-5-5",
+      "provider": "antigravity",
+      "model": "gemini-4-neon",
       "options": {
-        "effort": "medium"
+        "thought_level": "high"
       },
-      "headroomPercent": 89,
+      "headroomPercent": 13,
       "routing": {
         "category": "review_audit",
         "mode": "consensus",
-        "score": 82.5,
-        "reason": "spread: leader busy, idle model within 12 pts"
+        "score": 86,
+        "reason": "fallback"
       }
     }
   },
@@ -737,19 +737,19 @@
     },
     "recommendedByCategory": {
       "planning": {
-        "provider": "claudeAgent",
-        "model": "claude-opus-5-5",
-        "reason": "spread: leader busy, idle model within 12 pts"
+        "provider": "antigravity",
+        "model": "gemini-4-neon",
+        "reason": "fallback"
       },
       "feature_build": {
-        "provider": "claudeAgent",
-        "model": "claude-opus-5-5",
-        "reason": "spread: leader busy, idle model within 12 pts"
+        "provider": "antigravity",
+        "model": "gemini-4-neon",
+        "reason": "fallback"
       },
       "small_fix": {
-        "provider": "claudeAgent",
-        "model": "claude-opus-5-5",
-        "reason": "spread: leader busy, idle model within 12 pts"
+        "provider": "antigravity",
+        "model": "gemini-4-neon",
+        "reason": "fallback"
       },
       "ui_frontend": {
         "provider": "claudeAgent",
@@ -757,29 +757,29 @@
         "reason": "fallback"
       },
       "data_research": {
-        "provider": "claudeAgent",
-        "model": "claude-opus-5-5",
-        "reason": "spread: leader busy, idle model within 12 pts"
+        "provider": "antigravity",
+        "model": "gemini-4-neon",
+        "reason": "fallback"
       },
       "review_audit": {
-        "provider": "claudeAgent",
-        "model": "claude-opus-5-5",
-        "reason": "spread: leader busy, idle model within 12 pts"
+        "provider": "antigravity",
+        "model": "gemini-4-neon",
+        "reason": "fallback"
       },
       "tests": {
-        "provider": "claudeAgent",
-        "model": "claude-opus-5-5",
-        "reason": "spread: leader busy, idle model within 12 pts"
+        "provider": "antigravity",
+        "model": "gemini-4-carbon",
+        "reason": "fallback"
       },
       "docs": {
-        "provider": "claudeAgent",
-        "model": "claude-opus-5-5",
-        "reason": "spread: leader busy, idle model within 12 pts"
+        "provider": "antigravity",
+        "model": "gemini-4-neon",
+        "reason": "fallback"
       },
       "risky_change": {
-        "provider": "claudeAgent",
-        "model": "claude-opus-5-5",
-        "reason": "spread: leader busy, idle model within 12 pts"
+        "provider": "antigravity",
+        "model": "gemini-4-carbon",
+        "reason": "fallback"
       }
     },
     "sources": [
@@ -2557,12 +2557,26 @@
         "title": "W-042 correct milestone sources and integration",
         "providerInstanceId": "antigravity",
         "model": "gemini-4-neon",
-        "status": "running",
+        "status": "completed",
         "runCount": 3,
         "branch": "t3/w042-evidence-integration",
         "worktreePath": "isolated",
         "isSubagent": true,
-        "updatedAt": "2026-12-17T14:51:34.251Z"
+        "updatedAt": "2026-12-17T14:55:35.531Z"
+      },
+      {
+        "threadId": "thread:project:3d54654f-60f3-4e91-aaea-c81da87b18b6:974f50f6-b8e7-4458-b1a0-3724ab26a280",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:project:3d54654f-60f3-4e91-aaea-c81da87b18b6:974f50f6-b8e7-4458-b1a0-3724ab26a280",
+        "projectTitle": "World",
+        "title": "World and Benvestment backlog dispatch",
+        "providerInstanceId": "codex",
+        "model": "gpt-6.3-astra",
+        "status": "failed",
+        "runCount": 31,
+        "branch": "t3/dispatch-approved-backlog-work",
+        "worktreePath": "isolated",
+        "isSubagent": false,
+        "updatedAt": "2026-12-17T14:54:35.522Z"
       },
       {
         "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Ab9c1fff1-fe29-4a94-ba34-8ff6fa4a1617",
@@ -2577,20 +2591,6 @@
         "worktreePath": "isolated",
         "isSubagent": true,
         "updatedAt": "2026-12-17T14:46:34.260Z"
-      },
-      {
-        "threadId": "thread:project:3d54654f-60f3-4e91-aaea-c81da87b18b6:974f50f6-b8e7-4458-b1a0-3724ab26a280",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:project:3d54654f-60f3-4e91-aaea-c81da87b18b6:974f50f6-b8e7-4458-b1a0-3724ab26a280",
-        "projectTitle": "World",
-        "title": "World and Benvestment backlog dispatch",
-        "providerInstanceId": "codex",
-        "model": "gpt-6.3-astra",
-        "status": "failed",
-        "runCount": 30,
-        "branch": "t3/dispatch-approved-backlog-work",
-        "worktreePath": "isolated",
-        "isSubagent": false,
-        "updatedAt": "2026-12-17T14:45:37.662Z"
       },
       {
         "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Aa1deddec-d255-482e-b97d-a5677778b9de",
@@ -3090,7 +3090,7 @@
       },
       {
         "branch": "t3/w042-evidence-integration",
-        "head": "b8b4b4f",
+        "head": "afc1d47",
         "path": "worktree #29"
       },
       {
@@ -3116,7 +3116,7 @@
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-17T14:49:53.103Z",
+      "fetchedAt": "2026-12-17T14:53:52.717Z",
       "commits": [
         {
           "shortSha": "00309ce",
