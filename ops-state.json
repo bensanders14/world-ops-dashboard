@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-17T20:21:34.510Z",
+  "generatedAt": "2026-12-17T20:23:34.256Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-17T20:19:35.312Z",
+      "lastPublishedAt": "2026-12-17T20:21:36.218Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 71.7,
+    "cpuAvgPercent": 17.1,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 1642,
+    "availableMemoryMb": 2856,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-17T20:21:28.974Z",
+    "sampledAt": "2026-12-17T20:23:29.671Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-17T20:03:31.014Z",
-    "lastTickAt": "2026-12-17T20:21:32.803Z",
-    "ticks": 37,
+    "lastTickAt": "2026-12-17T20:23:32.832Z",
+    "ticks": 41,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-17T20:21:36.219Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-17T20:19:35.313Z",
         "level": "info",
@@ -139,12 +145,6 @@
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
-      },
-      {
-        "at": "2026-12-17T19:55:29.866Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
       }
     ]
   },
@@ -156,16 +156,16 @@
       "enabled": true,
       "status": "ready",
       "health": "ready",
-      "maxUsedPercent": 39,
-      "headroomPercent": 61,
+      "maxUsedPercent": 43,
+      "headroomPercent": 57,
       "activeRunCount": 2,
       "windows": [
         {
           "id": "primary",
           "kind": "session",
           "label": "Session",
-          "usedPercent": 39,
-          "remainingPercent": 61,
+          "usedPercent": 43,
+          "remainingPercent": 57,
           "windowDurationMins": 300,
           "resetsAt": "2026-12-18T00:32:03.000Z"
         },
@@ -173,14 +173,14 @@
           "id": "secondary",
           "kind": "weekly",
           "label": "Weekly",
-          "usedPercent": 6,
-          "remainingPercent": 94,
+          "usedPercent": 7,
+          "remainingPercent": 93,
           "windowDurationMins": 10080,
           "resetsAt": "2026-12-24T19:32:03.000Z"
         }
       ],
       "nextResetAt": "2026-12-18T00:32:03.000Z",
-      "checkedAt": "2026-12-17T20:21:07.531Z",
+      "checkedAt": "2026-12-17T20:23:20.393Z",
       "allowedModels": [
         "gpt-6.3-astra",
         "gpt-6.2-sol",
@@ -264,7 +264,7 @@
         }
       ],
       "nextResetAt": "2026-12-17T22:46:32Z",
-      "checkedAt": "2026-12-17T20:20:36.477Z",
+      "checkedAt": "2026-12-17T20:22:34.985Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -2739,6 +2739,20 @@
     },
     "threads": [
       {
+        "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Aae5b15d0-8bec-4e1a-bc19-ee6d668837a5",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Aae5b15d0-8bec-4e1a-bc19-ee6d668837a5",
+        "projectTitle": "World",
+        "title": "Act as the implementation sub-agent for this task.\n\nBRIEF FOR: codex/...",
+        "providerInstanceId": "codex",
+        "model": "gpt-6.3-astra",
+        "status": "running",
+        "runCount": 1,
+        "branch": "t3/anatolia-pmtiles-biome",
+        "worktreePath": "isolated",
+        "isSubagent": true,
+        "updatedAt": "2026-12-17T20:23:32.875Z"
+      },
+      {
         "threadId": "thread:project:3d54654f-60f3-4e91-aaea-c81da87b18b6:974f50f6-b8e7-4458-b1a0-3724ab26a280",
         "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:project:3d54654f-60f3-4e91-aaea-c81da87b18b6:974f50f6-b8e7-4458-b1a0-3724ab26a280",
         "projectTitle": "World",
@@ -2746,11 +2760,39 @@
         "providerInstanceId": "codex",
         "model": "gpt-6.3-astra",
         "status": "running",
-        "runCount": 61,
+        "runCount": 62,
         "branch": "t3/dispatch-approved-backlog-work",
         "worktreePath": "isolated",
         "isSubagent": false,
-        "updatedAt": "2026-12-17T20:21:26.851Z"
+        "updatedAt": "2026-12-17T20:23:32.326Z"
+      },
+      {
+        "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A1185192f-8148-4778-bcce-b79a179d4865",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A1185192f-8148-4778-bcce-b79a179d4865",
+        "projectTitle": "World",
+        "title": "Act as the implementation sub-agent for this task.\n\nBRIEF FOR: claude...",
+        "providerInstanceId": "claudeAgent",
+        "model": "claude-opus-5-5",
+        "status": "completed",
+        "runCount": 3,
+        "branch": "feat/w030-globe-projection",
+        "worktreePath": "isolated",
+        "isSubagent": true,
+        "updatedAt": "2026-12-17T20:23:32.024Z"
+      },
+      {
+        "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Aa9b24ddc-544d-4e6d-a48b-21b5e349c9bd",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Aa9b24ddc-544d-4e6d-a48b-21b5e349c9bd",
+        "projectTitle": "World",
+        "title": "Act as the research sub-agent for this task.\n\nBRIEF FOR: antigravity/...",
+        "providerInstanceId": "antigravity",
+        "model": "gemini-4-neon",
+        "status": "completed",
+        "runCount": 1,
+        "branch": "research/w091-kassite-babylonia",
+        "worktreePath": "isolated",
+        "isSubagent": true,
+        "updatedAt": "2026-12-17T20:23:25.593Z"
       },
       {
         "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Ae3215d56-c04e-48a3-8eba-0f0b985f374e",
@@ -2764,21 +2806,21 @@
         "branch": "t3/review-kassite-profile",
         "worktreePath": "isolated",
         "isSubagent": true,
-        "updatedAt": "2026-12-17T20:21:26.785Z"
+        "updatedAt": "2026-12-17T20:23:18.673Z"
       },
       {
-        "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Aae5b15d0-8bec-4e1a-bc19-ee6d668837a5",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Aae5b15d0-8bec-4e1a-bc19-ee6d668837a5",
+        "threadId": "thread:subagent:f6ac0c09660cd44d",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:subagent:f6ac0c09660cd44d",
         "projectTitle": "World",
-        "title": "Act as the implementation sub-agent for this task.\n\nBRIEF FOR: codex/...",
-        "providerInstanceId": "codex",
-        "model": "gpt-6.3-astra",
-        "status": "running",
-        "runCount": 1,
-        "branch": "t3/anatolia-pmtiles-biome",
+        "title": "Verify Met, Livius, Pleiades pages",
+        "providerInstanceId": "claudeAgent",
+        "model": "claude-haiku-5-5",
+        "status": "idle",
+        "runCount": 0,
+        "branch": "t3/review-kassite-profile",
         "worktreePath": "isolated",
         "isSubagent": true,
-        "updatedAt": "2026-12-17T20:21:18.184Z"
+        "updatedAt": "2026-12-17T20:22:32.043Z"
       },
       {
         "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A4113b95f-7dfa-4cb2-9f80-069aa0eac9ab",
@@ -2793,34 +2835,6 @@
         "worktreePath": "isolated",
         "isSubagent": true,
         "updatedAt": "2026-12-17T20:19:25.038Z"
-      },
-      {
-        "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Aa9b24ddc-544d-4e6d-a48b-21b5e349c9bd",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Aa9b24ddc-544d-4e6d-a48b-21b5e349c9bd",
-        "projectTitle": "World",
-        "title": "Act as the research sub-agent for this task.\n\nBRIEF FOR: antigravity/...",
-        "providerInstanceId": "antigravity",
-        "model": "gemini-4-neon",
-        "status": "completed",
-        "runCount": 1,
-        "branch": "research/w091-kassite-babylonia",
-        "worktreePath": "isolated",
-        "isSubagent": true,
-        "updatedAt": "2026-12-17T20:19:11.369Z"
-      },
-      {
-        "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A1185192f-8148-4778-bcce-b79a179d4865",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A1185192f-8148-4778-bcce-b79a179d4865",
-        "projectTitle": "World",
-        "title": "Act as the implementation sub-agent for this task.\n\nBRIEF FOR: claude...",
-        "providerInstanceId": "claudeAgent",
-        "model": "claude-opus-5-5",
-        "status": "completed",
-        "runCount": 2,
-        "branch": "feat/w030-globe-projection",
-        "worktreePath": "isolated",
-        "isSubagent": true,
-        "updatedAt": "2026-12-17T20:16:50.389Z"
       },
       {
         "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A44857b14-0f9e-4ca2-9449-396fef98569c",
@@ -3003,20 +3017,6 @@
         "worktreePath": "isolated",
         "isSubagent": false,
         "updatedAt": "2026-12-17T20:01:19.611Z"
-      },
-      {
-        "threadId": "mcp:77436823-d032-4cc1-bebc-41fd07845dee",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:77436823-d032-4cc1-bebc-41fd07845dee",
-        "projectTitle": "World",
-        "title": "W-009 Opus re-review of CI hardening commit (read-only)",
-        "providerInstanceId": "claudeAgent",
-        "model": "claude-opus-5-5",
-        "status": "idle",
-        "runCount": 0,
-        "branch": "test/smoke-extended",
-        "worktreePath": "isolated",
-        "isSubagent": false,
-        "updatedAt": "2026-12-17T20:00:18.199Z"
       }
     ],
     "scheduledTasks": [
@@ -3353,7 +3353,7 @@
       },
       {
         "branch": "feat/w030-globe-projection",
-        "head": "f0cca95",
+        "head": "cede768",
         "path": "worktree #44"
       },
       {
@@ -3494,7 +3494,7 @@
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-17T20:19:23.404Z",
+      "fetchedAt": "2026-12-17T20:21:35.265Z",
       "commits": [
         {
           "shortSha": "00309ce",
