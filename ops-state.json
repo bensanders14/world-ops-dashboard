@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-17T13:59:21.241Z",
+  "generatedAt": "2026-12-17T14:01:21.667Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-17T13:57:23.328Z",
+      "lastPublishedAt": "2026-12-17T13:59:22.908Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 11.8,
+    "cpuAvgPercent": 53.1,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 1920,
+    "availableMemoryMb": 1773,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-17T13:59:16.892Z",
+    "sampledAt": "2026-12-17T14:01:17.081Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-17T13:03:17.805Z",
-    "lastTickAt": "2026-12-17T13:59:20.166Z",
-    "ticks": 113,
+    "lastTickAt": "2026-12-17T14:01:20.195Z",
+    "ticks": 117,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-17T13:59:22.909Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-17T13:57:23.333Z",
         "level": "info",
@@ -136,12 +142,6 @@
       },
       {
         "at": "2026-12-17T13:31:22.618Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
-      },
-      {
-        "at": "2026-12-17T13:29:22.555Z",
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
@@ -240,16 +240,16 @@
       "enabled": true,
       "status": "ready",
       "health": "ready",
-      "maxUsedPercent": 70,
-      "headroomPercent": 30,
+      "maxUsedPercent": 71,
+      "headroomPercent": 29,
       "activeRunCount": 2,
       "windows": [
         {
           "id": "weekly",
           "kind": "weekly",
           "label": "Weekly (7d)",
-          "usedPercent": 70,
-          "remainingPercent": 30,
+          "usedPercent": 71,
+          "remainingPercent": 29,
           "windowDurationMins": 10080,
           "resetsAt": "2026-12-20T18:58:45Z"
         },
@@ -257,14 +257,14 @@
           "id": "five_hour",
           "kind": "session",
           "label": "Session (5h)",
-          "usedPercent": 51,
-          "remainingPercent": 49,
+          "usedPercent": 53,
+          "remainingPercent": 47,
           "windowDurationMins": 300,
           "resetsAt": "2026-12-17T17:46:32Z"
         }
       ],
       "nextResetAt": "2026-12-17T17:46:32Z",
-      "checkedAt": "2026-12-17T13:58:21.623Z",
+      "checkedAt": "2026-12-17T14:00:24.667Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -2562,7 +2562,7 @@
         "branch": "t3/dated-milestone-gaps",
         "worktreePath": "isolated",
         "isSubagent": true,
-        "updatedAt": "2026-12-17T13:59:19.997Z"
+        "updatedAt": "2026-12-17T14:01:20.218Z"
       },
       {
         "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A44f95fe6-2f71-402a-b3fd-c35ff431fe01",
@@ -2576,7 +2576,21 @@
         "branch": "t3/w080-playback-readout-fixes",
         "worktreePath": "isolated",
         "isSubagent": true,
-        "updatedAt": "2026-12-17T13:59:11.104Z"
+        "updatedAt": "2026-12-17T14:00:25.761Z"
+      },
+      {
+        "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A5869371a-0f15-43e3-abbb-c44e553518ba",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A5869371a-0f15-43e3-abbb-c44e553518ba",
+        "projectTitle": "World",
+        "title": "W-089 final privacy and refresh review",
+        "providerInstanceId": "codex",
+        "model": "gpt-6.3-astra",
+        "status": "completed",
+        "runCount": 1,
+        "branch": "t3/dispatch-approved-backlog-work",
+        "worktreePath": "isolated",
+        "isSubagent": true,
+        "updatedAt": "2026-12-17T13:59:30.363Z"
       },
       {
         "threadId": "thread:project:3d54654f-60f3-4e91-aaea-c81da87b18b6:974f50f6-b8e7-4458-b1a0-3724ab26a280",
@@ -2605,20 +2619,6 @@
         "worktreePath": "isolated",
         "isSubagent": true,
         "updatedAt": "2026-12-17T13:58:30.323Z"
-      },
-      {
-        "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A5869371a-0f15-43e3-abbb-c44e553518ba",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A5869371a-0f15-43e3-abbb-c44e553518ba",
-        "projectTitle": "World",
-        "title": "W-089 final privacy and refresh review",
-        "providerInstanceId": "codex",
-        "model": "gpt-6.3-astra",
-        "status": "completed",
-        "runCount": 1,
-        "branch": "t3/dispatch-approved-backlog-work",
-        "worktreePath": "isolated",
-        "isSubagent": true,
-        "updatedAt": "2026-12-17T13:58:17.383Z"
       },
       {
         "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A84814d64-bf28-4cef-b8c0-731740ce62ad",
@@ -3096,7 +3096,7 @@
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-17T13:58:28.910Z",
+      "fetchedAt": "2026-12-17T13:59:22.016Z",
       "commits": [
         {
           "shortSha": "00309ce",
