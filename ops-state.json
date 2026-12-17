@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-17T12:05:19.519Z",
+  "generatedAt": "2026-12-17T12:27:19.910Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-17T12:03:19.815Z",
+      "lastPublishedAt": "2026-12-17T12:05:21.064Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 7,
+    "cpuAvgPercent": 8.1,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 4065,
+    "availableMemoryMb": 3736,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-17T12:05:17.593Z",
+    "sampledAt": "2026-12-17T12:27:15.784Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-17T12:03:16.783Z",
-    "lastTickAt": "2026-12-17T12:05:18.219Z",
-    "ticks": 5,
+    "lastTickAt": "2026-12-17T12:27:18.637Z",
+    "ticks": 49,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-17T12:05:21.064Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-17T12:03:19.815Z",
         "level": "info",
@@ -139,12 +145,6 @@
         "level": "warn",
         "event": "Rate limit detected on Grok Build",
         "detail": ""
-      },
-      {
-        "at": "2026-12-17T07:35:32.326Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
       }
     ]
   },
@@ -164,10 +164,10 @@
           "id": "primary",
           "kind": "session",
           "label": "Session",
-          "usedPercent": 0,
-          "remainingPercent": 100,
+          "usedPercent": 2,
+          "remainingPercent": 98,
           "windowDurationMins": 300,
-          "resetsAt": "2026-12-17T15:44:27.000Z"
+          "resetsAt": "2026-12-17T17:25:57.000Z"
         },
         {
           "id": "secondary",
@@ -176,11 +176,11 @@
           "usedPercent": 43,
           "remainingPercent": 57,
           "windowDurationMins": 10080,
-          "resetsAt": "2026-12-20T17:08:14.000Z"
+          "resetsAt": "2026-12-20T17:08:12.000Z"
         }
       ],
-      "nextResetAt": "2026-12-17T15:44:27.000Z",
-      "checkedAt": "2026-12-17T10:44:23.956Z",
+      "nextResetAt": "2026-12-17T17:25:57.000Z",
+      "checkedAt": "2026-12-17T12:26:37.042Z",
       "allowedModels": [
         "gpt-6.3-astra",
         "gpt-6.2-sol",
@@ -260,11 +260,11 @@
           "usedPercent": 0,
           "remainingPercent": 100,
           "windowDurationMins": 300,
-          "resetsAt": "2026-12-17T17:04:20Z"
+          "resetsAt": "2026-12-17T17:26:21Z"
         }
       ],
-      "nextResetAt": "2026-12-17T17:04:20Z",
-      "checkedAt": "2026-12-17T12:04:19.976Z",
+      "nextResetAt": "2026-12-17T17:26:21Z",
+      "checkedAt": "2026-12-17T12:26:20.367Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -2550,6 +2550,20 @@
     },
     "threads": [
       {
+        "threadId": "2154c407-b2b4-441f-8d0b-ca6d75713115",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/2154c407-b2b4-441f-8d0b-ca6d75713115",
+        "projectTitle": "No project",
+        "title": "Latest World App Test Link",
+        "providerInstanceId": "codex",
+        "model": "gpt-6.3-astra",
+        "status": "completed",
+        "runCount": 1,
+        "branch": null,
+        "worktreePath": "isolated",
+        "isSubagent": false,
+        "updatedAt": "2026-12-17T12:26:57.309Z"
+      },
+      {
         "threadId": "mcp:launch:99cbfebd9fb829e70674758f1b39afbf13642c99f97b91afbd172500fc496326",
         "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:launch:99cbfebd9fb829e70674758f1b39afbf13642c99f97b91afbd172500fc496326",
         "projectTitle": "No project",
@@ -2814,20 +2828,6 @@
         "worktreePath": "isolated",
         "isSubagent": false,
         "updatedAt": "2026-12-14T13:30:08.333Z"
-      },
-      {
-        "threadId": "mcp:launch:261975b1b3f3397c38bb6841f58ec4363d91547df5b09e373b5596dc1df12d5c",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:launch:261975b1b3f3397c38bb6841f58ec4363d91547df5b09e373b5596dc1df12d5c",
-        "projectTitle": "World",
-        "title": "W-065 landmark click keeps place – Neon builder",
-        "providerInstanceId": "antigravity",
-        "model": "gemini-4-neon",
-        "status": "completed",
-        "runCount": 4,
-        "branch": "fix/landmark-click-keeps-place",
-        "worktreePath": "isolated",
-        "isSubagent": false,
-        "updatedAt": "2026-12-14T13:28:40.218Z"
       }
     ],
     "scheduledTasks": [
@@ -3120,7 +3120,7 @@
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-17T12:03:18.842Z",
+      "fetchedAt": "2026-12-17T12:25:20.596Z",
       "commits": [
         {
           "shortSha": "00309ce",
