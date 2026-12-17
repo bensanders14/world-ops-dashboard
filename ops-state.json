@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-17T14:33:52.018Z",
+  "generatedAt": "2026-12-17T14:35:51.784Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-17T14:31:53.761Z",
+      "lastPublishedAt": "2026-12-17T14:33:53.798Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 9.5,
+    "cpuAvgPercent": 8.2,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 2842,
+    "availableMemoryMb": 2855,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-17T14:33:49.131Z",
+    "sampledAt": "2026-12-17T14:35:49.361Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-17T14:03:18.858Z",
-    "lastTickAt": "2026-12-17T14:33:50.718Z",
-    "ticks": 62,
+    "lastTickAt": "2026-12-17T14:35:50.722Z",
+    "ticks": 66,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-17T14:33:53.799Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-17T14:31:53.762Z",
         "level": "info",
@@ -136,12 +142,6 @@
       },
       {
         "at": "2026-12-17T14:07:23.457Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
-      },
-      {
-        "at": "2026-12-17T14:05:22.802Z",
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
@@ -242,14 +242,14 @@
       "health": "ready",
       "maxUsedPercent": 79,
       "headroomPercent": 21,
-      "activeRunCount": 1,
+      "activeRunCount": 0,
       "windows": [
         {
           "id": "weekly",
           "kind": "weekly",
           "label": "Weekly (7d)",
-          "usedPercent": 76,
-          "remainingPercent": 24,
+          "usedPercent": 77,
+          "remainingPercent": 23,
           "windowDurationMins": 10080,
           "resetsAt": "2026-12-20T18:58:45Z"
         },
@@ -264,7 +264,7 @@
         }
       ],
       "nextResetAt": "2026-12-17T17:46:32Z",
-      "checkedAt": "2026-12-17T14:33:23.091Z",
+      "checkedAt": "2026-12-17T14:35:22.361Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -752,9 +752,9 @@
         "reason": "fallback"
       },
       "ui_frontend": {
-        "provider": "claudeAgent",
-        "model": "claude-opus-5-5",
-        "reason": "fallback"
+        "provider": "antigravity",
+        "model": "gemini-4-neon",
+        "reason": "spread: leader busy, idle model within 12 pts"
       },
       "data_research": {
         "provider": "antigravity",
@@ -2557,12 +2557,12 @@
         "title": "W-042 correct milestone sources and integration",
         "providerInstanceId": "antigravity",
         "model": "gemini-4-neon",
-        "status": "running",
+        "status": "completed",
         "runCount": 1,
         "branch": "t3/w042-evidence-integration",
         "worktreePath": "isolated",
         "isSubagent": true,
-        "updatedAt": "2026-12-17T14:33:50.944Z"
+        "updatedAt": "2026-12-17T14:34:00.993Z"
       },
       {
         "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Ab9c1fff1-fe29-4a94-ba34-8ff6fa4a1617",
@@ -3116,7 +3116,7 @@
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-17T14:31:52.659Z",
+      "fetchedAt": "2026-12-17T14:33:52.782Z",
       "commits": [
         {
           "shortSha": "00309ce",
