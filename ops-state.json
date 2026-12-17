@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-17T14:27:51.892Z",
+  "generatedAt": "2026-12-17T14:29:51.942Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-17T14:25:53.647Z",
+      "lastPublishedAt": "2026-12-17T14:27:53.767Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 7.9,
+    "cpuAvgPercent": 14.6,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 2906,
+    "availableMemoryMb": 3061,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-17T14:27:48.503Z",
+    "sampledAt": "2026-12-17T14:29:48.689Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-17T14:03:18.858Z",
-    "lastTickAt": "2026-12-17T14:27:50.644Z",
-    "ticks": 50,
+    "lastTickAt": "2026-12-17T14:29:50.665Z",
+    "ticks": 54,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-17T14:27:53.768Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-17T14:25:53.647Z",
         "level": "info",
@@ -138,12 +144,6 @@
         "at": "2026-12-17T14:03:19.508Z",
         "level": "warn",
         "event": "Rate limit detected on Grok Build",
-        "detail": ""
-      },
-      {
-        "at": "2026-12-17T14:01:23.655Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
       }
     ]
@@ -240,16 +240,16 @@
       "enabled": true,
       "status": "ready",
       "health": "ready",
-      "maxUsedPercent": 75,
-      "headroomPercent": 25,
+      "maxUsedPercent": 76,
+      "headroomPercent": 24,
       "activeRunCount": 1,
       "windows": [
         {
           "id": "weekly",
           "kind": "weekly",
           "label": "Weekly (7d)",
-          "usedPercent": 75,
-          "remainingPercent": 25,
+          "usedPercent": 76,
+          "remainingPercent": 24,
           "windowDurationMins": 10080,
           "resetsAt": "2026-12-20T18:58:45Z"
         },
@@ -257,14 +257,14 @@
           "id": "five_hour",
           "kind": "session",
           "label": "Session (5h)",
-          "usedPercent": 73,
-          "remainingPercent": 27,
+          "usedPercent": 75,
+          "remainingPercent": 25,
           "windowDurationMins": 300,
           "resetsAt": "2026-12-17T17:46:32Z"
         }
       ],
       "nextResetAt": "2026-12-17T17:46:32Z",
-      "checkedAt": "2026-12-17T14:27:22.251Z",
+      "checkedAt": "2026-12-17T14:29:23.238Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -332,7 +332,7 @@
       "options": {
         "thought_level": "high"
       },
-      "headroomPercent": 25,
+      "headroomPercent": 24,
       "routing": {
         "category": "planning",
         "mode": "consensus",
@@ -346,7 +346,7 @@
       "options": {
         "thought_level": "high"
       },
-      "headroomPercent": 25,
+      "headroomPercent": 24,
       "routing": {
         "category": "feature_build",
         "mode": "single",
@@ -360,7 +360,7 @@
       "options": {
         "thought_level": "high"
       },
-      "headroomPercent": 25,
+      "headroomPercent": 24,
       "routing": {
         "category": "small_fix",
         "mode": "single",
@@ -374,7 +374,7 @@
       "options": {
         "thought_level": "high"
       },
-      "headroomPercent": 25,
+      "headroomPercent": 24,
       "routing": {
         "category": "data_research",
         "mode": "single",
@@ -388,7 +388,7 @@
       "options": {
         "thought_level": "high"
       },
-      "headroomPercent": 25,
+      "headroomPercent": 24,
       "routing": {
         "category": "review_audit",
         "mode": "consensus",
@@ -2562,7 +2562,7 @@
         "branch": "t3/w042-evidence-integration",
         "worktreePath": "isolated",
         "isSubagent": true,
-        "updatedAt": "2026-12-17T14:27:50.373Z"
+        "updatedAt": "2026-12-17T14:29:46.022Z"
       },
       {
         "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Ab9c1fff1-fe29-4a94-ba34-8ff6fa4a1617",
@@ -2576,7 +2576,7 @@
         "branch": "t3/responsive-age-bands",
         "worktreePath": "isolated",
         "isSubagent": true,
-        "updatedAt": "2026-12-17T14:26:56.459Z"
+        "updatedAt": "2026-12-17T14:29:34.281Z"
       },
       {
         "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Aa1deddec-d255-482e-b97d-a5677778b9de",
@@ -3116,7 +3116,7 @@
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-17T14:25:52.529Z",
+      "fetchedAt": "2026-12-17T14:27:52.543Z",
       "commits": [
         {
           "shortSha": "00309ce",
