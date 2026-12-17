@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-17T13:29:20.874Z",
+  "generatedAt": "2026-12-17T13:31:20.930Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-17T13:27:22.912Z",
+      "lastPublishedAt": "2026-12-17T13:29:22.554Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 14.5,
+    "cpuAvgPercent": 8.6,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 2968,
+    "availableMemoryMb": 3033,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-17T13:29:17.658Z",
+    "sampledAt": "2026-12-17T13:31:17.835Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-17T13:03:17.805Z",
-    "lastTickAt": "2026-12-17T13:29:19.638Z",
-    "ticks": 53,
+    "lastTickAt": "2026-12-17T13:31:19.668Z",
+    "ticks": 57,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-17T13:29:22.555Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-17T13:27:22.913Z",
         "level": "info",
@@ -139,12 +145,6 @@
         "level": "warn",
         "event": "Rate limit detected on Grok Build",
         "detail": ""
-      },
-      {
-        "at": "2026-12-17T13:02:21.404Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
       }
     ]
   },
@@ -164,8 +164,8 @@
           "id": "primary",
           "kind": "session",
           "label": "Session",
-          "usedPercent": 44,
-          "remainingPercent": 56,
+          "usedPercent": 46,
+          "remainingPercent": 54,
           "windowDurationMins": 300,
           "resetsAt": "2026-12-17T17:25:57.000Z"
         },
@@ -180,7 +180,7 @@
         }
       ],
       "nextResetAt": "2026-12-17T17:25:57.000Z",
-      "checkedAt": "2026-12-17T13:29:06.475Z",
+      "checkedAt": "2026-12-17T13:30:00.008Z",
       "allowedModels": [
         "gpt-6.3-astra",
         "gpt-6.2-sol",
@@ -257,14 +257,14 @@
           "id": "five_hour",
           "kind": "session",
           "label": "Session (5h)",
-          "usedPercent": 27,
-          "remainingPercent": 73,
+          "usedPercent": 28,
+          "remainingPercent": 72,
           "windowDurationMins": 300,
           "resetsAt": "2026-12-17T17:46:32Z"
         }
       ],
       "nextResetAt": "2026-12-17T17:46:32Z",
-      "checkedAt": "2026-12-17T13:28:21.182Z",
+      "checkedAt": "2026-12-17T13:30:21.066Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -2551,32 +2551,18 @@
     },
     "threads": [
       {
-        "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A93c59860-647b-44b5-b8e5-26876dae8c1d",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A93c59860-647b-44b5-b8e5-26876dae8c1d",
+        "threadId": "thread:project:3d54654f-60f3-4e91-aaea-c81da87b18b6:974f50f6-b8e7-4458-b1a0-3724ab26a280",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:project:3d54654f-60f3-4e91-aaea-c81da87b18b6:974f50f6-b8e7-4458-b1a0-3724ab26a280",
         "projectTitle": "World",
-        "title": "W-025 step back and preserve milestone readouts",
-        "providerInstanceId": "claudeAgent",
-        "model": "claude-opus-5-5",
-        "status": "running",
-        "runCount": 1,
-        "branch": "t3/step-back-playback-fixes",
-        "worktreePath": "isolated",
-        "isSubagent": true,
-        "updatedAt": "2026-12-17T13:29:18.751Z"
-      },
-      {
-        "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Aa30a4421-6974-45a3-9474-a5ef65c0f055",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Aa30a4421-6974-45a3-9474-a5ef65c0f055",
-        "projectTitle": "World",
-        "title": "W-089 public snapshot recheck",
+        "title": "World and Benvestment backlog dispatch",
         "providerInstanceId": "codex",
         "model": "gpt-6.3-astra",
         "status": "running",
-        "runCount": 1,
+        "runCount": 12,
         "branch": "t3/dispatch-approved-backlog-work",
         "worktreePath": "isolated",
-        "isSubagent": true,
-        "updatedAt": "2026-12-17T13:29:18.017Z"
+        "isSubagent": false,
+        "updatedAt": "2026-12-17T13:31:18.995Z"
       },
       {
         "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A0988c078-f116-4008-9456-4350a8c0a0f2",
@@ -2590,21 +2576,35 @@
         "branch": "t3/resolve-civilization-source-findings",
         "worktreePath": "isolated",
         "isSubagent": true,
-        "updatedAt": "2026-12-17T13:29:17.896Z"
+        "updatedAt": "2026-12-17T13:30:30.498Z"
       },
       {
-        "threadId": "thread:project:3d54654f-60f3-4e91-aaea-c81da87b18b6:974f50f6-b8e7-4458-b1a0-3724ab26a280",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:project:3d54654f-60f3-4e91-aaea-c81da87b18b6:974f50f6-b8e7-4458-b1a0-3724ab26a280",
+        "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Aa30a4421-6974-45a3-9474-a5ef65c0f055",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Aa30a4421-6974-45a3-9474-a5ef65c0f055",
         "projectTitle": "World",
-        "title": "World and Benvestment backlog dispatch",
+        "title": "W-089 public snapshot recheck",
         "providerInstanceId": "codex",
         "model": "gpt-6.3-astra",
         "status": "completed",
-        "runCount": 10,
+        "runCount": 1,
         "branch": "t3/dispatch-approved-backlog-work",
         "worktreePath": "isolated",
-        "isSubagent": false,
-        "updatedAt": "2026-12-17T13:28:56.716Z"
+        "isSubagent": true,
+        "updatedAt": "2026-12-17T13:30:28.407Z"
+      },
+      {
+        "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A93c59860-647b-44b5-b8e5-26876dae8c1d",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A93c59860-647b-44b5-b8e5-26876dae8c1d",
+        "projectTitle": "World",
+        "title": "W-025 step back and preserve milestone readouts",
+        "providerInstanceId": "claudeAgent",
+        "model": "claude-opus-5-5",
+        "status": "running",
+        "runCount": 1,
+        "branch": "t3/step-back-playback-fixes",
+        "worktreePath": "isolated",
+        "isSubagent": true,
+        "updatedAt": "2026-12-17T13:29:55.376Z"
       },
       {
         "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Aa88a6ed5-60ae-4101-9694-8740e11a7e06",
@@ -2618,7 +2618,7 @@
         "branch": "t3/localq-status-review",
         "worktreePath": "isolated",
         "isSubagent": true,
-        "updatedAt": "2026-12-17T13:28:08.087Z"
+        "updatedAt": "2026-12-17T13:29:28.091Z"
       },
       {
         "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A181f05e8-a408-4e24-a94b-6c40104c7dd5",
@@ -2839,7 +2839,7 @@
           "instanceId": "codex",
           "model": "gpt-6.3-astra"
         },
-        "nextRunAt": "2026-12-17T13:31:14.492Z",
+        "nextRunAt": "2026-12-17T14:01:18.634Z",
         "lastRunStatus": "succeeded"
       },
       {
@@ -3076,7 +3076,7 @@
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-17T13:28:21.786Z",
+      "fetchedAt": "2026-12-17T13:29:21.528Z",
       "commits": [
         {
           "shortSha": "00309ce",
