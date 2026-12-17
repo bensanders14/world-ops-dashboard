@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-17T18:51:57.860Z",
+  "generatedAt": "2026-12-17T18:55:58.003Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-17T18:49:32.769Z",
+      "lastPublishedAt": "2026-12-17T18:51:59.623Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 9.3,
+    "cpuAvgPercent": 53,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 4124,
+    "availableMemoryMb": 3118,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-17T18:51:56.499Z",
+    "sampledAt": "2026-12-17T18:55:53.112Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-17T18:03:22.996Z",
-    "lastTickAt": "2026-12-17T18:51:56.542Z",
-    "ticks": 98,
+    "lastTickAt": "2026-12-17T18:55:56.595Z",
+    "ticks": 106,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-17T18:51:59.626Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-17T18:49:32.772Z",
         "level": "info",
@@ -139,12 +145,6 @@
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
-      },
-      {
-        "at": "2026-12-17T18:00:27.213Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
       }
     ]
   },
@@ -200,7 +200,7 @@
       "health": "ready",
       "maxUsedPercent": 11,
       "headroomPercent": 89,
-      "activeRunCount": 1,
+      "activeRunCount": 0,
       "windows": [
         {
           "id": "five_hour",
@@ -257,14 +257,14 @@
           "id": "five_hour",
           "kind": "session",
           "label": "Session (5h)",
-          "usedPercent": 19,
-          "remainingPercent": 81,
+          "usedPercent": 18,
+          "remainingPercent": 82,
           "windowDurationMins": 300,
           "resetsAt": "2026-12-17T22:46:32Z"
         }
       ],
       "nextResetAt": "2026-12-17T22:46:32Z",
-      "checkedAt": "2026-12-17T18:51:28.280Z",
+      "checkedAt": "2026-12-17T18:55:28.350Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -2557,12 +2557,12 @@
         "title": "W-087 accessible transition markers and chronology",
         "providerInstanceId": "claudeAgent",
         "model": "claude-opus-5-5",
-        "status": "running",
+        "status": "completed",
         "runCount": 1,
         "branch": "t3/coverage-transition-markers",
         "worktreePath": "isolated",
         "isSubagent": true,
-        "updatedAt": "2026-12-17T18:51:56.793Z"
+        "updatedAt": "2026-12-17T18:54:16.042Z"
       },
       {
         "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A78bf2509-f3e9-4340-908d-e868a2330fe9",
@@ -3246,7 +3246,7 @@
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-17T18:50:26.741Z",
+      "fetchedAt": "2026-12-17T18:53:58.599Z",
       "commits": [
         {
           "shortSha": "00309ce",
