@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-17T03:56:00.062Z",
+  "generatedAt": "2026-12-17T03:58:00.080Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-17T03:54:01.757Z",
+      "lastPublishedAt": "2026-12-17T03:56:01.752Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 12.2,
+    "cpuAvgPercent": 8,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 4086,
+    "availableMemoryMb": 4132,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-17T03:55:57.425Z",
+    "sampledAt": "2026-12-17T03:57:57.595Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-17T03:09:56.187Z",
-    "lastTickAt": "2026-12-17T03:55:58.732Z",
-    "ticks": 93,
+    "lastTickAt": "2026-12-17T03:57:58.747Z",
+    "ticks": 97,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-17T03:56:01.754Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-17T03:54:01.759Z",
         "level": "info",
@@ -139,12 +145,6 @@
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
-      },
-      {
-        "at": "2026-12-17T01:37:53.643Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
       }
     ]
   },
@@ -156,16 +156,16 @@
       "enabled": true,
       "status": "ready",
       "health": "ready",
-      "maxUsedPercent": 43,
-      "headroomPercent": 57,
+      "maxUsedPercent": 46,
+      "headroomPercent": 54,
       "activeRunCount": 1,
       "windows": [
         {
           "id": "primary",
           "kind": "session",
           "label": "Session",
-          "usedPercent": 43,
-          "remainingPercent": 57,
+          "usedPercent": 46,
+          "remainingPercent": 54,
           "windowDurationMins": 300,
           "resetsAt": "2026-12-17T06:36:29.000Z"
         },
@@ -180,7 +180,7 @@
         }
       ],
       "nextResetAt": "2026-12-17T06:36:29.000Z",
-      "checkedAt": "2026-12-17T03:55:54.721Z",
+      "checkedAt": "2026-12-17T03:57:51.220Z",
       "allowedModels": [
         "gpt-6.3-astra",
         "gpt-6.2-sol",
@@ -264,7 +264,7 @@
         }
       ],
       "nextResetAt": "2026-12-17T05:06:47Z",
-      "checkedAt": "2026-12-17T03:55:00.765Z",
+      "checkedAt": "2026-12-17T03:57:00.759Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -346,7 +346,7 @@
       "options": {
         "reasoningEffort": "medium"
       },
-      "headroomPercent": 57,
+      "headroomPercent": 54,
       "routing": {
         "category": "feature_build",
         "mode": "single",
@@ -360,7 +360,7 @@
       "options": {
         "reasoningEffort": "medium"
       },
-      "headroomPercent": 57,
+      "headroomPercent": 54,
       "routing": {
         "category": "small_fix",
         "mode": "single",
@@ -374,7 +374,7 @@
       "options": {
         "reasoningEffort": "medium"
       },
-      "headroomPercent": 57,
+      "headroomPercent": 54,
       "routing": {
         "category": "data_research",
         "mode": "single",
@@ -2561,7 +2561,7 @@
         "branch": null,
         "worktreePath": "isolated",
         "isSubagent": false,
-        "updatedAt": "2026-12-17T03:55:58.207Z"
+        "updatedAt": "2026-12-17T03:57:55.069Z"
       },
       {
         "threadId": "mcp:launch:98507e11a73f54c814da33a0c54741739af9e969862c14bb170f47793c8e338b",
@@ -3120,7 +3120,7 @@
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-17T03:54:00.844Z",
+      "fetchedAt": "2026-12-17T03:56:00.706Z",
       "commits": [
         {
           "shortSha": "00309ce",
