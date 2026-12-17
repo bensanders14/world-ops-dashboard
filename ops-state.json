@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-17T20:03:32.469Z",
+  "generatedAt": "2026-12-17T20:05:33.256Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": null,
+      "lastPublishedAt": "2026-12-17T20:03:34.132Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": null,
-    "cpuWindowSeconds": 0,
-    "availableMemoryMb": 3769,
+    "cpuAvgPercent": 16.1,
+    "cpuWindowSeconds": 46,
+    "availableMemoryMb": 3307,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-17T20:03:31.717Z",
+    "sampledAt": "2026-12-17T20:05:27.844Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-17T20:03:31.014Z",
-    "lastTickAt": "2026-12-17T20:03:31.743Z",
-    "ticks": 1,
+    "lastTickAt": "2026-12-17T20:05:32.574Z",
+    "ticks": 5,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-17T20:03:34.134Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-17T20:03:31.744Z",
         "level": "warn",
@@ -139,12 +145,6 @@
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
-      },
-      {
-        "at": "2026-12-17T19:35:28.706Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
       }
     ]
   },
@@ -156,16 +156,16 @@
       "enabled": true,
       "status": "ready",
       "health": "ready",
-      "maxUsedPercent": 9,
-      "headroomPercent": 91,
-      "activeRunCount": 1,
+      "maxUsedPercent": 12,
+      "headroomPercent": 88,
+      "activeRunCount": 2,
       "windows": [
         {
           "id": "primary",
           "kind": "session",
           "label": "Session",
-          "usedPercent": 9,
-          "remainingPercent": 91,
+          "usedPercent": 12,
+          "remainingPercent": 88,
           "windowDurationMins": 300,
           "resetsAt": "2026-12-18T00:32:03.000Z"
         },
@@ -173,14 +173,14 @@
           "id": "secondary",
           "kind": "weekly",
           "label": "Weekly",
-          "usedPercent": 1,
-          "remainingPercent": 99,
+          "usedPercent": 2,
+          "remainingPercent": 98,
           "windowDurationMins": 10080,
           "resetsAt": "2026-12-24T19:32:03.000Z"
         }
       ],
       "nextResetAt": "2026-12-18T00:32:03.000Z",
-      "checkedAt": "2026-12-17T20:02:50.816Z",
+      "checkedAt": "2026-12-17T20:04:41.340Z",
       "allowedModels": [
         "gpt-6.3-astra",
         "gpt-6.2-sol",
@@ -240,12 +240,31 @@
       "enabled": true,
       "status": "ready",
       "health": "ready",
-      "maxUsedPercent": 0,
-      "headroomPercent": 100,
-      "activeRunCount": 0,
-      "windows": [],
-      "nextResetAt": null,
-      "checkedAt": "2026-12-17T19:07:45.487Z",
+      "maxUsedPercent": 86,
+      "headroomPercent": 14,
+      "activeRunCount": 1,
+      "windows": [
+        {
+          "id": "weekly",
+          "kind": "weekly",
+          "label": "Weekly (7d)",
+          "usedPercent": 86,
+          "remainingPercent": 14,
+          "windowDurationMins": 10080,
+          "resetsAt": "2026-12-20T18:58:45Z"
+        },
+        {
+          "id": "five_hour",
+          "kind": "session",
+          "label": "Session (5h)",
+          "usedPercent": 20,
+          "remainingPercent": 80,
+          "windowDurationMins": 300,
+          "resetsAt": "2026-12-17T22:46:32Z"
+        }
+      ],
+      "nextResetAt": "2026-12-17T22:46:32Z",
+      "checkedAt": "2026-12-17T20:04:34.319Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -313,12 +332,12 @@
       "options": {
         "thought_level": "high"
       },
-      "headroomPercent": 100,
+      "headroomPercent": 14,
       "routing": {
         "category": "planning",
         "mode": "consensus",
         "score": 90.6,
-        "reason": "spread: leader busy, idle model within 12 pts"
+        "reason": "fallback"
       }
     },
     "builder": {
@@ -327,40 +346,40 @@
       "options": {
         "thought_level": "high"
       },
-      "headroomPercent": 100,
+      "headroomPercent": 14,
       "routing": {
         "category": "feature_build",
         "mode": "single",
         "score": 80.9,
-        "reason": "spread: leader busy, idle model within 12 pts"
+        "reason": "fallback"
       }
     },
     "fast_builder": {
-      "provider": "codex",
-      "model": "gpt-6.2-sol",
+      "provider": "antigravity",
+      "model": "gemini-4-neon",
       "options": {
-        "reasoningEffort": "medium"
+        "thought_level": "high"
       },
-      "headroomPercent": 91,
+      "headroomPercent": 14,
       "routing": {
         "category": "small_fix",
         "mode": "single",
-        "score": 95.6,
-        "reason": "primary"
+        "score": 72.1,
+        "reason": "fallback"
       }
     },
     "research": {
-      "provider": "codex",
-      "model": "gpt-6.2-sol",
+      "provider": "antigravity",
+      "model": "gemini-4-neon",
       "options": {
-        "reasoningEffort": "medium"
+        "thought_level": "high"
       },
-      "headroomPercent": 91,
+      "headroomPercent": 14,
       "routing": {
         "category": "data_research",
         "mode": "single",
-        "score": 96.7,
-        "reason": "primary"
+        "score": 79.2,
+        "reason": "fallback"
       }
     },
     "reviewer": {
@@ -369,12 +388,12 @@
       "options": {
         "thought_level": "high"
       },
-      "headroomPercent": 100,
+      "headroomPercent": 14,
       "routing": {
         "category": "review_audit",
         "mode": "consensus",
         "score": 86,
-        "reason": "spread: leader busy, idle model within 12 pts"
+        "reason": "fallback"
       }
     }
   },
@@ -720,47 +739,47 @@
       "planning": {
         "provider": "antigravity",
         "model": "gemini-4-neon",
-        "reason": "spread: leader busy, idle model within 12 pts"
+        "reason": "fallback"
       },
       "feature_build": {
         "provider": "antigravity",
         "model": "gemini-4-neon",
-        "reason": "spread: leader busy, idle model within 12 pts"
+        "reason": "fallback"
       },
       "small_fix": {
-        "provider": "codex",
-        "model": "gpt-6.2-sol",
-        "reason": "primary"
+        "provider": "antigravity",
+        "model": "gemini-4-neon",
+        "reason": "fallback"
       },
       "ui_frontend": {
-        "provider": "codex",
-        "model": "gpt-6.3-astra",
-        "reason": "primary"
+        "provider": "claudeAgent",
+        "model": "claude-opus-5-5",
+        "reason": "fallback"
       },
       "data_research": {
-        "provider": "codex",
-        "model": "gpt-6.2-sol",
-        "reason": "primary"
+        "provider": "antigravity",
+        "model": "gemini-4-neon",
+        "reason": "fallback"
       },
       "review_audit": {
         "provider": "antigravity",
         "model": "gemini-4-neon",
-        "reason": "spread: leader busy, idle model within 12 pts"
+        "reason": "fallback"
       },
       "tests": {
-        "provider": "codex",
-        "model": "gpt-6.2-sol",
-        "reason": "primary"
+        "provider": "antigravity",
+        "model": "gemini-4-carbon",
+        "reason": "fallback"
       },
       "docs": {
-        "provider": "codex",
-        "model": "gpt-6.2-sol",
-        "reason": "primary"
+        "provider": "antigravity",
+        "model": "gemini-4-neon",
+        "reason": "fallback"
       },
       "risky_change": {
         "provider": "antigravity",
         "model": "gemini-4-carbon",
-        "reason": "spread: leader busy, idle model within 12 pts"
+        "reason": "fallback"
       }
     },
     "sources": [
@@ -943,7 +962,7 @@
     }
   },
   "backlog": {
-    "updatedAt": "2026-12-17T19:15:02.058Z",
+    "updatedAt": "2026-12-17T20:03:56.872Z",
     "items": [
       {
         "id": "W-001",
@@ -1502,7 +1521,7 @@
         "title": "Check world playback speed and smoothness on a phone-sized screen",
         "area": "testing",
         "milestone": "M2",
-        "status": "blocked",
+        "status": "ready",
         "priority": 4,
         "size": "S",
         "owner": "Ben (manual)",
@@ -1517,7 +1536,7 @@
         "links": [
           "https://github.com/bensanders14/World/blob/milestone-1-detail-view/ROADMAP.md"
         ],
-        "notes": "Manual; emulated check can be added to the smoke suite.",
+        "notes": "Manual, for Ben: open the World-preview link on your phone and try Play with nothing selected, speeds and step back. W-025 is done and live. Updated Dec 17, 2026 at Ben's request to refill the backlog.",
         "doneAt": null
       },
       {
@@ -1548,13 +1567,15 @@
         "title": "Post-deploy smoke against the Pages URL",
         "area": "testing",
         "milestone": "infra",
-        "status": "blocked",
-        "priority": 6,
+        "status": "ready",
+        "priority": 4,
         "size": "S",
-        "owner": "Claude · opus-5-5",
-        "goal": "After deploy, confirm the live site loads with the terrain file under the Pages base path (test plan item 10).",
+        "owner": "Codex Astra",
+        "goal": "After each preview deploy, confirm the live phone-preview site works under its Pages base path (test plan item 10).",
         "acceptance": [
-          "Smoke run against the deployed URL passes: assets and terrain-world.pmtiles load from the Pages path"
+          "Playwright smoke run against https://bensanders14.github.io/World-preview/ passes: page loads, JS/CSS and terrain-world.pmtiles load from the /World-preview/ path, map renders, Play works",
+          "Runnable with one npm script so the dispatcher can run it after every preview deploy",
+          "Read-only against the live site; no deploy changes in this item"
         ],
         "dependsOn": [
           "W-003",
@@ -1563,7 +1584,7 @@
         "links": [
           "https://github.com/bensanders14/World/blob/main/docs/TEST-PLAN.md"
         ],
-        "notes": "Needs the Pages lfs fix deployed.",
+        "notes": "Target is the World-preview Pages site that the dispatcher deploys to. Updated Dec 17, 2026 at Ben's request to refill the backlog.",
         "doneAt": null
       },
       {
@@ -1571,15 +1592,15 @@
         "title": "Flat / Globe switch with MapLibre setProjection, saved in preferences",
         "area": "milestone",
         "milestone": "M3",
-        "status": "blocked",
-        "priority": 4,
+        "status": "ready",
+        "priority": 2,
         "size": "M",
-        "owner": "Codex · gpt-6.3-astra",
+        "owner": "Claude · opus-5-5",
         "goal": "Add the atlas globe layer (ROADMAP priority 3) using MapLibre's built-in globe projection.",
         "acceptance": [
           "Flat/Globe toggle saved in src/map/preferences.ts",
           "Globe mode calls setProjection({type:'globe'}), flat mode calls mercator; rotation and pitch allowed in globe mode",
-          "Default projection follows decision W-034"
+          "Default projection is Globe (decision W-034); Flat stays available and the choice is saved"
         ],
         "dependsOn": [
           "W-025",
@@ -1588,7 +1609,7 @@
         "links": [
           "https://github.com/bensanders14/World/blob/milestone-1-detail-view/ROADMAP.md"
         ],
-        "notes": "Starts after M2 is done.",
+        "notes": "M2 finished (W-020 to W-029, W-078 to W-087 done) and W-034 decided, so M3 can start. Updated Dec 17, 2026 at Ben's request to refill the backlog.",
         "doneAt": null
       },
       {
@@ -1769,7 +1790,7 @@
         "title": "M3: default map projection, flat or globe?",
         "area": "milestone",
         "milestone": "M3",
-        "status": "ready",
+        "status": "done",
         "priority": 5,
         "size": "S",
         "owner": "Jeff",
@@ -1781,7 +1802,7 @@
         "links": [
           "https://github.com/bensanders14/World/blob/milestone-1-detail-view/ROADMAP.md"
         ],
-        "notes": "DECIDED by Ben Dec 14, 2026: the atlas opens in Globe by default once the Globe switch ships (Flat stays available). Record in ROADMAP M3. QUESTION FOR BEN: When the Globe switch ships, should the atlas open in Flat (current) or Globe?",
+        "notes": "DECIDED by Ben Dec 14, 2026: the atlas opens in Globe by default once the Globe switch ships (Flat stays available). Updated Dec 17, 2026 at Ben's request to refill the backlog.",
         "doneAt": null
       },
       {
@@ -2521,6 +2542,192 @@
         "links": [],
         "notes": "Added Dec 14, 2026 at the noon check-in. Changing the (local path) checkout needs care because it holds live uncommitted ops files. Primary checkout migration excluded from dispatcher scope.",
         "doneAt": null
+      },
+      {
+        "id": "W-091",
+        "title": "Kassite Babylonia profile",
+        "area": "data",
+        "milestone": "data",
+        "status": "ready",
+        "priority": 2,
+        "size": "L",
+        "owner": "Neon · gemini-4-neon",
+        "goal": "Add a sourced civilization profile for Kassite Babylonia (c. 1595 to 1155 BCE), ranked in the W-043 research brief. Closes the post-1595 BCE Mesopotamian blackout after the First Dynasty of Babylon; brief rank 1, no new map tiles needed.",
+        "acceptance": [
+          "Profile follows .agents/skills/world-civilization-profile and world-boundary-audit: overview, dated periods, capitals, settlements, rulers and milestones, each with a citation and uncertainty noted",
+          "Handoffs with neighboring profiles are checked and do not overlap; milestones carry tier and category fields (W-083) so world playback and Meanwhile pick them up",
+          "npm.cmd test and npm.cmd run build pass; data integrity suite (W-044) passes",
+          "A different provider spot-checks sources and dates before it is accepted"
+        ],
+        "dependsOn": [],
+        "links": [
+          "https://github.com/bensanders14/World/blob/docs/w043-review-corrections/docs/CIVILIZATION-GAPS-BRIEF.md"
+        ],
+        "notes": "Added Dec 17, 2026 from the W-043 ranked shortlist.",
+        "doneAt": null
+      },
+      {
+        "id": "W-092",
+        "title": "Sukkalmah Elam profile (with Shimashki handoff)",
+        "area": "data",
+        "milestone": "data",
+        "status": "ready",
+        "priority": 3,
+        "size": "L",
+        "owner": "Neon · gemini-4-neon",
+        "goal": "Add a sourced civilization profile for Sukkalmah Elam (c. 1900 to 1500 BCE), ranked in the W-043 research brief. Adds Elam, the missing actor in the Fall of Ur and the Priority 1 boundary audit; brief rank 2. Site-only overview unless a tile extension is approved.",
+        "acceptance": [
+          "Profile follows .agents/skills/world-civilization-profile and world-boundary-audit: overview, dated periods, capitals, settlements, rulers and milestones, each with a citation and uncertainty noted",
+          "Handoffs with neighboring profiles are checked and do not overlap; milestones carry tier and category fields (W-083) so world playback and Meanwhile pick them up",
+          "npm.cmd test and npm.cmd run build pass; data integrity suite (W-044) passes",
+          "A different provider spot-checks sources and dates before it is accepted"
+        ],
+        "dependsOn": [],
+        "links": [
+          "https://github.com/bensanders14/World/blob/docs/w043-review-corrections/docs/CIVILIZATION-GAPS-BRIEF.md"
+        ],
+        "notes": "Added Dec 17, 2026 from the W-043 ranked shortlist.",
+        "doneAt": null
+      },
+      {
+        "id": "W-093",
+        "title": "New Kingdom of Egypt profile",
+        "area": "data",
+        "milestone": "data",
+        "status": "ready",
+        "priority": 3,
+        "size": "L",
+        "owner": "Neon · gemini-4-neon",
+        "goal": "Add a sourced civilization profile for New Kingdom of Egypt (c. 1550 to 1069 BCE), ranked in the W-043 research brief. Fills the Nile Valley gap and completes the Late Bronze Age Meanwhile network; brief rank 3. Note the Buhen and Kadesh tile-edge margins.",
+        "acceptance": [
+          "Profile follows .agents/skills/world-civilization-profile and world-boundary-audit: overview, dated periods, capitals, settlements, rulers and milestones, each with a citation and uncertainty noted",
+          "Handoffs with neighboring profiles are checked and do not overlap; milestones carry tier and category fields (W-083) so world playback and Meanwhile pick them up",
+          "npm.cmd test and npm.cmd run build pass; data integrity suite (W-044) passes",
+          "A different provider spot-checks sources and dates before it is accepted"
+        ],
+        "dependsOn": [],
+        "links": [
+          "https://github.com/bensanders14/World/blob/docs/w043-review-corrections/docs/CIVILIZATION-GAPS-BRIEF.md"
+        ],
+        "notes": "Added Dec 17, 2026 from the W-043 ranked shortlist.",
+        "doneAt": null
+      },
+      {
+        "id": "W-094",
+        "title": "Anatolia close-zoom map tiles for the Hittite profile",
+        "area": "map",
+        "milestone": "data",
+        "status": "ready",
+        "priority": 5,
+        "size": "M",
+        "owner": "Codex · gpt-6.3-astra",
+        "goal": "Build an Anatolia close-zoom PMTiles extract with viewport margin around Hattusa and other Hittite sites, so W-095 can use close zoom.",
+        "acceptance": [
+          "Follows .agents/skills/world-regional-tiles; extract bounds leave the viewport margin the W-043 brief describes",
+          "Registered in src/map/closeBasemap.ts without breaking first-match region order",
+          "Heavy build runs through the localq queue; npm.cmd test and build pass; file size noted"
+        ],
+        "dependsOn": [],
+        "links": [
+          "https://github.com/bensanders14/World/blob/docs/w043-review-corrections/docs/CIVILIZATION-GAPS-BRIEF.md"
+        ],
+        "notes": "Added Dec 17, 2026. Brief says Hittite and Indus profiles need their own tile builds.",
+        "doneAt": null
+      },
+      {
+        "id": "W-095",
+        "title": "Hittite Kingdom and Empire profile",
+        "area": "data",
+        "milestone": "data",
+        "status": "next",
+        "priority": 4,
+        "size": "L",
+        "owner": "Neon · gemini-4-neon",
+        "goal": "Add a sourced civilization profile for Hittite Kingdom and Empire (c. 1650 to 1180 BCE), ranked in the W-043 research brief. Opens Anatolia and links to Egypt via Kadesh; brief rank 4.",
+        "acceptance": [
+          "Profile follows .agents/skills/world-civilization-profile and world-boundary-audit: overview, dated periods, capitals, settlements, rulers and milestones, each with a citation and uncertainty noted",
+          "Handoffs with neighboring profiles are checked and do not overlap; milestones carry tier and category fields (W-083) so world playback and Meanwhile pick them up",
+          "npm.cmd test and npm.cmd run build pass; data integrity suite (W-044) passes",
+          "A different provider spot-checks sources and dates before it is accepted"
+        ],
+        "dependsOn": [
+          "W-094"
+        ],
+        "links": [
+          "https://github.com/bensanders14/World/blob/docs/w043-review-corrections/docs/CIVILIZATION-GAPS-BRIEF.md"
+        ],
+        "notes": "Added Dec 17, 2026 from the W-043 ranked shortlist.",
+        "doneAt": null
+      },
+      {
+        "id": "W-096",
+        "title": "Indus Valley close-zoom map tiles",
+        "area": "map",
+        "milestone": "data",
+        "status": "ready",
+        "priority": 5,
+        "size": "M",
+        "owner": "Codex · gpt-6.3-astra",
+        "goal": "Build an Indus Valley close-zoom PMTiles extract with viewport margin around Harappa, Mohenjo-daro, Dholavira and Lothal, so W-097 can use close zoom.",
+        "acceptance": [
+          "Follows .agents/skills/world-regional-tiles; extract bounds leave the viewport margin the W-043 brief describes",
+          "Registered in src/map/closeBasemap.ts without breaking first-match region order",
+          "Heavy build runs through the localq queue; npm.cmd test and build pass; file size noted"
+        ],
+        "dependsOn": [],
+        "links": [
+          "https://github.com/bensanders14/World/blob/docs/w043-review-corrections/docs/CIVILIZATION-GAPS-BRIEF.md"
+        ],
+        "notes": "Added Dec 17, 2026. First coverage outside West Asia, Egypt and the Aegean.",
+        "doneAt": null
+      },
+      {
+        "id": "W-097",
+        "title": "Indus Civilization (Harappan) profile",
+        "area": "data",
+        "milestone": "data",
+        "status": "next",
+        "priority": 4,
+        "size": "L",
+        "owner": "Neon · gemini-4-neon",
+        "goal": "Add a sourced civilization profile for Indus Civilization (Harappan) (c. 2600 to 1900 BCE), ranked in the W-043 research brief. First South Asian profile; framed as a cultural tradition, not a dynasty, with no invented rulers; brief rank 5.",
+        "acceptance": [
+          "Profile follows .agents/skills/world-civilization-profile and world-boundary-audit: overview, dated periods, capitals, settlements, rulers and milestones, each with a citation and uncertainty noted",
+          "Handoffs with neighboring profiles are checked and do not overlap; milestones carry tier and category fields (W-083) so world playback and Meanwhile pick them up",
+          "npm.cmd test and npm.cmd run build pass; data integrity suite (W-044) passes",
+          "A different provider spot-checks sources and dates before it is accepted"
+        ],
+        "dependsOn": [
+          "W-096"
+        ],
+        "links": [
+          "https://github.com/bensanders14/World/blob/docs/w043-review-corrections/docs/CIVILIZATION-GAPS-BRIEF.md"
+        ],
+        "notes": "Added Dec 17, 2026 from the W-043 ranked shortlist.",
+        "doneAt": null
+      },
+      {
+        "id": "W-098",
+        "title": "Refresh ROADMAP.md now that M1 and M2 are done",
+        "area": "ops",
+        "milestone": "ops",
+        "status": "ready",
+        "priority": 6,
+        "size": "S",
+        "owner": "Codex · gpt-6.3-astra",
+        "goal": "ROADMAP.md still describes M2 as unbuilt and Play as disabled with nothing selected. Bring it up to date so agents plan from current facts.",
+        "acceptance": [
+          "Tick finished M1 and M2 items with their backlog IDs",
+          "Record decision W-034 (Globe default) under Priority 3",
+          "List the new data profiles W-091 to W-097 under the research workstream",
+          "Docs only; no code changes"
+        ],
+        "dependsOn": [],
+        "links": [
+          "https://github.com/bensanders14/World/blob/main/ROADMAP.md"
+        ],
+        "notes": "Added Dec 17, 2026.",
+        "doneAt": null
       }
     ]
   },
@@ -2532,18 +2739,46 @@
     },
     "threads": [
       {
-        "threadId": "956fdb4d-9b8a-47ba-ae8e-7d67a835f85a",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/956fdb4d-9b8a-47ba-ae8e-7d67a835f85a",
-        "projectTitle": "No project",
-        "title": "Status of Both Apps",
+        "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A89931933-594d-4e46-b92d-c7b164ec4c89",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A89931933-594d-4e46-b92d-c7b164ec4c89",
+        "projectTitle": "World",
+        "title": "Act as the implementation sub-agent for this task.\n\nBRIEF FOR: codex/...",
+        "providerInstanceId": "codex",
+        "model": "gpt-6.3-astra",
+        "status": "running",
+        "runCount": 1,
+        "branch": "t3/pages-playwright-smoke",
+        "worktreePath": "isolated",
+        "isSubagent": true,
+        "updatedAt": "2026-12-17T20:05:31.969Z"
+      },
+      {
+        "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Aa9b24ddc-544d-4e6d-a48b-21b5e349c9bd",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Aa9b24ddc-544d-4e6d-a48b-21b5e349c9bd",
+        "projectTitle": "World",
+        "title": "Act as the research sub-agent for this task.\n\nBRIEF FOR: antigravity/...",
+        "providerInstanceId": "antigravity",
+        "model": "gemini-4-neon",
+        "status": "running",
+        "runCount": 1,
+        "branch": "t3/research-kassite-babylonia",
+        "worktreePath": "isolated",
+        "isSubagent": true,
+        "updatedAt": "2026-12-17T20:05:29.660Z"
+      },
+      {
+        "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A1185192f-8148-4778-bcce-b79a179d4865",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A1185192f-8148-4778-bcce-b79a179d4865",
+        "projectTitle": "World",
+        "title": "Act as the implementation sub-agent for this task.\n\nBRIEF FOR: claude...",
         "providerInstanceId": "claudeAgent",
         "model": "claude-opus-5-5",
         "status": "running",
-        "runCount": 17,
-        "branch": null,
+        "runCount": 1,
+        "branch": "t3/saved-globe-projection",
         "worktreePath": "isolated",
-        "isSubagent": false,
-        "updatedAt": "2026-12-17T20:03:31.318Z"
+        "isSubagent": true,
+        "updatedAt": "2026-12-17T20:05:29.178Z"
       },
       {
         "threadId": "thread:project:3d54654f-60f3-4e91-aaea-c81da87b18b6:974f50f6-b8e7-4458-b1a0-3724ab26a280",
@@ -2553,11 +2788,25 @@
         "providerInstanceId": "codex",
         "model": "gpt-6.3-astra",
         "status": "running",
-        "runCount": 55,
+        "runCount": 56,
         "branch": "t3/dispatch-approved-backlog-work",
         "worktreePath": "isolated",
         "isSubagent": false,
-        "updatedAt": "2026-12-17T20:03:28.624Z"
+        "updatedAt": "2026-12-17T20:05:24.088Z"
+      },
+      {
+        "threadId": "956fdb4d-9b8a-47ba-ae8e-7d67a835f85a",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/956fdb4d-9b8a-47ba-ae8e-7d67a835f85a",
+        "projectTitle": "No project",
+        "title": "Status of Both Apps",
+        "providerInstanceId": "claudeAgent",
+        "model": "claude-opus-5-5",
+        "status": "completed",
+        "runCount": 17,
+        "branch": null,
+        "worktreePath": "isolated",
+        "isSubagent": false,
+        "updatedAt": "2026-12-17T20:04:10.392Z"
       },
       {
         "threadId": "mcp:90a4285d-b8c2-4289-b3b1-c7c2af41c302",
@@ -2768,48 +3017,6 @@
         "worktreePath": "isolated",
         "isSubagent": false,
         "updatedAt": "2026-12-17T19:52:13.019Z"
-      },
-      {
-        "threadId": "mcp:launch:0f5c9404d52e368bdadd51d16923286c274eef6cc1efd7ace122638dc421c350",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:launch:0f5c9404d52e368bdadd51d16923286c274eef6cc1efd7ace122638dc421c350",
-        "projectTitle": "World",
-        "title": "W-075 Codex builder: tap preview closes on user layer toggles",
-        "providerInstanceId": "codex",
-        "model": "gpt-6.2-sol",
-        "status": "idle",
-        "runCount": 0,
-        "branch": "fix/preview-layer-toggle",
-        "worktreePath": "isolated",
-        "isSubagent": false,
-        "updatedAt": "2026-12-17T19:52:13.012Z"
-      },
-      {
-        "threadId": "mcp:8ee2f15d-f5ee-43d0-a751-b655b295d279",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:8ee2f15d-f5ee-43d0-a751-b655b295d279",
-        "projectTitle": "World",
-        "title": "W-070 Opus reviewer (read-only): test gap fill",
-        "providerInstanceId": "claudeAgent",
-        "model": "claude-opus-5-5",
-        "status": "idle",
-        "runCount": 0,
-        "branch": "test/gap-fill",
-        "worktreePath": "isolated",
-        "isSubagent": false,
-        "updatedAt": "2026-12-17T19:50:11.452Z"
-      },
-      {
-        "threadId": "mcp:4597168f-d16e-4ed3-92e7-eaae10439222",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:4597168f-d16e-4ed3-92e7-eaae10439222",
-        "projectTitle": "World",
-        "title": "W-070 Codex builder (takeover from Neon quota): test gap fill",
-        "providerInstanceId": "codex",
-        "model": "gpt-6.2-sol",
-        "status": "idle",
-        "runCount": 0,
-        "branch": "test/gap-fill",
-        "worktreePath": "isolated",
-        "isSubagent": false,
-        "updatedAt": "2026-12-17T19:50:11.448Z"
       }
     ],
     "scheduledTasks": [
@@ -2820,7 +3027,7 @@
           "instanceId": "codex",
           "model": "gpt-6.3-astra"
         },
-        "nextRunAt": "2026-12-17T20:31:56.473Z",
+        "nextRunAt": "2026-12-17T20:34:01.574Z",
         "lastRunStatus": "succeeded"
       },
       {
@@ -3135,132 +3342,535 @@
         "path": "worktree #41"
       },
       {
-        "branch": "t3/responsive-age-bands",
-        "head": "0798653",
+        "branch": "feat/w030-globe-projection",
+        "head": "f0cca95",
         "path": "worktree #42"
       },
       {
-        "branch": "t3/merge-world-playback-range",
-        "head": "7a00c8e",
+        "branch": "t3/responsive-age-bands",
+        "head": "0798653",
         "path": "worktree #43"
       },
       {
-        "branch": "t3/review-w084-events",
+        "branch": "t3/pages-playwright-smoke",
         "head": "00309ce",
         "path": "worktree #44"
       },
       {
-        "branch": "feat/w-089-local-heavy-jobs-panel",
+        "branch": "t3/merge-world-playback-range",
         "head": "7a00c8e",
         "path": "worktree #45"
       },
       {
+        "branch": "t3/research-kassite-babylonia",
+        "head": "00309ce",
+        "path": "worktree #46"
+      },
+      {
+        "branch": "t3/review-w084-events",
+        "head": "00309ce",
+        "path": "worktree #47"
+      },
+      {
+        "branch": "feat/w-089-local-heavy-jobs-panel",
+        "head": "7a00c8e",
+        "path": "worktree #48"
+      },
+      {
         "branch": "t3/daily-orchestration-research",
         "head": "35ff86f",
-        "path": "worktree #46"
+        "path": "worktree #49"
       },
       {
         "branch": "t3/dated-milestone-gaps",
         "head": "0084e39",
-        "path": "worktree #47"
+        "path": "worktree #50"
       },
       {
         "branch": "t3/no-selection-play-tick",
         "head": "a711d6c",
-        "path": "worktree #48"
+        "path": "worktree #51"
       },
       {
         "branch": "t3/bidirectional-world-stepping",
         "head": "c078f53",
-        "path": "worktree #49"
+        "path": "worktree #52"
       },
       {
         "branch": "t3/review-playback-qa",
         "head": "00309ce",
-        "path": "worktree #50"
+        "path": "worktree #53"
       },
       {
         "branch": "t3/timeline-merged-tap-fixes",
         "head": "262a89f",
-        "path": "worktree #51"
+        "path": "worktree #54"
       },
       {
         "branch": "t3/event-citation-fidelity",
         "head": "4f0fa39",
-        "path": "worktree #52"
+        "path": "worktree #55"
       },
       {
         "branch": "t3/review-w081-cycle-two",
         "head": "e0395d0",
-        "path": "worktree #53"
+        "path": "worktree #56"
       },
       {
         "branch": "t3/w042-cycle2-review",
         "head": "afc1d47",
-        "path": "worktree #54"
+        "path": "worktree #57"
       },
       {
         "branch": "t3/review-playback-boundary-controls",
         "head": "00309ce",
-        "path": "worktree #55"
+        "path": "worktree #58"
       },
       {
         "branch": "t3/w042-evidence-integration",
         "head": "afc1d47",
-        "path": "worktree #56"
+        "path": "worktree #59"
       },
       {
         "branch": "t3/localq-status-review",
         "head": "5c6ccdb",
-        "path": "worktree #57"
+        "path": "worktree #60"
       },
       {
         "branch": "t3/c1870012",
         "head": "44116ee",
-        "path": "worktree #58"
+        "path": "worktree #61"
       },
       {
         "branch": "t3/review-world-playback-range",
         "head": "44116ee",
-        "path": "worktree #59"
+        "path": "worktree #62"
       },
       {
         "branch": "t3/w080-playback-readout-fixes",
         "head": "5f9f654",
-        "path": "worktree #60"
+        "path": "worktree #63"
       },
       {
         "branch": "t3/w083-qa-cycle-one",
         "head": "00309ce",
-        "path": "worktree #61"
+        "path": "worktree #64"
       },
       {
         "branch": "t3/milestone-tiers-categories",
         "head": "1dd2c82",
-        "path": "worktree #62"
+        "path": "worktree #65"
       }
     ],
     "github": {
-      "connected": false,
-      "fetchedAt": null,
+      "connected": true,
+      "fetchedAt": "2026-12-17T20:04:58.623Z",
       "commits": [
         {
-          "shortSha": "67eddd1",
-          "message": "Backup World atlas, ops dashboard, and tooling (2026-12-13)",
+          "shortSha": "00309ce",
+          "message": "Merge pull request #27 from bensanders14/feat/w020-world-playback-range",
           "author": "bensanders14",
-          "date": "2026-12-13T12:43:13-06:00",
-          "url": "https://github.com/bensanders14/World/commit/67eddd1e6d32d66faac06a5c5f2e9a4f2f335020"
+          "date": "2026-12-17T03:21:27Z",
+          "url": "https://github.com/bensanders14/World/commit/00309ceab4e73d565c014a870dec0024d7d3fbfd"
         },
         {
-          "shortSha": "53c10f7",
-          "message": "Initial commit",
+          "shortSha": "599e147",
+          "message": "Wait for the Giza milestone map update before tapping Khufu",
           "author": "bensanders14",
-          "date": "2026-11-22T13:21:12-06:00",
-          "url": "https://github.com/bensanders14/World/commit/53c10f71f53f0231aa0bdcf737666ec43829fffa"
+          "date": "2026-12-17T03:10:41Z",
+          "url": "https://github.com/bensanders14/World/commit/599e14724660bf417eca598eff2776d1e72ca35f"
+        },
+        {
+          "shortSha": "01aa15f",
+          "message": "Measure mobile landmark targets immediately before tapping across playback changes",
+          "author": "bensanders14",
+          "date": "2026-12-17T03:03:21Z",
+          "url": "https://github.com/bensanders14/World/commit/01aa15f4936a33f96fff379669779b817f4f511f"
+        },
+        {
+          "shortSha": "3d94db2",
+          "message": "Merge main into W-020 and keep both playback and ages tests",
+          "author": "bensanders14",
+          "date": "2026-12-17T02:16:36Z",
+          "url": "https://github.com/bensanders14/World/commit/3d94db25feda19943f2fa45076d9c3b4e6b6213f"
+        },
+        {
+          "shortSha": "432383a",
+          "message": "Merge pull request #26 from bensanders14/feat/w078-ages-data",
+          "author": "bensanders14",
+          "date": "2026-12-17T02:14:31Z",
+          "url": "https://github.com/bensanders14/World/commit/432383a797f5befd0bf59421741bfe7f92751416"
+        },
+        {
+          "shortSha": "44116ee",
+          "message": "feat: world playback range in playback.ts (W-020)",
+          "author": "bensanders14",
+          "date": "2026-12-15T19:45:36Z",
+          "url": "https://github.com/bensanders14/World/commit/44116eecec509a99b2946afa91dfd5502668ce6a"
+        },
+        {
+          "shortSha": "c807479",
+          "message": "feat: ages data src/atlas/ages.ts (W-078)",
+          "author": "bensanders14",
+          "date": "2026-12-14T18:06:37Z",
+          "url": "https://github.com/bensanders14/World/commit/c807479aa44929c78bdde643641277c26b29c32f"
+        },
+        {
+          "shortSha": "7a00c8e",
+          "message": "fix: landmark click keeps playback place and shows full info (W-065) (#24)",
+          "author": "bensanders14",
+          "date": "2026-12-14T18:01:17Z",
+          "url": "https://github.com/bensanders14/World/commit/7a00c8eedd4e8cd5e92a93d8aef9254eab55cd2b"
+        },
+        {
+          "shortSha": "ab43730",
+          "message": "Fix reduced-motion story outline opacity (#25)",
+          "author": "bensanders14",
+          "date": "2026-12-14T16:10:36Z",
+          "url": "https://github.com/bensanders14/World/commit/ab43730eaa91f5f44fc054782a65c109f7cae6ec"
+        },
+        {
+          "shortSha": "4ccc6bb",
+          "message": "ops(widget): show the real backlog count, no dashboard open on +/- double-click (#23)",
+          "author": "bensanders14",
+          "date": "2026-12-14T13:39:03Z",
+          "url": "https://github.com/bensanders14/World/commit/4ccc6bb5ac9d98a3a6271797d6fcc3a109bd35e7"
+        },
+        {
+          "shortSha": "cccad0e",
+          "message": "ops: dashboard shows the real backlog count, add backlogSummary (fixes backlog 0) (#22)",
+          "author": "bensanders14",
+          "date": "2026-12-14T13:38:51Z",
+          "url": "https://github.com/bensanders14/World/commit/cccad0e244a21701b0ac7784818f721561dffb28"
+        },
+        {
+          "shortSha": "f4ed9ac",
+          "message": "Fix landmark dates to sourced Middle Chronology values (W-078) (#21)",
+          "author": "bensanders14",
+          "date": "2026-12-14T13:33:34Z",
+          "url": "https://github.com/bensanders14/World/commit/f4ed9ac44c0a5fcd650ba81de90b4c526040d0f7"
+        },
+        {
+          "shortSha": "1937de4",
+          "message": "ops: land dashboard backlog panel, provider guard, model routing and backlog.json (W-017) (#20)",
+          "author": "bensanders14",
+          "date": "2026-12-14T13:17:29Z",
+          "url": "https://github.com/bensanders14/World/commit/1937de48e5be2a3328bd96db7a7a3af12a3201aa"
+        },
+        {
+          "shortSha": "0c215e0",
+          "message": "docs: playback speed, historical ages, step back and event tiers (W-027, W-028, W-029) (#19)",
+          "author": "bensanders14",
+          "date": "2026-12-14T13:14:26Z",
+          "url": "https://github.com/bensanders14/World/commit/0c215e0b057a9fb9e9918dd56e224c21f4ff818c"
+        },
+        {
+          "shortSha": "99e79f2",
+          "message": "ops: widget expanded view and clearer headroom label (#4)",
+          "author": "bensanders14",
+          "date": "2026-12-14T13:02:51Z",
+          "url": "https://github.com/bensanders14/World/commit/99e79f24e66b21a25ae8182feb5a68fb677645bf"
         }
       ],
-      "pullRequests": [],
-      "branches": []
+      "pullRequests": [
+        {
+          "number": 27,
+          "title": "World playback range (3000 BCE to present) in playback.ts (W-020)",
+          "state": "merged",
+          "draft": false,
+          "author": "bensanders14",
+          "headRef": "feat/w020-world-playback-range",
+          "baseRef": "main",
+          "createdAt": "2026-12-16T14:02:36Z",
+          "updatedAt": "2026-12-17T03:21:28Z",
+          "mergedAt": "2026-12-17T03:21:27Z",
+          "url": "https://github.com/bensanders14/World/pull/27"
+        },
+        {
+          "number": 26,
+          "title": "Ages data: src/atlas/ages.ts (W-078)",
+          "state": "merged",
+          "draft": false,
+          "author": "bensanders14",
+          "headRef": "feat/w078-ages-data",
+          "baseRef": "main",
+          "createdAt": "2026-12-14T18:59:44Z",
+          "updatedAt": "2026-12-17T02:14:32Z",
+          "mergedAt": "2026-12-17T02:14:31Z",
+          "url": "https://github.com/bensanders14/World/pull/26"
+        },
+        {
+          "number": 24,
+          "title": "fix: landmark click keeps playback place and shows full info (W-065)",
+          "state": "merged",
+          "draft": false,
+          "author": "bensanders14",
+          "headRef": "fix/landmark-click-keeps-place",
+          "baseRef": "main",
+          "createdAt": "2026-12-14T13:33:13Z",
+          "updatedAt": "2026-12-14T18:01:18Z",
+          "mergedAt": "2026-12-14T18:01:17Z",
+          "url": "https://github.com/bensanders14/World/pull/24"
+        },
+        {
+          "number": 25,
+          "title": "Reduced motion: dim previous-chapter story outline to 0.32 (W-076); rename landmark-dates backlog item to W-088",
+          "state": "merged",
+          "draft": false,
+          "author": "bensanders14",
+          "headRef": "fix/w076-reduced-motion-outline",
+          "baseRef": "main",
+          "createdAt": "2026-12-14T14:06:35Z",
+          "updatedAt": "2026-12-14T16:10:37Z",
+          "mergedAt": "2026-12-14T16:10:36Z",
+          "url": "https://github.com/bensanders14/World/pull/25"
+        },
+        {
+          "number": 23,
+          "title": "ops(widget): show the real backlog count, no dashboard open on +/- double-click",
+          "state": "merged",
+          "draft": false,
+          "author": "bensanders14",
+          "headRef": "ops/widget-backlog",
+          "baseRef": "main",
+          "createdAt": "2026-12-14T13:27:19Z",
+          "updatedAt": "2026-12-14T13:39:04Z",
+          "mergedAt": "2026-12-14T13:39:04Z",
+          "url": "https://github.com/bensanders14/World/pull/23"
+        },
+        {
+          "number": 22,
+          "title": "ops: dashboard shows the real backlog count, add backlogSummary (fixes backlog 0)",
+          "state": "merged",
+          "draft": false,
+          "author": "bensanders14",
+          "headRef": "ops/dashboard-backlog-kpi",
+          "baseRef": "main",
+          "createdAt": "2026-12-14T13:25:45Z",
+          "updatedAt": "2026-12-14T13:38:52Z",
+          "mergedAt": "2026-12-14T13:38:52Z",
+          "url": "https://github.com/bensanders14/World/pull/22"
+        },
+        {
+          "number": 21,
+          "title": "Fix landmark dates to sourced Middle Chronology values (dadusha-stele, uruk-monuments, girsu-eninnu, royal-tombs, ishchali bricks, sin-kashid palace)",
+          "state": "merged",
+          "draft": false,
+          "author": "bensanders14",
+          "headRef": "data/landmark-dates",
+          "baseRef": "main",
+          "createdAt": "2026-12-14T13:02:39Z",
+          "updatedAt": "2026-12-14T13:33:35Z",
+          "mergedAt": "2026-12-14T13:33:34Z",
+          "url": "https://github.com/bensanders14/World/pull/21"
+        },
+        {
+          "number": 20,
+          "title": "ops: land dashboard backlog panel, provider guard, model routing and backlog.json (W-017)",
+          "state": "merged",
+          "draft": false,
+          "author": "bensanders14",
+          "headRef": "ops/land-dashboard",
+          "baseRef": "main",
+          "createdAt": "2026-12-14T12:58:11Z",
+          "updatedAt": "2026-12-14T13:17:30Z",
+          "mergedAt": "2026-12-14T13:17:30Z",
+          "url": "https://github.com/bensanders14/World/pull/20"
+        },
+        {
+          "number": 19,
+          "title": "docs: playback speed, historical ages, step back and event tiers (W-027, W-028, W-029)",
+          "state": "merged",
+          "draft": false,
+          "author": "bensanders14",
+          "headRef": "docs/playback-ages",
+          "baseRef": "main",
+          "createdAt": "2026-12-14T12:54:07Z",
+          "updatedAt": "2026-12-14T13:14:27Z",
+          "mergedAt": "2026-12-14T13:14:26Z",
+          "url": "https://github.com/bensanders14/World/pull/19"
+        },
+        {
+          "number": 4,
+          "title": "ops: widget expanded view and clearer headroom label",
+          "state": "merged",
+          "draft": false,
+          "author": "bensanders14",
+          "headRef": "ops-widget-expanded-view",
+          "baseRef": "main",
+          "createdAt": "2026-12-14T03:46:31Z",
+          "updatedAt": "2026-12-14T13:02:52Z",
+          "mergedAt": "2026-12-14T13:02:52Z",
+          "url": "https://github.com/bensanders14/World/pull/4"
+        },
+        {
+          "number": 18,
+          "title": "Add 360x740 smoke coverage for the milestone-less playback selector (W-077)",
+          "state": "merged",
+          "draft": false,
+          "author": "bensanders14",
+          "headRef": "test/w077-milestoneless-360",
+          "baseRef": "main",
+          "createdAt": "2026-12-14T10:40:59Z",
+          "updatedAt": "2026-12-14T11:01:06Z",
+          "mergedAt": "2026-12-14T11:01:06Z",
+          "url": "https://github.com/bensanders14/World/pull/18"
+        },
+        {
+          "number": 17,
+          "title": "Explain playback mode for territories with no milestones (W-067)",
+          "state": "merged",
+          "draft": false,
+          "author": "bensanders14",
+          "headRef": "feat/story-autoplay-fallback",
+          "baseRef": "main",
+          "createdAt": "2026-12-14T10:20:56Z",
+          "updatedAt": "2026-12-14T10:30:16Z",
+          "mergedAt": "2026-12-14T10:30:16Z",
+          "url": "https://github.com/bensanders14/World/pull/17"
+        },
+        {
+          "number": 16,
+          "title": "docs: PR template + AGENTS.md regression-test and backlog rules (W-006)",
+          "state": "merged",
+          "draft": false,
+          "author": "bensanders14",
+          "headRef": "docs/pr-template",
+          "baseRef": "main",
+          "createdAt": "2026-12-14T08:05:32Z",
+          "updatedAt": "2026-12-14T08:18:42Z",
+          "mergedAt": "2026-12-14T08:18:42Z",
+          "url": "https://github.com/bensanders14/World/pull/16"
+        },
+        {
+          "number": 15,
+          "title": "test: fill W-070 coverage gaps (landmark snapshot, story input, focus, opacity fade, 360x740 drag, comparison validation)",
+          "state": "merged",
+          "draft": false,
+          "author": "bensanders14",
+          "headRef": "test/gap-fill",
+          "baseRef": "main",
+          "createdAt": "2026-12-14T07:44:10Z",
+          "updatedAt": "2026-12-14T08:00:40Z",
+          "mergedAt": "2026-12-14T08:00:39Z",
+          "url": "https://github.com/bensanders14/World/pull/15"
+        },
+        {
+          "number": 14,
+          "title": "fix: close tap preview when the user toggles layers (W-075)",
+          "state": "merged",
+          "draft": false,
+          "author": "bensanders14",
+          "headRef": "fix/preview-layer-toggle",
+          "baseRef": "main",
+          "createdAt": "2026-12-14T07:32:42Z",
+          "updatedAt": "2026-12-14T07:42:38Z",
+          "mergedAt": "2026-12-14T07:42:37Z",
+          "url": "https://github.com/bensanders14/World/pull/14"
+        }
+      ],
+      "branches": [
+        {
+          "name": "backup/2026-12-13",
+          "sha": "67eddd1",
+          "protected": false
+        },
+        {
+          "name": "data/landmark-dates",
+          "sha": "567f863",
+          "protected": false
+        },
+        {
+          "name": "docs/playback-ages",
+          "sha": "7a942dd",
+          "protected": false
+        },
+        {
+          "name": "docs/pr-template",
+          "sha": "532297f",
+          "protected": false
+        },
+        {
+          "name": "docs/roadmap-refresh",
+          "sha": "bb4d8b3",
+          "protected": false
+        },
+        {
+          "name": "docs/test-plan",
+          "sha": "6edeb34",
+          "protected": false
+        },
+        {
+          "name": "feat/story-autoplay-fallback",
+          "sha": "f34f619",
+          "protected": false
+        },
+        {
+          "name": "feat/w020-world-playback-range",
+          "sha": "599e147",
+          "protected": false
+        },
+        {
+          "name": "feat/w078-ages-data",
+          "sha": "c807479",
+          "protected": false
+        },
+        {
+          "name": "fix/chronology-sources",
+          "sha": "0b93a15",
+          "protected": false
+        },
+        {
+          "name": "fix/landmark-click-keeps-place",
+          "sha": "086d29a",
+          "protected": false
+        },
+        {
+          "name": "fix/loire-geometry",
+          "sha": "9658c0a",
+          "protected": false
+        },
+        {
+          "name": "fix/preview-layer-toggle",
+          "sha": "d848941",
+          "protected": false
+        },
+        {
+          "name": "fix/touch-preview-persist",
+          "sha": "3a48a47",
+          "protected": false
+        },
+        {
+          "name": "fix/w076-reduced-motion-outline",
+          "sha": "71af551",
+          "protected": false
+        },
+        {
+          "name": "main",
+          "sha": "00309ce",
+          "protected": false
+        },
+        {
+          "name": "milestone-1-detail-view",
+          "sha": "a9da6fb",
+          "protected": false
+        },
+        {
+          "name": "ops/dashboard-backlog-kpi",
+          "sha": "4d5a703",
+          "protected": false
+        },
+        {
+          "name": "ops/land-dashboard",
+          "sha": "10b7a49",
+          "protected": false
+        },
+        {
+          "name": "ops/widget-backlog",
+          "sha": "83df581",
+          "protected": false
+        }
+      ]
     }
   }
 }
