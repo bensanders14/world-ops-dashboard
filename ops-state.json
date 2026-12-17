@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-17T17:37:55.249Z",
+  "generatedAt": "2026-12-17T17:39:54.832Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-17T17:35:56.827Z",
+      "lastPublishedAt": "2026-12-17T17:37:57.022Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 44.7,
+    "cpuAvgPercent": 35.5,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 1807,
+    "availableMemoryMb": 3035,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-17T17:37:51.553Z",
+    "sampledAt": "2026-12-17T17:39:51.708Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-17T17:03:21.782Z",
-    "lastTickAt": "2026-12-17T17:37:53.569Z",
-    "ticks": 70,
+    "lastTickAt": "2026-12-17T17:39:53.599Z",
+    "ticks": 74,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-17T17:37:57.023Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-17T17:35:56.828Z",
         "level": "info",
@@ -139,12 +145,6 @@
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
-      },
-      {
-        "at": "2026-12-17T15:39:24.465Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
       }
     ]
   },
@@ -158,14 +158,14 @@
       "health": "ready",
       "maxUsedPercent": 60,
       "headroomPercent": 40,
-      "activeRunCount": 0,
+      "activeRunCount": 1,
       "windows": [
         {
           "id": "primary",
           "kind": "session",
           "label": "Session",
-          "usedPercent": 8,
-          "remainingPercent": 92,
+          "usedPercent": 10,
+          "remainingPercent": 90,
           "windowDurationMins": 300,
           "resetsAt": "2026-12-17T22:31:52.000Z"
         },
@@ -180,7 +180,7 @@
         }
       ],
       "nextResetAt": "2026-12-17T22:31:52.000Z",
-      "checkedAt": "2026-12-17T17:36:16.998Z",
+      "checkedAt": "2026-12-17T17:39:45.573Z",
       "allowedModels": [
         "gpt-6.3-astra",
         "gpt-6.2-sol",
@@ -200,7 +200,7 @@
       "health": "ready",
       "maxUsedPercent": 11,
       "headroomPercent": 89,
-      "activeRunCount": 2,
+      "activeRunCount": 1,
       "windows": [
         {
           "id": "five_hour",
@@ -240,16 +240,16 @@
       "enabled": true,
       "status": "ready",
       "health": "warning",
-      "maxUsedPercent": 90,
-      "headroomPercent": 10,
+      "maxUsedPercent": 92,
+      "headroomPercent": 8,
       "activeRunCount": 1,
       "windows": [
         {
           "id": "weekly",
           "kind": "weekly",
           "label": "Weekly (7d)",
-          "usedPercent": 78,
-          "remainingPercent": 22,
+          "usedPercent": 80,
+          "remainingPercent": 20,
           "windowDurationMins": 10080,
           "resetsAt": "2026-12-20T18:58:45Z"
         },
@@ -257,14 +257,14 @@
           "id": "five_hour",
           "kind": "session",
           "label": "Session (5h)",
-          "usedPercent": 90,
-          "remainingPercent": 10,
+          "usedPercent": 92,
+          "remainingPercent": 8,
           "windowDurationMins": 300,
           "resetsAt": "2026-12-17T17:46:32Z"
         }
       ],
       "nextResetAt": "2026-12-17T17:46:32Z",
-      "checkedAt": "2026-12-17T17:37:25.305Z",
+      "checkedAt": "2026-12-17T17:39:25.355Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -2551,20 +2551,6 @@
     },
     "threads": [
       {
-        "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Af69894a4-eb35-4ff5-abbc-3a11424a5196",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Af69894a4-eb35-4ff5-abbc-3a11424a5196",
-        "projectTitle": "World",
-        "title": "W-041 sourced Aegean and Near Eastern rulers",
-        "providerInstanceId": "antigravity",
-        "model": "gemini-4-neon",
-        "status": "running",
-        "runCount": 1,
-        "branch": "t3/minoans-mycenae-ebla-mari-records",
-        "worktreePath": "isolated",
-        "isSubagent": true,
-        "updatedAt": "2026-12-17T17:37:53.474Z"
-      },
-      {
         "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A09eb44b6-1a1d-4eb0-bee5-7ad6f1525c57",
         "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A09eb44b6-1a1d-4eb0-bee5-7ad6f1525c57",
         "projectTitle": "World",
@@ -2576,7 +2562,21 @@
         "branch": "t3/preserve-playback-hold-precision",
         "worktreePath": "isolated",
         "isSubagent": true,
-        "updatedAt": "2026-12-17T17:37:12.688Z"
+        "updatedAt": "2026-12-17T17:39:53.682Z"
+      },
+      {
+        "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A270a1c59-6f62-4c76-9707-a0e5667152fa",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A270a1c59-6f62-4c76-9707-a0e5667152fa",
+        "projectTitle": "World",
+        "title": "W-083 independent milestone tier review",
+        "providerInstanceId": "codex",
+        "model": "gpt-6.3-astra",
+        "status": "running",
+        "runCount": 1,
+        "branch": "t3/w083-qa-cycle-one",
+        "worktreePath": "isolated",
+        "isSubagent": true,
+        "updatedAt": "2026-12-17T17:39:49.977Z"
       },
       {
         "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Acbc03d39-2ce9-40fd-ae70-2dedcf08d1e6",
@@ -2585,12 +2585,26 @@
         "title": "W-042 integrated evidence QA cycle 2",
         "providerInstanceId": "claudeAgent",
         "model": "claude-opus-5-5",
-        "status": "running",
+        "status": "completed",
         "runCount": 1,
         "branch": "t3/w042-cycle2-review",
         "worktreePath": "isolated",
         "isSubagent": true,
-        "updatedAt": "2026-12-17T17:37:11.306Z"
+        "updatedAt": "2026-12-17T17:39:48.992Z"
+      },
+      {
+        "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Af69894a4-eb35-4ff5-abbc-3a11424a5196",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Af69894a4-eb35-4ff5-abbc-3a11424a5196",
+        "projectTitle": "World",
+        "title": "W-041 sourced Aegean and Near Eastern rulers",
+        "providerInstanceId": "antigravity",
+        "model": "gemini-4-neon",
+        "status": "running",
+        "runCount": 1,
+        "branch": "t3/minoans-mycenae-ebla-mari-records",
+        "worktreePath": "isolated",
+        "isSubagent": true,
+        "updatedAt": "2026-12-17T17:39:47.243Z"
       },
       {
         "threadId": "thread:project:3d54654f-60f3-4e91-aaea-c81da87b18b6:974f50f6-b8e7-4458-b1a0-3724ab26a280",
@@ -2600,11 +2614,11 @@
         "providerInstanceId": "codex",
         "model": "gpt-6.3-astra",
         "status": "completed",
-        "runCount": 37,
+        "runCount": 38,
         "branch": "t3/dispatch-approved-backlog-work",
         "worktreePath": "isolated",
         "isSubagent": false,
-        "updatedAt": "2026-12-17T17:36:27.445Z"
+        "updatedAt": "2026-12-17T17:39:32.457Z"
       },
       {
         "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A0f0169a4-7b6b-4c7f-94b6-bfbd8811d251",
@@ -2815,20 +2829,6 @@
         "worktreePath": "isolated",
         "isSubagent": true,
         "updatedAt": "2026-12-17T13:54:30.217Z"
-      },
-      {
-        "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A8b7fbaef-d586-4334-9ef2-ac4ed3631632",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A8b7fbaef-d586-4334-9ef2-ac4ed3631632",
-        "projectTitle": "World",
-        "title": "W-040 correct ruler evidence and synchronisms",
-        "providerInstanceId": "antigravity",
-        "model": "gemini-4-neon",
-        "status": "completed",
-        "runCount": 1,
-        "branch": "t3/w040-evidence-findings",
-        "worktreePath": "isolated",
-        "isSubagent": true,
-        "updatedAt": "2026-12-17T13:52:30.144Z"
       }
     ],
     "scheduledTasks": [
@@ -3030,7 +3030,7 @@
       },
       {
         "branch": "t3/preserve-playback-hold-precision",
-        "head": "1dd2c82",
+        "head": "e0395d0",
         "path": "worktree #17"
       },
       {
@@ -3134,14 +3134,19 @@
         "path": "worktree #37"
       },
       {
+        "branch": "t3/w083-qa-cycle-one",
+        "head": "00309ce",
+        "path": "worktree #38"
+      },
+      {
         "branch": "t3/milestone-tiers-categories",
         "head": "1dd2c82",
-        "path": "worktree #38"
+        "path": "worktree #39"
       }
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-17T17:35:55.475Z",
+      "fetchedAt": "2026-12-17T17:39:09.318Z",
       "commits": [
         {
           "shortSha": "00309ce",
