@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-17T21:07:53.663Z",
+  "generatedAt": "2026-12-17T21:09:53.703Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-17T21:05:55.718Z",
+      "lastPublishedAt": "2026-12-17T21:07:55.348Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 59.7,
+    "cpuAvgPercent": 19.6,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 5139,
+    "availableMemoryMb": 4641,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-17T21:07:48.862Z",
+    "sampledAt": "2026-12-17T21:09:49.015Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-17T21:03:50.436Z",
-    "lastTickAt": "2026-12-17T21:07:52.215Z",
-    "ticks": 9,
+    "lastTickAt": "2026-12-17T21:09:52.243Z",
+    "ticks": 13,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-17T21:07:55.349Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-17T21:05:55.719Z",
         "level": "info",
@@ -139,12 +145,6 @@
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
-      },
-      {
-        "at": "2026-12-17T20:45:36.722Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
       }
     ]
   },
@@ -200,7 +200,7 @@
       "health": "rate_limited",
       "maxUsedPercent": 98,
       "headroomPercent": 2,
-      "activeRunCount": 0,
+      "activeRunCount": 1,
       "windows": [
         {
           "id": "five_hour",
@@ -240,16 +240,16 @@
       "enabled": true,
       "status": "ready",
       "health": "warning",
-      "maxUsedPercent": 89,
-      "headroomPercent": 11,
+      "maxUsedPercent": 88,
+      "headroomPercent": 12,
       "activeRunCount": 0,
       "windows": [
         {
           "id": "weekly",
           "kind": "weekly",
           "label": "Weekly (7d)",
-          "usedPercent": 89,
-          "remainingPercent": 11,
+          "usedPercent": 88,
+          "remainingPercent": 12,
           "windowDurationMins": 10080,
           "resetsAt": "2026-12-20T18:58:45Z"
         },
@@ -257,14 +257,14 @@
           "id": "five_hour",
           "kind": "session",
           "label": "Session (5h)",
-          "usedPercent": 33,
-          "remainingPercent": 67,
+          "usedPercent": 32,
+          "remainingPercent": 68,
           "windowDurationMins": 300,
           "resetsAt": "2026-12-17T22:46:32Z"
         }
       ],
       "nextResetAt": "2026-12-17T22:46:32Z",
-      "checkedAt": "2026-12-17T21:06:53.672Z",
+      "checkedAt": "2026-12-17T21:08:53.820Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -332,7 +332,7 @@
       "options": {
         "thought_level": "high"
       },
-      "headroomPercent": 11,
+      "headroomPercent": 12,
       "routing": {
         "category": "planning",
         "mode": "consensus",
@@ -346,7 +346,7 @@
       "options": {
         "thought_level": "high"
       },
-      "headroomPercent": 11,
+      "headroomPercent": 12,
       "routing": {
         "category": "feature_build",
         "mode": "single",
@@ -360,7 +360,7 @@
       "options": {
         "thought_level": "high"
       },
-      "headroomPercent": 11,
+      "headroomPercent": 12,
       "routing": {
         "category": "small_fix",
         "mode": "single",
@@ -374,7 +374,7 @@
       "options": {
         "thought_level": "high"
       },
-      "headroomPercent": 11,
+      "headroomPercent": 12,
       "routing": {
         "category": "data_research",
         "mode": "single",
@@ -388,7 +388,7 @@
       "options": {
         "thought_level": "high"
       },
-      "headroomPercent": 11,
+      "headroomPercent": 12,
       "routing": {
         "category": "review_audit",
         "mode": "consensus",
@@ -2739,6 +2739,20 @@
     },
     "threads": [
       {
+        "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Aafd34205-3209-4dd6-ad75-fdcaa63a3d55",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Aafd34205-3209-4dd6-ad75-fdcaa63a3d55",
+        "projectTitle": "World",
+        "title": "Act as the implementation sub-agent for this task.\n\nBRIEF FOR: claude...",
+        "providerInstanceId": "claudeAgent",
+        "model": "claude-opus-5-5",
+        "status": "running",
+        "runCount": 2,
+        "branch": "fix/w030-khufu-globe-selection",
+        "worktreePath": "isolated",
+        "isSubagent": true,
+        "updatedAt": "2026-12-17T21:09:19.497Z"
+      },
+      {
         "threadId": "thread:project:3d54654f-60f3-4e91-aaea-c81da87b18b6:974f50f6-b8e7-4458-b1a0-3724ab26a280",
         "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:project:3d54654f-60f3-4e91-aaea-c81da87b18b6:974f50f6-b8e7-4458-b1a0-3724ab26a280",
         "projectTitle": "World",
@@ -2751,20 +2765,6 @@
         "worktreePath": "isolated",
         "isSubagent": false,
         "updatedAt": "2026-12-17T21:05:03.089Z"
-      },
-      {
-        "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Aafd34205-3209-4dd6-ad75-fdcaa63a3d55",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Aafd34205-3209-4dd6-ad75-fdcaa63a3d55",
-        "projectTitle": "World",
-        "title": "Act as the implementation sub-agent for this task.\n\nBRIEF FOR: claude...",
-        "providerInstanceId": "claudeAgent",
-        "model": "claude-opus-5-5",
-        "status": "completed",
-        "runCount": 1,
-        "branch": "fix/w030-khufu-globe-selection",
-        "worktreePath": "isolated",
-        "isSubagent": true,
-        "updatedAt": "2026-12-17T21:03:49.337Z"
       },
       {
         "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A18d26621-1d5c-45d9-a529-d47be7e9984d",
@@ -3524,7 +3524,7 @@
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-17T21:05:54.429Z",
+      "fetchedAt": "2026-12-17T21:07:54.390Z",
       "commits": [
         {
           "shortSha": "00309ce",
