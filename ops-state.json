@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-17T13:11:20.778Z",
+  "generatedAt": "2026-12-17T13:13:20.606Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-17T13:09:22.273Z",
+      "lastPublishedAt": "2026-12-17T13:11:22.497Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 56.9,
+    "cpuAvgPercent": 14,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 1704,
+    "availableMemoryMb": 2900,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-17T13:11:15.889Z",
+    "sampledAt": "2026-12-17T13:13:16.089Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-17T13:03:17.805Z",
-    "lastTickAt": "2026-12-17T13:11:19.344Z",
-    "ticks": 17,
+    "lastTickAt": "2026-12-17T13:13:19.367Z",
+    "ticks": 21,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-17T13:11:22.498Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-17T13:09:22.275Z",
         "level": "info",
@@ -139,12 +145,6 @@
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
-      },
-      {
-        "at": "2026-12-17T12:43:51.797Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
       }
     ]
   },
@@ -158,14 +158,14 @@
       "health": "ready",
       "maxUsedPercent": 47,
       "headroomPercent": 53,
-      "activeRunCount": 0,
+      "activeRunCount": 1,
       "windows": [
         {
           "id": "primary",
           "kind": "session",
           "label": "Session",
-          "usedPercent": 24,
-          "remainingPercent": 76,
+          "usedPercent": 27,
+          "remainingPercent": 73,
           "windowDurationMins": 300,
           "resetsAt": "2026-12-17T17:25:57.000Z"
         },
@@ -180,7 +180,7 @@
         }
       ],
       "nextResetAt": "2026-12-17T17:25:57.000Z",
-      "checkedAt": "2026-12-17T13:08:58.298Z",
+      "checkedAt": "2026-12-17T13:13:07.830Z",
       "allowedModels": [
         "gpt-6.3-astra",
         "gpt-6.2-sol",
@@ -200,7 +200,7 @@
       "health": "ready",
       "maxUsedPercent": 11,
       "headroomPercent": 89,
-      "activeRunCount": 2,
+      "activeRunCount": 1,
       "windows": [
         {
           "id": "five_hour",
@@ -257,14 +257,14 @@
           "id": "five_hour",
           "kind": "session",
           "label": "Session (5h)",
-          "usedPercent": 11,
-          "remainingPercent": 89,
+          "usedPercent": 13,
+          "remainingPercent": 87,
           "windowDurationMins": 300,
           "resetsAt": "2026-12-17T17:46:32Z"
         }
       ],
       "nextResetAt": "2026-12-17T17:46:32Z",
-      "checkedAt": "2026-12-17T13:10:21.082Z",
+      "checkedAt": "2026-12-17T13:12:21.089Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -2551,20 +2551,6 @@
     },
     "threads": [
       {
-        "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A509d061c-43ba-4dba-8058-ad451f577ce0",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A509d061c-43ba-4dba-8058-ad451f577ce0",
-        "projectTitle": "World",
-        "title": "W-043 independent source review",
-        "providerInstanceId": "claudeAgent",
-        "model": "claude-opus-5-5",
-        "status": "running",
-        "runCount": 1,
-        "branch": "t3/dispatch-approved-backlog-work",
-        "worktreePath": "isolated",
-        "isSubagent": true,
-        "updatedAt": "2026-12-17T13:11:19.085Z"
-      },
-      {
         "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Aef7fdd34-b6b5-410d-a3bc-eac8975beb72",
         "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Aef7fdd34-b6b5-410d-a3bc-eac8975beb72",
         "projectTitle": "World",
@@ -2576,7 +2562,63 @@
         "branch": "t3/sumerian-ruler-records",
         "worktreePath": "isolated",
         "isSubagent": true,
-        "updatedAt": "2026-12-17T13:11:18.935Z"
+        "updatedAt": "2026-12-17T13:13:18.044Z"
+      },
+      {
+        "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A538ed2d2-1671-4573-9562-0550e76085ed",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A538ed2d2-1671-4573-9562-0550e76085ed",
+        "projectTitle": "World",
+        "title": "W-080 world stepping, holds and rewind",
+        "providerInstanceId": "claudeAgent",
+        "model": "claude-opus-5-5",
+        "status": "running",
+        "runCount": 1,
+        "branch": "t3/bidirectional-world-stepping",
+        "worktreePath": "isolated",
+        "isSubagent": true,
+        "updatedAt": "2026-12-17T13:13:17.831Z"
+      },
+      {
+        "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A31609963-e084-4af5-b907-8d702cae20e1",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A31609963-e084-4af5-b907-8d702cae20e1",
+        "projectTitle": "World",
+        "title": "W-089 offline dashboard panel review",
+        "providerInstanceId": "codex",
+        "model": "gpt-6.3-astra",
+        "status": "running",
+        "runCount": 1,
+        "branch": "t3/dispatch-approved-backlog-work",
+        "worktreePath": "isolated",
+        "isSubagent": true,
+        "updatedAt": "2026-12-17T13:13:15.798Z"
+      },
+      {
+        "threadId": "thread:project:3d54654f-60f3-4e91-aaea-c81da87b18b6:974f50f6-b8e7-4458-b1a0-3724ab26a280",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:project:3d54654f-60f3-4e91-aaea-c81da87b18b6:974f50f6-b8e7-4458-b1a0-3724ab26a280",
+        "projectTitle": "World",
+        "title": "World and Benvestment backlog dispatch",
+        "providerInstanceId": "codex",
+        "model": "gpt-6.3-astra",
+        "status": "completed",
+        "runCount": 5,
+        "branch": "t3/dispatch-approved-backlog-work",
+        "worktreePath": "isolated",
+        "isSubagent": false,
+        "updatedAt": "2026-12-17T13:13:08.672Z"
+      },
+      {
+        "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A509d061c-43ba-4dba-8058-ad451f577ce0",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A509d061c-43ba-4dba-8058-ad451f577ce0",
+        "projectTitle": "World",
+        "title": "W-043 independent source review",
+        "providerInstanceId": "claudeAgent",
+        "model": "claude-opus-5-5",
+        "status": "completed",
+        "runCount": 1,
+        "branch": "t3/dispatch-approved-backlog-work",
+        "worktreePath": "isolated",
+        "isSubagent": true,
+        "updatedAt": "2026-12-17T13:12:18.545Z"
       },
       {
         "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A05ae3784-e9bc-47c6-9317-6d9de707cd26",
@@ -2585,12 +2627,12 @@
         "title": "W-022 enable world Play and smoke test",
         "providerInstanceId": "claudeAgent",
         "model": "claude-opus-5-5",
-        "status": "running",
+        "status": "completed",
         "runCount": 1,
         "branch": "t3/enable-world-playback",
         "worktreePath": "isolated",
         "isSubagent": true,
-        "updatedAt": "2026-12-17T13:10:16.132Z"
+        "updatedAt": "2026-12-17T13:12:03.088Z"
       },
       {
         "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A82a5d3f5-e25c-4e67-937d-b77d276d7a17",
@@ -2605,20 +2647,6 @@
         "worktreePath": "isolated",
         "isSubagent": true,
         "updatedAt": "2026-12-17T13:09:26.395Z"
-      },
-      {
-        "threadId": "thread:project:3d54654f-60f3-4e91-aaea-c81da87b18b6:974f50f6-b8e7-4458-b1a0-3724ab26a280",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:project:3d54654f-60f3-4e91-aaea-c81da87b18b6:974f50f6-b8e7-4458-b1a0-3724ab26a280",
-        "projectTitle": "World",
-        "title": "World and Benvestment backlog dispatch",
-        "providerInstanceId": "codex",
-        "model": "gpt-6.3-astra",
-        "status": "completed",
-        "runCount": 4,
-        "branch": "t3/dispatch-approved-backlog-work",
-        "worktreePath": "isolated",
-        "isSubagent": false,
-        "updatedAt": "2026-12-17T13:09:05.949Z"
       },
       {
         "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Afbb5752b-8ef8-4f44-aeb7-1cf1d89bb6b7",
@@ -2801,34 +2829,6 @@
         "worktreePath": "isolated",
         "isSubagent": false,
         "updatedAt": "2026-12-16T14:09:13.351Z"
-      },
-      {
-        "threadId": "mcp:launch:3ab27d4792c75a485710c969c4729161ab37dcc13abaee2c7bb63504a3478802",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:launch:3ab27d4792c75a485710c969c4729161ab37dcc13abaee2c7bb63504a3478802",
-        "projectTitle": "World",
-        "title": "W-078 re-review – Astra reviewer (PR #26)",
-        "providerInstanceId": "codex",
-        "model": "gpt-6.3-astra",
-        "status": "completed",
-        "runCount": 1,
-        "branch": "t3/re-review-w078-ages",
-        "worktreePath": "isolated",
-        "isSubagent": false,
-        "updatedAt": "2026-12-16T14:04:07.812Z"
-      },
-      {
-        "threadId": "mcp:357ef2fa-4258-4e27-a912-aba74618d6a5",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:357ef2fa-4258-4e27-a912-aba74618d6a5",
-        "projectTitle": "World",
-        "title": "W-078 review – Claude reviewer (PR #26)",
-        "providerInstanceId": "claudeAgent",
-        "model": "claude-opus-5-5",
-        "status": "completed",
-        "runCount": 2,
-        "branch": "backup/2026-12-13",
-        "worktreePath": null,
-        "isSubagent": false,
-        "updatedAt": "2026-12-16T14:03:32.913Z"
       }
     ],
     "scheduledTasks": [
@@ -3015,7 +3015,7 @@
       },
       {
         "branch": "t3/enable-world-playback",
-        "head": "a711d6c",
+        "head": "9365f0c",
         "path": "worktree #14"
       },
       {
@@ -3044,19 +3044,24 @@
         "path": "worktree #19"
       },
       {
+        "branch": "t3/bidirectional-world-stepping",
+        "head": "85009f3",
+        "path": "worktree #20"
+      },
+      {
         "branch": "t3/c1870012",
         "head": "44116ee",
-        "path": "worktree #20"
+        "path": "worktree #21"
       },
       {
         "branch": "t3/review-world-playback-range",
         "head": "44116ee",
-        "path": "worktree #21"
+        "path": "worktree #22"
       }
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-17T13:09:21.323Z",
+      "fetchedAt": "2026-12-17T13:12:28.397Z",
       "commits": [
         {
           "shortSha": "00309ce",
