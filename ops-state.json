@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-17T03:11:59.406Z",
+  "generatedAt": "2026-12-17T03:23:59.497Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-17T03:09:59.675Z",
+      "lastPublishedAt": "2026-12-17T03:12:01.506Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 6,
+    "cpuAvgPercent": 5.4,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 3450,
+    "availableMemoryMb": 3586,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-17T03:11:57.394Z",
+    "sampledAt": "2026-12-17T03:23:53.357Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-17T03:09:56.187Z",
-    "lastTickAt": "2026-12-17T03:11:58.080Z",
-    "ticks": 5,
+    "lastTickAt": "2026-12-17T03:23:58.262Z",
+    "ticks": 29,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-17T03:12:01.507Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-17T03:09:59.676Z",
         "level": "info",
@@ -138,12 +144,6 @@
         "at": "2026-12-17T01:03:03.408Z",
         "level": "warn",
         "event": "Rate limit detected on Grok Build",
-        "detail": ""
-      },
-      {
-        "at": "2026-12-17T00:49:06.227Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
       }
     ]
@@ -264,7 +264,7 @@
         }
       ],
       "nextResetAt": "2026-12-17T05:06:47Z",
-      "checkedAt": "2026-12-17T03:11:00.071Z",
+      "checkedAt": "2026-12-17T03:23:00.127Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -3120,14 +3120,49 @@
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-17T03:09:58.731Z",
+      "fetchedAt": "2026-12-17T03:22:00.225Z",
       "commits": [
+        {
+          "shortSha": "00309ce",
+          "message": "Merge pull request #27 from bensanders14/feat/w020-world-playback-range",
+          "author": "bensanders14",
+          "date": "2026-12-17T03:21:27Z",
+          "url": "https://github.com/bensanders14/World/commit/00309ceab4e73d565c014a870dec0024d7d3fbfd"
+        },
+        {
+          "shortSha": "599e147",
+          "message": "Wait for the Giza milestone map update before tapping Khufu",
+          "author": "bensanders14",
+          "date": "2026-12-17T03:10:41Z",
+          "url": "https://github.com/bensanders14/World/commit/599e14724660bf417eca598eff2776d1e72ca35f"
+        },
+        {
+          "shortSha": "01aa15f",
+          "message": "Measure mobile landmark targets immediately before tapping across playback changes",
+          "author": "bensanders14",
+          "date": "2026-12-17T03:03:21Z",
+          "url": "https://github.com/bensanders14/World/commit/01aa15f4936a33f96fff379669779b817f4f511f"
+        },
+        {
+          "shortSha": "3d94db2",
+          "message": "Merge main into W-020 and keep both playback and ages tests",
+          "author": "bensanders14",
+          "date": "2026-12-17T02:16:36Z",
+          "url": "https://github.com/bensanders14/World/commit/3d94db25feda19943f2fa45076d9c3b4e6b6213f"
+        },
         {
           "shortSha": "432383a",
           "message": "Merge pull request #26 from bensanders14/feat/w078-ages-data",
           "author": "bensanders14",
           "date": "2026-12-17T02:14:31Z",
           "url": "https://github.com/bensanders14/World/commit/432383a797f5befd0bf59421741bfe7f92751416"
+        },
+        {
+          "shortSha": "44116ee",
+          "message": "feat: world playback range in playback.ts (W-020)",
+          "author": "bensanders14",
+          "date": "2026-12-15T19:45:36Z",
+          "url": "https://github.com/bensanders14/World/commit/44116eecec509a99b2946afa91dfd5502668ce6a"
         },
         {
           "shortSha": "c807479",
@@ -3191,55 +3226,20 @@
           "author": "bensanders14",
           "date": "2026-12-14T13:02:51Z",
           "url": "https://github.com/bensanders14/World/commit/99e79f24e66b21a25ae8182feb5a68fb677645bf"
-        },
-        {
-          "shortSha": "35ff86f",
-          "message": "Add 360x740 smoke coverage for the milestone-less playback selector (W-077) (#18)",
-          "author": "bensanders14",
-          "date": "2026-12-14T11:01:05Z",
-          "url": "https://github.com/bensanders14/World/commit/35ff86f84bfd5a30bf1d7f446e55029b180b1c74"
-        },
-        {
-          "shortSha": "07d366f",
-          "message": "Explain playback mode for territories with no milestones (W-067) (#17)",
-          "author": "bensanders14",
-          "date": "2026-12-14T10:30:15Z",
-          "url": "https://github.com/bensanders14/World/commit/07d366f274ca0652cccb754487c6ac40d620729a"
-        },
-        {
-          "shortSha": "592e993",
-          "message": "docs: add PR template and AGENTS.md regression-test/backlog rules (W-006) (#16)",
-          "author": "bensanders14",
-          "date": "2026-12-14T08:18:42Z",
-          "url": "https://github.com/bensanders14/World/commit/592e993aeee5090f26b36c92b5962c9623e495bb"
-        },
-        {
-          "shortSha": "7281b2a",
-          "message": "test: fill W-070 coverage gaps: landmark snapshot, story input, focus, opacity fade, 360x740 drag, comparison validation (#15)",
-          "author": "bensanders14",
-          "date": "2026-12-14T08:00:39Z",
-          "url": "https://github.com/bensanders14/World/commit/7281b2a864748c418f7d01be77c335a9e9d80a61"
-        },
-        {
-          "shortSha": "1916dc2",
-          "message": "fix: close tap preview when the user toggles layers (W-075) (#14)",
-          "author": "bensanders14",
-          "date": "2026-12-14T07:42:37Z",
-          "url": "https://github.com/bensanders14/World/commit/1916dc2e866db098c4c3fb5837e16c477edd963a"
         }
       ],
       "pullRequests": [
         {
           "number": 27,
           "title": "World playback range (3000 BCE to present) in playback.ts (W-020)",
-          "state": "open",
+          "state": "merged",
           "draft": false,
           "author": "bensanders14",
           "headRef": "feat/w020-world-playback-range",
           "baseRef": "main",
           "createdAt": "2026-12-16T14:02:36Z",
-          "updatedAt": "2026-12-17T03:03:27Z",
-          "mergedAt": null,
+          "updatedAt": "2026-12-17T03:21:28Z",
+          "mergedAt": "2026-12-17T03:21:27Z",
           "url": "https://github.com/bensanders14/World/pull/27"
         },
         {
@@ -3463,7 +3463,7 @@
         },
         {
           "name": "feat/w020-world-playback-range",
-          "sha": "01aa15f",
+          "sha": "599e147",
           "protected": false
         },
         {
@@ -3503,7 +3503,7 @@
         },
         {
           "name": "main",
-          "sha": "432383a",
+          "sha": "00309ce",
           "protected": false
         },
         {
