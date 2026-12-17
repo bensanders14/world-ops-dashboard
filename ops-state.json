@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-17T19:05:27.519Z",
+  "generatedAt": "2026-12-17T19:07:27.420Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-17T19:03:27.769Z",
+      "lastPublishedAt": "2026-12-17T19:05:29.331Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 54.5,
+    "cpuAvgPercent": 55.5,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 2914,
+    "availableMemoryMb": 4216,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-17T19:05:25.219Z",
+    "sampledAt": "2026-12-17T19:07:25.401Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-17T19:03:24.008Z",
-    "lastTickAt": "2026-12-17T19:05:26.045Z",
-    "ticks": 5,
+    "lastTickAt": "2026-12-17T19:07:26.083Z",
+    "ticks": 9,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-17T19:05:29.332Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-17T19:03:27.770Z",
         "level": "info",
@@ -139,12 +145,6 @@
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
-      },
-      {
-        "at": "2026-12-17T18:15:29.160Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
       }
     ]
   },
@@ -180,7 +180,7 @@
         }
       ],
       "nextResetAt": "2026-12-17T22:31:52.000Z",
-      "checkedAt": "2026-12-17T19:02:36.467Z",
+      "checkedAt": "2026-12-17T19:06:59.429Z",
       "allowedModels": [
         "gpt-6.3-astra",
         "gpt-6.2-sol",
@@ -200,7 +200,7 @@
       "health": "ready",
       "maxUsedPercent": 11,
       "headroomPercent": 89,
-      "activeRunCount": 0,
+      "activeRunCount": 1,
       "windows": [
         {
           "id": "five_hour",
@@ -264,7 +264,7 @@
         }
       ],
       "nextResetAt": "2026-12-17T22:46:32Z",
-      "checkedAt": "2026-12-17T19:04:27.678Z",
+      "checkedAt": "2026-12-17T19:06:27.935Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -752,9 +752,9 @@
         "reason": "fallback"
       },
       "ui_frontend": {
-        "provider": "claudeAgent",
-        "model": "claude-opus-5-5",
-        "reason": "fallback"
+        "provider": "antigravity",
+        "model": "gemini-4-neon",
+        "reason": "spread: leader busy, idle model within 12 pts"
       },
       "data_research": {
         "provider": "antigravity",
@@ -2557,12 +2557,26 @@
         "title": "W-071 landmark and map accessibility polish",
         "providerInstanceId": "claudeAgent",
         "model": "claude-opus-5-5",
-        "status": "completed",
-        "runCount": 1,
+        "status": "running",
+        "runCount": 2,
         "branch": "t3/w071-dashboard-polish",
         "worktreePath": "isolated",
         "isSubagent": true,
-        "updatedAt": "2026-12-17T19:04:15.937Z"
+        "updatedAt": "2026-12-17T19:07:25.462Z"
+      },
+      {
+        "threadId": "956fdb4d-9b8a-47ba-ae8e-7d67a835f85a",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/956fdb4d-9b8a-47ba-ae8e-7d67a835f85a",
+        "projectTitle": "No project",
+        "title": "Status of Both Apps",
+        "providerInstanceId": "codex",
+        "model": "gpt-6.3-astra",
+        "status": "failed",
+        "runCount": 11,
+        "branch": null,
+        "worktreePath": "isolated",
+        "isSubagent": false,
+        "updatedAt": "2026-12-17T19:06:59.443Z"
       },
       {
         "threadId": "thread:project:3d54654f-60f3-4e91-aaea-c81da87b18b6:974f50f6-b8e7-4458-b1a0-3724ab26a280",
@@ -2815,20 +2829,6 @@
         "worktreePath": "isolated",
         "isSubagent": true,
         "updatedAt": "2026-12-17T18:04:51.726Z"
-      },
-      {
-        "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Acd87288e-4ca9-4f36-a99b-f30c41c4db1f",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Acd87288e-4ca9-4f36-a99b-f30c41c4db1f",
-        "projectTitle": "World",
-        "title": "W-023 active civilization map QA",
-        "providerInstanceId": "codex",
-        "model": "gpt-6.3-astra",
-        "status": "completed",
-        "runCount": 1,
-        "branch": "t3/review-playback-qa",
-        "worktreePath": "isolated",
-        "isSubagent": true,
-        "updatedAt": "2026-12-17T18:00:51.185Z"
       }
     ],
     "scheduledTasks": [
@@ -3256,7 +3256,7 @@
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-17T19:03:26.647Z",
+      "fetchedAt": "2026-12-17T19:05:28.222Z",
       "commits": [
         {
           "shortSha": "00309ce",
