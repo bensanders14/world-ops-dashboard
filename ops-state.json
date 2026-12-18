@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-18T01:29:04.001Z",
+  "generatedAt": "2026-12-18T01:31:33.051Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,31 +31,39 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-18T01:27:05.307Z",
+      "lastPublishedAt": "2026-12-18T01:29:05.611Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 73.8,
+    "cpuAvgPercent": 81.6,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 3118,
+    "availableMemoryMb": 2401,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-18T01:28:58.726Z",
+    "sampledAt": "2026-12-18T01:31:29.272Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
-    "guardOk": true,
-    "guardReasons": []
+    "guardOk": false,
+    "guardReasons": [
+      "CPU 81.6% (avg over 45s) is at or above 80%"
+    ]
   },
   "watchdog": {
     "startedAt": "2026-12-18T01:04:58.826Z",
-    "lastTickAt": "2026-12-18T01:29:01.321Z",
-    "ticks": 49,
+    "lastTickAt": "2026-12-18T01:31:31.293Z",
+    "ticks": 54,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-18T01:29:05.612Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-18T01:27:05.308Z",
         "level": "info",
@@ -139,12 +147,6 @@
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
-      },
-      {
-        "at": "2026-12-18T01:00:33.376Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
       }
     ]
   },
@@ -200,7 +202,7 @@
       "health": "rate_limited",
       "maxUsedPercent": 99,
       "headroomPercent": 1,
-      "activeRunCount": 2,
+      "activeRunCount": 1,
       "windows": [
         {
           "id": "five_hour",
@@ -260,11 +262,11 @@
           "usedPercent": 0,
           "remainingPercent": 100,
           "windowDurationMins": 300,
-          "resetsAt": "2026-12-18T06:28:04Z"
+          "resetsAt": "2026-12-18T06:31:05Z"
         }
       ],
-      "nextResetAt": "2026-12-18T06:28:04Z",
-      "checkedAt": "2026-12-18T01:28:03.069Z",
+      "nextResetAt": "2026-12-18T06:31:05Z",
+      "checkedAt": "2026-12-18T01:31:04.389Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -2745,12 +2747,26 @@
         "title": "Shared event QA 2 and phone resize production review",
         "providerInstanceId": "claudeAgent",
         "model": "claude-opus-5-5",
-        "status": "running",
+        "status": "completed",
         "runCount": 1,
         "branch": "t3/review-world-qa-resize",
         "worktreePath": "isolated",
         "isSubagent": true,
-        "updatedAt": "2026-12-18T01:29:01.408Z"
+        "updatedAt": "2026-12-18T01:30:51.865Z"
+      },
+      {
+        "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A5c985e52-04a0-47c2-8c8e-00a13caf1cf1",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A5c985e52-04a0-47c2-8c8e-00a13caf1cf1",
+        "projectTitle": "World",
+        "title": "Harappan citation, framing and playback test corrections",
+        "providerInstanceId": "claudeAgent",
+        "model": "claude-opus-5-5",
+        "status": "running",
+        "runCount": 1,
+        "branch": "t3/indus-playback-qa-fixes",
+        "worktreePath": "isolated",
+        "isSubagent": true,
+        "updatedAt": "2026-12-18T01:29:18.787Z"
       },
       {
         "threadId": "mcp:e0098608-56f7-413a-925c-c31c2d7a9384",
@@ -2793,20 +2809,6 @@
         "worktreePath": "isolated",
         "isSubagent": false,
         "updatedAt": "2026-12-18T01:28:58.558Z"
-      },
-      {
-        "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A5c985e52-04a0-47c2-8c8e-00a13caf1cf1",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A5c985e52-04a0-47c2-8c8e-00a13caf1cf1",
-        "projectTitle": "World",
-        "title": "Harappan citation, framing and playback test corrections",
-        "providerInstanceId": "claudeAgent",
-        "model": "claude-opus-5-5",
-        "status": "running",
-        "runCount": 1,
-        "branch": "t3/indus-playback-qa-fixes",
-        "worktreePath": "isolated",
-        "isSubagent": true,
-        "updatedAt": "2026-12-18T01:28:43.837Z"
       },
       {
         "threadId": "thread:subagent:1c71762e4e4c77d5",
@@ -3619,7 +3621,7 @@
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-18T01:27:04.292Z",
+      "fetchedAt": "2026-12-18T01:29:04.678Z",
       "commits": [
         {
           "shortSha": "00309ce",
