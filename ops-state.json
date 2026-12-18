@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-18T01:11:02.353Z",
+  "generatedAt": "2026-12-18T01:13:01.604Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-18T01:09:04.176Z",
+      "lastPublishedAt": "2026-12-18T01:11:04.031Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 38.1,
+    "cpuAvgPercent": 27.3,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 4392,
+    "availableMemoryMb": 4658,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-18T01:11:00.377Z",
+    "sampledAt": "2026-12-18T01:13:00.532Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-18T01:04:58.826Z",
-    "lastTickAt": "2026-12-18T01:11:00.927Z",
-    "ticks": 13,
+    "lastTickAt": "2026-12-18T01:13:00.967Z",
+    "ticks": 17,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-18T01:11:04.032Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-18T01:09:04.178Z",
         "level": "info",
@@ -139,12 +145,6 @@
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
-      },
-      {
-        "at": "2026-12-18T00:43:02.749Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
       }
     ]
   },
@@ -156,16 +156,16 @@
       "enabled": true,
       "status": "ready",
       "health": "warning",
-      "maxUsedPercent": 93,
-      "headroomPercent": 7,
-      "activeRunCount": 1,
+      "maxUsedPercent": 95,
+      "headroomPercent": 5,
+      "activeRunCount": 0,
       "windows": [
         {
           "id": "primary",
           "kind": "session",
           "label": "Session",
-          "usedPercent": 93,
-          "remainingPercent": 7,
+          "usedPercent": 95,
+          "remainingPercent": 5,
           "windowDurationMins": 300,
           "resetsAt": "2026-12-18T05:34:40.000Z"
         },
@@ -173,14 +173,14 @@
           "id": "secondary",
           "kind": "weekly",
           "label": "Weekly",
-          "usedPercent": 30,
-          "remainingPercent": 70,
+          "usedPercent": 31,
+          "remainingPercent": 69,
           "windowDurationMins": 10080,
           "resetsAt": "2026-12-24T19:32:03.000Z"
         }
       ],
       "nextResetAt": "2026-12-18T05:34:40.000Z",
-      "checkedAt": "2026-12-18T01:10:56.303Z",
+      "checkedAt": "2026-12-18T01:12:44.534Z",
       "allowedModels": [
         "gpt-6.3-astra",
         "gpt-6.2-sol",
@@ -260,11 +260,11 @@
           "usedPercent": 0,
           "remainingPercent": 100,
           "windowDurationMins": 300,
-          "resetsAt": "2026-12-18T06:10:04Z"
+          "resetsAt": "2026-12-18T06:12:04Z"
         }
       ],
-      "nextResetAt": "2026-12-18T06:10:04Z",
-      "checkedAt": "2026-12-18T01:10:02.719Z",
+      "nextResetAt": "2026-12-18T06:12:04Z",
+      "checkedAt": "2026-12-18T01:12:02.336Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -327,31 +327,31 @@
   ],
   "recommendedTargets": {
     "lead": {
-      "provider": "antigravity",
-      "model": "gemini-4-neon",
+      "provider": "codex",
+      "model": "gpt-6.3-astra",
       "options": {
-        "thought_level": "high"
+        "reasoningEffort": "medium"
       },
-      "headroomPercent": 12,
+      "headroomPercent": 5,
       "routing": {
         "category": "planning",
         "mode": "consensus",
-        "score": 90.6,
-        "reason": "spread: leader busy, idle model within 12 pts"
+        "score": 91.4,
+        "reason": "primary"
       }
     },
     "builder": {
-      "provider": "antigravity",
-      "model": "gemini-4-neon",
+      "provider": "codex",
+      "model": "gpt-6.2-sol",
       "options": {
-        "thought_level": "high"
+        "reasoningEffort": "medium"
       },
-      "headroomPercent": 12,
+      "headroomPercent": 5,
       "routing": {
         "category": "feature_build",
         "mode": "single",
-        "score": 80.9,
-        "reason": "spread: leader busy, idle model within 12 pts"
+        "score": 91.1,
+        "reason": "primary"
       }
     },
     "fast_builder": {
@@ -360,7 +360,7 @@
       "options": {
         "reasoningEffort": "medium"
       },
-      "headroomPercent": 7,
+      "headroomPercent": 5,
       "routing": {
         "category": "small_fix",
         "mode": "single",
@@ -374,7 +374,7 @@
       "options": {
         "reasoningEffort": "medium"
       },
-      "headroomPercent": 7,
+      "headroomPercent": 5,
       "routing": {
         "category": "data_research",
         "mode": "single",
@@ -383,17 +383,17 @@
       }
     },
     "reviewer": {
-      "provider": "antigravity",
-      "model": "gemini-4-neon",
+      "provider": "codex",
+      "model": "gpt-6.2-sol",
       "options": {
-        "thought_level": "high"
+        "reasoningEffort": "medium"
       },
-      "headroomPercent": 12,
+      "headroomPercent": 5,
       "routing": {
         "category": "review_audit",
         "mode": "consensus",
-        "score": 86,
-        "reason": "spread: leader busy, idle model within 12 pts"
+        "score": 92.2,
+        "reason": "primary"
       }
     }
   },
@@ -737,14 +737,14 @@
     },
     "recommendedByCategory": {
       "planning": {
-        "provider": "antigravity",
-        "model": "gemini-4-neon",
-        "reason": "spread: leader busy, idle model within 12 pts"
+        "provider": "codex",
+        "model": "gpt-6.3-astra",
+        "reason": "primary"
       },
       "feature_build": {
-        "provider": "antigravity",
-        "model": "gemini-4-neon",
-        "reason": "spread: leader busy, idle model within 12 pts"
+        "provider": "codex",
+        "model": "gpt-6.2-sol",
+        "reason": "primary"
       },
       "small_fix": {
         "provider": "codex",
@@ -762,9 +762,9 @@
         "reason": "primary"
       },
       "review_audit": {
-        "provider": "antigravity",
-        "model": "gemini-4-neon",
-        "reason": "spread: leader busy, idle model within 12 pts"
+        "provider": "codex",
+        "model": "gpt-6.2-sol",
+        "reason": "primary"
       },
       "tests": {
         "provider": "codex",
@@ -777,9 +777,9 @@
         "reason": "primary"
       },
       "risky_change": {
-        "provider": "antigravity",
-        "model": "gemini-4-carbon",
-        "reason": "spread: leader busy, idle model within 12 pts"
+        "provider": "codex",
+        "model": "gpt-6.3-astra",
+        "reason": "primary"
       }
     },
     "sources": [
@@ -2609,7 +2609,7 @@
         "links": [
           "https://github.com/bensanders14/World/blob/docs/w043-review-corrections/docs/CIVILIZATION-GAPS-BRIEF.md"
         ],
-        "notes": "Added Dec 17, 2026 from the W-043 ranked shortlist. Astra New Kingdom profile on tested 2174517. Check Elam QA changes before combined export. Integrity, tests/build, browser and independent QA pending. Astra feat/w093-new-kingdom cf6b595 on 2174517. 223 tests/build and Chromium discovery, Akhetaten, parent and playback start pass. W-043 brief unavailable, direct sources. Pending independent QA. Opus QA 1 cf6b595 vs 2174517 with W-095. Sources, desktop/mobile, tests/build pending. Astra local profile combination on cf6b595 with 621a457 and 914c8f6, conflicts, tests/build and browser pending. Retain globe at export. node:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A664d3b54-e34e-4686-b67d-1a6ea8e8c975 Astra integration/w093-w095-w097-local adc435f preserves cf6b595, 621a457 and 914c8f6. 225 tests/build and five Chromium checks passed. 63 playback years before corrections. Opus QA 1 hold. Egypt 223 tests/build and 3/4 browser (reviewer wrong stop), Hatti 217/build and 5/5. Some sources inaccessible. Astra on adc435f resolving duplicate Kadesh and Babylon, treaty 1259/1258, Meanwhile links, chronology and encoding. Red/green, tests/build and QA 2 pending.",
+        "notes": "Added Dec 17, 2026 from the W-043 ranked shortlist. Astra New Kingdom profile on tested 2174517. Check Elam QA changes before combined export. Integrity, tests/build, browser and independent QA pending. Astra feat/w093-new-kingdom cf6b595 on 2174517. 223 tests/build and Chromium discovery, Akhetaten, parent and playback start pass. W-043 brief unavailable, direct sources. Pending independent QA. Opus QA 1 cf6b595 vs 2174517 with W-095. Sources, desktop/mobile, tests/build pending. Astra local profile combination on cf6b595 with 621a457 and 914c8f6, conflicts, tests/build and browser pending. Retain globe at export. node:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A664d3b54-e34e-4686-b67d-1a6ea8e8c975 Astra integration/w093-w095-w097-local adc435f preserves cf6b595, 621a457 and 914c8f6. 225 tests/build and five Chromium checks passed. 63 playback years before corrections. Opus QA 1 hold. Egypt 223 tests/build and 3/4 browser (reviewer wrong stop), Hatti 217/build and 5/5. Some sources inaccessible. Astra on adc435f resolving duplicate Kadesh and Babylon, treaty 1259/1258, Meanwhile links, chronology and encoding. Red/green, tests/build and QA 2 pending. Astra feat/hatti-qa1 c3935eb on adc435f. Shared Babylon, Kadesh and treaty events, reciprocal Meanwhile links, treaty 1259 BCE with 1258 alternative and estimated succession 1272. Two regressions red/green, 227 tests, build with chunk warning, desktop/mobile Playwright and diff check passed. Pending independent Opus QA 2 after W-097, alongside W-032 production review.",
         "doneAt": null
       },
       {
@@ -2656,7 +2656,7 @@
         "links": [
           "https://github.com/bensanders14/World/blob/docs/w043-review-corrections/docs/CIVILIZATION-GAPS-BRIEF.md"
         ],
-        "notes": "Added Dec 17, 2026 from the W-043 ranked shortlist. Dependency 71e0a44 tested. Ready on local Anatolia branch when research capacity returns. Astra on 49637df with Anatolia. Integrity, tests/build and QA pending. Check Kadesh overlap with Egypt. Astra feature/w095-hittites 621a457 on 49637df. 217 tests/build and Chromium pass. Opus QA 1 with W-093, check Kadesh and resolve registry, README and test conflicts before export. Astra local profile combination on cf6b595 with 621a457 and 914c8f6, conflicts, tests/build and browser pending. Retain globe at export. node:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A664d3b54-e34e-4686-b67d-1a6ea8e8c975 Astra integration/w093-w095-w097-local adc435f preserves cf6b595, 621a457 and 914c8f6. 225 tests/build and five Chromium checks passed. 63 playback years before corrections. Opus QA 1 hold. Egypt 223 tests/build and 3/4 browser (reviewer wrong stop), Hatti 217/build and 5/5. Some sources inaccessible. Astra on adc435f resolving duplicate Kadesh and Babylon, treaty 1259/1258, Meanwhile links, chronology and encoding. Red/green, tests/build and QA 2 pending.",
+        "notes": "Added Dec 17, 2026 from the W-043 ranked shortlist. Dependency 71e0a44 tested. Ready on local Anatolia branch when research capacity returns. Astra on 49637df with Anatolia. Integrity, tests/build and QA pending. Check Kadesh overlap with Egypt. Astra feature/w095-hittites 621a457 on 49637df. 217 tests/build and Chromium pass. Opus QA 1 with W-093, check Kadesh and resolve registry, README and test conflicts before export. Astra local profile combination on cf6b595 with 621a457 and 914c8f6, conflicts, tests/build and browser pending. Retain globe at export. node:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A664d3b54-e34e-4686-b67d-1a6ea8e8c975 Astra integration/w093-w095-w097-local adc435f preserves cf6b595, 621a457 and 914c8f6. 225 tests/build and five Chromium checks passed. 63 playback years before corrections. Opus QA 1 hold. Egypt 223 tests/build and 3/4 browser (reviewer wrong stop), Hatti 217/build and 5/5. Some sources inaccessible. Astra on adc435f resolving duplicate Kadesh and Babylon, treaty 1259/1258, Meanwhile links, chronology and encoding. Red/green, tests/build and QA 2 pending. Astra feat/hatti-qa1 c3935eb on adc435f. Shared Babylon, Kadesh and treaty events, reciprocal Meanwhile links, treaty 1259 BCE with 1258 alternative and estimated succession 1272. Two regressions red/green, 227 tests, build with chunk warning, desktop/mobile Playwright and diff check passed. Pending independent Opus QA 2 after W-097, alongside W-032 production review.",
         "doneAt": null
       },
       {
@@ -2745,12 +2745,26 @@
         "title": "Resolve shared Kadesh, treaty and Babylon events",
         "providerInstanceId": "codex",
         "model": "gpt-6.3-astra",
-        "status": "running",
+        "status": "completed",
         "runCount": 1,
-        "branch": "t3/resolve-hatti-qa-findings",
+        "branch": "feat/hatti-qa1",
         "worktreePath": "isolated",
         "isSubagent": true,
-        "updatedAt": "2026-12-18T01:10:56.304Z"
+        "updatedAt": "2026-12-18T01:12:54.905Z"
+      },
+      {
+        "threadId": "thread:project:3d54654f-60f3-4e91-aaea-c81da87b18b6:974f50f6-b8e7-4458-b1a0-3724ab26a280",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:project:3d54654f-60f3-4e91-aaea-c81da87b18b6:974f50f6-b8e7-4458-b1a0-3724ab26a280",
+        "projectTitle": "World",
+        "title": "World and Benvestment backlog dispatch",
+        "providerInstanceId": "codex",
+        "model": "gpt-6.3-astra",
+        "status": "completed",
+        "runCount": 88,
+        "branch": "t3/dispatch-approved-backlog-work",
+        "worktreePath": "isolated",
+        "isSubagent": false,
+        "updatedAt": "2026-12-18T01:12:45.420Z"
       },
       {
         "threadId": "thread:subagent:66f29c212a9ef039",
@@ -2807,20 +2821,6 @@
         "worktreePath": "isolated",
         "isSubagent": true,
         "updatedAt": "2026-12-18T01:08:54.816Z"
-      },
-      {
-        "threadId": "thread:project:3d54654f-60f3-4e91-aaea-c81da87b18b6:974f50f6-b8e7-4458-b1a0-3724ab26a280",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:project:3d54654f-60f3-4e91-aaea-c81da87b18b6:974f50f6-b8e7-4458-b1a0-3724ab26a280",
-        "projectTitle": "World",
-        "title": "World and Benvestment backlog dispatch",
-        "providerInstanceId": "codex",
-        "model": "gpt-6.3-astra",
-        "status": "completed",
-        "runCount": 87,
-        "branch": "t3/dispatch-approved-backlog-work",
-        "worktreePath": "isolated",
-        "isSubagent": false,
-        "updatedAt": "2026-12-18T01:08:27.659Z"
       },
       {
         "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Acfc31a04-302f-42b7-8f19-ebea2e27e26e",
@@ -3583,7 +3583,7 @@
       },
       {
         "branch": "feat/hatti-qa1",
-        "head": "adc435f",
+        "head": "c3935eb",
         "path": "worktree #90"
       },
       {
@@ -3609,7 +3609,7 @@
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-18T01:09:03.093Z",
+      "fetchedAt": "2026-12-18T01:12:27.270Z",
       "commits": [
         {
           "shortSha": "00309ce",
