@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-18T21:11:37.821Z",
+  "generatedAt": "2026-12-18T21:13:37.786Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-18T21:09:10.320Z",
+      "lastPublishedAt": "2026-12-18T21:11:39.573Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 31.8,
+    "cpuAvgPercent": 16.8,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 2792,
+    "availableMemoryMb": 2978,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-18T21:11:35.560Z",
+    "sampledAt": "2026-12-18T21:13:30.801Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-18T21:03:04.086Z",
-    "lastTickAt": "2026-12-18T21:11:35.739Z",
-    "ticks": 18,
+    "lastTickAt": "2026-12-18T21:13:35.813Z",
+    "ticks": 22,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-18T21:11:39.574Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-18T21:09:10.321Z",
         "level": "info",
@@ -139,12 +145,6 @@
         "level": "warn",
         "event": "Rate limit detected on Codex (ChatGPT Plus)",
         "detail": ""
-      },
-      {
-        "at": "2026-12-18T20:01:00.163Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
       }
     ]
   },
@@ -156,16 +156,16 @@
       "enabled": true,
       "status": "ready",
       "health": "ready",
-      "maxUsedPercent": 75,
-      "headroomPercent": 25,
+      "maxUsedPercent": 76,
+      "headroomPercent": 24,
       "activeRunCount": 2,
       "windows": [
         {
           "id": "primary",
           "kind": "session",
           "label": "Session",
-          "usedPercent": 38,
-          "remainingPercent": 62,
+          "usedPercent": 44,
+          "remainingPercent": 56,
           "windowDurationMins": 300,
           "resetsAt": "2026-12-19T02:00:02.000Z"
         },
@@ -173,14 +173,14 @@
           "id": "secondary",
           "kind": "weekly",
           "label": "Weekly",
-          "usedPercent": 75,
-          "remainingPercent": 25,
+          "usedPercent": 76,
+          "remainingPercent": 24,
           "windowDurationMins": 10080,
           "resetsAt": "2026-12-24T19:32:03.000Z"
         }
       ],
       "nextResetAt": "2026-12-19T02:00:02.000Z",
-      "checkedAt": "2026-12-18T21:11:33.177Z",
+      "checkedAt": "2026-12-18T21:13:22.302Z",
       "allowedModels": [
         "gpt-6.3-astra",
         "gpt-6.2-sol",
@@ -260,11 +260,11 @@
           "usedPercent": 0,
           "remainingPercent": 100,
           "windowDurationMins": 300,
-          "resetsAt": "2026-12-19T02:11:09Z"
+          "resetsAt": "2026-12-19T02:13:08Z"
         }
       ],
-      "nextResetAt": "2026-12-19T02:11:09Z",
-      "checkedAt": "2026-12-18T21:11:07.622Z",
+      "nextResetAt": "2026-12-19T02:13:08Z",
+      "checkedAt": "2026-12-18T21:13:07.493Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -962,7 +962,7 @@
     }
   },
   "backlog": {
-    "updatedAt": "2026-12-18T21:08:10.103357+00:00",
+    "updatedAt": "2026-12-18T21:12:03.003119+00:00",
     "items": [
       {
         "id": "W-001",
@@ -2956,7 +2956,7 @@
           "W-099"
         ],
         "links": [],
-        "notes": "Dec 18 backlog refill. Verify gap before implementing. 2026-12-18T16:08:01.707520+00:00 Mitanni available in tested 062374e. 2026-12-18T21:08:10.103357+00:00 Astra shared event checks from fffec96. Await desktop and mobile regression, tests/build.",
+        "notes": "Dec 18 backlog refill. Verify gap before implementing. 2026-12-18T16:08:01.707520+00:00 Mitanni available in tested 062374e. 2026-12-18T21:08:10.103357+00:00 Astra shared event checks from fffec96. Await desktop and mobile regression, tests/build. 2026-12-18T21:12:03.003119+00:00 16c8678 on fffec96 reciprocal Mitanni?Egypt links. Lead 249 passed, 1 skip and Pages build passed. Await independent QA.",
         "doneAt": null
       },
       {
@@ -2964,10 +2964,10 @@
         "title": "Research and map Neo-Assyrian Empire",
         "area": "data",
         "milestone": "data",
-        "status": "ready",
+        "status": "in_progress",
         "priority": 3,
         "size": "M",
-        "owner": "unassigned",
+        "owner": "codex",
         "goal": "Reuse Assur?s site identity and date capital changes without extending Middle Assyrian coverage across a gap.",
         "acceptance": [
           "Reuse Assur?s site identity and date capital changes without extending Middle Assyrian coverage across a gap.",
@@ -2975,7 +2975,7 @@
         ],
         "dependsOn": [],
         "links": [],
-        "notes": "2026-12-18T16:14:55.384684+00:00 Unchecked CIVILIZATION-CHECKLIST.md entry at 26e1ea4. Check for intervening work before editing.",
+        "notes": "2026-12-18T16:14:55.384684+00:00 Unchecked CIVILIZATION-CHECKLIST.md entry at 26e1ea4. Check for intervening work before editing. 2026-12-18T21:12:03.003119+00:00 Astra from 16c8678. Await cited capital chronology, handoffs, tests/build and smoke.",
         "doneAt": null
       },
       {
@@ -3064,20 +3064,6 @@
     },
     "threads": [
       {
-        "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A2c1bb38b-6528-493e-b45e-96e3e3c6497a",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A2c1bb38b-6528-493e-b45e-96e3e3c6497a",
-        "projectTitle": "World",
-        "title": "W-111 Neo-Assyrian chronology and capital sites",
-        "providerInstanceId": "codex",
-        "model": "gpt-6.3-astra",
-        "status": "running",
-        "runCount": 1,
-        "branch": "t3/neo-assyrian-empire-map",
-        "worktreePath": "isolated",
-        "isSubagent": true,
-        "updatedAt": "2026-12-18T21:11:33.178Z"
-      },
-      {
         "threadId": "thread:project:3d54654f-60f3-4e91-aaea-c81da87b18b6:974f50f6-b8e7-4458-b1a0-3724ab26a280",
         "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:project:3d54654f-60f3-4e91-aaea-c81da87b18b6:974f50f6-b8e7-4458-b1a0-3724ab26a280",
         "projectTitle": "World",
@@ -3089,7 +3075,35 @@
         "branch": "t3/dispatch-approved-backlog-work",
         "worktreePath": "isolated",
         "isSubagent": false,
-        "updatedAt": "2026-12-18T21:11:32.090Z"
+        "updatedAt": "2026-12-18T21:13:29.327Z"
+      },
+      {
+        "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A2c1bb38b-6528-493e-b45e-96e3e3c6497a",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A2c1bb38b-6528-493e-b45e-96e3e3c6497a",
+        "projectTitle": "World",
+        "title": "W-111 Neo-Assyrian chronology and capital sites",
+        "providerInstanceId": "codex",
+        "model": "gpt-6.3-astra",
+        "status": "running",
+        "runCount": 1,
+        "branch": "t3/neo-assyrian-empire-map",
+        "worktreePath": "isolated",
+        "isSubagent": true,
+        "updatedAt": "2026-12-18T21:13:28.301Z"
+      },
+      {
+        "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Ab17abd47-d978-4afd-a437-99d7fabbbc1b",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Ab17abd47-d978-4afd-a437-99d7fabbbc1b",
+        "projectTitle": "World",
+        "title": "I-023 Offline decision filters across clock changes",
+        "providerInstanceId": "codex",
+        "model": "gpt-6.3-astra",
+        "status": "completed",
+        "runCount": 1,
+        "branch": "t3/decision-history-dst-filters",
+        "worktreePath": "isolated",
+        "isSubagent": true,
+        "updatedAt": "2026-12-18T21:13:08.217Z"
       },
       {
         "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A5f5c9b64-537c-4938-bb85-f391dd4ba4eb",
@@ -3328,20 +3342,6 @@
         "worktreePath": "isolated",
         "isSubagent": true,
         "updatedAt": "2026-12-18T16:15:06.175Z"
-      },
-      {
-        "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A55681e2b-49d6-490c-9758-02f931f9f7c7",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A55681e2b-49d6-490c-9758-02f931f9f7c7",
-        "projectTitle": "World",
-        "title": "I-013 Portfolio dialog keyboard focus",
-        "providerInstanceId": "codex",
-        "model": "gpt-6.3-astra",
-        "status": "completed",
-        "runCount": 1,
-        "branch": "t3/restore-dialog-focus",
-        "worktreePath": "isolated",
-        "isSubagent": true,
-        "updatedAt": "2026-12-18T16:13:48.139Z"
       }
     ],
     "scheduledTasks": [
@@ -3947,224 +3947,229 @@
         "path": "worktree #97"
       },
       {
+        "branch": "t3/decision-history-dst-filters",
+        "head": "00309ce",
+        "path": "worktree #98"
+      },
+      {
         "branch": "feat/w-089-local-heavy-jobs-panel",
         "head": "7a00c8e",
-        "path": "worktree #98"
+        "path": "worktree #99"
       },
       {
         "branch": "t3/bucket-storage-recovery",
         "head": "00309ce",
-        "path": "worktree #99"
+        "path": "worktree #100"
       },
       {
         "branch": "t3/accessible-returns-inspection",
         "head": "00309ce",
-        "path": "worktree #100"
+        "path": "worktree #101"
       },
       {
         "branch": "t3/daily-orchestration-research",
         "head": "35ff86f",
-        "path": "worktree #101"
+        "path": "worktree #102"
       },
       {
         "branch": "t3/reject-mode-key-writes",
         "head": "00309ce",
-        "path": "worktree #102"
+        "path": "worktree #103"
       },
       {
         "branch": "t3/dated-milestone-gaps",
         "head": "0084e39",
-        "path": "worktree #103"
+        "path": "worktree #104"
       },
       {
         "branch": "t3/no-selection-play-tick",
         "head": "a711d6c",
-        "path": "worktree #104"
+        "path": "worktree #105"
       },
       {
         "branch": "t3/cover-import-preview-states",
         "head": "00309ce",
-        "path": "worktree #105"
+        "path": "worktree #106"
       },
       {
         "branch": "integration/w093-w095-w097-local",
         "head": "adc435f",
-        "path": "worktree #106"
+        "path": "worktree #107"
       },
       {
         "branch": "t3/bidirectional-world-stepping",
         "head": "c078f53",
-        "path": "worktree #107"
+        "path": "worktree #108"
       },
       {
         "branch": "feat/w109-links",
         "head": "33b731d",
-        "path": "worktree #108"
+        "path": "worktree #109"
       },
       {
         "branch": "t3/csv-rejection-explanations",
         "head": "00309ce",
-        "path": "worktree #109"
+        "path": "worktree #110"
       },
       {
         "branch": "feat/w108-labels",
         "head": "dfb8c21",
-        "path": "worktree #110"
+        "path": "worktree #111"
       },
       {
         "branch": "t3/review-playback-qa",
         "head": "00309ce",
-        "path": "worktree #111"
+        "path": "worktree #112"
       },
       {
         "branch": "t3/w097-independent-review",
         "head": "00309ce",
-        "path": "worktree #112"
+        "path": "worktree #113"
       },
       {
         "branch": "t3/timeline-merged-tap-fixes",
         "head": "262a89f",
-        "path": "worktree #113"
+        "path": "worktree #114"
       },
       {
         "branch": "t3/event-citation-fidelity",
         "head": "4f0fa39",
-        "path": "worktree #114"
+        "path": "worktree #115"
       },
       {
         "branch": "t3/review-w081-cycle-two",
         "head": "e0395d0",
-        "path": "worktree #115"
+        "path": "worktree #116"
       },
       {
         "branch": "feat/w107-keyboard",
         "head": "e32c0b6",
-        "path": "worktree #116"
+        "path": "worktree #117"
       },
       {
         "branch": "t3/w042-cycle2-review",
         "head": "afc1d47",
-        "path": "worktree #117"
+        "path": "worktree #118"
       },
       {
         "branch": "feat/w106-rotate",
         "head": "4b53630",
-        "path": "worktree #118"
+        "path": "worktree #119"
       },
       {
         "branch": "t3/prevent-duplicate-fill-e2e",
         "head": "00309ce",
-        "path": "worktree #119"
+        "path": "worktree #120"
       },
       {
         "branch": "t3/review-playback-boundary-controls",
         "head": "00309ce",
-        "path": "worktree #120"
+        "path": "worktree #121"
       },
       {
         "branch": "t3/w042-evidence-integration",
         "head": "afc1d47",
-        "path": "worktree #121"
+        "path": "worktree #122"
       },
       {
         "branch": "t3/localq-status-review",
         "head": "5c6ccdb",
-        "path": "worktree #122"
+        "path": "worktree #123"
       },
       {
         "branch": "t3/c1870012",
         "head": "44116ee",
-        "path": "worktree #123"
+        "path": "worktree #124"
       },
       {
         "branch": "t3/review-world-playback-range",
         "head": "44116ee",
-        "path": "worktree #124"
+        "path": "worktree #125"
       },
       {
         "branch": "fix/w030-khufu-globe-selection",
         "head": "1b2859a",
-        "path": "worktree #125"
+        "path": "worktree #126"
       },
       {
         "branch": "feat/w094-anatolia-finish",
         "head": "71e0a44",
-        "path": "worktree #126"
+        "path": "worktree #127"
       },
       {
         "branch": "",
         "head": "03f6bad",
-        "path": "worktree #127"
+        "path": "worktree #128"
       },
       {
         "branch": "t3/w080-playback-readout-fixes",
         "head": "5f9f654",
-        "path": "worktree #128"
+        "path": "worktree #129"
       },
       {
         "branch": "t3/review-world-qa-resize",
         "head": "00309ce",
-        "path": "worktree #129"
+        "path": "worktree #130"
       },
       {
         "branch": "feat/w042-estimates-retry",
         "head": "fffec96",
-        "path": "worktree #130"
+        "path": "worktree #131"
       },
       {
         "branch": "t3/mode-switch-record-isolation",
         "head": "00309ce",
-        "path": "worktree #131"
+        "path": "worktree #132"
       },
       {
         "branch": "feat/w105-phone",
         "head": "8f060ce",
-        "path": "worktree #132"
+        "path": "worktree #133"
       },
       {
         "branch": "feat/w101-middle-assyrian",
         "head": "26e1ea4",
-        "path": "worktree #133"
+        "path": "worktree #134"
       },
       {
         "branch": "feat/hatti-qa1",
         "head": "c3935eb",
-        "path": "worktree #134"
+        "path": "worktree #135"
       },
       {
         "branch": "",
         "head": "89f7453",
-        "path": "worktree #135"
+        "path": "worktree #136"
       },
       {
         "branch": "t3/w083-qa-cycle-one",
         "head": "00309ce",
-        "path": "worktree #136"
+        "path": "worktree #137"
       },
       {
         "branch": "t3/notification-settings-retry",
         "head": "00309ce",
-        "path": "worktree #137"
+        "path": "worktree #138"
       },
       {
         "branch": "",
         "head": "49637df",
-        "path": "worktree #138"
+        "path": "worktree #139"
       },
       {
         "branch": "t3/milestone-tiers-categories",
         "head": "1dd2c82",
-        "path": "worktree #139"
+        "path": "worktree #140"
       },
       {
         "branch": "t3/test-unreadable-portfolios",
         "head": "00309ce",
-        "path": "worktree #140"
+        "path": "worktree #141"
       }
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-18T21:09:09.314Z",
+      "fetchedAt": "2026-12-18T21:11:38.532Z",
       "commits": [
         {
           "shortSha": "00309ce",
