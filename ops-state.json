@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-18T00:56:29.459Z",
+  "generatedAt": "2026-12-18T00:58:29.851Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-18T00:54:01.894Z",
+      "lastPublishedAt": "2026-12-18T00:56:31.296Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 38.3,
+    "cpuAvgPercent": 19.9,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 4282,
+    "availableMemoryMb": 5134,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-18T00:56:27.522Z",
+    "sampledAt": "2026-12-18T00:58:27.698Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-18T00:04:55.614Z",
-    "lastTickAt": "2026-12-18T00:56:28.464Z",
-    "ticks": 104,
+    "lastTickAt": "2026-12-18T00:58:28.484Z",
+    "ticks": 108,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-18T00:56:31.297Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-18T00:54:01.895Z",
         "level": "info",
@@ -139,12 +145,6 @@
         "level": "warn",
         "event": "Rate limit detected on Grok Build",
         "detail": ""
-      },
-      {
-        "at": "2026-12-18T00:04:56.390Z",
-        "level": "warn",
-        "event": "Rate limit detected on Claude (Pro)",
-        "detail": ""
       }
     ]
   },
@@ -156,16 +156,16 @@
       "enabled": true,
       "status": "ready",
       "health": "ready",
-      "maxUsedPercent": 46,
-      "headroomPercent": 54,
+      "maxUsedPercent": 54,
+      "headroomPercent": 46,
       "activeRunCount": 3,
       "windows": [
         {
           "id": "primary",
           "kind": "session",
           "label": "Session",
-          "usedPercent": 46,
-          "remainingPercent": 54,
+          "usedPercent": 54,
+          "remainingPercent": 46,
           "windowDurationMins": 300,
           "resetsAt": "2026-12-18T05:34:40.000Z"
         },
@@ -173,14 +173,14 @@
           "id": "secondary",
           "kind": "weekly",
           "label": "Weekly",
-          "usedPercent": 23,
-          "remainingPercent": 77,
+          "usedPercent": 24,
+          "remainingPercent": 76,
           "windowDurationMins": 10080,
           "resetsAt": "2026-12-24T19:32:03.000Z"
         }
       ],
       "nextResetAt": "2026-12-18T05:34:40.000Z",
-      "checkedAt": "2026-12-18T00:56:02.546Z",
+      "checkedAt": "2026-12-18T00:58:08.911Z",
       "allowedModels": [
         "gpt-6.3-astra",
         "gpt-6.2-sol",
@@ -200,7 +200,7 @@
       "health": "rate_limited",
       "maxUsedPercent": 99,
       "headroomPercent": 1,
-      "activeRunCount": 1,
+      "activeRunCount": 0,
       "windows": [
         {
           "id": "five_hour",
@@ -260,11 +260,11 @@
           "usedPercent": 0,
           "remainingPercent": 100,
           "windowDurationMins": 300,
-          "resetsAt": "2026-12-18T05:56:01Z"
+          "resetsAt": "2026-12-18T05:58:02Z"
         }
       ],
-      "nextResetAt": "2026-12-18T05:56:01Z",
-      "checkedAt": "2026-12-18T00:56:00.158Z",
+      "nextResetAt": "2026-12-18T05:58:02Z",
+      "checkedAt": "2026-12-18T00:58:00.302Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -2586,7 +2586,7 @@
         "links": [
           "https://github.com/bensanders14/World/blob/docs/w043-review-corrections/docs/CIVILIZATION-GAPS-BRIEF.md"
         ],
-        "notes": "Added Dec 17, 2026 from the W-043 ranked shortlist. Profile implementation on e94f299. Integrity tests/build and independent source review pending. Astra feat/w092-sukkalmah 2174517 on e94f299. Integrity 10/10, tests 221/221 and build pass (chunk warning). Next independent source/date and browser QA when reviewer free, then combined preview. Opus QA 1 on 2174517 vs e94f299 sources, dates, desktop/mobile playback, tests/build pending. Opus QA 1 approved 2174517 vs e94f299. Six sources, 221 tests/build, desktop/mobile discovery, dates and playback passed. Follow up Met PDF pp102-103 and modeled 1600-1500 tail, council citation, early period and Anshan wording, conflict mapping and campaign uncertainty. Guided story not visually tested.",
+        "notes": "Added Dec 17, 2026 from the W-043 ranked shortlist. Profile implementation on e94f299. Integrity tests/build and independent source review pending. Astra feat/w092-sukkalmah 2174517 on e94f299. Integrity 10/10, tests 221/221 and build pass (chunk warning). Next independent source/date and browser QA when reviewer free, then combined preview. Opus QA 1 on 2174517 vs e94f299 sources, dates, desktop/mobile playback, tests/build pending. Opus QA 1 approved 2174517 vs e94f299. Six sources, 221 tests/build, desktop/mobile discovery, dates and playback passed. Follow up Met PDF pp102-103 and modeled 1600-1500 tail, council citation, early period and Anshan wording, conflict mapping and campaign uncertainty. Guided story not visually tested. Preview 248c5f7 tree 2e52040 from 2174517 and 49637df. 221 tests, Pages build and local Elam search/playback passed. HTTPS HTML, JS, CSS, regional assets and both Loire files matched Git bytes.",
         "doneAt": null
       },
       {
@@ -2609,7 +2609,7 @@
         "links": [
           "https://github.com/bensanders14/World/blob/docs/w043-review-corrections/docs/CIVILIZATION-GAPS-BRIEF.md"
         ],
-        "notes": "Added Dec 17, 2026 from the W-043 ranked shortlist. Astra New Kingdom profile on tested 2174517. Check Elam QA changes before combined export. Integrity, tests/build, browser and independent QA pending.",
+        "notes": "Added Dec 17, 2026 from the W-043 ranked shortlist. Astra New Kingdom profile on tested 2174517. Check Elam QA changes before combined export. Integrity, tests/build, browser and independent QA pending. Astra feat/w093-new-kingdom cf6b595 on 2174517. 223 tests/build and Chromium discovery, Akhetaten, parent and playback start pass. W-043 brief unavailable, direct sources. Pending independent QA.",
         "doneAt": null
       },
       {
@@ -2686,10 +2686,10 @@
         "title": "Indus Civilization (Harappan) profile",
         "area": "data",
         "milestone": "data",
-        "status": "ready",
+        "status": "in_progress",
         "priority": 4,
         "size": "L",
-        "owner": "Neon · gemini-4-neon",
+        "owner": "Astra",
         "goal": "Add a sourced civilization profile for Indus Civilization (Harappan) (c. 2600 to 1900 BCE), ranked in the W-043 research brief. First South Asian profile; framed as a cultural tradition, not a dynasty, with no invented rulers; brief rank 5.",
         "acceptance": [
           "Profile follows .agents/skills/world-civilization-profile and world-boundary-audit: overview, dated periods, capitals, settlements, rulers and milestones, each with a citation and uncertainty noted",
@@ -2703,7 +2703,7 @@
         "links": [
           "https://github.com/bensanders14/World/blob/docs/w043-review-corrections/docs/CIVILIZATION-GAPS-BRIEF.md"
         ],
-        "notes": "Added Dec 17, 2026 from the W-043 ranked shortlist. Dependency 49637df tested. Ready on local Indus branch when research capacity returns.",
+        "notes": "Added Dec 17, 2026 from the W-043 ranked shortlist. Dependency 49637df tested. Ready on local Indus branch when research capacity returns. Astra Indus profile on 49637df. Integrity, tests/build and independent review pending.",
         "doneAt": null
       },
       {
@@ -2739,20 +2739,6 @@
     },
     "threads": [
       {
-        "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A4e3c5d99-8ecd-45ac-a1eb-9d21d88c759c",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A4e3c5d99-8ecd-45ac-a1eb-9d21d88c759c",
-        "projectTitle": "World",
-        "title": "W-097 Harappan civilization profile",
-        "providerInstanceId": "codex",
-        "model": "gpt-6.3-astra",
-        "status": "preparing",
-        "runCount": 1,
-        "branch": null,
-        "worktreePath": null,
-        "isSubagent": true,
-        "updatedAt": "2026-12-18T00:56:27.142Z"
-      },
-      {
         "threadId": "thread:project:3d54654f-60f3-4e91-aaea-c81da87b18b6:974f50f6-b8e7-4458-b1a0-3724ab26a280",
         "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:project:3d54654f-60f3-4e91-aaea-c81da87b18b6:974f50f6-b8e7-4458-b1a0-3724ab26a280",
         "projectTitle": "World",
@@ -2760,11 +2746,67 @@
         "providerInstanceId": "codex",
         "model": "gpt-6.3-astra",
         "status": "running",
-        "runCount": 82,
+        "runCount": 83,
         "branch": "t3/dispatch-approved-backlog-work",
         "worktreePath": "isolated",
         "isSubagent": false,
-        "updatedAt": "2026-12-18T00:56:27.105Z"
+        "updatedAt": "2026-12-18T00:58:26.215Z"
+      },
+      {
+        "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A5b27d0a9-0644-41e1-9160-a1421df7695b",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A5b27d0a9-0644-41e1-9160-a1421df7695b",
+        "projectTitle": "World",
+        "title": "W-095 Hittite Kingdom and Empire profile",
+        "providerInstanceId": "codex",
+        "model": "gpt-6.3-astra",
+        "status": "running",
+        "runCount": 1,
+        "branch": "t3/hittite-kingdom-profile",
+        "worktreePath": "isolated",
+        "isSubagent": true,
+        "updatedAt": "2026-12-18T00:58:26.202Z"
+      },
+      {
+        "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A7da0f3ae-1d10-4349-8848-66da4a8affaf",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A7da0f3ae-1d10-4349-8848-66da4a8affaf",
+        "projectTitle": "World",
+        "title": "W-031 and W-032 independent second review",
+        "providerInstanceId": "claudeAgent",
+        "model": "claude-opus-5-5",
+        "status": "completed",
+        "runCount": 1,
+        "branch": "t3/review-globe-timeline",
+        "worktreePath": "isolated",
+        "isSubagent": true,
+        "updatedAt": "2026-12-18T00:58:22.827Z"
+      },
+      {
+        "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Ae453fa0e-e21a-4a77-9fca-b7d768e1b25e",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Ae453fa0e-e21a-4a77-9fca-b7d768e1b25e",
+        "projectTitle": "World",
+        "title": "W-092 Elam sources and browser QA 1",
+        "providerInstanceId": "claudeAgent",
+        "model": "claude-opus-5-5",
+        "status": "completed",
+        "runCount": 1,
+        "branch": "t3/review-w092-cycle-one",
+        "worktreePath": "isolated",
+        "isSubagent": true,
+        "updatedAt": "2026-12-18T00:57:52.361Z"
+      },
+      {
+        "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A4e3c5d99-8ecd-45ac-a1eb-9d21d88c759c",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A4e3c5d99-8ecd-45ac-a1eb-9d21d88c759c",
+        "projectTitle": "World",
+        "title": "W-097 Harappan civilization profile",
+        "providerInstanceId": "codex",
+        "model": "gpt-6.3-astra",
+        "status": "running",
+        "runCount": 1,
+        "branch": "t3/indus-civilization-profile",
+        "worktreePath": "isolated",
+        "isSubagent": true,
+        "updatedAt": "2026-12-18T00:57:51.152Z"
       },
       {
         "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A557f6f1b-9c67-4a1a-b4bf-c2469114ab62",
@@ -2781,34 +2823,6 @@
         "updatedAt": "2026-12-18T00:56:04.331Z"
       },
       {
-        "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A7da0f3ae-1d10-4349-8848-66da4a8affaf",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A7da0f3ae-1d10-4349-8848-66da4a8affaf",
-        "projectTitle": "World",
-        "title": "W-031 and W-032 independent second review",
-        "providerInstanceId": "claudeAgent",
-        "model": "claude-opus-5-5",
-        "status": "running",
-        "runCount": 1,
-        "branch": "t3/review-globe-timeline",
-        "worktreePath": "isolated",
-        "isSubagent": true,
-        "updatedAt": "2026-12-18T00:56:00.220Z"
-      },
-      {
-        "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A5b27d0a9-0644-41e1-9160-a1421df7695b",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A5b27d0a9-0644-41e1-9160-a1421df7695b",
-        "projectTitle": "World",
-        "title": "W-095 Hittite Kingdom and Empire profile",
-        "providerInstanceId": "codex",
-        "model": "gpt-6.3-astra",
-        "status": "running",
-        "runCount": 1,
-        "branch": "t3/hittite-kingdom-profile",
-        "worktreePath": "isolated",
-        "isSubagent": true,
-        "updatedAt": "2026-12-18T00:55:36.301Z"
-      },
-      {
         "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A876c59dd-66ea-4fbe-b9cd-f9c1a4d8cec9",
         "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A876c59dd-66ea-4fbe-b9cd-f9c1a4d8cec9",
         "projectTitle": "World",
@@ -2821,20 +2835,6 @@
         "worktreePath": "isolated",
         "isSubagent": true,
         "updatedAt": "2026-12-18T00:53:24.259Z"
-      },
-      {
-        "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Ae453fa0e-e21a-4a77-9fca-b7d768e1b25e",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Ae453fa0e-e21a-4a77-9fca-b7d768e1b25e",
-        "projectTitle": "World",
-        "title": "W-092 Elam sources and browser QA 1",
-        "providerInstanceId": "claudeAgent",
-        "model": "claude-opus-5-5",
-        "status": "completed",
-        "runCount": 1,
-        "branch": "t3/review-w092-cycle-one",
-        "worktreePath": "isolated",
-        "isSubagent": true,
-        "updatedAt": "2026-12-18T00:52:55.325Z"
       },
       {
         "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Ad154e518-b953-4aea-9d6a-accc61b7340f",
@@ -3308,12 +3308,12 @@
       },
       {
         "branch": "feature/w095-hittites",
-        "head": "49637df",
+        "head": "621a457",
         "path": "worktree #35"
       },
       {
-        "branch": "t3/40213665",
-        "head": "00309ce",
+        "branch": "w097-indus-profile",
+        "head": "49637df",
         "path": "worktree #36"
       },
       {
