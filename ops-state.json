@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-18T18:04:22.659Z",
+  "generatedAt": "2026-12-18T18:30:52.982Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-18T18:02:22.991Z",
+      "lastPublishedAt": "2026-12-18T18:04:24.366Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 7.2,
+    "cpuAvgPercent": 7.5,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 4352,
+    "availableMemoryMb": 4325,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-18T18:04:20.415Z",
+    "sampledAt": "2026-12-18T18:30:49.630Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-18T18:02:19.457Z",
-    "lastTickAt": "2026-12-18T18:04:21.155Z",
-    "ticks": 5,
+    "lastTickAt": "2026-12-18T18:30:51.490Z",
+    "ticks": 58,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-18T18:04:24.367Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-18T18:02:22.991Z",
         "level": "info",
@@ -139,12 +145,6 @@
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
-      },
-      {
-        "at": "2026-12-18T16:29:45.201Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
       }
     ]
   },
@@ -180,7 +180,7 @@
         }
       ],
       "nextResetAt": "2026-12-18T20:59:30.000Z",
-      "checkedAt": "2026-12-18T17:59:35.903Z",
+      "checkedAt": "2026-12-18T18:29:39.472Z",
       "allowedModels": [
         "gpt-6.3-astra",
         "gpt-6.2-sol",
@@ -260,11 +260,11 @@
           "usedPercent": 0,
           "remainingPercent": 100,
           "windowDurationMins": 300,
-          "resetsAt": "2026-12-18T23:03:24Z"
+          "resetsAt": "2026-12-18T23:30:24Z"
         }
       ],
-      "nextResetAt": "2026-12-18T23:03:24Z",
-      "checkedAt": "2026-12-18T18:03:22.972Z",
+      "nextResetAt": "2026-12-18T23:30:24Z",
+      "checkedAt": "2026-12-18T18:30:23.243Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -3071,11 +3071,11 @@
         "providerInstanceId": "codex",
         "model": "gpt-6.3-astra",
         "status": "failed",
-        "runCount": 146,
+        "runCount": 147,
         "branch": "t3/dispatch-approved-backlog-work",
         "worktreePath": "isolated",
         "isSubagent": false,
-        "updatedAt": "2026-12-18T17:59:35.920Z"
+        "updatedAt": "2026-12-18T18:29:39.188Z"
       },
       {
         "threadId": "956fdb4d-9b8a-47ba-ae8e-7d67a835f85a",
@@ -3352,7 +3352,7 @@
           "instanceId": "codex",
           "model": "gpt-6.3-astra"
         },
-        "nextRunAt": "2026-12-18T18:29:33.585Z",
+        "nextRunAt": "2026-12-18T18:59:36.785Z",
         "lastRunStatus": "failed"
       },
       {
@@ -4129,7 +4129,7 @@
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-18T18:02:21.726Z",
+      "fetchedAt": "2026-12-18T18:28:53.584Z",
       "commits": [
         {
           "shortSha": "00309ce",
