@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-18T05:54:10.101Z",
+  "generatedAt": "2026-12-18T05:56:10.193Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-18T05:46:11.652Z",
+      "lastPublishedAt": "2026-12-18T05:54:11.699Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 15.6,
+    "cpuAvgPercent": 61.3,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 4852,
+    "availableMemoryMb": 4238,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-18T05:54:06.045Z",
+    "sampledAt": "2026-12-18T05:56:06.196Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-18T05:05:06.167Z",
-    "lastTickAt": "2026-12-18T05:54:08.605Z",
-    "ticks": 99,
+    "lastTickAt": "2026-12-18T05:56:08.644Z",
+    "ticks": 103,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-18T05:54:11.700Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-18T05:46:11.653Z",
         "level": "info",
@@ -139,12 +145,6 @@
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
-      },
-      {
-        "at": "2026-12-18T04:05:05.962Z",
-        "level": "warn",
-        "event": "Rate limit detected on Grok Build",
-        "detail": ""
       }
     ]
   },
@@ -200,7 +200,7 @@
       "health": "rate_limited",
       "maxUsedPercent": 99,
       "headroomPercent": 1,
-      "activeRunCount": 1,
+      "activeRunCount": 0,
       "windows": [
         {
           "id": "five_hour",
@@ -260,11 +260,11 @@
           "usedPercent": 0,
           "remainingPercent": 100,
           "windowDurationMins": 300,
-          "resetsAt": "2026-12-18T10:53:10Z"
+          "resetsAt": "2026-12-18T10:55:10Z"
         }
       ],
-      "nextResetAt": "2026-12-18T10:53:10Z",
-      "checkedAt": "2026-12-18T05:53:10.479Z",
+      "nextResetAt": "2026-12-18T10:55:10Z",
+      "checkedAt": "2026-12-18T05:55:10.435Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -2739,32 +2739,18 @@
     },
     "threads": [
       {
-        "threadId": "thread:project:3d54654f-60f3-4e91-aaea-c81da87b18b6:974f50f6-b8e7-4458-b1a0-3724ab26a280",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:project:3d54654f-60f3-4e91-aaea-c81da87b18b6:974f50f6-b8e7-4458-b1a0-3724ab26a280",
-        "projectTitle": "World",
-        "title": "World and Benvestment backlog dispatch",
-        "providerInstanceId": "codex",
-        "model": "gpt-6.3-astra",
-        "status": "completed",
-        "runCount": 101,
-        "branch": "t3/dispatch-approved-backlog-work",
-        "worktreePath": "isolated",
-        "isSubagent": false,
-        "updatedAt": "2026-12-18T05:54:05.451Z"
-      },
-      {
         "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Afecb8940-d0f8-4294-8804-941ed5b37708",
         "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Afecb8940-d0f8-4294-8804-941ed5b37708",
         "projectTitle": "World",
         "title": "Final combined smoke and preview preservation review",
         "providerInstanceId": "claudeAgent",
         "model": "claude-opus-5-5",
-        "status": "running",
+        "status": "completed",
         "runCount": 1,
         "branch": "t3/review-astra-integration",
         "worktreePath": "isolated",
         "isSubagent": true,
-        "updatedAt": "2026-12-18T05:54:01.881Z"
+        "updatedAt": "2026-12-18T05:55:02.598Z"
       },
       {
         "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A6c6b4e8f-de72-4b51-a318-521cc355191d",
@@ -2778,7 +2764,21 @@
         "branch": "feat/combined-live-smoke",
         "worktreePath": "isolated",
         "isSubagent": true,
-        "updatedAt": "2026-12-18T05:52:14.219Z"
+        "updatedAt": "2026-12-18T05:54:12.939Z"
+      },
+      {
+        "threadId": "thread:project:3d54654f-60f3-4e91-aaea-c81da87b18b6:974f50f6-b8e7-4458-b1a0-3724ab26a280",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:project:3d54654f-60f3-4e91-aaea-c81da87b18b6:974f50f6-b8e7-4458-b1a0-3724ab26a280",
+        "projectTitle": "World",
+        "title": "World and Benvestment backlog dispatch",
+        "providerInstanceId": "codex",
+        "model": "gpt-6.3-astra",
+        "status": "completed",
+        "runCount": 101,
+        "branch": "t3/dispatch-approved-backlog-work",
+        "worktreePath": "isolated",
+        "isSubagent": false,
+        "updatedAt": "2026-12-18T05:54:05.451Z"
       },
       {
         "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Af673a104-00a0-476b-a91c-21a45b1121ca",
@@ -3634,7 +3634,7 @@
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-18T05:52:10.331Z",
+      "fetchedAt": "2026-12-18T05:54:10.814Z",
       "commits": [
         {
           "shortSha": "00309ce",
