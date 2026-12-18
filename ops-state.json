@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-18T12:06:59.148Z",
+  "generatedAt": "2026-12-18T12:36:59.553Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-18T12:03:01.360Z",
+      "lastPublishedAt": "2026-12-18T12:07:00.872Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 9.2,
+    "cpuAvgPercent": 9.1,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 4520,
+    "availableMemoryMb": 4462,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-18T12:06:58.177Z",
+    "sampledAt": "2026-12-18T12:36:57.401Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-18T12:00:57.063Z",
-    "lastTickAt": "2026-12-18T12:06:58.518Z",
-    "ticks": 13,
+    "lastTickAt": "2026-12-18T12:36:58.939Z",
+    "ticks": 73,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-18T12:07:00.873Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-18T12:03:01.361Z",
         "level": "info",
@@ -139,12 +145,6 @@
         "level": "warn",
         "event": "Rate limit detected on Grok Build",
         "detail": ""
-      },
-      {
-        "at": "2026-12-18T10:04:48.173Z",
-        "level": "warn",
-        "event": "Rate limit detected on Claude (Pro)",
-        "detail": ""
       }
     ]
   },
@@ -164,8 +164,8 @@
           "id": "primary",
           "kind": "session",
           "label": "Session",
-          "usedPercent": 7,
-          "remainingPercent": 93,
+          "usedPercent": 9,
+          "remainingPercent": 91,
           "windowDurationMins": 300,
           "resetsAt": "2026-12-18T15:35:38.000Z"
         },
@@ -180,7 +180,7 @@
         }
       ],
       "nextResetAt": "2026-12-18T15:35:38.000Z",
-      "checkedAt": "2026-12-18T12:06:08.963Z",
+      "checkedAt": "2026-12-18T12:36:20.788Z",
       "allowedModels": [
         "gpt-6.3-astra",
         "gpt-6.2-sol",
@@ -260,11 +260,11 @@
           "usedPercent": 0,
           "remainingPercent": 100,
           "windowDurationMins": 300,
-          "resetsAt": "2026-12-18T17:06:00Z"
+          "resetsAt": "2026-12-18T17:36:01Z"
         }
       ],
-      "nextResetAt": "2026-12-18T17:06:00Z",
-      "checkedAt": "2026-12-18T12:06:00.036Z",
+      "nextResetAt": "2026-12-18T17:36:01Z",
+      "checkedAt": "2026-12-18T12:36:00.502Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -2746,11 +2746,11 @@
         "providerInstanceId": "codex",
         "model": "gpt-6.3-astra",
         "status": "completed",
-        "runCount": 115,
+        "runCount": 116,
         "branch": "t3/dispatch-approved-backlog-work",
         "worktreePath": "isolated",
         "isSubagent": false,
-        "updatedAt": "2026-12-18T12:06:36.862Z"
+        "updatedAt": "2026-12-18T12:36:41.860Z"
       },
       {
         "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Afecb8940-d0f8-4294-8804-941ed5b37708",
@@ -3021,16 +3021,6 @@
     ],
     "scheduledTasks": [
       {
-        "title": "World and Benvestment backlog dispatch",
-        "enabled": true,
-        "modelSelection": {
-          "instanceId": "codex",
-          "model": "gpt-6.3-astra"
-        },
-        "nextRunAt": "2026-12-18T12:35:40.966Z",
-        "lastRunStatus": "succeeded"
-      },
-      {
         "title": "World — daily agent orchestration research",
         "enabled": true,
         "modelSelection": {
@@ -3038,6 +3028,16 @@
           "model": "gpt-6.3-astra"
         },
         "nextRunAt": "2026-12-18T13:00:00.000Z",
+        "lastRunStatus": "succeeded"
+      },
+      {
+        "title": "World and Benvestment backlog dispatch",
+        "enabled": true,
+        "modelSelection": {
+          "instanceId": "codex",
+          "model": "gpt-6.3-astra"
+        },
+        "nextRunAt": "2026-12-18T13:05:43.989Z",
         "lastRunStatus": "succeeded"
       }
     ]
@@ -3634,7 +3634,7 @@
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-18T12:06:27.568Z",
+      "fetchedAt": "2026-12-18T12:36:30.575Z",
       "commits": [
         {
           "shortSha": "00309ce",
