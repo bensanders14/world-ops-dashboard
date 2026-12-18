@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-18T21:26:37.526Z",
+  "generatedAt": "2026-12-18T21:28:37.545Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-18T21:24:09.085Z",
+      "lastPublishedAt": "2026-12-18T21:26:39.493Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 16.2,
+    "cpuAvgPercent": 8.6,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 3976,
+    "availableMemoryMb": 4190,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-18T21:26:34.210Z",
+    "sampledAt": "2026-12-18T21:28:34.403Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,24 @@
   },
   "watchdog": {
     "startedAt": "2026-12-18T21:03:04.086Z",
-    "lastTickAt": "2026-12-18T21:26:36.008Z",
-    "ticks": 48,
+    "lastTickAt": "2026-12-18T21:28:36.022Z",
+    "ticks": 52,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-18T21:28:06.023Z",
+        "level": "warn",
+        "event": "Rate limit detected on Codex (ChatGPT Plus)",
+        "detail": ""
+      },
+      {
+        "at": "2026-12-18T21:26:39.496Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-18T21:24:09.086Z",
         "level": "info",
@@ -133,18 +145,6 @@
         "level": "warn",
         "event": "Rate limit detected on Claude (Pro)",
         "detail": ""
-      },
-      {
-        "at": "2026-12-18T21:01:05.073Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
-      },
-      {
-        "at": "2026-12-18T21:00:01.814Z",
-        "level": "success",
-        "event": "Quota window recovered for Codex (ChatGPT Plus)",
-        "detail": ""
       }
     ]
   },
@@ -155,17 +155,17 @@
       "planLabel": "ChatGPT Plus Monthly",
       "enabled": true,
       "status": "ready",
-      "health": "warning",
-      "maxUsedPercent": 94,
-      "headroomPercent": 6,
-      "activeRunCount": 1,
+      "health": "rate_limited",
+      "maxUsedPercent": 96,
+      "headroomPercent": 4,
+      "activeRunCount": 0,
       "windows": [
         {
           "id": "primary",
           "kind": "session",
           "label": "Session",
-          "usedPercent": 94,
-          "remainingPercent": 6,
+          "usedPercent": 96,
+          "remainingPercent": 4,
           "windowDurationMins": 300,
           "resetsAt": "2026-12-19T02:00:02.000Z"
         },
@@ -180,7 +180,7 @@
         }
       ],
       "nextResetAt": "2026-12-19T02:00:02.000Z",
-      "checkedAt": "2026-12-18T21:25:59.182Z",
+      "checkedAt": "2026-12-18T21:27:54.323Z",
       "allowedModels": [
         "gpt-6.3-astra",
         "gpt-6.2-sol",
@@ -260,11 +260,11 @@
           "usedPercent": 0,
           "remainingPercent": 100,
           "windowDurationMins": 300,
-          "resetsAt": "2026-12-19T02:26:09Z"
+          "resetsAt": "2026-12-19T02:28:09Z"
         }
       ],
-      "nextResetAt": "2026-12-19T02:26:09Z",
-      "checkedAt": "2026-12-18T21:26:07.748Z",
+      "nextResetAt": "2026-12-19T02:28:09Z",
+      "checkedAt": "2026-12-18T21:28:07.900Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -337,7 +337,7 @@
         "category": "planning",
         "mode": "consensus",
         "score": 90.6,
-        "reason": "spread: leader busy, idle model within 12 pts"
+        "reason": "fallback"
       }
     },
     "builder": {
@@ -351,35 +351,35 @@
         "category": "feature_build",
         "mode": "single",
         "score": 80.9,
-        "reason": "spread: leader busy, idle model within 12 pts"
+        "reason": "fallback"
       }
     },
     "fast_builder": {
-      "provider": "codex",
-      "model": "gpt-6.2-sol",
+      "provider": "antigravity",
+      "model": "gemini-4-neon",
       "options": {
-        "reasoningEffort": "medium"
+        "thought_level": "high"
       },
-      "headroomPercent": 6,
+      "headroomPercent": 12,
       "routing": {
         "category": "small_fix",
         "mode": "single",
-        "score": 95.6,
-        "reason": "primary"
+        "score": 72.1,
+        "reason": "fallback"
       }
     },
     "research": {
-      "provider": "codex",
-      "model": "gpt-6.2-sol",
+      "provider": "antigravity",
+      "model": "gemini-4-neon",
       "options": {
-        "reasoningEffort": "medium"
+        "thought_level": "high"
       },
-      "headroomPercent": 6,
+      "headroomPercent": 12,
       "routing": {
         "category": "data_research",
         "mode": "single",
-        "score": 96.7,
-        "reason": "primary"
+        "score": 79.2,
+        "reason": "fallback"
       }
     },
     "reviewer": {
@@ -393,7 +393,7 @@
         "category": "review_audit",
         "mode": "consensus",
         "score": 86,
-        "reason": "spread: leader busy, idle model within 12 pts"
+        "reason": "fallback"
       }
     }
   },
@@ -739,47 +739,47 @@
       "planning": {
         "provider": "antigravity",
         "model": "gemini-4-neon",
-        "reason": "spread: leader busy, idle model within 12 pts"
+        "reason": "fallback"
       },
       "feature_build": {
         "provider": "antigravity",
         "model": "gemini-4-neon",
-        "reason": "spread: leader busy, idle model within 12 pts"
+        "reason": "fallback"
       },
       "small_fix": {
-        "provider": "codex",
-        "model": "gpt-6.2-sol",
-        "reason": "primary"
+        "provider": "antigravity",
+        "model": "gemini-4-neon",
+        "reason": "fallback"
       },
       "ui_frontend": {
-        "provider": "codex",
-        "model": "gpt-6.3-astra",
-        "reason": "primary"
+        "provider": "antigravity",
+        "model": "gemini-4-neon",
+        "reason": "fallback"
       },
       "data_research": {
-        "provider": "codex",
-        "model": "gpt-6.2-sol",
-        "reason": "primary"
+        "provider": "antigravity",
+        "model": "gemini-4-neon",
+        "reason": "fallback"
       },
       "review_audit": {
         "provider": "antigravity",
         "model": "gemini-4-neon",
-        "reason": "spread: leader busy, idle model within 12 pts"
+        "reason": "fallback"
       },
       "tests": {
-        "provider": "codex",
-        "model": "gpt-6.2-sol",
-        "reason": "primary"
+        "provider": "antigravity",
+        "model": "gemini-4-carbon",
+        "reason": "fallback"
       },
       "docs": {
-        "provider": "codex",
-        "model": "gpt-6.2-sol",
-        "reason": "primary"
+        "provider": "antigravity",
+        "model": "gemini-4-neon",
+        "reason": "fallback"
       },
       "risky_change": {
         "provider": "antigravity",
         "model": "gemini-4-carbon",
-        "reason": "spread: leader busy, idle model within 12 pts"
+        "reason": "fallback"
       }
     },
     "sources": [
@@ -962,7 +962,7 @@
     }
   },
   "backlog": {
-    "updatedAt": "2026-12-18T21:23:32.628805+00:00",
+    "updatedAt": "2026-12-18T21:27:45.378275+00:00",
     "items": [
       {
         "id": "W-001",
@@ -3032,7 +3032,7 @@
         ],
         "dependsOn": [],
         "links": [],
-        "notes": "2026-12-18T16:14:55.384684+00:00 Unchecked CIVILIZATION-CHECKLIST.md entry at 26e1ea4. Check for intervening work before editing. 2026-12-18T21:23:32.628805+00:00 Astra from a21b45e. Await Neo-Elam chronology, tests/build and smoke.",
+        "notes": "2026-12-18T16:14:55.384684+00:00 Unchecked CIVILIZATION-CHECKLIST.md entry at 26e1ea4. Check for intervening work before editing. 2026-12-18T21:23:32.628805+00:00 Astra from a21b45e. Await Neo-Elam chronology, tests/build and smoke. 2026-12-18T21:27:45.378275+00:00 feat/w114-neo-elam b3bff75 on a21b45e. Lead 253 passed, 1 skipped, Pages build and four desktop/mobile checks passed. Tentative endpoint, Persian handoff and borders unresolved. Pending independent QA.",
         "doneAt": null
       },
       {
@@ -3165,12 +3165,26 @@
         "title": "W-114 Neo-Elam and Susa chronology",
         "providerInstanceId": "codex",
         "model": "gpt-6.3-astra",
-        "status": "running",
+        "status": "completed",
         "runCount": 1,
-        "branch": "t3/w114-neo-elam-research",
+        "branch": "feat/w114-neo-elam",
         "worktreePath": "isolated",
         "isSubagent": true,
-        "updatedAt": "2026-12-18T21:26:34.526Z"
+        "updatedAt": "2026-12-18T21:28:03.212Z"
+      },
+      {
+        "threadId": "thread:project:3d54654f-60f3-4e91-aaea-c81da87b18b6:974f50f6-b8e7-4458-b1a0-3724ab26a280",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:project:3d54654f-60f3-4e91-aaea-c81da87b18b6:974f50f6-b8e7-4458-b1a0-3724ab26a280",
+        "projectTitle": "World",
+        "title": "World and Benvestment backlog dispatch",
+        "providerInstanceId": "codex",
+        "model": "gpt-6.3-astra",
+        "status": "completed",
+        "runCount": 160,
+        "branch": "t3/dispatch-approved-backlog-work",
+        "worktreePath": "isolated",
+        "isSubagent": false,
+        "updatedAt": "2026-12-18T21:27:55.245Z"
       },
       {
         "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Ad3ea7b3d-a6f5-4bd5-97aa-a58a2bea5a2b",
@@ -3199,20 +3213,6 @@
         "worktreePath": "isolated",
         "isSubagent": true,
         "updatedAt": "2026-12-18T21:25:03.130Z"
-      },
-      {
-        "threadId": "thread:project:3d54654f-60f3-4e91-aaea-c81da87b18b6:974f50f6-b8e7-4458-b1a0-3724ab26a280",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:project:3d54654f-60f3-4e91-aaea-c81da87b18b6:974f50f6-b8e7-4458-b1a0-3724ab26a280",
-        "projectTitle": "World",
-        "title": "World and Benvestment backlog dispatch",
-        "providerInstanceId": "codex",
-        "model": "gpt-6.3-astra",
-        "status": "completed",
-        "runCount": 159,
-        "branch": "t3/dispatch-approved-backlog-work",
-        "worktreePath": "isolated",
-        "isSubagent": false,
-        "updatedAt": "2026-12-18T21:24:57.961Z"
       },
       {
         "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A16dce0c7-6e36-4e70-8f55-cb08ec5e6fd8",
@@ -4304,7 +4304,7 @@
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-18T21:24:08.058Z",
+      "fetchedAt": "2026-12-18T21:26:38.329Z",
       "commits": [
         {
           "shortSha": "00309ce",
