@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-18T00:58:29.851Z",
+  "generatedAt": "2026-12-18T01:00:31.751Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,31 +31,39 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-18T00:56:31.296Z",
+      "lastPublishedAt": "2026-12-18T00:58:31.858Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 19.9,
+    "cpuAvgPercent": 91.9,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 5134,
+    "availableMemoryMb": 2467,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-18T00:58:27.698Z",
+    "sampledAt": "2026-12-18T01:00:27.877Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
-    "guardOk": true,
-    "guardReasons": []
+    "guardOk": false,
+    "guardReasons": [
+      "CPU 91.9% (avg over 45s) is at or above 80%"
+    ]
   },
   "watchdog": {
     "startedAt": "2026-12-18T00:04:55.614Z",
-    "lastTickAt": "2026-12-18T00:58:28.484Z",
-    "ticks": 108,
+    "lastTickAt": "2026-12-18T01:00:29.677Z",
+    "ticks": 112,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-18T00:58:31.859Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-18T00:56:31.297Z",
         "level": "info",
@@ -139,12 +147,6 @@
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
-      },
-      {
-        "at": "2026-12-18T00:04:56.392Z",
-        "level": "warn",
-        "event": "Rate limit detected on Grok Build",
-        "detail": ""
       }
     ]
   },
@@ -156,16 +158,16 @@
       "enabled": true,
       "status": "ready",
       "health": "ready",
-      "maxUsedPercent": 54,
-      "headroomPercent": 46,
+      "maxUsedPercent": 61,
+      "headroomPercent": 39,
       "activeRunCount": 3,
       "windows": [
         {
           "id": "primary",
           "kind": "session",
           "label": "Session",
-          "usedPercent": 54,
-          "remainingPercent": 46,
+          "usedPercent": 61,
+          "remainingPercent": 39,
           "windowDurationMins": 300,
           "resetsAt": "2026-12-18T05:34:40.000Z"
         },
@@ -173,14 +175,14 @@
           "id": "secondary",
           "kind": "weekly",
           "label": "Weekly",
-          "usedPercent": 24,
-          "remainingPercent": 76,
+          "usedPercent": 25,
+          "remainingPercent": 75,
           "windowDurationMins": 10080,
           "resetsAt": "2026-12-24T19:32:03.000Z"
         }
       ],
       "nextResetAt": "2026-12-18T05:34:40.000Z",
-      "checkedAt": "2026-12-18T00:58:08.911Z",
+      "checkedAt": "2026-12-18T01:00:22.250Z",
       "allowedModels": [
         "gpt-6.3-astra",
         "gpt-6.2-sol",
@@ -260,11 +262,11 @@
           "usedPercent": 0,
           "remainingPercent": 100,
           "windowDurationMins": 300,
-          "resetsAt": "2026-12-18T05:58:02Z"
+          "resetsAt": "2026-12-18T06:00:03Z"
         }
       ],
-      "nextResetAt": "2026-12-18T05:58:02Z",
-      "checkedAt": "2026-12-18T00:58:00.302Z",
+      "nextResetAt": "2026-12-18T06:00:03Z",
+      "checkedAt": "2026-12-18T01:00:02.628Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -1617,7 +1619,7 @@
         "title": "Globe-safe overlay labels (far side, WaterLabels, ReferenceLineLabels)",
         "area": "milestone",
         "milestone": "M3",
-        "status": "in_progress",
+        "status": "done",
         "priority": 4,
         "size": "L",
         "owner": "Opus",
@@ -1633,7 +1635,7 @@
         "links": [
           "https://github.com/bensanders14/World/blob/milestone-1-detail-view/ROADMAP.md"
         ],
-        "notes": "Opus assigned on cede768. Far-side, water and grid labels, Khufu retest, tests/build and desktop/mobile then independent QA. Opus feat/w031-globe-overlays 6a5410c on cede768. 229 tests/build and 100 Playwright pass. 6 overlay browser regressions red/green. Khufu unreproduced in repeats, separate investigation ongoing. QA 1 pending with W-030 QA 2. Builder reset t3/globe-overlay-projection-fixes 00309ce to cede768; verified ancestor, no commits lost. QA 1 on 6a5410c vs cede768 combined with 1b2859a tests/build/browser pending. QA 1 changes requested. Next free builder on 6a5410c fix stationary level Globe to Flat stale reference and water labels (Tropic retained -1.661 degrees), and mobile prime meridian hidden at center 0,0 z4.5 pitch 0 bearing 90/95. Measure projected length. Red/green, tests/build then QA 2. Astra fixing both QA 1 findings on 6a5410c. Regression tests, desktop/mobile, tests/build then Opus QA 2 pending. Astra fix/w031-label-qa1 0686f2b on 6a5410c. Six regression cases red/green, 11 browser and 229 unit tests passed, build passed with chunk warning. Opus QA 2 next after Elam. Opus QA 2 assigned 0686f2b vs 6a5410c with 984ece8 tests/build/browser pending.",
+        "notes": "Opus assigned on cede768. Far-side, water and grid labels, Khufu retest, tests/build and desktop/mobile then independent QA. Opus feat/w031-globe-overlays 6a5410c on cede768. 229 tests/build and 100 Playwright pass. 6 overlay browser regressions red/green. Khufu unreproduced in repeats, separate investigation ongoing. QA 1 pending with W-030 QA 2. Builder reset t3/globe-overlay-projection-fixes 00309ce to cede768; verified ancestor, no commits lost. QA 1 on 6a5410c vs cede768 combined with 1b2859a tests/build/browser pending. QA 1 changes requested. Next free builder on 6a5410c fix stationary level Globe to Flat stale reference and water labels (Tropic retained -1.661 degrees), and mobile prime meridian hidden at center 0,0 z4.5 pitch 0 bearing 90/95. Measure projected length. Red/green, tests/build then QA 2. Astra fixing both QA 1 findings on 6a5410c. Regression tests, desktop/mobile, tests/build then Opus QA 2 pending. Astra fix/w031-label-qa1 0686f2b on 6a5410c. Six regression cases red/green, 11 browser and 229 unit tests passed, build passed with chunk warning. Opus QA 2 next after Elam. Opus QA 2 assigned 0686f2b vs 6a5410c with 984ece8 tests/build/browser pending. Opus QA 2 PASS 0686f2b + 984ece8 tree d35585c. 229 tests/build, 15 Playwright and six red/green checks passed.",
         "doneAt": null
       },
       {
@@ -1644,7 +1646,7 @@
         "status": "in_progress",
         "priority": 5,
         "size": "M",
-        "owner": "Opus",
+        "owner": "Astra",
         "goal": "Confirm everything still works in globe mode.",
         "acceptance": [
           "Markers, historical areas, borders, relief and biomes render at low and high zoom on the globe",
@@ -1657,7 +1659,7 @@
         "links": [
           "https://github.com/bensanders14/World/blob/milestone-1-detail-view/ROADMAP.md"
         ],
-        "notes": "Astra automated test implementation on 6a5410c. Globe layers, playback, comparison and phone emulation; tests/build pending. Physical phone remains manual. Astra test/w032-globe-coverage 5392f95 on 6a5410c adds only e2e/globeLayers.spec.ts. 229 tests/build/spec type-check pass, browser 4/4 plus mobile repeat 2/2. Pixel 7 SwiftShader median 16.7 ms, p95 100.1?116.7 ms. Independent review pending capacity. Ben to confirm physical phone performance once globe preview is available. Mobile Old Kingdom/Djoser flake on 1b2859a, 3/10 failures. Regression tests/build and independent QA pending. Device remains manual. Opus independent QA 1 of Astra coverage 5392f95 vs 6a5410c only, tests/build/browser pending. node:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Af3bcb565-1920-4d73-8851-19e2d6db6b9f Opus coverage QA 1 on 5392f95 vs 6a5410c requires fix. 229 tests/build, browser 4/4 and repeats 12/12 passed but comparison off still returns 2 hits at zero opacity. Next free Astra builder assert positive line-opacity at close zoom and prove off fails, then QA 2. SwiftShader timing informational only, real phone manual. Separate mobile fix still active. Astra node:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Ad154e518-b953-4aea-9d6a-accc61b7340f assigned comparison visibility regression on 5392f95. Red/green, tests/build and QA 2 pending. Opus mobile claim remains active. Astra fix/w032-visible-comparison 984ece8 on 5392f95 only globeLayers.spec.ts. Off with zero opacity now fails, playback checks markers. 8 browser runs, 229 tests, build passed with chunk warning. Opus QA 2 with W-031 after Elam. Mobile work remains active. Opus fix/w032-globe-mobile-djoser d21bfdf on 1b2859a test only. Red 6/6 green 30/30 and 20/20 repeats mobile 17 desktop 24 unit 222 build pass. Real taps within 300ms of resize may hit stale icons. Astra review pending. Opus QA 2 on 984ece8 vs 5392f95 with W-031 assigned.",
+        "notes": "Astra automated test implementation on 6a5410c. Globe layers, playback, comparison and phone emulation; tests/build pending. Physical phone remains manual. Astra test/w032-globe-coverage 5392f95 on 6a5410c adds only e2e/globeLayers.spec.ts. 229 tests/build/spec type-check pass, browser 4/4 plus mobile repeat 2/2. Pixel 7 SwiftShader median 16.7 ms, p95 100.1?116.7 ms. Independent review pending capacity. Ben to confirm physical phone performance once globe preview is available. Mobile Old Kingdom/Djoser flake on 1b2859a, 3/10 failures. Regression tests/build and independent QA pending. Device remains manual. Opus independent QA 1 of Astra coverage 5392f95 vs 6a5410c only, tests/build/browser pending. node:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Af3bcb565-1920-4d73-8851-19e2d6db6b9f Opus coverage QA 1 on 5392f95 vs 6a5410c requires fix. 229 tests/build, browser 4/4 and repeats 12/12 passed but comparison off still returns 2 hits at zero opacity. Next free Astra builder assert positive line-opacity at close zoom and prove off fails, then QA 2. SwiftShader timing informational only, real phone manual. Separate mobile fix still active. Astra node:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Ad154e518-b953-4aea-9d6a-accc61b7340f assigned comparison visibility regression on 5392f95. Red/green, tests/build and QA 2 pending. Opus mobile claim remains active. Astra fix/w032-visible-comparison 984ece8 on 5392f95 only globeLayers.spec.ts. Off with zero opacity now fails, playback checks markers. 8 browser runs, 229 tests, build passed with chunk warning. Opus QA 2 with W-031 after Elam. Mobile work remains active. Opus fix/w032-globe-mobile-djoser d21bfdf on 1b2859a test only. Red 6/6 green 30/30 and 20/20 repeats mobile 17 desktop 24 unit 222 build pass. Real taps within 300ms of resize may hit stale icons. Astra review pending. Opus QA 2 on 984ece8 vs 5392f95 with W-031 assigned. Opus coverage QA 2 PASS 984ece8 on 5392f95. Comparison off verified, playback detects start only. Physical phone manual. Astra reviewing d21bfdf vs 1b2859a independently, tests/build and repeats pending.",
         "doneAt": null
       },
       {
@@ -2739,6 +2741,34 @@
     },
     "threads": [
       {
+        "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A4e3c5d99-8ecd-45ac-a1eb-9d21d88c759c",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A4e3c5d99-8ecd-45ac-a1eb-9d21d88c759c",
+        "projectTitle": "World",
+        "title": "W-097 Harappan civilization profile",
+        "providerInstanceId": "codex",
+        "model": "gpt-6.3-astra",
+        "status": "running",
+        "runCount": 1,
+        "branch": "t3/indus-civilization-profile",
+        "worktreePath": "isolated",
+        "isSubagent": true,
+        "updatedAt": "2026-12-18T01:00:27.905Z"
+      },
+      {
+        "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Afd04effa-97b1-4b71-82bd-32a1955da803",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Afd04effa-97b1-4b71-82bd-32a1955da803",
+        "projectTitle": "World",
+        "title": "W-032 mobile resize test independent review",
+        "providerInstanceId": "codex",
+        "model": "gpt-6.3-astra",
+        "status": "running",
+        "runCount": 1,
+        "branch": "t3/review-djoser-e2e-regression",
+        "worktreePath": "isolated",
+        "isSubagent": true,
+        "updatedAt": "2026-12-18T01:00:22.251Z"
+      },
+      {
         "threadId": "thread:project:3d54654f-60f3-4e91-aaea-c81da87b18b6:974f50f6-b8e7-4458-b1a0-3724ab26a280",
         "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:project:3d54654f-60f3-4e91-aaea-c81da87b18b6:974f50f6-b8e7-4458-b1a0-3724ab26a280",
         "projectTitle": "World",
@@ -2750,7 +2780,7 @@
         "branch": "t3/dispatch-approved-backlog-work",
         "worktreePath": "isolated",
         "isSubagent": false,
-        "updatedAt": "2026-12-18T00:58:26.215Z"
+        "updatedAt": "2026-12-18T01:00:19.709Z"
       },
       {
         "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A5b27d0a9-0644-41e1-9160-a1421df7695b",
@@ -2759,12 +2789,12 @@
         "title": "W-095 Hittite Kingdom and Empire profile",
         "providerInstanceId": "codex",
         "model": "gpt-6.3-astra",
-        "status": "running",
+        "status": "completed",
         "runCount": 1,
-        "branch": "t3/hittite-kingdom-profile",
+        "branch": "feature/w095-hittites",
         "worktreePath": "isolated",
         "isSubagent": true,
-        "updatedAt": "2026-12-18T00:58:26.202Z"
+        "updatedAt": "2026-12-18T00:58:38.726Z"
       },
       {
         "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A7da0f3ae-1d10-4349-8848-66da4a8affaf",
@@ -2793,20 +2823,6 @@
         "worktreePath": "isolated",
         "isSubagent": true,
         "updatedAt": "2026-12-18T00:57:52.361Z"
-      },
-      {
-        "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A4e3c5d99-8ecd-45ac-a1eb-9d21d88c759c",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A4e3c5d99-8ecd-45ac-a1eb-9d21d88c759c",
-        "projectTitle": "World",
-        "title": "W-097 Harappan civilization profile",
-        "providerInstanceId": "codex",
-        "model": "gpt-6.3-astra",
-        "status": "running",
-        "runCount": 1,
-        "branch": "t3/indus-civilization-profile",
-        "worktreePath": "isolated",
-        "isSubagent": true,
-        "updatedAt": "2026-12-18T00:57:51.152Z"
       },
       {
         "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A557f6f1b-9c67-4a1a-b4bf-c2469114ab62",
@@ -3003,20 +3019,6 @@
         "worktreePath": "isolated",
         "isSubagent": false,
         "updatedAt": "2026-12-17T22:32:43.783Z"
-      },
-      {
-        "threadId": "mcp:launch:c3ce0fd4e6d7c363eb3f765fa1559013a63bb6d1f5eb5c63954557eff30a7de7",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:launch:c3ce0fd4e6d7c363eb3f765fa1559013a63bb6d1f5eb5c63954557eff30a7de7",
-        "projectTitle": "World",
-        "title": "PR #2 review (Neon gemini-4-neon) - overnight",
-        "providerInstanceId": "antigravity",
-        "model": "gemini-4-neon",
-        "status": "idle",
-        "runCount": 0,
-        "branch": "milestone-1-detail-view",
-        "worktreePath": "isolated",
-        "isSubagent": false,
-        "updatedAt": "2026-12-17T22:32:43.779Z"
       }
     ],
     "scheduledTasks": [
@@ -3332,254 +3334,259 @@
         "path": "worktree #39"
       },
       {
+        "branch": "t3/review-djoser-e2e-regression",
+        "head": "00309ce",
+        "path": "worktree #40"
+      },
+      {
         "branch": "",
         "head": "f0cca95",
-        "path": "worktree #40"
+        "path": "worktree #41"
       },
       {
         "branch": "t3/review-w092-cycle-one",
         "head": "00309ce",
-        "path": "worktree #41"
+        "path": "worktree #42"
       },
       {
         "branch": "t3/review-mari-date-evidence",
         "head": "00309ce",
-        "path": "worktree #42"
+        "path": "worktree #43"
       },
       {
         "branch": "fix/w032-visible-comparison",
         "head": "984ece8",
-        "path": "worktree #43"
+        "path": "worktree #44"
       },
       {
         "branch": "t3/coverage-transition-markers",
         "head": "1a5584b",
-        "path": "worktree #44"
+        "path": "worktree #45"
       },
       {
         "branch": "t3/review-w041-cycle-1",
         "head": "00309ce",
-        "path": "worktree #45"
+        "path": "worktree #46"
       },
       {
         "branch": "t3/w040-evidence-findings",
         "head": "a8f9867",
-        "path": "worktree #46"
+        "path": "worktree #47"
       },
       {
         "branch": "t3/review-w086-playback-qa",
         "head": "1fba27a",
-        "path": "worktree #47"
+        "path": "worktree #48"
       },
       {
         "branch": "t3/playback-active-civilizations",
         "head": "7d1882e",
-        "path": "worktree #48"
+        "path": "worktree #49"
       },
       {
         "branch": "t3/review-globe-timeline",
         "head": "00309ce",
-        "path": "worktree #49"
+        "path": "worktree #50"
       },
       {
         "branch": "t3/w085-tier-meanwhile-events",
         "head": "16f8288",
-        "path": "worktree #50"
+        "path": "worktree #51"
       },
       {
         "branch": "t3/sanitize-localq-publication",
         "head": "7862355",
-        "path": "worktree #51"
+        "path": "worktree #52"
       },
       {
         "branch": "t3/enable-world-playback",
         "head": "9365f0c",
-        "path": "worktree #52"
+        "path": "worktree #53"
       },
       {
         "branch": "fix/w032-globe-mobile-djoser",
         "head": "d21bfdf",
-        "path": "worktree #53"
+        "path": "worktree #54"
       },
       {
         "branch": "fix/w031-label-qa1",
         "head": "0686f2b",
-        "path": "worktree #54"
+        "path": "worktree #55"
       },
       {
         "branch": "t3/optional-milestone-ticks",
         "head": "e625658",
-        "path": "worktree #55"
+        "path": "worktree #56"
       },
       {
         "branch": "t3/sumerian-ruler-records",
         "head": "3c6d2fe",
-        "path": "worktree #56"
+        "path": "worktree #57"
       },
       {
         "branch": "feat/w093-new-kingdom",
         "head": "cf6b595",
-        "path": "worktree #57"
+        "path": "worktree #58"
       },
       {
         "branch": "t3/review-globe-e2e",
         "head": "00309ce",
-        "path": "worktree #58"
+        "path": "worktree #59"
       },
       {
         "branch": "feat/w030-globe-projection",
         "head": "cede768",
-        "path": "worktree #59"
+        "path": "worktree #60"
       },
       {
         "branch": "t3/responsive-age-bands",
         "head": "0798653",
-        "path": "worktree #60"
+        "path": "worktree #61"
       },
       {
         "branch": "w-013-live-pages-smoke",
         "head": "6c80b69",
-        "path": "worktree #61"
+        "path": "worktree #62"
       },
       {
         "branch": "t3/merge-world-playback-range",
         "head": "7a00c8e",
-        "path": "worktree #62"
+        "path": "worktree #63"
       },
       {
         "branch": "research/w091-kassite-babylonia",
         "head": "e94f299",
-        "path": "worktree #63"
+        "path": "worktree #64"
       },
       {
         "branch": "t3/review-w084-events",
         "head": "00309ce",
-        "path": "worktree #64"
+        "path": "worktree #65"
       },
       {
         "branch": "feature/w094-anatolia",
         "head": "db4e3e8",
-        "path": "worktree #65"
+        "path": "worktree #66"
       },
       {
         "branch": "feat/w-089-local-heavy-jobs-panel",
         "head": "7a00c8e",
-        "path": "worktree #66"
+        "path": "worktree #67"
       },
       {
         "branch": "t3/daily-orchestration-research",
         "head": "35ff86f",
-        "path": "worktree #67"
+        "path": "worktree #68"
       },
       {
         "branch": "t3/dated-milestone-gaps",
         "head": "0084e39",
-        "path": "worktree #68"
+        "path": "worktree #69"
       },
       {
         "branch": "t3/no-selection-play-tick",
         "head": "a711d6c",
-        "path": "worktree #69"
+        "path": "worktree #70"
       },
       {
         "branch": "t3/bidirectional-world-stepping",
         "head": "c078f53",
-        "path": "worktree #70"
+        "path": "worktree #71"
       },
       {
         "branch": "t3/review-playback-qa",
         "head": "00309ce",
-        "path": "worktree #71"
+        "path": "worktree #72"
       },
       {
         "branch": "t3/timeline-merged-tap-fixes",
         "head": "262a89f",
-        "path": "worktree #72"
+        "path": "worktree #73"
       },
       {
         "branch": "t3/event-citation-fidelity",
         "head": "4f0fa39",
-        "path": "worktree #73"
+        "path": "worktree #74"
       },
       {
         "branch": "t3/review-w081-cycle-two",
         "head": "e0395d0",
-        "path": "worktree #74"
+        "path": "worktree #75"
       },
       {
         "branch": "t3/w042-cycle2-review",
         "head": "afc1d47",
-        "path": "worktree #75"
+        "path": "worktree #76"
       },
       {
         "branch": "t3/review-playback-boundary-controls",
         "head": "00309ce",
-        "path": "worktree #76"
+        "path": "worktree #77"
       },
       {
         "branch": "t3/w042-evidence-integration",
         "head": "afc1d47",
-        "path": "worktree #77"
+        "path": "worktree #78"
       },
       {
         "branch": "t3/localq-status-review",
         "head": "5c6ccdb",
-        "path": "worktree #78"
+        "path": "worktree #79"
       },
       {
         "branch": "t3/c1870012",
         "head": "44116ee",
-        "path": "worktree #79"
+        "path": "worktree #80"
       },
       {
         "branch": "t3/review-world-playback-range",
         "head": "44116ee",
-        "path": "worktree #80"
+        "path": "worktree #81"
       },
       {
         "branch": "fix/w030-khufu-globe-selection",
         "head": "1b2859a",
-        "path": "worktree #81"
+        "path": "worktree #82"
       },
       {
         "branch": "feat/w094-anatolia-finish",
         "head": "71e0a44",
-        "path": "worktree #82"
+        "path": "worktree #83"
       },
       {
         "branch": "",
         "head": "03f6bad",
-        "path": "worktree #83"
+        "path": "worktree #84"
       },
       {
         "branch": "t3/w080-playback-readout-fixes",
         "head": "5f9f654",
-        "path": "worktree #84"
+        "path": "worktree #85"
       },
       {
         "branch": "",
         "head": "89f7453",
-        "path": "worktree #85"
+        "path": "worktree #86"
       },
       {
         "branch": "t3/w083-qa-cycle-one",
         "head": "00309ce",
-        "path": "worktree #86"
+        "path": "worktree #87"
       },
       {
         "branch": "",
         "head": "49637df",
-        "path": "worktree #87"
+        "path": "worktree #88"
       },
       {
         "branch": "t3/milestone-tiers-categories",
         "head": "1dd2c82",
-        "path": "worktree #88"
+        "path": "worktree #89"
       }
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-18T00:56:14.463Z",
+      "fetchedAt": "2026-12-18T00:58:30.486Z",
       "commits": [
         {
           "shortSha": "00309ce",
