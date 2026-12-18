@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-18T14:07:07.945Z",
+  "generatedAt": "2026-12-18T14:09:07.073Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-18T14:05:08.062Z",
+      "lastPublishedAt": "2026-12-18T14:07:09.735Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 54.7,
+    "cpuAvgPercent": 14.9,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 3077,
+    "availableMemoryMb": 4138,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-18T14:07:01.765Z",
+    "sampledAt": "2026-12-18T14:09:03.087Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-18T14:01:03.642Z",
-    "lastTickAt": "2026-12-18T14:07:05.555Z",
-    "ticks": 13,
+    "lastTickAt": "2026-12-18T14:09:05.564Z",
+    "ticks": 17,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-18T14:07:09.736Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-18T14:05:08.062Z",
         "level": "info",
@@ -139,12 +145,6 @@
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
-      },
-      {
-        "at": "2026-12-18T12:07:00.873Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
       }
     ]
   },
@@ -156,16 +156,16 @@
       "enabled": true,
       "status": "ready",
       "health": "ready",
-      "maxUsedPercent": 49,
-      "headroomPercent": 51,
-      "activeRunCount": 3,
+      "maxUsedPercent": 55,
+      "headroomPercent": 45,
+      "activeRunCount": 2,
       "windows": [
         {
           "id": "primary",
           "kind": "session",
           "label": "Session",
-          "usedPercent": 49,
-          "remainingPercent": 51,
+          "usedPercent": 55,
+          "remainingPercent": 45,
           "windowDurationMins": 300,
           "resetsAt": "2026-12-18T15:35:38.000Z"
         },
@@ -173,14 +173,14 @@
           "id": "secondary",
           "kind": "weekly",
           "label": "Weekly",
-          "usedPercent": 45,
-          "remainingPercent": 55,
+          "usedPercent": 46,
+          "remainingPercent": 54,
           "windowDurationMins": 10080,
           "resetsAt": "2026-12-24T19:32:03.000Z"
         }
       ],
       "nextResetAt": "2026-12-18T15:35:38.000Z",
-      "checkedAt": "2026-12-18T14:06:47.771Z",
+      "checkedAt": "2026-12-18T14:08:54.438Z",
       "allowedModels": [
         "gpt-6.3-astra",
         "gpt-6.2-sol",
@@ -260,11 +260,11 @@
           "usedPercent": 0,
           "remainingPercent": 100,
           "windowDurationMins": 300,
-          "resetsAt": "2026-12-18T19:06:07Z"
+          "resetsAt": "2026-12-18T19:08:08Z"
         }
       ],
-      "nextResetAt": "2026-12-18T19:06:07Z",
-      "checkedAt": "2026-12-18T14:06:07.081Z",
+      "nextResetAt": "2026-12-18T19:08:08Z",
+      "checkedAt": "2026-12-18T14:08:08.437Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -962,7 +962,7 @@
     }
   },
   "backlog": {
-    "updatedAt": "2026-12-18T14:05:57.705813+00:00",
+    "updatedAt": "2026-12-18T14:08:32.433189+00:00",
     "items": [
       {
         "id": "W-001",
@@ -2859,7 +2859,7 @@
         ],
         "dependsOn": [],
         "links": [],
-        "notes": "Dec 18 backlog refill. Verify gap before implementing. 2026-12-18T14:01:47.732611+00:00 feat/w105-phone from 4e92fa1. Phone and desktop checks, npm test and build pending, then independent QA. 2026-12-18T14:05:57.705813+00:00 feat/w105-phone 8f060ce on 4e92fa1. Red/green, 240 tests, Pages build (chunk warning), 2 phone smoke passes. Preview 0238287 pushed, Loire files unchanged. Physical device and independent QA pending.",
+        "notes": "Dec 18 backlog refill. Verify gap before implementing. 2026-12-18T14:01:47.732611+00:00 feat/w105-phone from 4e92fa1. Phone and desktop checks, npm test and build pending, then independent QA. 2026-12-18T14:05:57.705813+00:00 feat/w105-phone 8f060ce on 4e92fa1. Red/green, 240 tests, Pages build (chunk warning), 2 phone smoke passes. Preview 0238287 pushed, Loire files unchanged. Physical device and independent QA pending. 2026-12-18T14:07:13.952923+00:00 Preview 0238287 live from 8f060ce. HTTPS index.html, index-BfmmYZ0Z.js and index-BBBwiXX6.css match Git bytes.",
         "doneAt": null
       },
       {
@@ -2867,7 +2867,7 @@
         "title": "Preserve globe selection across phone rotation",
         "area": "milestone",
         "milestone": "M3",
-        "status": "in_progress",
+        "status": "done",
         "priority": 3,
         "size": "M",
         "owner": "codex",
@@ -2878,7 +2878,7 @@
         ],
         "dependsOn": [],
         "links": [],
-        "notes": "Dec 18 backlog refill. Verify gap before implementing. 2026-12-18T14:05:57.705813+00:00 feat/w106-rotate on 8f060ce, rotation smoke, tests/build pending. node:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A85a14960-00f5-405b-a102-25fe9e0a359e",
+        "notes": "Dec 18 backlog refill. Verify gap before implementing. 2026-12-18T14:05:57.705813+00:00 feat/w106-rotate on 8f060ce, rotation smoke, tests/build pending. node:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A85a14960-00f5-405b-a102-25fe9e0a359e 2026-12-18T14:08:32.433189+00:00 Astra feat/w106-rotate 4b53630 from 8f060ce. Tests only, all eight emulated rotation cases and 240 unit tests passed, production build passed. Injected camera reset detected. Existing desktop globe drag failed once then passed. No production defect reproduced.",
         "doneAt": null
       },
       {
@@ -2886,10 +2886,10 @@
         "title": "Make timeline controls accessible by keyboard",
         "area": "milestone",
         "milestone": "M3",
-        "status": "ready",
+        "status": "in_progress",
         "priority": 3,
         "size": "M",
-        "owner": "unassigned",
+        "owner": "codex",
         "goal": "Make timeline controls accessible by keyboard",
         "acceptance": [
           "Verify labels, focus visibility and keyboard stepping. Prevent double ticks in input fields.",
@@ -2897,7 +2897,7 @@
         ],
         "dependsOn": [],
         "links": [],
-        "notes": "Dec 18 backlog refill. Verify gap before implementing.",
+        "notes": "Dec 18 backlog refill. Verify gap before implementing. 2026-12-18T14:08:32.433189+00:00 Astra feat/w107-keyboard from 4b53630. Await keyboard, layout, tests/build and independent QA. node:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A26be2bde-abe9-4514-a9a2-393629a680b6",
         "doneAt": null
       },
       {
@@ -2969,20 +2969,6 @@
     },
     "threads": [
       {
-        "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A217ba581-bc53-4cb9-a4a1-7068a783fe02",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A217ba581-bc53-4cb9-a4a1-7068a783fe02",
-        "projectTitle": "World",
-        "title": "I-009 offline decision log filters",
-        "providerInstanceId": "codex",
-        "model": "gpt-6.3-astra",
-        "status": "running",
-        "runCount": 1,
-        "branch": "t3/filter-decision-log",
-        "worktreePath": "isolated",
-        "isSubagent": true,
-        "updatedAt": "2026-12-18T14:07:06.180Z"
-      },
-      {
         "threadId": "thread:project:3d54654f-60f3-4e91-aaea-c81da87b18b6:974f50f6-b8e7-4458-b1a0-3724ab26a280",
         "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:project:3d54654f-60f3-4e91-aaea-c81da87b18b6:974f50f6-b8e7-4458-b1a0-3724ab26a280",
         "projectTitle": "World",
@@ -2990,11 +2976,25 @@
         "providerInstanceId": "codex",
         "model": "gpt-6.3-astra",
         "status": "running",
-        "runCount": 121,
+        "runCount": 123,
         "branch": "t3/dispatch-approved-backlog-work",
         "worktreePath": "isolated",
         "isSubagent": false,
-        "updatedAt": "2026-12-18T14:07:01.448Z"
+        "updatedAt": "2026-12-18T14:09:03.691Z"
+      },
+      {
+        "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A26be2bde-abe9-4514-a9a2-393629a680b6",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A26be2bde-abe9-4514-a9a2-393629a680b6",
+        "projectTitle": "World",
+        "title": "W-107 keyboard access for timeline controls",
+        "providerInstanceId": "codex",
+        "model": "gpt-6.3-astra",
+        "status": "running",
+        "runCount": 1,
+        "branch": "t3/timeline-keyboard-focus",
+        "worktreePath": "isolated",
+        "isSubagent": true,
+        "updatedAt": "2026-12-18T14:08:54.743Z"
       },
       {
         "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A85a14960-00f5-405b-a102-25fe9e0a359e",
@@ -3003,12 +3003,40 @@
         "title": "W-106 rotation and globe selection",
         "providerInstanceId": "codex",
         "model": "gpt-6.3-astra",
-        "status": "running",
+        "status": "completed",
         "runCount": 1,
-        "branch": "t3/preserve-globe-playback-state",
+        "branch": "feat/w106-rotate",
         "worktreePath": "isolated",
         "isSubagent": true,
-        "updatedAt": "2026-12-18T14:06:55.131Z"
+        "updatedAt": "2026-12-18T14:08:42.507Z"
+      },
+      {
+        "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A217ba581-bc53-4cb9-a4a1-7068a783fe02",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A217ba581-bc53-4cb9-a4a1-7068a783fe02",
+        "projectTitle": "World",
+        "title": "I-009 offline decision log filters",
+        "providerInstanceId": "codex",
+        "model": "gpt-6.3-astra",
+        "status": "completed",
+        "runCount": 1,
+        "branch": "t3/filter-decision-log",
+        "worktreePath": "isolated",
+        "isSubagent": true,
+        "updatedAt": "2026-12-18T14:08:11.812Z"
+      },
+      {
+        "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A8b9127de-7709-4a0d-9ff6-186a74707a34",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A8b9127de-7709-4a0d-9ff6-186a74707a34",
+        "projectTitle": "World",
+        "title": "W-105 phone controls",
+        "providerInstanceId": "codex",
+        "model": "gpt-6.3-astra",
+        "status": "completed",
+        "runCount": 1,
+        "branch": "feat/w105-phone",
+        "worktreePath": "isolated",
+        "isSubagent": true,
+        "updatedAt": "2026-12-18T14:07:32.115Z"
       },
       {
         "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Ac851852f-a39c-48b2-9a74-d65211a30955",
@@ -3051,20 +3079,6 @@
         "worktreePath": "isolated",
         "isSubagent": true,
         "updatedAt": "2026-12-18T14:03:42.131Z"
-      },
-      {
-        "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A8b9127de-7709-4a0d-9ff6-186a74707a34",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A8b9127de-7709-4a0d-9ff6-186a74707a34",
-        "projectTitle": "World",
-        "title": "W-105 phone controls",
-        "providerInstanceId": "codex",
-        "model": "gpt-6.3-astra",
-        "status": "completed",
-        "runCount": 1,
-        "branch": "feat/w105-phone",
-        "worktreePath": "isolated",
-        "isSubagent": true,
-        "updatedAt": "2026-12-18T14:03:32.643Z"
       },
       {
         "threadId": "956fdb4d-9b8a-47ba-ae8e-7d67a835f85a",
@@ -3233,20 +3247,6 @@
         "worktreePath": "isolated",
         "isSubagent": false,
         "updatedAt": "2026-12-18T01:28:58.591Z"
-      },
-      {
-        "threadId": "mcp:launch:dd2968d629312ef3013c8b870c7d71b7ce47d2017343595d3a6ce32028cdd319",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:launch:dd2968d629312ef3013c8b870c7d71b7ce47d2017343595d3a6ce32028cdd319",
-        "projectTitle": "World",
-        "title": "Landmark dates verification (read-only)",
-        "providerInstanceId": "antigravity",
-        "model": "gemini-4-neon",
-        "status": "idle",
-        "runCount": 0,
-        "branch": "data/landmark-dates",
-        "worktreePath": "isolated",
-        "isSubagent": false,
-        "updatedAt": "2026-12-18T01:28:58.558Z"
       }
     ],
     "scheduledTasks": [
@@ -3807,99 +3807,104 @@
         "path": "worktree #88"
       },
       {
-        "branch": "t3/w042-cycle2-review",
-        "head": "afc1d47",
+        "branch": "feat/w107-keyboard",
+        "head": "4b53630",
         "path": "worktree #89"
       },
       {
-        "branch": "feat/w106-rotate",
-        "head": "8f060ce",
+        "branch": "t3/w042-cycle2-review",
+        "head": "afc1d47",
         "path": "worktree #90"
+      },
+      {
+        "branch": "feat/w106-rotate",
+        "head": "4b53630",
+        "path": "worktree #91"
       },
       {
         "branch": "t3/review-playback-boundary-controls",
         "head": "00309ce",
-        "path": "worktree #91"
+        "path": "worktree #92"
       },
       {
         "branch": "t3/w042-evidence-integration",
         "head": "afc1d47",
-        "path": "worktree #92"
+        "path": "worktree #93"
       },
       {
         "branch": "t3/localq-status-review",
         "head": "5c6ccdb",
-        "path": "worktree #93"
+        "path": "worktree #94"
       },
       {
         "branch": "t3/c1870012",
         "head": "44116ee",
-        "path": "worktree #94"
+        "path": "worktree #95"
       },
       {
         "branch": "t3/review-world-playback-range",
         "head": "44116ee",
-        "path": "worktree #95"
+        "path": "worktree #96"
       },
       {
         "branch": "fix/w030-khufu-globe-selection",
         "head": "1b2859a",
-        "path": "worktree #96"
+        "path": "worktree #97"
       },
       {
         "branch": "feat/w094-anatolia-finish",
         "head": "71e0a44",
-        "path": "worktree #97"
+        "path": "worktree #98"
       },
       {
         "branch": "",
         "head": "03f6bad",
-        "path": "worktree #98"
+        "path": "worktree #99"
       },
       {
         "branch": "t3/w080-playback-readout-fixes",
         "head": "5f9f654",
-        "path": "worktree #99"
+        "path": "worktree #100"
       },
       {
         "branch": "t3/review-world-qa-resize",
         "head": "00309ce",
-        "path": "worktree #100"
+        "path": "worktree #101"
       },
       {
         "branch": "feat/w105-phone",
         "head": "8f060ce",
-        "path": "worktree #101"
+        "path": "worktree #102"
       },
       {
         "branch": "feat/hatti-qa1",
         "head": "c3935eb",
-        "path": "worktree #102"
+        "path": "worktree #103"
       },
       {
         "branch": "",
         "head": "89f7453",
-        "path": "worktree #103"
+        "path": "worktree #104"
       },
       {
         "branch": "t3/w083-qa-cycle-one",
         "head": "00309ce",
-        "path": "worktree #104"
+        "path": "worktree #105"
       },
       {
         "branch": "",
         "head": "49637df",
-        "path": "worktree #105"
+        "path": "worktree #106"
       },
       {
         "branch": "t3/milestone-tiers-categories",
         "head": "1dd2c82",
-        "path": "worktree #106"
+        "path": "worktree #107"
       }
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-18T14:06:15.051Z",
+      "fetchedAt": "2026-12-18T14:08:11.030Z",
       "commits": [
         {
           "shortSha": "00309ce",
