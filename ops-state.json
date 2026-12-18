@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-18T16:29:43.192Z",
+  "generatedAt": "2026-12-18T16:31:43.211Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-18T16:27:44.990Z",
+      "lastPublishedAt": "2026-12-18T16:29:45.200Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 17.4,
+    "cpuAvgPercent": 8.1,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 3745,
+    "availableMemoryMb": 4209,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-18T16:29:40.546Z",
+    "sampledAt": "2026-12-18T16:31:40.758Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-18T16:01:09.388Z",
-    "lastTickAt": "2026-12-18T16:29:41.690Z",
-    "ticks": 58,
+    "lastTickAt": "2026-12-18T16:31:41.738Z",
+    "ticks": 62,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-18T16:29:45.201Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-18T16:28:41.690Z",
         "level": "warn",
@@ -139,12 +145,6 @@
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
-      },
-      {
-        "at": "2026-12-18T16:01:13.192Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
       }
     ]
   },
@@ -156,16 +156,16 @@
       "enabled": true,
       "status": "ready",
       "health": "rate_limited",
-      "maxUsedPercent": 99,
-      "headroomPercent": 1,
-      "activeRunCount": 3,
+      "maxUsedPercent": 100,
+      "headroomPercent": 0,
+      "activeRunCount": 0,
       "windows": [
         {
           "id": "primary",
           "kind": "session",
           "label": "Session",
-          "usedPercent": 99,
-          "remainingPercent": 1,
+          "usedPercent": 100,
+          "remainingPercent": 0,
           "windowDurationMins": 300,
           "resetsAt": "2026-12-18T20:59:30.000Z"
         },
@@ -180,7 +180,7 @@
         }
       ],
       "nextResetAt": "2026-12-18T20:59:30.000Z",
-      "checkedAt": "2026-12-18T16:29:38.587Z",
+      "checkedAt": "2026-12-18T16:29:56.042Z",
       "allowedModels": [
         "gpt-6.3-astra",
         "gpt-6.2-sol",
@@ -260,11 +260,11 @@
           "usedPercent": 0,
           "remainingPercent": 100,
           "windowDurationMins": 300,
-          "resetsAt": "2026-12-18T21:29:14Z"
+          "resetsAt": "2026-12-18T21:31:14Z"
         }
       ],
-      "nextResetAt": "2026-12-18T21:29:14Z",
-      "checkedAt": "2026-12-18T16:29:13.309Z",
+      "nextResetAt": "2026-12-18T21:31:14Z",
+      "checkedAt": "2026-12-18T16:31:13.322Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -3070,26 +3070,12 @@
         "title": "W-042 integrate sourced Ur and Shuruppak estimates",
         "providerInstanceId": "codex",
         "model": "gpt-6.3-astra",
-        "status": "running",
+        "status": "failed",
         "runCount": 1,
         "branch": "t3/estimated-ur-playback-stops",
         "worktreePath": "isolated",
         "isSubagent": true,
-        "updatedAt": "2026-12-18T16:29:41.973Z"
-      },
-      {
-        "threadId": "956fdb4d-9b8a-47ba-ae8e-7d67a835f85a",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/956fdb4d-9b8a-47ba-ae8e-7d67a835f85a",
-        "projectTitle": "No project",
-        "title": "Status of Both Apps",
-        "providerInstanceId": "codex",
-        "model": "gpt-6.3-astra",
-        "status": "running",
-        "runCount": 23,
-        "branch": null,
-        "worktreePath": "isolated",
-        "isSubagent": false,
-        "updatedAt": "2026-12-18T16:29:41.814Z"
+        "updatedAt": "2026-12-18T16:30:49.208Z"
       },
       {
         "threadId": "thread:project:3d54654f-60f3-4e91-aaea-c81da87b18b6:974f50f6-b8e7-4458-b1a0-3724ab26a280",
@@ -3098,12 +3084,26 @@
         "title": "World and Benvestment backlog dispatch",
         "providerInstanceId": "codex",
         "model": "gpt-6.3-astra",
-        "status": "running",
-        "runCount": 142,
+        "status": "failed",
+        "runCount": 143,
         "branch": "t3/dispatch-approved-backlog-work",
         "worktreePath": "isolated",
         "isSubagent": false,
-        "updatedAt": "2026-12-18T16:29:38.588Z"
+        "updatedAt": "2026-12-18T16:29:56.060Z"
+      },
+      {
+        "threadId": "956fdb4d-9b8a-47ba-ae8e-7d67a835f85a",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/956fdb4d-9b8a-47ba-ae8e-7d67a835f85a",
+        "projectTitle": "No project",
+        "title": "Status of Both Apps",
+        "providerInstanceId": "codex",
+        "model": "gpt-6.3-astra",
+        "status": "completed",
+        "runCount": 23,
+        "branch": null,
+        "worktreePath": "isolated",
+        "isSubagent": false,
+        "updatedAt": "2026-12-18T16:29:44.494Z"
       },
       {
         "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A8cde55da-6dca-41dd-9a12-a3b12ad6da5d",
@@ -3353,7 +3353,7 @@
           "model": "gpt-6.3-astra"
         },
         "nextRunAt": "2026-12-18T16:59:23.396Z",
-        "lastRunStatus": "succeeded"
+        "lastRunStatus": "failed"
       },
       {
         "title": "World — daily agent orchestration research",
@@ -4129,7 +4129,7 @@
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-18T16:27:43.813Z",
+      "fetchedAt": "2026-12-18T16:29:43.964Z",
       "commits": [
         {
           "shortSha": "00309ce",
