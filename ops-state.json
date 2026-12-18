@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-18T16:19:13.119Z",
+  "generatedAt": "2026-12-18T16:21:13.266Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-18T16:17:15.358Z",
+      "lastPublishedAt": "2026-12-18T16:19:15.171Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 22.4,
+    "cpuAvgPercent": 21.7,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 3922,
+    "availableMemoryMb": 3133,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-18T16:19:08.554Z",
+    "sampledAt": "2026-12-18T16:21:08.792Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-18T16:01:09.388Z",
-    "lastTickAt": "2026-12-18T16:19:11.579Z",
-    "ticks": 37,
+    "lastTickAt": "2026-12-18T16:21:11.608Z",
+    "ticks": 41,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-18T16:19:15.172Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-18T16:17:15.359Z",
         "level": "info",
@@ -139,12 +145,6 @@
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
-      },
-      {
-        "at": "2026-12-18T15:01:12.505Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
       }
     ]
   },
@@ -156,16 +156,16 @@
       "enabled": true,
       "status": "ready",
       "health": "ready",
-      "maxUsedPercent": 62,
-      "headroomPercent": 38,
+      "maxUsedPercent": 63,
+      "headroomPercent": 37,
       "activeRunCount": 2,
       "windows": [
         {
           "id": "primary",
           "kind": "session",
           "label": "Session",
-          "usedPercent": 57,
-          "remainingPercent": 43,
+          "usedPercent": 63,
+          "remainingPercent": 37,
           "windowDurationMins": 300,
           "resetsAt": "2026-12-18T20:59:30.000Z"
         },
@@ -173,14 +173,14 @@
           "id": "secondary",
           "kind": "weekly",
           "label": "Weekly",
-          "usedPercent": 62,
-          "remainingPercent": 38,
+          "usedPercent": 63,
+          "remainingPercent": 37,
           "windowDurationMins": 10080,
           "resetsAt": "2026-12-24T19:32:03.000Z"
         }
       ],
       "nextResetAt": "2026-12-18T20:59:30.000Z",
-      "checkedAt": "2026-12-18T16:19:07.026Z",
+      "checkedAt": "2026-12-18T16:21:05.236Z",
       "allowedModels": [
         "gpt-6.3-astra",
         "gpt-6.2-sol",
@@ -260,11 +260,11 @@
           "usedPercent": 0,
           "remainingPercent": 100,
           "windowDurationMins": 300,
-          "resetsAt": "2026-12-18T21:18:14Z"
+          "resetsAt": "2026-12-18T21:20:14Z"
         }
       ],
-      "nextResetAt": "2026-12-18T21:18:14Z",
-      "checkedAt": "2026-12-18T16:18:15.382Z",
+      "nextResetAt": "2026-12-18T21:20:14Z",
+      "checkedAt": "2026-12-18T16:20:13.352Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -3075,7 +3075,7 @@
         "branch": "t3/second-dynasty-isin-research",
         "worktreePath": "isolated",
         "isSubagent": true,
-        "updatedAt": "2026-12-18T16:19:10.526Z"
+        "updatedAt": "2026-12-18T16:21:11.901Z"
       },
       {
         "threadId": "thread:project:3d54654f-60f3-4e91-aaea-c81da87b18b6:974f50f6-b8e7-4458-b1a0-3724ab26a280",
@@ -3085,11 +3085,11 @@
         "providerInstanceId": "codex",
         "model": "gpt-6.3-astra",
         "status": "running",
-        "runCount": 138,
+        "runCount": 139,
         "branch": "t3/dispatch-approved-backlog-work",
         "worktreePath": "isolated",
         "isSubagent": false,
-        "updatedAt": "2026-12-18T16:19:05.992Z"
+        "updatedAt": "2026-12-18T16:21:09.940Z"
       },
       {
         "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A4fcfe038-1c3c-4987-818e-e4edcf6afe08",
@@ -3103,7 +3103,21 @@
         "branch": "t3/mode-switch-record-isolation",
         "worktreePath": "isolated",
         "isSubagent": true,
-        "updatedAt": "2026-12-18T16:17:58.974Z"
+        "updatedAt": "2026-12-18T16:20:49.034Z"
+      },
+      {
+        "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A0a009770-7b5f-4a8d-bbe1-e8216ceb957e",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A0a009770-7b5f-4a8d-bbe1-e8216ceb957e",
+        "projectTitle": "World",
+        "title": "I-016 Protect unreadable portfolios on startup",
+        "providerInstanceId": "codex",
+        "model": "gpt-6.3-astra",
+        "status": "completed",
+        "runCount": 1,
+        "branch": "t3/test-unreadable-portfolios",
+        "worktreePath": "isolated",
+        "isSubagent": true,
+        "updatedAt": "2026-12-18T16:20:46.718Z"
       },
       {
         "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Ad7bf4d59-41c6-4b3c-b5e0-545941d71da7",
@@ -3117,7 +3131,7 @@
         "branch": "feat/w102-middle-elam",
         "worktreePath": "isolated",
         "isSubagent": true,
-        "updatedAt": "2026-12-18T16:17:38.308Z"
+        "updatedAt": "2026-12-18T16:19:37.107Z"
       },
       {
         "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Af8fd2d60-ae11-4b88-8ec7-f3e3576147d2",
@@ -3328,20 +3342,6 @@
         "worktreePath": "isolated",
         "isSubagent": true,
         "updatedAt": "2026-12-18T14:10:48.819Z"
-      },
-      {
-        "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A217ba581-bc53-4cb9-a4a1-7068a783fe02",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A217ba581-bc53-4cb9-a4a1-7068a783fe02",
-        "projectTitle": "World",
-        "title": "I-009 offline decision log filters",
-        "providerInstanceId": "codex",
-        "model": "gpt-6.3-astra",
-        "status": "completed",
-        "runCount": 1,
-        "branch": "t3/filter-decision-log",
-        "worktreePath": "isolated",
-        "isSubagent": true,
-        "updatedAt": "2026-12-18T14:10:12.649Z"
       }
     ],
     "scheduledTasks": [
@@ -4100,11 +4100,16 @@
         "branch": "t3/milestone-tiers-categories",
         "head": "1dd2c82",
         "path": "worktree #128"
+      },
+      {
+        "branch": "t3/test-unreadable-portfolios",
+        "head": "00309ce",
+        "path": "worktree #129"
       }
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-18T16:17:14.035Z",
+      "fetchedAt": "2026-12-18T16:19:13.875Z",
       "commits": [
         {
           "shortSha": "00309ce",
