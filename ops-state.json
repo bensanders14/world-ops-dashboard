@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-18T05:37:39.954Z",
+  "generatedAt": "2026-12-18T05:39:47.058Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,31 +31,40 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-18T05:35:41.486Z",
+      "lastPublishedAt": "2026-12-18T05:37:41.555Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 47.8,
-    "cpuWindowSeconds": 45,
-    "availableMemoryMb": 3293,
+    "cpuAvgPercent": 91.6,
+    "cpuWindowSeconds": 47,
+    "availableMemoryMb": 1011,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-18T05:37:36.690Z",
+    "sampledAt": "2026-12-18T05:39:33.355Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
-    "guardOk": true,
-    "guardReasons": []
+    "guardOk": false,
+    "guardReasons": [
+      "CPU 91.6% (avg over 47s) is at or above 80%",
+      "available RAM 1011 MB is below 1024 MB"
+    ]
   },
   "watchdog": {
     "startedAt": "2026-12-18T05:05:06.167Z",
-    "lastTickAt": "2026-12-18T05:37:38.317Z",
-    "ticks": 66,
+    "lastTickAt": "2026-12-18T05:39:40.594Z",
+    "ticks": 70,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-18T05:37:41.556Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-18T05:35:41.487Z",
         "level": "info",
@@ -139,12 +148,6 @@
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
-      },
-      {
-        "at": "2026-12-18T03:07:08.753Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
       }
     ]
   },
@@ -156,16 +159,16 @@
       "enabled": true,
       "status": "ready",
       "health": "ready",
-      "maxUsedPercent": 32,
-      "headroomPercent": 68,
+      "maxUsedPercent": 33,
+      "headroomPercent": 67,
       "activeRunCount": 2,
       "windows": [
         {
           "id": "primary",
           "kind": "session",
           "label": "Session",
-          "usedPercent": 7,
-          "remainingPercent": 93,
+          "usedPercent": 10,
+          "remainingPercent": 90,
           "windowDurationMins": 300,
           "resetsAt": "2026-12-18T10:35:08.000Z"
         },
@@ -173,14 +176,14 @@
           "id": "secondary",
           "kind": "weekly",
           "label": "Weekly",
-          "usedPercent": 32,
-          "remainingPercent": 68,
+          "usedPercent": 33,
+          "remainingPercent": 67,
           "windowDurationMins": 10080,
           "resetsAt": "2026-12-24T19:32:03.000Z"
         }
       ],
       "nextResetAt": "2026-12-18T10:35:08.000Z",
-      "checkedAt": "2026-12-18T05:37:33.173Z",
+      "checkedAt": "2026-12-18T05:39:13.789Z",
       "allowedModels": [
         "gpt-6.3-astra",
         "gpt-6.2-sol",
@@ -260,11 +263,11 @@
           "usedPercent": 0,
           "remainingPercent": 100,
           "windowDurationMins": 300,
-          "resetsAt": "2026-12-18T10:37:10Z"
+          "resetsAt": "2026-12-18T10:39:16Z"
         }
       ],
-      "nextResetAt": "2026-12-18T10:37:10Z",
-      "checkedAt": "2026-12-18T05:37:10.084Z",
+      "nextResetAt": "2026-12-18T10:39:16Z",
+      "checkedAt": "2026-12-18T05:39:16.517Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -2739,20 +2742,6 @@
     },
     "threads": [
       {
-        "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Af673a104-00a0-476b-a91c-21a45b1121ca",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Af673a104-00a0-476b-a91c-21a45b1121ca",
-        "projectTitle": "World",
-        "title": "Independent Indus QA 2 and desktop smoke diagnosis",
-        "providerInstanceId": "codex",
-        "model": "gpt-6.3-astra",
-        "status": "running",
-        "runCount": 1,
-        "branch": "t3/indus-smoke-review",
-        "worktreePath": "isolated",
-        "isSubagent": true,
-        "updatedAt": "2026-12-18T05:37:38.422Z"
-      },
-      {
         "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A6c6b4e8f-de72-4b51-a318-521cc355191d",
         "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A6c6b4e8f-de72-4b51-a318-521cc355191d",
         "projectTitle": "World",
@@ -2764,7 +2753,21 @@
         "branch": "t3/combined-preview-smoke-fixes",
         "worktreePath": "isolated",
         "isSubagent": true,
-        "updatedAt": "2026-12-18T05:37:37.900Z"
+        "updatedAt": "2026-12-18T05:39:38.824Z"
+      },
+      {
+        "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Af673a104-00a0-476b-a91c-21a45b1121ca",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Af673a104-00a0-476b-a91c-21a45b1121ca",
+        "projectTitle": "World",
+        "title": "Independent Indus QA 2 and desktop smoke diagnosis",
+        "providerInstanceId": "codex",
+        "model": "gpt-6.3-astra",
+        "status": "running",
+        "runCount": 1,
+        "branch": "t3/indus-smoke-review",
+        "worktreePath": "isolated",
+        "isSubagent": true,
+        "updatedAt": "2026-12-18T05:39:18.547Z"
       },
       {
         "threadId": "thread:project:3d54654f-60f3-4e91-aaea-c81da87b18b6:974f50f6-b8e7-4458-b1a0-3724ab26a280",
@@ -3629,7 +3632,7 @@
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-18T05:35:40.571Z",
+      "fetchedAt": "2026-12-18T05:37:40.653Z",
       "commits": [
         {
           "shortSha": "00309ce",
