@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-18T21:01:03.314Z",
+  "generatedAt": "2026-12-18T21:03:03.095Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-18T20:31:04.870Z",
+      "lastPublishedAt": "2026-12-18T21:01:05.072Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 10.6,
+    "cpuAvgPercent": 26.4,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 3888,
+    "availableMemoryMb": 2767,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-18T21:00:59.041Z",
+    "sampledAt": "2026-12-18T21:02:59.202Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-18T20:02:59.205Z",
-    "lastTickAt": "2026-12-18T21:01:01.805Z",
-    "ticks": 117,
+    "lastTickAt": "2026-12-18T21:03:01.813Z",
+    "ticks": 121,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-18T21:01:05.073Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-18T21:00:01.814Z",
         "level": "success",
@@ -139,12 +145,6 @@
         "level": "warn",
         "event": "Rate limit detected on Codex (ChatGPT Plus)",
         "detail": ""
-      },
-      {
-        "at": "2026-12-18T19:00:55.946Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
       }
     ]
   },
@@ -156,16 +156,16 @@
       "enabled": true,
       "status": "ready",
       "health": "ready",
-      "maxUsedPercent": 69,
-      "headroomPercent": 31,
-      "activeRunCount": 1,
+      "maxUsedPercent": 70,
+      "headroomPercent": 30,
+      "activeRunCount": 3,
       "windows": [
         {
           "id": "primary",
           "kind": "session",
           "label": "Session",
-          "usedPercent": 2,
-          "remainingPercent": 98,
+          "usedPercent": 8,
+          "remainingPercent": 92,
           "windowDurationMins": 300,
           "resetsAt": "2026-12-19T02:00:02.000Z"
         },
@@ -173,14 +173,14 @@
           "id": "secondary",
           "kind": "weekly",
           "label": "Weekly",
-          "usedPercent": 69,
-          "remainingPercent": 31,
+          "usedPercent": 70,
+          "remainingPercent": 30,
           "windowDurationMins": 10080,
           "resetsAt": "2026-12-24T19:32:03.000Z"
         }
       ],
       "nextResetAt": "2026-12-19T02:00:02.000Z",
-      "checkedAt": "2026-12-18T21:00:58.799Z",
+      "checkedAt": "2026-12-18T21:02:59.815Z",
       "allowedModels": [
         "gpt-6.3-astra",
         "gpt-6.2-sol",
@@ -260,11 +260,11 @@
           "usedPercent": 0,
           "remainingPercent": 100,
           "windowDurationMins": 300,
-          "resetsAt": "2026-12-19T02:00:05Z"
+          "resetsAt": "2026-12-19T02:02:04Z"
         }
       ],
-      "nextResetAt": "2026-12-19T02:00:05Z",
-      "checkedAt": "2026-12-18T21:00:03.570Z",
+      "nextResetAt": "2026-12-19T02:02:04Z",
+      "checkedAt": "2026-12-18T21:02:03.416Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -327,73 +327,73 @@
   ],
   "recommendedTargets": {
     "lead": {
-      "provider": "codex",
-      "model": "gpt-6.3-astra",
+      "provider": "antigravity",
+      "model": "gemini-4-neon",
       "options": {
-        "reasoningEffort": "medium"
+        "thought_level": "high"
       },
-      "headroomPercent": 31,
+      "headroomPercent": 12,
       "routing": {
         "category": "planning",
         "mode": "consensus",
-        "score": 91.4,
-        "reason": "primary"
+        "score": 90.6,
+        "reason": "fallback"
       }
     },
     "builder": {
-      "provider": "codex",
-      "model": "gpt-6.2-sol",
+      "provider": "antigravity",
+      "model": "gemini-4-neon",
       "options": {
-        "reasoningEffort": "medium"
+        "thought_level": "high"
       },
-      "headroomPercent": 31,
+      "headroomPercent": 12,
       "routing": {
         "category": "feature_build",
         "mode": "single",
-        "score": 91.1,
-        "reason": "primary"
+        "score": 80.9,
+        "reason": "fallback"
       }
     },
     "fast_builder": {
-      "provider": "codex",
-      "model": "gpt-6.2-sol",
+      "provider": "antigravity",
+      "model": "gemini-4-neon",
       "options": {
-        "reasoningEffort": "medium"
+        "thought_level": "high"
       },
-      "headroomPercent": 31,
+      "headroomPercent": 12,
       "routing": {
         "category": "small_fix",
         "mode": "single",
-        "score": 95.6,
-        "reason": "primary"
+        "score": 72.1,
+        "reason": "fallback"
       }
     },
     "research": {
-      "provider": "codex",
-      "model": "gpt-6.2-sol",
+      "provider": "antigravity",
+      "model": "gemini-4-neon",
       "options": {
-        "reasoningEffort": "medium"
+        "thought_level": "high"
       },
-      "headroomPercent": 31,
+      "headroomPercent": 12,
       "routing": {
         "category": "data_research",
         "mode": "single",
-        "score": 96.7,
-        "reason": "primary"
+        "score": 79.2,
+        "reason": "fallback"
       }
     },
     "reviewer": {
-      "provider": "codex",
-      "model": "gpt-6.2-sol",
+      "provider": "antigravity",
+      "model": "gemini-4-neon",
       "options": {
-        "reasoningEffort": "medium"
+        "thought_level": "high"
       },
-      "headroomPercent": 31,
+      "headroomPercent": 12,
       "routing": {
         "category": "review_audit",
         "mode": "consensus",
-        "score": 92.2,
-        "reason": "primary"
+        "score": 86,
+        "reason": "fallback"
       }
     }
   },
@@ -737,49 +737,49 @@
     },
     "recommendedByCategory": {
       "planning": {
-        "provider": "codex",
-        "model": "gpt-6.3-astra",
-        "reason": "primary"
+        "provider": "antigravity",
+        "model": "gemini-4-neon",
+        "reason": "fallback"
       },
       "feature_build": {
-        "provider": "codex",
-        "model": "gpt-6.2-sol",
-        "reason": "primary"
+        "provider": "antigravity",
+        "model": "gemini-4-neon",
+        "reason": "fallback"
       },
       "small_fix": {
-        "provider": "codex",
-        "model": "gpt-6.2-sol",
-        "reason": "primary"
+        "provider": "antigravity",
+        "model": "gemini-4-neon",
+        "reason": "fallback"
       },
       "ui_frontend": {
-        "provider": "codex",
-        "model": "gpt-6.3-astra",
-        "reason": "primary"
+        "provider": "antigravity",
+        "model": "gemini-4-neon",
+        "reason": "fallback"
       },
       "data_research": {
-        "provider": "codex",
-        "model": "gpt-6.2-sol",
-        "reason": "primary"
+        "provider": "antigravity",
+        "model": "gemini-4-neon",
+        "reason": "fallback"
       },
       "review_audit": {
-        "provider": "codex",
-        "model": "gpt-6.2-sol",
-        "reason": "primary"
+        "provider": "antigravity",
+        "model": "gemini-4-neon",
+        "reason": "fallback"
       },
       "tests": {
-        "provider": "codex",
-        "model": "gpt-6.2-sol",
-        "reason": "primary"
+        "provider": "antigravity",
+        "model": "gemini-4-carbon",
+        "reason": "fallback"
       },
       "docs": {
-        "provider": "codex",
-        "model": "gpt-6.2-sol",
-        "reason": "primary"
+        "provider": "antigravity",
+        "model": "gemini-4-neon",
+        "reason": "fallback"
       },
       "risky_change": {
-        "provider": "codex",
-        "model": "gpt-6.3-astra",
-        "reason": "primary"
+        "provider": "antigravity",
+        "model": "gemini-4-carbon",
+        "reason": "fallback"
       }
     },
     "sources": [
@@ -962,7 +962,7 @@
     }
   },
   "backlog": {
-    "updatedAt": "2026-12-18T16:23:00.969581+00:00",
+    "updatedAt": "2026-12-18T21:02:37.589115+00:00",
     "items": [
       {
         "id": "W-001",
@@ -1473,10 +1473,10 @@
         "title": "Dated milestones for civilizations that have none",
         "area": "data",
         "milestone": "M2",
-        "status": "needs_decision",
+        "status": "in_progress",
         "priority": 3,
         "size": "L",
-        "owner": "Neon · gemini-4-neon",
+        "owner": "codex",
         "goal": "World playback only stops where milestones exist, so territories with none are silent (ROADMAP ongoing workstream).",
         "acceptance": [
           "First, a list of territories with no dated milestones is produced and attached to the PR",
@@ -1489,7 +1489,7 @@
         "links": [
           "https://github.com/bensanders14/World/blob/milestone-1-detail-view/ROADMAP.md"
         ],
-        "notes": "5990092 awaits Ben on Ur and Shuruppak phase-only coverage vs approximate stops before final QA.",
+        "notes": "2026-12-18T21:02:37.589115+00:00 Ben approved estimates for both cities. Failed staged attempt preserved. Astra retry dc0b5f4 + 5990092, await regression/test/build/smoke and independent QA 3.",
         "doneAt": null
       },
       {
@@ -2840,7 +2840,7 @@
         ],
         "dependsOn": [],
         "links": [],
-        "notes": "Dec 18 backlog refill. Verify gap before implementing. 2026-12-18T16:23:00.969581+00:00 Astra feat/w104-gutian from 4220779. Await cited chronology, map, tests/build. node:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A8cde55da-6dca-41dd-9a12-a3b12ad6da5d",
+        "notes": "Dec 18 backlog refill. Verify gap before implementing. 2026-12-18T16:23:00.969581+00:00 Astra feat/w104-gutian from 4220779. Await cited chronology, map, tests/build. node:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A8cde55da-6dca-41dd-9a12-a3b12ad6da5d 2026-12-18T21:02:37.589115+00:00 dc0b5f4 on 4220779, 246 tests and Pages build passed. Await QA.",
         "doneAt": null
       },
       {
@@ -3075,7 +3075,35 @@
         "branch": "t3/dispatch-approved-backlog-work",
         "worktreePath": "isolated",
         "isSubagent": false,
-        "updatedAt": "2026-12-18T21:00:58.800Z"
+        "updatedAt": "2026-12-18T21:03:01.505Z"
+      },
+      {
+        "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A5f5c9b64-537c-4938-bb85-f391dd4ba4eb",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A5f5c9b64-537c-4938-bb85-f391dd4ba4eb",
+        "projectTitle": "World",
+        "title": "W-042 Resume approved estimated stops",
+        "providerInstanceId": "codex",
+        "model": "gpt-6.3-astra",
+        "status": "running",
+        "runCount": 1,
+        "branch": "t3/w042-estimated-playback-stops",
+        "worktreePath": "isolated",
+        "isSubagent": true,
+        "updatedAt": "2026-12-18T21:02:59.816Z"
+      },
+      {
+        "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Af10ba339-18e2-49b8-a0b5-d3b195bceb38",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Af10ba339-18e2-49b8-a0b5-d3b195bceb38",
+        "projectTitle": "World",
+        "title": "I-019 Offline quote preference failures",
+        "providerInstanceId": "codex",
+        "model": "gpt-6.3-astra",
+        "status": "running",
+        "runCount": 1,
+        "branch": "t3/quote-write-retry",
+        "worktreePath": "isolated",
+        "isSubagent": true,
+        "updatedAt": "2026-12-18T21:02:45.524Z"
       },
       {
         "threadId": "956fdb4d-9b8a-47ba-ae8e-7d67a835f85a",
@@ -3314,34 +3342,6 @@
         "worktreePath": "isolated",
         "isSubagent": true,
         "updatedAt": "2026-12-18T16:04:28.578Z"
-      },
-      {
-        "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A46119518-3dcb-4c98-936c-f95e1215ddce",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A46119518-3dcb-4c98-936c-f95e1215ddce",
-        "projectTitle": "World",
-        "title": "W-109 historical citation link checks",
-        "providerInstanceId": "codex",
-        "model": "gpt-6.3-astra",
-        "status": "completed",
-        "runCount": 1,
-        "branch": "feat/w109-links",
-        "worktreePath": "isolated",
-        "isSubagent": true,
-        "updatedAt": "2026-12-18T14:22:42.785Z"
-      },
-      {
-        "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A3e27aede-0ab7-4311-8e86-80a5e181f240",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A3e27aede-0ab7-4311-8e86-80a5e181f240",
-        "projectTitle": "World",
-        "title": "I-012 reversed decision dates",
-        "providerInstanceId": "codex",
-        "model": "gpt-6.3-astra",
-        "status": "completed",
-        "runCount": 1,
-        "branch": "t3/reversed-date-range-message",
-        "worktreePath": "isolated",
-        "isSubagent": true,
-        "updatedAt": "2026-12-18T14:20:42.722Z"
       }
     ],
     "scheduledTasks": [
@@ -3887,249 +3887,259 @@
         "path": "worktree #85"
       },
       {
+        "branch": "t3/quote-write-retry",
+        "head": "00309ce",
+        "path": "worktree #86"
+      },
+      {
         "branch": "t3/merge-world-playback-range",
         "head": "7a00c8e",
-        "path": "worktree #86"
+        "path": "worktree #87"
       },
       {
         "branch": "t3/review-kadesh-cycle",
         "head": "00309ce",
-        "path": "worktree #87"
+        "path": "worktree #88"
       },
       {
         "branch": "research/w091-kassite-babylonia",
         "head": "e94f299",
-        "path": "worktree #88"
+        "path": "worktree #89"
       },
       {
         "branch": "feat/w104-gutian",
         "head": "dc0b5f4",
-        "path": "worktree #89"
+        "path": "worktree #90"
       },
       {
         "branch": "t3/review-w084-events",
         "head": "00309ce",
-        "path": "worktree #90"
+        "path": "worktree #91"
       },
       {
         "branch": "feature/w094-anatolia",
         "head": "db4e3e8",
-        "path": "worktree #91"
+        "path": "worktree #92"
       },
       {
         "branch": "t3/reversed-date-range-message",
         "head": "00309ce",
-        "path": "worktree #92"
+        "path": "worktree #93"
       },
       {
         "branch": "feat/w-089-local-heavy-jobs-panel",
         "head": "7a00c8e",
-        "path": "worktree #93"
+        "path": "worktree #94"
       },
       {
         "branch": "t3/bucket-storage-recovery",
         "head": "00309ce",
-        "path": "worktree #94"
+        "path": "worktree #95"
       },
       {
         "branch": "t3/accessible-returns-inspection",
         "head": "00309ce",
-        "path": "worktree #95"
+        "path": "worktree #96"
       },
       {
         "branch": "t3/daily-orchestration-research",
         "head": "35ff86f",
-        "path": "worktree #96"
+        "path": "worktree #97"
       },
       {
         "branch": "t3/reject-mode-key-writes",
         "head": "00309ce",
-        "path": "worktree #97"
+        "path": "worktree #98"
       },
       {
         "branch": "t3/dated-milestone-gaps",
         "head": "0084e39",
-        "path": "worktree #98"
+        "path": "worktree #99"
       },
       {
         "branch": "t3/no-selection-play-tick",
         "head": "a711d6c",
-        "path": "worktree #99"
+        "path": "worktree #100"
       },
       {
         "branch": "t3/cover-import-preview-states",
         "head": "00309ce",
-        "path": "worktree #100"
+        "path": "worktree #101"
       },
       {
         "branch": "integration/w093-w095-w097-local",
         "head": "adc435f",
-        "path": "worktree #101"
+        "path": "worktree #102"
       },
       {
         "branch": "t3/bidirectional-world-stepping",
         "head": "c078f53",
-        "path": "worktree #102"
+        "path": "worktree #103"
       },
       {
         "branch": "feat/w109-links",
         "head": "33b731d",
-        "path": "worktree #103"
+        "path": "worktree #104"
       },
       {
         "branch": "t3/csv-rejection-explanations",
         "head": "00309ce",
-        "path": "worktree #104"
+        "path": "worktree #105"
       },
       {
         "branch": "feat/w108-labels",
         "head": "dfb8c21",
-        "path": "worktree #105"
+        "path": "worktree #106"
       },
       {
         "branch": "t3/review-playback-qa",
         "head": "00309ce",
-        "path": "worktree #106"
+        "path": "worktree #107"
       },
       {
         "branch": "t3/w097-independent-review",
         "head": "00309ce",
-        "path": "worktree #107"
+        "path": "worktree #108"
       },
       {
         "branch": "t3/timeline-merged-tap-fixes",
         "head": "262a89f",
-        "path": "worktree #108"
+        "path": "worktree #109"
       },
       {
         "branch": "t3/event-citation-fidelity",
         "head": "4f0fa39",
-        "path": "worktree #109"
+        "path": "worktree #110"
       },
       {
         "branch": "t3/review-w081-cycle-two",
         "head": "e0395d0",
-        "path": "worktree #110"
+        "path": "worktree #111"
       },
       {
         "branch": "feat/w107-keyboard",
         "head": "e32c0b6",
-        "path": "worktree #111"
+        "path": "worktree #112"
       },
       {
         "branch": "t3/w042-cycle2-review",
         "head": "afc1d47",
-        "path": "worktree #112"
+        "path": "worktree #113"
       },
       {
         "branch": "feat/w106-rotate",
         "head": "4b53630",
-        "path": "worktree #113"
+        "path": "worktree #114"
       },
       {
         "branch": "t3/prevent-duplicate-fill-e2e",
         "head": "00309ce",
-        "path": "worktree #114"
+        "path": "worktree #115"
       },
       {
         "branch": "t3/review-playback-boundary-controls",
         "head": "00309ce",
-        "path": "worktree #115"
+        "path": "worktree #116"
       },
       {
         "branch": "t3/w042-evidence-integration",
         "head": "afc1d47",
-        "path": "worktree #116"
+        "path": "worktree #117"
       },
       {
         "branch": "t3/localq-status-review",
         "head": "5c6ccdb",
-        "path": "worktree #117"
+        "path": "worktree #118"
       },
       {
         "branch": "t3/c1870012",
         "head": "44116ee",
-        "path": "worktree #118"
+        "path": "worktree #119"
       },
       {
         "branch": "t3/review-world-playback-range",
         "head": "44116ee",
-        "path": "worktree #119"
+        "path": "worktree #120"
       },
       {
         "branch": "fix/w030-khufu-globe-selection",
         "head": "1b2859a",
-        "path": "worktree #120"
+        "path": "worktree #121"
       },
       {
         "branch": "feat/w094-anatolia-finish",
         "head": "71e0a44",
-        "path": "worktree #121"
+        "path": "worktree #122"
       },
       {
         "branch": "",
         "head": "03f6bad",
-        "path": "worktree #122"
+        "path": "worktree #123"
       },
       {
         "branch": "t3/w080-playback-readout-fixes",
         "head": "5f9f654",
-        "path": "worktree #123"
+        "path": "worktree #124"
       },
       {
         "branch": "t3/review-world-qa-resize",
         "head": "00309ce",
-        "path": "worktree #124"
+        "path": "worktree #125"
+      },
+      {
+        "branch": "feat/w042-estimates-retry",
+        "head": "dc0b5f4",
+        "path": "worktree #126"
       },
       {
         "branch": "t3/mode-switch-record-isolation",
         "head": "00309ce",
-        "path": "worktree #125"
+        "path": "worktree #127"
       },
       {
         "branch": "feat/w105-phone",
         "head": "8f060ce",
-        "path": "worktree #126"
+        "path": "worktree #128"
       },
       {
         "branch": "feat/w101-middle-assyrian",
         "head": "26e1ea4",
-        "path": "worktree #127"
+        "path": "worktree #129"
       },
       {
         "branch": "feat/hatti-qa1",
         "head": "c3935eb",
-        "path": "worktree #128"
-      },
-      {
-        "branch": "",
-        "head": "89f7453",
-        "path": "worktree #129"
-      },
-      {
-        "branch": "t3/w083-qa-cycle-one",
-        "head": "00309ce",
         "path": "worktree #130"
       },
       {
         "branch": "",
-        "head": "49637df",
+        "head": "89f7453",
         "path": "worktree #131"
+      },
+      {
+        "branch": "t3/w083-qa-cycle-one",
+        "head": "00309ce",
+        "path": "worktree #132"
+      },
+      {
+        "branch": "",
+        "head": "49637df",
+        "path": "worktree #133"
       },
       {
         "branch": "t3/milestone-tiers-categories",
         "head": "1dd2c82",
-        "path": "worktree #132"
+        "path": "worktree #134"
       },
       {
         "branch": "t3/test-unreadable-portfolios",
         "head": "00309ce",
-        "path": "worktree #133"
+        "path": "worktree #135"
       }
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-18T20:59:03.898Z",
+      "fetchedAt": "2026-12-18T21:01:03.996Z",
       "commits": [
         {
           "shortSha": "00309ce",
