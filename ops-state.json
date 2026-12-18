@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-18T05:39:47.058Z",
+  "generatedAt": "2026-12-18T05:44:10.095Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,34 +31,37 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-18T05:37:41.555Z",
+      "lastPublishedAt": "2026-12-18T05:39:48.751Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 91.6,
-    "cpuWindowSeconds": 47,
-    "availableMemoryMb": 1011,
+    "cpuAvgPercent": 59.5,
+    "cpuWindowSeconds": 45,
+    "availableMemoryMb": 4316,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-18T05:39:33.355Z",
+    "sampledAt": "2026-12-18T05:44:04.580Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
-    "guardOk": false,
-    "guardReasons": [
-      "CPU 91.6% (avg over 47s) is at or above 80%",
-      "available RAM 1011 MB is below 1024 MB"
-    ]
+    "guardOk": true,
+    "guardReasons": []
   },
   "watchdog": {
     "startedAt": "2026-12-18T05:05:06.167Z",
-    "lastTickAt": "2026-12-18T05:39:40.594Z",
-    "ticks": 70,
+    "lastTickAt": "2026-12-18T05:44:08.421Z",
+    "ticks": 79,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-18T05:39:48.752Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-18T05:37:41.556Z",
         "level": "info",
@@ -142,12 +145,6 @@
         "level": "warn",
         "event": "Rate limit detected on Codex (ChatGPT Plus)",
         "detail": ""
-      },
-      {
-        "at": "2026-12-18T03:35:09.299Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
       }
     ]
   },
@@ -161,14 +158,14 @@
       "health": "ready",
       "maxUsedPercent": 33,
       "headroomPercent": 67,
-      "activeRunCount": 2,
+      "activeRunCount": 1,
       "windows": [
         {
           "id": "primary",
           "kind": "session",
           "label": "Session",
-          "usedPercent": 10,
-          "remainingPercent": 90,
+          "usedPercent": 12,
+          "remainingPercent": 88,
           "windowDurationMins": 300,
           "resetsAt": "2026-12-18T10:35:08.000Z"
         },
@@ -183,7 +180,7 @@
         }
       ],
       "nextResetAt": "2026-12-18T10:35:08.000Z",
-      "checkedAt": "2026-12-18T05:39:13.789Z",
+      "checkedAt": "2026-12-18T05:43:58.218Z",
       "allowedModels": [
         "gpt-6.3-astra",
         "gpt-6.2-sol",
@@ -263,11 +260,11 @@
           "usedPercent": 0,
           "remainingPercent": 100,
           "windowDurationMins": 300,
-          "resetsAt": "2026-12-18T10:39:16Z"
+          "resetsAt": "2026-12-18T10:43:10Z"
         }
       ],
-      "nextResetAt": "2026-12-18T10:39:16Z",
-      "checkedAt": "2026-12-18T05:39:16.517Z",
+      "nextResetAt": "2026-12-18T10:43:10Z",
+      "checkedAt": "2026-12-18T05:43:10.174Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -330,73 +327,73 @@
   ],
   "recommendedTargets": {
     "lead": {
-      "provider": "antigravity",
-      "model": "gemini-4-neon",
+      "provider": "codex",
+      "model": "gpt-6.3-astra",
       "options": {
-        "thought_level": "high"
+        "reasoningEffort": "medium"
       },
-      "headroomPercent": 12,
+      "headroomPercent": 67,
       "routing": {
         "category": "planning",
         "mode": "consensus",
-        "score": 90.6,
-        "reason": "fallback"
+        "score": 91.4,
+        "reason": "primary"
       }
     },
     "builder": {
-      "provider": "antigravity",
-      "model": "gemini-4-neon",
+      "provider": "codex",
+      "model": "gpt-6.2-sol",
       "options": {
-        "thought_level": "high"
+        "reasoningEffort": "medium"
       },
-      "headroomPercent": 12,
+      "headroomPercent": 67,
       "routing": {
         "category": "feature_build",
         "mode": "single",
-        "score": 80.9,
-        "reason": "fallback"
+        "score": 91.1,
+        "reason": "primary"
       }
     },
     "fast_builder": {
-      "provider": "antigravity",
-      "model": "gemini-4-neon",
+      "provider": "codex",
+      "model": "gpt-6.2-sol",
       "options": {
-        "thought_level": "high"
+        "reasoningEffort": "medium"
       },
-      "headroomPercent": 12,
+      "headroomPercent": 67,
       "routing": {
         "category": "small_fix",
         "mode": "single",
-        "score": 72.1,
-        "reason": "fallback"
+        "score": 95.6,
+        "reason": "primary"
       }
     },
     "research": {
-      "provider": "antigravity",
-      "model": "gemini-4-neon",
+      "provider": "codex",
+      "model": "gpt-6.2-sol",
       "options": {
-        "thought_level": "high"
+        "reasoningEffort": "medium"
       },
-      "headroomPercent": 12,
+      "headroomPercent": 67,
       "routing": {
         "category": "data_research",
         "mode": "single",
-        "score": 79.2,
-        "reason": "fallback"
+        "score": 96.7,
+        "reason": "primary"
       }
     },
     "reviewer": {
-      "provider": "antigravity",
-      "model": "gemini-4-neon",
+      "provider": "codex",
+      "model": "gpt-6.2-sol",
       "options": {
-        "thought_level": "high"
+        "reasoningEffort": "medium"
       },
-      "headroomPercent": 12,
+      "headroomPercent": 67,
       "routing": {
         "category": "review_audit",
         "mode": "consensus",
-        "score": 86,
-        "reason": "fallback"
+        "score": 92.2,
+        "reason": "primary"
       }
     }
   },
@@ -740,49 +737,49 @@
     },
     "recommendedByCategory": {
       "planning": {
-        "provider": "antigravity",
-        "model": "gemini-4-neon",
-        "reason": "fallback"
+        "provider": "codex",
+        "model": "gpt-6.3-astra",
+        "reason": "primary"
       },
       "feature_build": {
-        "provider": "antigravity",
-        "model": "gemini-4-neon",
-        "reason": "fallback"
+        "provider": "codex",
+        "model": "gpt-6.2-sol",
+        "reason": "primary"
       },
       "small_fix": {
-        "provider": "antigravity",
-        "model": "gemini-4-neon",
-        "reason": "fallback"
+        "provider": "codex",
+        "model": "gpt-6.2-sol",
+        "reason": "primary"
       },
       "ui_frontend": {
-        "provider": "antigravity",
-        "model": "gemini-4-neon",
-        "reason": "fallback"
+        "provider": "codex",
+        "model": "gpt-6.3-astra",
+        "reason": "primary"
       },
       "data_research": {
-        "provider": "antigravity",
-        "model": "gemini-4-neon",
-        "reason": "fallback"
+        "provider": "codex",
+        "model": "gpt-6.2-sol",
+        "reason": "primary"
       },
       "review_audit": {
-        "provider": "antigravity",
-        "model": "gemini-4-neon",
-        "reason": "fallback"
+        "provider": "codex",
+        "model": "gpt-6.2-sol",
+        "reason": "primary"
       },
       "tests": {
-        "provider": "antigravity",
-        "model": "gemini-4-carbon",
-        "reason": "fallback"
+        "provider": "codex",
+        "model": "gpt-6.2-sol",
+        "reason": "primary"
       },
       "docs": {
-        "provider": "antigravity",
-        "model": "gemini-4-neon",
-        "reason": "fallback"
+        "provider": "codex",
+        "model": "gpt-6.2-sol",
+        "reason": "primary"
       },
       "risky_change": {
-        "provider": "antigravity",
-        "model": "gemini-4-carbon",
-        "reason": "fallback"
+        "provider": "codex",
+        "model": "gpt-6.3-astra",
+        "reason": "primary"
       }
     },
     "sources": [
@@ -2706,7 +2703,7 @@
         "links": [
           "https://github.com/bensanders14/World/blob/docs/w043-review-corrections/docs/CIVILIZATION-GAPS-BRIEF.md"
         ],
-        "notes": "Added Dec 17, 2026 from the W-043 ranked shortlist. Dependency 49637df tested. Ready on local Indus branch when research capacity returns. Astra Indus profile on 49637df. Integrity, tests/build and independent review pending. Astra w097-indus-profile 914c8f6 on 49637df. 217 tests/build and desktop/mobile search, site navigation and playback passed. Independent source QA next after Egypt/Hittites. Check Rakhigarhi cemetery window and Lothal coordinates. Astra local profile combination on cf6b595 with 621a457 and 914c8f6, conflicts, tests/build and browser pending. Retain globe at export. node:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A664d3b54-e34e-4686-b67d-1a6ea8e8c975 Astra integration/w093-w095-w097-local adc435f preserves cf6b595, 621a457 and 914c8f6. 225 tests/build and five Chromium checks passed. 63 playback years before corrections. Opus QA 1 assigned 914c8f6 vs 49637df plus retention in adc435f. Source, browser, tests/build pending. Opus QA 1 approved 914c8f6 with minor changes. 217 tests/build and desktop/mobile passed, adc435f 225 tests/build. Met and Getty not verified. Existing playback skips opening hold. node:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Adb1eaaa7-bf2f-45ca-875b-906f2f40b268 Opus on c3935eb correcting Lothal source wording, phone expectations and framing. Lead chose regional for gradual 2600 BCE urban phase per PLAYBACK-AGES. Tests/build, browser and independent review pending. Opus feat/w097-indus-qa1 def385b on c3935eb 227 tests/build and focused desktop/phone passed, wider smoke two failures. Astra independent QA 2 node:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Af673a104-00a0-476b-a91c-21a45b1121ca Astra local integration on def385b preserving live tree 0e38cc7 plus resize, smoke regression work, tests/build and full browser pending then independent review node:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A6c6b4e8f-de72-4b51-a318-521cc355191d",
+        "notes": "Added Dec 17, 2026 from the W-043 ranked shortlist. Dependency 49637df tested. Ready on local Indus branch when research capacity returns. Astra Indus profile on 49637df. Integrity, tests/build and independent review pending. Astra w097-indus-profile 914c8f6 on 49637df. 217 tests/build and desktop/mobile search, site navigation and playback passed. Independent source QA next after Egypt/Hittites. Check Rakhigarhi cemetery window and Lothal coordinates. Astra local profile combination on cf6b595 with 621a457 and 914c8f6, conflicts, tests/build and browser pending. Retain globe at export. node:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A664d3b54-e34e-4686-b67d-1a6ea8e8c975 Astra integration/w093-w095-w097-local adc435f preserves cf6b595, 621a457 and 914c8f6. 225 tests/build and five Chromium checks passed. 63 playback years before corrections. Opus QA 1 assigned 914c8f6 vs 49637df plus retention in adc435f. Source, browser, tests/build pending. Opus QA 1 approved 914c8f6 with minor changes. 217 tests/build and desktop/mobile passed, adc435f 225 tests/build. Met and Getty not verified. Existing playback skips opening hold. node:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Adb1eaaa7-bf2f-45ca-875b-906f2f40b268 Opus on c3935eb correcting Lothal source wording, phone expectations and framing. Lead chose regional for gradual 2600 BCE urban phase per PLAYBACK-AGES. Tests/build, browser and independent review pending. Opus feat/w097-indus-qa1 def385b on c3935eb 227 tests/build and focused desktop/phone passed, wider smoke two failures. Astra independent QA 2 node:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Af673a104-00a0-476b-a91c-21a45b1121ca Astra local integration on def385b preserving live tree 0e38cc7 plus resize, smoke regression work, tests/build and full browser pending then independent review node:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A6c6b4e8f-de72-4b51-a318-521cc355191d Astra QA 2 def385b vs c3935eb changes requested. 227 tests/build, 94/96 browser, Indus 4/4 plus 360px framing passed. Kenoyer PDF indexed only (403). Harappa desktop 2600 BCE and clustered Babylon 641px assertions passed 3/3 in scratch and present in feat/combined-live-smoke. Full rerun and independent QA 3 pending.",
         "doneAt": null
       },
       {
@@ -2753,21 +2750,7 @@
         "branch": "t3/combined-preview-smoke-fixes",
         "worktreePath": "isolated",
         "isSubagent": true,
-        "updatedAt": "2026-12-18T05:39:38.824Z"
-      },
-      {
-        "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Af673a104-00a0-476b-a91c-21a45b1121ca",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Af673a104-00a0-476b-a91c-21a45b1121ca",
-        "projectTitle": "World",
-        "title": "Independent Indus QA 2 and desktop smoke diagnosis",
-        "providerInstanceId": "codex",
-        "model": "gpt-6.3-astra",
-        "status": "running",
-        "runCount": 1,
-        "branch": "t3/indus-smoke-review",
-        "worktreePath": "isolated",
-        "isSubagent": true,
-        "updatedAt": "2026-12-18T05:39:18.547Z"
+        "updatedAt": "2026-12-18T05:43:58.219Z"
       },
       {
         "threadId": "thread:project:3d54654f-60f3-4e91-aaea-c81da87b18b6:974f50f6-b8e7-4458-b1a0-3724ab26a280",
@@ -2777,11 +2760,25 @@
         "providerInstanceId": "codex",
         "model": "gpt-6.3-astra",
         "status": "completed",
-        "runCount": 99,
+        "runCount": 100,
         "branch": "t3/dispatch-approved-backlog-work",
         "worktreePath": "isolated",
         "isSubagent": false,
-        "updatedAt": "2026-12-18T05:37:15.198Z"
+        "updatedAt": "2026-12-18T05:43:27.358Z"
+      },
+      {
+        "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Af673a104-00a0-476b-a91c-21a45b1121ca",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Af673a104-00a0-476b-a91c-21a45b1121ca",
+        "projectTitle": "World",
+        "title": "Independent Indus QA 2 and desktop smoke diagnosis",
+        "providerInstanceId": "codex",
+        "model": "gpt-6.3-astra",
+        "status": "completed",
+        "runCount": 1,
+        "branch": "t3/indus-smoke-review",
+        "worktreePath": "isolated",
+        "isSubagent": true,
+        "updatedAt": "2026-12-18T05:42:35.986Z"
       },
       {
         "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Af505719f-49dd-4646-a043-1512d30d7b57",
@@ -3632,7 +3629,7 @@
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-18T05:37:40.653Z",
+      "fetchedAt": "2026-12-18T05:43:03.502Z",
       "commits": [
         {
           "shortSha": "00309ce",
