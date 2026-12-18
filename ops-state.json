@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-18T21:20:07.915Z",
+  "generatedAt": "2026-12-18T21:22:08.150Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-18T21:18:09.078Z",
+      "lastPublishedAt": "2026-12-18T21:20:09.965Z",
       "lastError": null
     }
   },
   "resources": {
     "cpuAvgPercent": 25.8,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 3487,
+    "availableMemoryMb": 3073,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-18T21:20:03.642Z",
+    "sampledAt": "2026-12-18T21:22:03.839Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-18T21:03:04.086Z",
-    "lastTickAt": "2026-12-18T21:20:05.905Z",
-    "ticks": 35,
+    "lastTickAt": "2026-12-18T21:22:05.949Z",
+    "ticks": 39,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-18T21:20:09.965Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-18T21:18:09.080Z",
         "level": "info",
@@ -139,12 +145,6 @@
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
-      },
-      {
-        "at": "2026-12-18T20:03:02.664Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
       }
     ]
   },
@@ -156,16 +156,16 @@
       "enabled": true,
       "status": "ready",
       "health": "ready",
-      "maxUsedPercent": 80,
-      "headroomPercent": 20,
+      "maxUsedPercent": 81,
+      "headroomPercent": 19,
       "activeRunCount": 3,
       "windows": [
         {
           "id": "primary",
           "kind": "session",
           "label": "Session",
-          "usedPercent": 68,
-          "remainingPercent": 32,
+          "usedPercent": 79,
+          "remainingPercent": 21,
           "windowDurationMins": 300,
           "resetsAt": "2026-12-19T02:00:02.000Z"
         },
@@ -173,14 +173,14 @@
           "id": "secondary",
           "kind": "weekly",
           "label": "Weekly",
-          "usedPercent": 80,
-          "remainingPercent": 20,
+          "usedPercent": 81,
+          "remainingPercent": 19,
           "windowDurationMins": 10080,
           "resetsAt": "2026-12-24T19:32:03.000Z"
         }
       ],
       "nextResetAt": "2026-12-19T02:00:02.000Z",
-      "checkedAt": "2026-12-18T21:19:45.486Z",
+      "checkedAt": "2026-12-18T21:21:54.259Z",
       "allowedModels": [
         "gpt-6.3-astra",
         "gpt-6.2-sol",
@@ -260,11 +260,11 @@
           "usedPercent": 0,
           "remainingPercent": 100,
           "windowDurationMins": 300,
-          "resetsAt": "2026-12-19T02:19:09Z"
+          "resetsAt": "2026-12-19T02:21:09Z"
         }
       ],
-      "nextResetAt": "2026-12-19T02:19:09Z",
-      "checkedAt": "2026-12-18T21:19:07.619Z",
+      "nextResetAt": "2026-12-19T02:21:09Z",
+      "checkedAt": "2026-12-18T21:21:07.610Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -962,7 +962,7 @@
     }
   },
   "backlog": {
-    "updatedAt": "2026-12-18T21:15:47.376034+00:00",
+    "updatedAt": "2026-12-18T21:20:11.220860+00:00",
     "items": [
       {
         "id": "W-001",
@@ -2994,7 +2994,7 @@
         ],
         "dependsOn": [],
         "links": [],
-        "notes": "2026-12-18T16:14:55.384684+00:00 Unchecked CIVILIZATION-CHECKLIST.md entry at 26e1ea4. Check for intervening work before editing. 2026-12-18T21:15:17.331941+00:00 Astra from 20e53bc. Await Babylon handoffs, tests/build and smoke.",
+        "notes": "2026-12-18T16:14:55.384684+00:00 Unchecked CIVILIZATION-CHECKLIST.md entry at 26e1ea4. Check for intervening work before editing. 2026-12-18T21:15:17.331941+00:00 Astra from 20e53bc. Await Babylon handoffs, tests/build and smoke. 2026-12-18T21:20:11.220860+00:00 6ea10cd on 20e53bc. 251 tests, 1 skip, build and desktop/mobile passed. Await QA.",
         "doneAt": null
       },
       {
@@ -3002,10 +3002,10 @@
         "title": "Research and map Early Elam",
         "area": "data",
         "milestone": "data",
-        "status": "ready",
+        "status": "in_progress",
         "priority": 3,
         "size": "M",
-        "owner": "unassigned",
+        "owner": "codex",
         "goal": "Assess Awan and early Susa evidence separately. Keep uncertain Awan locations unplaced.",
         "acceptance": [
           "Assess Awan and early Susa evidence separately. Keep uncertain Awan locations unplaced.",
@@ -3013,7 +3013,7 @@
         ],
         "dependsOn": [],
         "links": [],
-        "notes": "2026-12-18T16:14:55.384684+00:00 Unchecked CIVILIZATION-CHECKLIST.md entry at 26e1ea4. Check for intervening work before editing.",
+        "notes": "2026-12-18T16:14:55.384684+00:00 Unchecked CIVILIZATION-CHECKLIST.md entry at 26e1ea4. Check for intervening work before editing. 2026-12-18T21:20:11.220860+00:00 Astra from 6ea10cd. Await Early Elam evidence, tests/build and smoke.",
         "doneAt": null
       },
       {
@@ -3159,32 +3159,18 @@
     },
     "threads": [
       {
-        "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Ad3ea7b3d-a6f5-4bd5-97aa-a58a2bea5a2b",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Ad3ea7b3d-a6f5-4bd5-97aa-a58a2bea5a2b",
+        "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A1cfd248d-0ba4-4197-97d6-e139bd7ea059",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A1cfd248d-0ba4-4197-97d6-e139bd7ea059",
         "projectTitle": "World",
-        "title": "W-113 Early Elam and Susa evidence",
+        "title": "I-028 Offline keyboard focus for data dialogs",
         "providerInstanceId": "codex",
         "model": "gpt-6.3-astra",
-        "status": "running",
+        "status": "preparing",
         "runCount": 1,
-        "branch": "t3/map-early-elam",
+        "branch": "t3/eb426781",
         "worktreePath": "isolated",
         "isSubagent": true,
-        "updatedAt": "2026-12-18T21:20:06.240Z"
-      },
-      {
-        "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A24da52b9-9d52-47f5-b55f-3edf85ec4a26",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A24da52b9-9d52-47f5-b55f-3edf85ec4a26",
-        "projectTitle": "World",
-        "title": "I-027 Offline risk limit save recovery",
-        "providerInstanceId": "codex",
-        "model": "gpt-6.3-astra",
-        "status": "running",
-        "runCount": 1,
-        "branch": "t3/deny-risk-limit-save",
-        "worktreePath": "isolated",
-        "isSubagent": true,
-        "updatedAt": "2026-12-18T21:20:04.532Z"
+        "updatedAt": "2026-12-18T21:22:06.065Z"
       },
       {
         "threadId": "thread:project:3d54654f-60f3-4e91-aaea-c81da87b18b6:974f50f6-b8e7-4458-b1a0-3724ab26a280",
@@ -3198,7 +3184,35 @@
         "branch": "t3/dispatch-approved-backlog-work",
         "worktreePath": "isolated",
         "isSubagent": false,
-        "updatedAt": "2026-12-18T21:20:00.943Z"
+        "updatedAt": "2026-12-18T21:22:02.351Z"
+      },
+      {
+        "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Ad3ea7b3d-a6f5-4bd5-97aa-a58a2bea5a2b",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Ad3ea7b3d-a6f5-4bd5-97aa-a58a2bea5a2b",
+        "projectTitle": "World",
+        "title": "W-113 Early Elam and Susa evidence",
+        "providerInstanceId": "codex",
+        "model": "gpt-6.3-astra",
+        "status": "running",
+        "runCount": 1,
+        "branch": "t3/map-early-elam",
+        "worktreePath": "isolated",
+        "isSubagent": true,
+        "updatedAt": "2026-12-18T21:21:57.144Z"
+      },
+      {
+        "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A24da52b9-9d52-47f5-b55f-3edf85ec4a26",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A24da52b9-9d52-47f5-b55f-3edf85ec4a26",
+        "projectTitle": "World",
+        "title": "I-027 Offline risk limit save recovery",
+        "providerInstanceId": "codex",
+        "model": "gpt-6.3-astra",
+        "status": "completed",
+        "runCount": 1,
+        "branch": "t3/deny-risk-limit-save",
+        "worktreePath": "isolated",
+        "isSubagent": true,
+        "updatedAt": "2026-12-18T21:21:22.771Z"
       },
       {
         "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Aa64036c2-18d1-4882-83bf-987e8e8e504f",
@@ -3423,20 +3437,6 @@
         "worktreePath": "isolated",
         "isSubagent": true,
         "updatedAt": "2026-12-18T16:24:49.077Z"
-      },
-      {
-        "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A12ca329a-6018-43c6-a839-80c14b78622c",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A12ca329a-6018-43c6-a839-80c14b78622c",
-        "projectTitle": "World",
-        "title": "W-103 Second Dynasty of Isin",
-        "providerInstanceId": "codex",
-        "model": "gpt-6.3-astra",
-        "status": "completed",
-        "runCount": 1,
-        "branch": "feat/w103-isin-ii",
-        "worktreePath": "isolated",
-        "isSubagent": true,
-        "updatedAt": "2026-12-18T16:24:34.931Z"
       }
     ],
     "scheduledTasks": [
@@ -3907,8 +3907,8 @@
         "path": "worktree #70"
       },
       {
-        "branch": "t3/map-early-elam",
-        "head": "00309ce",
+        "branch": "feat/w113-early-elam",
+        "head": "6ea10cd",
         "path": "worktree #71"
       },
       {
@@ -4267,34 +4267,39 @@
         "path": "worktree #142"
       },
       {
-        "branch": "t3/w083-qa-cycle-one",
+        "branch": "t3/narrow-screen-focus",
         "head": "00309ce",
         "path": "worktree #143"
       },
       {
-        "branch": "t3/notification-settings-retry",
+        "branch": "t3/w083-qa-cycle-one",
         "head": "00309ce",
         "path": "worktree #144"
       },
       {
+        "branch": "t3/notification-settings-retry",
+        "head": "00309ce",
+        "path": "worktree #145"
+      },
+      {
         "branch": "",
         "head": "49637df",
-        "path": "worktree #145"
+        "path": "worktree #146"
       },
       {
         "branch": "t3/milestone-tiers-categories",
         "head": "1dd2c82",
-        "path": "worktree #146"
+        "path": "worktree #147"
       },
       {
         "branch": "t3/test-unreadable-portfolios",
         "head": "00309ce",
-        "path": "worktree #147"
+        "path": "worktree #148"
       }
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-18T21:18:08.093Z",
+      "fetchedAt": "2026-12-18T21:20:08.652Z",
       "commits": [
         {
           "shortSha": "00309ce",
