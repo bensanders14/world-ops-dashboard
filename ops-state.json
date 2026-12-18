@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-18T00:36:59.666Z",
+  "generatedAt": "2026-12-18T00:38:59.101Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-18T00:35:00.455Z",
+      "lastPublishedAt": "2026-12-18T00:37:01.296Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 46.8,
-    "cpuWindowSeconds": 45,
-    "availableMemoryMb": 2403,
+    "cpuAvgPercent": 39.5,
+    "cpuWindowSeconds": 46,
+    "availableMemoryMb": 5782,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-18T00:36:56.882Z",
+    "sampledAt": "2026-12-18T00:38:53.041Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-18T00:04:55.614Z",
-    "lastTickAt": "2026-12-18T00:36:57.673Z",
-    "ticks": 65,
+    "lastTickAt": "2026-12-18T00:38:58.079Z",
+    "ticks": 69,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-18T00:37:01.297Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-18T00:35:00.456Z",
         "level": "info",
@@ -139,12 +145,6 @@
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
-      },
-      {
-        "at": "2026-12-17T22:32:58.008Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
       }
     ]
   },
@@ -164,8 +164,8 @@
           "id": "primary",
           "kind": "session",
           "label": "Session",
-          "usedPercent": 6,
-          "remainingPercent": 94,
+          "usedPercent": 10,
+          "remainingPercent": 90,
           "windowDurationMins": 300,
           "resetsAt": "2026-12-18T05:34:40.000Z"
         },
@@ -180,7 +180,7 @@
         }
       ],
       "nextResetAt": "2026-12-18T05:34:40.000Z",
-      "checkedAt": "2026-12-18T00:36:55.997Z",
+      "checkedAt": "2026-12-18T00:38:50.633Z",
       "allowedModels": [
         "gpt-6.3-astra",
         "gpt-6.2-sol",
@@ -200,7 +200,7 @@
       "health": "rate_limited",
       "maxUsedPercent": 99,
       "headroomPercent": 1,
-      "activeRunCount": 1,
+      "activeRunCount": 2,
       "windows": [
         {
           "id": "five_hour",
@@ -260,11 +260,11 @@
           "usedPercent": 0,
           "remainingPercent": 100,
           "windowDurationMins": 300,
-          "resetsAt": "2026-12-18T05:36:01Z"
+          "resetsAt": "2026-12-18T05:38:01Z"
         }
       ],
-      "nextResetAt": "2026-12-18T05:36:01Z",
-      "checkedAt": "2026-12-18T00:35:59.349Z",
+      "nextResetAt": "2026-12-18T05:38:01Z",
+      "checkedAt": "2026-12-18T00:37:59.683Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -1592,7 +1592,7 @@
         "title": "Flat / Globe switch with MapLibre setProjection, saved in preferences",
         "area": "milestone",
         "milestone": "M3",
-        "status": "in_progress",
+        "status": "done",
         "priority": 2,
         "size": "M",
         "owner": "Astra",
@@ -1609,7 +1609,7 @@
         "links": [
           "https://github.com/bensanders14/World/blob/milestone-1-detail-view/ROADMAP.md"
         ],
-        "notes": "M2 finished (W-020 to W-029, W-078 to W-087 done) and W-034 decided, so M3 can start. Updated Dec 17, 2026 at Ben's request to refill the backlog. Assigned from f0cca95. Tests and build pending, then independent review. Opus feat/w030-globe-projection cede768 on f0cca95. 222 tests/build pass. Browser 93 passed, Khufu paused landmark failed then passed 3/3 isolated. Await Astra QA 1 when reviewer free. Hold preview until W-031 label fix and combined verification. Astra QA 1 on cede768 vs f0cca95, tests/build/Khufu and mobile pending. Astra QA 1 hold. Projection passes 222/build but Memphis opened instead of Khufu 1/5. Opus fix on cede768 red/green, repeats, tests/build then QA 2. Coordinate with W-031 before export. Opus node:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Aafd34205-3209-4dd6-ad75-fdcaa63a3d55 fix/w030-khufu-globe-selection 1b2859a on cede768 test-only resize race red/green 222 tests/build, Khufu 30/30, touch 8/8, suite 98/99. Astra QA 2 vs f0cca95 combined with W-031 pending.",
+        "notes": "M2 finished (W-020 to W-029, W-078 to W-087 done) and W-034 decided, so M3 can start. Updated Dec 17, 2026 at Ben's request to refill the backlog. Assigned from f0cca95. Tests and build pending, then independent review. Opus feat/w030-globe-projection cede768 on f0cca95. 222 tests/build pass. Browser 93 passed, Khufu paused landmark failed then passed 3/3 isolated. Await Astra QA 1 when reviewer free. Hold preview until W-031 label fix and combined verification. Astra QA 1 on cede768 vs f0cca95, tests/build/Khufu and mobile pending. Astra QA 1 hold. Projection passes 222/build but Memphis opened instead of Khufu 1/5. Opus fix on cede768 red/green, repeats, tests/build then QA 2. Coordinate with W-031 before export. Opus node:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Aafd34205-3209-4dd6-ad75-fdcaa63a3d55 fix/w030-khufu-globe-selection 1b2859a on cede768 test-only resize race red/green 222 tests/build, Khufu 30/30, touch 8/8, suite 98/99. Astra QA 2 vs f0cca95 combined with W-031 pending. Astra QA 2 PASS combined tree 1b570cc9 (1b2859a and 6a5410c). 229 tests, build, 14 focused browser cases, 6 Khufu repeats and mobile persistence passed.",
         "doneAt": null
       },
       {
@@ -1617,10 +1617,10 @@
         "title": "Globe-safe overlay labels (far side, WaterLabels, ReferenceLineLabels)",
         "area": "milestone",
         "milestone": "M3",
-        "status": "in_progress",
+        "status": "ready",
         "priority": 4,
         "size": "L",
-        "owner": "Astra",
+        "owner": "Opus",
         "goal": "HTML overlay labels assume a flat, north-up map; make them correct on the globe.",
         "acceptance": [
           "Labels on the far side of the globe are hidden",
@@ -1633,7 +1633,7 @@
         "links": [
           "https://github.com/bensanders14/World/blob/milestone-1-detail-view/ROADMAP.md"
         ],
-        "notes": "Opus assigned on cede768. Far-side, water and grid labels, Khufu retest, tests/build and desktop/mobile then independent QA. Opus feat/w031-globe-overlays 6a5410c on cede768. 229 tests/build and 100 Playwright pass. 6 overlay browser regressions red/green. Khufu unreproduced in repeats, separate investigation ongoing. QA 1 pending with W-030 QA 2. Builder reset t3/globe-overlay-projection-fixes 00309ce to cede768; verified ancestor, no commits lost. QA 1 on 6a5410c vs cede768 combined with 1b2859a tests/build/browser pending.",
+        "notes": "Opus assigned on cede768. Far-side, water and grid labels, Khufu retest, tests/build and desktop/mobile then independent QA. Opus feat/w031-globe-overlays 6a5410c on cede768. 229 tests/build and 100 Playwright pass. 6 overlay browser regressions red/green. Khufu unreproduced in repeats, separate investigation ongoing. QA 1 pending with W-030 QA 2. Builder reset t3/globe-overlay-projection-fixes 00309ce to cede768; verified ancestor, no commits lost. QA 1 on 6a5410c vs cede768 combined with 1b2859a tests/build/browser pending. QA 1 changes requested. Next free builder on 6a5410c fix stationary level Globe to Flat stale reference and water labels (Tropic retained -1.661 degrees), and mobile prime meridian hidden at center 0,0 z4.5 pitch 0 bearing 90/95. Measure projected length. Red/green, tests/build then QA 2.",
         "doneAt": null
       },
       {
@@ -1657,7 +1657,7 @@
         "links": [
           "https://github.com/bensanders14/World/blob/milestone-1-detail-view/ROADMAP.md"
         ],
-        "notes": "Astra automated test implementation on 6a5410c. Globe layers, playback, comparison and phone emulation; tests/build pending. Physical phone remains manual. Astra test/w032-globe-coverage 5392f95 on 6a5410c adds only e2e/globeLayers.spec.ts. 229 tests/build/spec type-check pass, browser 4/4 plus mobile repeat 2/2. Pixel 7 SwiftShader median 16.7 ms, p95 100.1?116.7 ms. Independent review pending capacity. Ben to confirm physical phone performance once globe preview is available. Mobile Old Kingdom/Djoser flake on 1b2859a, 3/10 failures. Regression tests/build and independent QA pending. Device remains manual.",
+        "notes": "Astra automated test implementation on 6a5410c. Globe layers, playback, comparison and phone emulation; tests/build pending. Physical phone remains manual. Astra test/w032-globe-coverage 5392f95 on 6a5410c adds only e2e/globeLayers.spec.ts. 229 tests/build/spec type-check pass, browser 4/4 plus mobile repeat 2/2. Pixel 7 SwiftShader median 16.7 ms, p95 100.1?116.7 ms. Independent review pending capacity. Ben to confirm physical phone performance once globe preview is available. Mobile Old Kingdom/Djoser flake on 1b2859a, 3/10 failures. Regression tests/build and independent QA pending. Device remains manual. Opus independent QA 1 of Astra coverage 5392f95 vs 6a5410c only, tests/build/browser pending. node:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Af3bcb565-1920-4d73-8851-19e2d6db6b9f",
         "doneAt": null
       },
       {
@@ -2739,6 +2739,34 @@
     },
     "threads": [
       {
+        "threadId": "thread:project:3d54654f-60f3-4e91-aaea-c81da87b18b6:974f50f6-b8e7-4458-b1a0-3724ab26a280",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:project:3d54654f-60f3-4e91-aaea-c81da87b18b6:974f50f6-b8e7-4458-b1a0-3724ab26a280",
+        "projectTitle": "World",
+        "title": "World and Benvestment backlog dispatch",
+        "providerInstanceId": "codex",
+        "model": "gpt-6.3-astra",
+        "status": "running",
+        "runCount": 78,
+        "branch": "t3/dispatch-approved-backlog-work",
+        "worktreePath": "isolated",
+        "isSubagent": false,
+        "updatedAt": "2026-12-18T00:38:58.412Z"
+      },
+      {
+        "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Af3bcb565-1920-4d73-8851-19e2d6db6b9f",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Af3bcb565-1920-4d73-8851-19e2d6db6b9f",
+        "projectTitle": "World",
+        "title": "W-032 independent globe coverage review",
+        "providerInstanceId": "claudeAgent",
+        "model": "claude-opus-5-5",
+        "status": "running",
+        "runCount": 1,
+        "branch": "t3/review-globe-e2e",
+        "worktreePath": "isolated",
+        "isSubagent": true,
+        "updatedAt": "2026-12-18T00:38:57.596Z"
+      },
+      {
         "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A876c59dd-66ea-4fbe-b9cd-f9c1a4d8cec9",
         "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A876c59dd-66ea-4fbe-b9cd-f9c1a4d8cec9",
         "projectTitle": "World",
@@ -2750,21 +2778,7 @@
         "branch": "t3/fix-globe-mobile-selection",
         "worktreePath": "isolated",
         "isSubagent": true,
-        "updatedAt": "2026-12-18T00:36:57.236Z"
-      },
-      {
-        "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Afcc4ff0d-9ec2-44e2-bd43-3f0043afcaa9",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Afcc4ff0d-9ec2-44e2-bd43-3f0043afcaa9",
-        "projectTitle": "World",
-        "title": "Globe switch QA 2 and overlays QA 1",
-        "providerInstanceId": "codex",
-        "model": "gpt-6.3-astra",
-        "status": "running",
-        "runCount": 1,
-        "branch": "t3/globe-cycle-review",
-        "worktreePath": "isolated",
-        "isSubagent": true,
-        "updatedAt": "2026-12-18T00:36:56.085Z"
+        "updatedAt": "2026-12-18T00:38:52.221Z"
       },
       {
         "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A014a1ede-8ea1-4f95-8c54-8100758e7dbc",
@@ -2778,21 +2792,21 @@
         "branch": "t3/sukkalmah-elam-profile",
         "worktreePath": "isolated",
         "isSubagent": true,
-        "updatedAt": "2026-12-18T00:36:54.300Z"
+        "updatedAt": "2026-12-18T00:38:50.634Z"
       },
       {
-        "threadId": "thread:project:3d54654f-60f3-4e91-aaea-c81da87b18b6:974f50f6-b8e7-4458-b1a0-3724ab26a280",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:project:3d54654f-60f3-4e91-aaea-c81da87b18b6:974f50f6-b8e7-4458-b1a0-3724ab26a280",
+        "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Afcc4ff0d-9ec2-44e2-bd43-3f0043afcaa9",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Afcc4ff0d-9ec2-44e2-bd43-3f0043afcaa9",
         "projectTitle": "World",
-        "title": "World and Benvestment backlog dispatch",
+        "title": "Globe switch QA 2 and overlays QA 1",
         "providerInstanceId": "codex",
         "model": "gpt-6.3-astra",
         "status": "completed",
-        "runCount": 77,
-        "branch": "t3/dispatch-approved-backlog-work",
+        "runCount": 1,
+        "branch": "t3/globe-cycle-review",
         "worktreePath": "isolated",
-        "isSubagent": false,
-        "updatedAt": "2026-12-18T00:36:36.970Z"
+        "isSubagent": true,
+        "updatedAt": "2026-12-18T00:38:14.390Z"
       },
       {
         "threadId": "mcp:launch:4cc3a24f2370f4ee46928fc723b3f44df455f0643c4c9f47b37b3bf9d98a03cb",
@@ -3003,20 +3017,6 @@
         "worktreePath": "isolated",
         "isSubagent": false,
         "updatedAt": "2026-12-17T20:50:30.127Z"
-      },
-      {
-        "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A7bc0e9e7-a018-46a0-958d-e09596a6e370",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A7bc0e9e7-a018-46a0-958d-e09596a6e370",
-        "projectTitle": "World",
-        "title": "Act as the implementation sub-agent for this task.\n\nBRIEF FOR: claude...",
-        "providerInstanceId": "claudeAgent",
-        "model": "claude-opus-5-5",
-        "status": "completed",
-        "runCount": 2,
-        "branch": "feat/w031-globe-overlays",
-        "worktreePath": "isolated",
-        "isSubagent": true,
-        "updatedAt": "2026-12-17T20:48:28.119Z"
       }
     ],
     "scheduledTasks": [
@@ -3387,159 +3387,164 @@
         "path": "worktree #50"
       },
       {
+        "branch": "t3/review-globe-e2e",
+        "head": "00309ce",
+        "path": "worktree #51"
+      },
+      {
         "branch": "feat/w030-globe-projection",
         "head": "cede768",
-        "path": "worktree #51"
+        "path": "worktree #52"
       },
       {
         "branch": "t3/responsive-age-bands",
         "head": "0798653",
-        "path": "worktree #52"
+        "path": "worktree #53"
       },
       {
         "branch": "w-013-live-pages-smoke",
         "head": "6c80b69",
-        "path": "worktree #53"
+        "path": "worktree #54"
       },
       {
         "branch": "t3/merge-world-playback-range",
         "head": "7a00c8e",
-        "path": "worktree #54"
+        "path": "worktree #55"
       },
       {
         "branch": "research/w091-kassite-babylonia",
         "head": "e94f299",
-        "path": "worktree #55"
+        "path": "worktree #56"
       },
       {
         "branch": "t3/review-w084-events",
         "head": "00309ce",
-        "path": "worktree #56"
+        "path": "worktree #57"
       },
       {
         "branch": "feature/w094-anatolia",
         "head": "db4e3e8",
-        "path": "worktree #57"
+        "path": "worktree #58"
       },
       {
         "branch": "feat/w-089-local-heavy-jobs-panel",
         "head": "7a00c8e",
-        "path": "worktree #58"
+        "path": "worktree #59"
       },
       {
         "branch": "t3/daily-orchestration-research",
         "head": "35ff86f",
-        "path": "worktree #59"
+        "path": "worktree #60"
       },
       {
         "branch": "t3/dated-milestone-gaps",
         "head": "0084e39",
-        "path": "worktree #60"
+        "path": "worktree #61"
       },
       {
         "branch": "t3/no-selection-play-tick",
         "head": "a711d6c",
-        "path": "worktree #61"
+        "path": "worktree #62"
       },
       {
         "branch": "t3/bidirectional-world-stepping",
         "head": "c078f53",
-        "path": "worktree #62"
+        "path": "worktree #63"
       },
       {
         "branch": "t3/review-playback-qa",
         "head": "00309ce",
-        "path": "worktree #63"
+        "path": "worktree #64"
       },
       {
         "branch": "t3/timeline-merged-tap-fixes",
         "head": "262a89f",
-        "path": "worktree #64"
+        "path": "worktree #65"
       },
       {
         "branch": "t3/event-citation-fidelity",
         "head": "4f0fa39",
-        "path": "worktree #65"
+        "path": "worktree #66"
       },
       {
         "branch": "t3/review-w081-cycle-two",
         "head": "e0395d0",
-        "path": "worktree #66"
+        "path": "worktree #67"
       },
       {
         "branch": "t3/w042-cycle2-review",
         "head": "afc1d47",
-        "path": "worktree #67"
+        "path": "worktree #68"
       },
       {
         "branch": "t3/review-playback-boundary-controls",
         "head": "00309ce",
-        "path": "worktree #68"
+        "path": "worktree #69"
       },
       {
         "branch": "t3/w042-evidence-integration",
         "head": "afc1d47",
-        "path": "worktree #69"
+        "path": "worktree #70"
       },
       {
         "branch": "t3/localq-status-review",
         "head": "5c6ccdb",
-        "path": "worktree #70"
+        "path": "worktree #71"
       },
       {
         "branch": "t3/c1870012",
         "head": "44116ee",
-        "path": "worktree #71"
+        "path": "worktree #72"
       },
       {
         "branch": "t3/review-world-playback-range",
         "head": "44116ee",
-        "path": "worktree #72"
+        "path": "worktree #73"
       },
       {
         "branch": "fix/w030-khufu-globe-selection",
         "head": "1b2859a",
-        "path": "worktree #73"
+        "path": "worktree #74"
       },
       {
         "branch": "feat/w094-anatolia-finish",
         "head": "71e0a44",
-        "path": "worktree #74"
+        "path": "worktree #75"
       },
       {
         "branch": "",
         "head": "03f6bad",
-        "path": "worktree #75"
+        "path": "worktree #76"
       },
       {
         "branch": "t3/w080-playback-readout-fixes",
         "head": "5f9f654",
-        "path": "worktree #76"
+        "path": "worktree #77"
       },
       {
         "branch": "",
         "head": "89f7453",
-        "path": "worktree #77"
+        "path": "worktree #78"
       },
       {
         "branch": "t3/w083-qa-cycle-one",
         "head": "00309ce",
-        "path": "worktree #78"
+        "path": "worktree #79"
       },
       {
         "branch": "",
         "head": "49637df",
-        "path": "worktree #79"
+        "path": "worktree #80"
       },
       {
         "branch": "t3/milestone-tiers-categories",
         "head": "1dd2c82",
-        "path": "worktree #80"
+        "path": "worktree #81"
       }
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-18T00:35:47.420Z",
+      "fetchedAt": "2026-12-18T00:38:28.638Z",
       "commits": [
         {
           "shortSha": "00309ce",
