@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-18T00:38:59.101Z",
+  "generatedAt": "2026-12-18T00:40:58.972Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-18T00:37:01.296Z",
+      "lastPublishedAt": "2026-12-18T00:39:01.594Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 39.5,
-    "cpuWindowSeconds": 46,
-    "availableMemoryMb": 5782,
+    "cpuAvgPercent": 40.7,
+    "cpuWindowSeconds": 45,
+    "availableMemoryMb": 4769,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-18T00:38:53.041Z",
+    "sampledAt": "2026-12-18T00:40:54.290Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-18T00:04:55.614Z",
-    "lastTickAt": "2026-12-18T00:38:58.079Z",
-    "ticks": 69,
+    "lastTickAt": "2026-12-18T00:40:58.248Z",
+    "ticks": 73,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-18T00:39:01.595Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-18T00:37:01.297Z",
         "level": "info",
@@ -139,12 +145,6 @@
         "level": "warn",
         "event": "Rate limit detected on Codex (ChatGPT Plus)",
         "detail": ""
-      },
-      {
-        "at": "2026-12-17T22:34:58.068Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
       }
     ]
   },
@@ -156,16 +156,16 @@
       "enabled": true,
       "status": "ready",
       "health": "ready",
-      "maxUsedPercent": 17,
-      "headroomPercent": 83,
-      "activeRunCount": 2,
+      "maxUsedPercent": 18,
+      "headroomPercent": 82,
+      "activeRunCount": 1,
       "windows": [
         {
           "id": "primary",
           "kind": "session",
           "label": "Session",
-          "usedPercent": 10,
-          "remainingPercent": 90,
+          "usedPercent": 13,
+          "remainingPercent": 87,
           "windowDurationMins": 300,
           "resetsAt": "2026-12-18T05:34:40.000Z"
         },
@@ -173,14 +173,14 @@
           "id": "secondary",
           "kind": "weekly",
           "label": "Weekly",
-          "usedPercent": 17,
-          "remainingPercent": 83,
+          "usedPercent": 18,
+          "remainingPercent": 82,
           "windowDurationMins": 10080,
           "resetsAt": "2026-12-24T19:32:03.000Z"
         }
       ],
       "nextResetAt": "2026-12-18T05:34:40.000Z",
-      "checkedAt": "2026-12-18T00:38:50.633Z",
+      "checkedAt": "2026-12-18T00:40:49.550Z",
       "allowedModels": [
         "gpt-6.3-astra",
         "gpt-6.2-sol",
@@ -260,11 +260,11 @@
           "usedPercent": 0,
           "remainingPercent": 100,
           "windowDurationMins": 300,
-          "resetsAt": "2026-12-18T05:38:01Z"
+          "resetsAt": "2026-12-18T05:40:03Z"
         }
       ],
-      "nextResetAt": "2026-12-18T05:38:01Z",
-      "checkedAt": "2026-12-18T00:37:59.683Z",
+      "nextResetAt": "2026-12-18T05:40:03Z",
+      "checkedAt": "2026-12-18T00:40:01.786Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -327,73 +327,73 @@
   ],
   "recommendedTargets": {
     "lead": {
-      "provider": "antigravity",
-      "model": "gemini-4-neon",
+      "provider": "codex",
+      "model": "gpt-6.3-astra",
       "options": {
-        "thought_level": "high"
+        "reasoningEffort": "medium"
       },
-      "headroomPercent": 12,
+      "headroomPercent": 82,
       "routing": {
         "category": "planning",
         "mode": "consensus",
-        "score": 90.6,
-        "reason": "fallback"
+        "score": 91.4,
+        "reason": "primary"
       }
     },
     "builder": {
-      "provider": "antigravity",
-      "model": "gemini-4-neon",
+      "provider": "codex",
+      "model": "gpt-6.2-sol",
       "options": {
-        "thought_level": "high"
+        "reasoningEffort": "medium"
       },
-      "headroomPercent": 12,
+      "headroomPercent": 82,
       "routing": {
         "category": "feature_build",
         "mode": "single",
-        "score": 80.9,
-        "reason": "fallback"
+        "score": 91.1,
+        "reason": "primary"
       }
     },
     "fast_builder": {
-      "provider": "antigravity",
-      "model": "gemini-4-neon",
+      "provider": "codex",
+      "model": "gpt-6.2-sol",
       "options": {
-        "thought_level": "high"
+        "reasoningEffort": "medium"
       },
-      "headroomPercent": 12,
+      "headroomPercent": 82,
       "routing": {
         "category": "small_fix",
         "mode": "single",
-        "score": 72.1,
-        "reason": "fallback"
+        "score": 95.6,
+        "reason": "primary"
       }
     },
     "research": {
-      "provider": "antigravity",
-      "model": "gemini-4-neon",
+      "provider": "codex",
+      "model": "gpt-6.2-sol",
       "options": {
-        "thought_level": "high"
+        "reasoningEffort": "medium"
       },
-      "headroomPercent": 12,
+      "headroomPercent": 82,
       "routing": {
         "category": "data_research",
         "mode": "single",
-        "score": 79.2,
-        "reason": "fallback"
+        "score": 96.7,
+        "reason": "primary"
       }
     },
     "reviewer": {
-      "provider": "antigravity",
-      "model": "gemini-4-neon",
+      "provider": "codex",
+      "model": "gpt-6.2-sol",
       "options": {
-        "thought_level": "high"
+        "reasoningEffort": "medium"
       },
-      "headroomPercent": 12,
+      "headroomPercent": 82,
       "routing": {
         "category": "review_audit",
         "mode": "consensus",
-        "score": 86,
-        "reason": "fallback"
+        "score": 92.2,
+        "reason": "primary"
       }
     }
   },
@@ -737,49 +737,49 @@
     },
     "recommendedByCategory": {
       "planning": {
-        "provider": "antigravity",
-        "model": "gemini-4-neon",
-        "reason": "fallback"
+        "provider": "codex",
+        "model": "gpt-6.3-astra",
+        "reason": "primary"
       },
       "feature_build": {
-        "provider": "antigravity",
-        "model": "gemini-4-neon",
-        "reason": "fallback"
+        "provider": "codex",
+        "model": "gpt-6.2-sol",
+        "reason": "primary"
       },
       "small_fix": {
-        "provider": "antigravity",
-        "model": "gemini-4-neon",
-        "reason": "fallback"
+        "provider": "codex",
+        "model": "gpt-6.2-sol",
+        "reason": "primary"
       },
       "ui_frontend": {
-        "provider": "antigravity",
-        "model": "gemini-4-neon",
-        "reason": "fallback"
+        "provider": "codex",
+        "model": "gpt-6.3-astra",
+        "reason": "primary"
       },
       "data_research": {
-        "provider": "antigravity",
-        "model": "gemini-4-neon",
-        "reason": "fallback"
+        "provider": "codex",
+        "model": "gpt-6.2-sol",
+        "reason": "primary"
       },
       "review_audit": {
-        "provider": "antigravity",
-        "model": "gemini-4-neon",
-        "reason": "fallback"
+        "provider": "codex",
+        "model": "gpt-6.2-sol",
+        "reason": "primary"
       },
       "tests": {
-        "provider": "antigravity",
-        "model": "gemini-4-carbon",
-        "reason": "fallback"
+        "provider": "codex",
+        "model": "gpt-6.2-sol",
+        "reason": "primary"
       },
       "docs": {
-        "provider": "antigravity",
-        "model": "gemini-4-neon",
-        "reason": "fallback"
+        "provider": "codex",
+        "model": "gpt-6.2-sol",
+        "reason": "primary"
       },
       "risky_change": {
-        "provider": "antigravity",
-        "model": "gemini-4-carbon",
-        "reason": "fallback"
+        "provider": "codex",
+        "model": "gpt-6.3-astra",
+        "reason": "primary"
       }
     },
     "sources": [
@@ -2739,6 +2739,20 @@
     },
     "threads": [
       {
+        "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A876c59dd-66ea-4fbe-b9cd-f9c1a4d8cec9",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A876c59dd-66ea-4fbe-b9cd-f9c1a4d8cec9",
+        "projectTitle": "World",
+        "title": "W-032 mobile Old Kingdom selection regression",
+        "providerInstanceId": "claudeAgent",
+        "model": "claude-opus-5-5",
+        "status": "running",
+        "runCount": 1,
+        "branch": "t3/fix-globe-mobile-selection",
+        "worktreePath": "isolated",
+        "isSubagent": true,
+        "updatedAt": "2026-12-18T00:40:57.736Z"
+      },
+      {
         "threadId": "thread:project:3d54654f-60f3-4e91-aaea-c81da87b18b6:974f50f6-b8e7-4458-b1a0-3724ab26a280",
         "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:project:3d54654f-60f3-4e91-aaea-c81da87b18b6:974f50f6-b8e7-4458-b1a0-3724ab26a280",
         "projectTitle": "World",
@@ -2746,11 +2760,11 @@
         "providerInstanceId": "codex",
         "model": "gpt-6.3-astra",
         "status": "running",
-        "runCount": 78,
+        "runCount": 79,
         "branch": "t3/dispatch-approved-backlog-work",
         "worktreePath": "isolated",
         "isSubagent": false,
-        "updatedAt": "2026-12-18T00:38:58.412Z"
+        "updatedAt": "2026-12-18T00:40:49.551Z"
       },
       {
         "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Af3bcb565-1920-4d73-8851-19e2d6db6b9f",
@@ -2764,21 +2778,7 @@
         "branch": "t3/review-globe-e2e",
         "worktreePath": "isolated",
         "isSubagent": true,
-        "updatedAt": "2026-12-18T00:38:57.596Z"
-      },
-      {
-        "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A876c59dd-66ea-4fbe-b9cd-f9c1a4d8cec9",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A876c59dd-66ea-4fbe-b9cd-f9c1a4d8cec9",
-        "projectTitle": "World",
-        "title": "W-032 mobile Old Kingdom selection regression",
-        "providerInstanceId": "claudeAgent",
-        "model": "claude-opus-5-5",
-        "status": "running",
-        "runCount": 1,
-        "branch": "t3/fix-globe-mobile-selection",
-        "worktreePath": "isolated",
-        "isSubagent": true,
-        "updatedAt": "2026-12-18T00:38:52.221Z"
+        "updatedAt": "2026-12-18T00:40:47.289Z"
       },
       {
         "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A014a1ede-8ea1-4f95-8c54-8100758e7dbc",
@@ -2787,12 +2787,12 @@
         "title": "W-092 Sukkalmah Elam profile",
         "providerInstanceId": "codex",
         "model": "gpt-6.3-astra",
-        "status": "running",
+        "status": "completed",
         "runCount": 1,
-        "branch": "t3/sukkalmah-elam-profile",
+        "branch": "feat/w092-sukkalmah",
         "worktreePath": "isolated",
         "isSubagent": true,
-        "updatedAt": "2026-12-18T00:38:50.634Z"
+        "updatedAt": "2026-12-18T00:40:37.272Z"
       },
       {
         "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Afcc4ff0d-9ec2-44e2-bd43-3f0043afcaa9",
@@ -2806,7 +2806,7 @@
         "branch": "t3/globe-cycle-review",
         "worktreePath": "isolated",
         "isSubagent": true,
-        "updatedAt": "2026-12-18T00:38:14.390Z"
+        "updatedAt": "2026-12-18T00:39:51.430Z"
       },
       {
         "threadId": "mcp:launch:4cc3a24f2370f4ee46928fc723b3f44df455f0643c4c9f47b37b3bf9d98a03cb",
@@ -3243,7 +3243,7 @@
       },
       {
         "branch": "feat/w092-sukkalmah",
-        "head": "e94f299",
+        "head": "2174517",
         "path": "worktree #22"
       },
       {
@@ -3544,7 +3544,7 @@
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-18T00:38:28.638Z",
+      "fetchedAt": "2026-12-18T00:40:48.717Z",
       "commits": [
         {
           "shortSha": "00309ce",
