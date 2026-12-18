@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-18T01:31:33.051Z",
+  "generatedAt": "2026-12-18T01:35:33.040Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,33 +31,37 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-18T01:29:05.611Z",
+      "lastPublishedAt": "2026-12-18T01:31:34.727Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 81.6,
+    "cpuAvgPercent": 46.8,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 2401,
+    "availableMemoryMb": 3573,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-18T01:31:29.272Z",
+    "sampledAt": "2026-12-18T01:35:29.641Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
-    "guardOk": false,
-    "guardReasons": [
-      "CPU 81.6% (avg over 45s) is at or above 80%"
-    ]
+    "guardOk": true,
+    "guardReasons": []
   },
   "watchdog": {
     "startedAt": "2026-12-18T01:04:58.826Z",
-    "lastTickAt": "2026-12-18T01:31:31.293Z",
-    "ticks": 54,
+    "lastTickAt": "2026-12-18T01:35:31.373Z",
+    "ticks": 62,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-18T01:31:34.728Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-18T01:29:05.612Z",
         "level": "info",
@@ -141,12 +145,6 @@
         "level": "warn",
         "event": "Rate limit detected on Claude (Pro)",
         "detail": ""
-      },
-      {
-        "at": "2026-12-18T01:03:01.786Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
       }
     ]
   },
@@ -158,16 +156,16 @@
       "enabled": true,
       "status": "ready",
       "health": "rate_limited",
-      "maxUsedPercent": 99,
-      "headroomPercent": 1,
+      "maxUsedPercent": 100,
+      "headroomPercent": 0,
       "activeRunCount": 0,
       "windows": [
         {
           "id": "primary",
           "kind": "session",
           "label": "Session",
-          "usedPercent": 99,
-          "remainingPercent": 1,
+          "usedPercent": 100,
+          "remainingPercent": 0,
           "windowDurationMins": 300,
           "resetsAt": "2026-12-18T05:34:40.000Z"
         },
@@ -182,7 +180,7 @@
         }
       ],
       "nextResetAt": "2026-12-18T05:34:40.000Z",
-      "checkedAt": "2026-12-18T01:22:16.169Z",
+      "checkedAt": "2026-12-18T01:34:59.851Z",
       "allowedModels": [
         "gpt-6.3-astra",
         "gpt-6.2-sol",
@@ -202,7 +200,7 @@
       "health": "rate_limited",
       "maxUsedPercent": 99,
       "headroomPercent": 1,
-      "activeRunCount": 1,
+      "activeRunCount": 0,
       "windows": [
         {
           "id": "five_hour",
@@ -262,11 +260,11 @@
           "usedPercent": 0,
           "remainingPercent": 100,
           "windowDurationMins": 300,
-          "resetsAt": "2026-12-18T06:31:05Z"
+          "resetsAt": "2026-12-18T06:35:05Z"
         }
       ],
-      "nextResetAt": "2026-12-18T06:31:05Z",
-      "checkedAt": "2026-12-18T01:31:04.389Z",
+      "nextResetAt": "2026-12-18T06:35:05Z",
+      "checkedAt": "2026-12-18T01:35:03.218Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -2741,6 +2739,34 @@
     },
     "threads": [
       {
+        "threadId": "thread:project:3d54654f-60f3-4e91-aaea-c81da87b18b6:974f50f6-b8e7-4458-b1a0-3724ab26a280",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:project:3d54654f-60f3-4e91-aaea-c81da87b18b6:974f50f6-b8e7-4458-b1a0-3724ab26a280",
+        "projectTitle": "World",
+        "title": "World and Benvestment backlog dispatch",
+        "providerInstanceId": "codex",
+        "model": "gpt-6.3-astra",
+        "status": "failed",
+        "runCount": 90,
+        "branch": "t3/dispatch-approved-backlog-work",
+        "worktreePath": "isolated",
+        "isSubagent": false,
+        "updatedAt": "2026-12-18T01:34:59.881Z"
+      },
+      {
+        "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A5c985e52-04a0-47c2-8c8e-00a13caf1cf1",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A5c985e52-04a0-47c2-8c8e-00a13caf1cf1",
+        "projectTitle": "World",
+        "title": "Harappan citation, framing and playback test corrections",
+        "providerInstanceId": "claudeAgent",
+        "model": "claude-opus-5-5",
+        "status": "completed",
+        "runCount": 1,
+        "branch": "feat/w097-indus-qa1",
+        "worktreePath": "isolated",
+        "isSubagent": true,
+        "updatedAt": "2026-12-18T01:34:51.558Z"
+      },
+      {
         "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Af505719f-49dd-4646-a043-1512d30d7b57",
         "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Af505719f-49dd-4646-a043-1512d30d7b57",
         "projectTitle": "World",
@@ -2753,20 +2779,6 @@
         "worktreePath": "isolated",
         "isSubagent": true,
         "updatedAt": "2026-12-18T01:30:51.865Z"
-      },
-      {
-        "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A5c985e52-04a0-47c2-8c8e-00a13caf1cf1",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A5c985e52-04a0-47c2-8c8e-00a13caf1cf1",
-        "projectTitle": "World",
-        "title": "Harappan citation, framing and playback test corrections",
-        "providerInstanceId": "claudeAgent",
-        "model": "claude-opus-5-5",
-        "status": "running",
-        "runCount": 1,
-        "branch": "t3/indus-playback-qa-fixes",
-        "worktreePath": "isolated",
-        "isSubagent": true,
-        "updatedAt": "2026-12-18T01:29:18.787Z"
       },
       {
         "threadId": "mcp:e0098608-56f7-413a-925c-c31c2d7a9384",
@@ -2837,20 +2849,6 @@
         "worktreePath": "isolated",
         "isSubagent": true,
         "updatedAt": "2026-12-18T01:22:56.018Z"
-      },
-      {
-        "threadId": "thread:project:3d54654f-60f3-4e91-aaea-c81da87b18b6:974f50f6-b8e7-4458-b1a0-3724ab26a280",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:project:3d54654f-60f3-4e91-aaea-c81da87b18b6:974f50f6-b8e7-4458-b1a0-3724ab26a280",
-        "projectTitle": "World",
-        "title": "World and Benvestment backlog dispatch",
-        "providerInstanceId": "codex",
-        "model": "gpt-6.3-astra",
-        "status": "completed",
-        "runCount": 89,
-        "branch": "t3/dispatch-approved-backlog-work",
-        "worktreePath": "isolated",
-        "isSubagent": false,
-        "updatedAt": "2026-12-18T01:22:17.099Z"
       },
       {
         "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A87dd92f5-78ed-4ed7-8e47-996fb927678e",
@@ -3029,8 +3027,8 @@
           "instanceId": "codex",
           "model": "gpt-6.3-astra"
         },
-        "nextRunAt": "2026-12-18T01:34:34.105Z",
-        "lastRunStatus": "succeeded"
+        "nextRunAt": "2026-12-18T02:04:37.130Z",
+        "lastRunStatus": "failed"
       },
       {
         "title": "World — daily agent orchestration research",
@@ -3290,7 +3288,7 @@
       },
       {
         "branch": "feat/w097-indus-qa1",
-        "head": "c3935eb",
+        "head": "def385b",
         "path": "worktree #31"
       },
       {
@@ -3621,7 +3619,7 @@
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-18T01:29:04.678Z",
+      "fetchedAt": "2026-12-18T01:33:33.470Z",
       "commits": [
         {
           "shortSha": "00309ce",
