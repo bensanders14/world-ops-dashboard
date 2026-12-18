@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-18T16:07:13.212Z",
+  "generatedAt": "2026-12-18T16:09:12.954Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-18T16:05:14.724Z",
+      "lastPublishedAt": "2026-12-18T16:07:15.010Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 18.8,
+    "cpuAvgPercent": 20.4,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 2485,
+    "availableMemoryMb": 3580,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-18T16:07:10.842Z",
+    "sampledAt": "2026-12-18T16:09:10.960Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-18T16:01:09.388Z",
-    "lastTickAt": "2026-12-18T16:07:11.404Z",
-    "ticks": 13,
+    "lastTickAt": "2026-12-18T16:09:11.410Z",
+    "ticks": 17,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-18T16:07:15.010Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-18T16:05:14.725Z",
         "level": "info",
@@ -139,12 +145,6 @@
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
-      },
-      {
-        "at": "2026-12-18T14:21:35.760Z",
-        "level": "warn",
-        "event": "Rate limit detected on Codex (ChatGPT Plus)",
-        "detail": ""
       }
     ]
   },
@@ -158,14 +158,14 @@
       "health": "ready",
       "maxUsedPercent": 57,
       "headroomPercent": 43,
-      "activeRunCount": 3,
+      "activeRunCount": 1,
       "windows": [
         {
           "id": "primary",
           "kind": "session",
           "label": "Session",
-          "usedPercent": 20,
-          "remainingPercent": 80,
+          "usedPercent": 25,
+          "remainingPercent": 75,
           "windowDurationMins": 300,
           "resetsAt": "2026-12-18T20:59:30.000Z"
         },
@@ -180,7 +180,7 @@
         }
       ],
       "nextResetAt": "2026-12-18T20:59:30.000Z",
-      "checkedAt": "2026-12-18T16:07:06.101Z",
+      "checkedAt": "2026-12-18T16:08:52.379Z",
       "allowedModels": [
         "gpt-6.3-astra",
         "gpt-6.2-sol",
@@ -260,11 +260,11 @@
           "usedPercent": 0,
           "remainingPercent": 100,
           "windowDurationMins": 300,
-          "resetsAt": "2026-12-18T21:06:14Z"
+          "resetsAt": "2026-12-18T21:08:14Z"
         }
       ],
-      "nextResetAt": "2026-12-18T21:06:14Z",
-      "checkedAt": "2026-12-18T16:06:13.148Z",
+      "nextResetAt": "2026-12-18T21:08:14Z",
+      "checkedAt": "2026-12-18T16:08:13.138Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -327,73 +327,73 @@
   ],
   "recommendedTargets": {
     "lead": {
-      "provider": "antigravity",
-      "model": "gemini-4-neon",
+      "provider": "codex",
+      "model": "gpt-6.3-astra",
       "options": {
-        "thought_level": "high"
+        "reasoningEffort": "medium"
       },
-      "headroomPercent": 12,
+      "headroomPercent": 43,
       "routing": {
         "category": "planning",
         "mode": "consensus",
-        "score": 90.6,
-        "reason": "fallback"
+        "score": 91.4,
+        "reason": "primary"
       }
     },
     "builder": {
-      "provider": "antigravity",
-      "model": "gemini-4-neon",
+      "provider": "codex",
+      "model": "gpt-6.2-sol",
       "options": {
-        "thought_level": "high"
+        "reasoningEffort": "medium"
       },
-      "headroomPercent": 12,
+      "headroomPercent": 43,
       "routing": {
         "category": "feature_build",
         "mode": "single",
-        "score": 80.9,
-        "reason": "fallback"
+        "score": 91.1,
+        "reason": "primary"
       }
     },
     "fast_builder": {
-      "provider": "antigravity",
-      "model": "gemini-4-neon",
+      "provider": "codex",
+      "model": "gpt-6.2-sol",
       "options": {
-        "thought_level": "high"
+        "reasoningEffort": "medium"
       },
-      "headroomPercent": 12,
+      "headroomPercent": 43,
       "routing": {
         "category": "small_fix",
         "mode": "single",
-        "score": 72.1,
-        "reason": "fallback"
+        "score": 95.6,
+        "reason": "primary"
       }
     },
     "research": {
-      "provider": "antigravity",
-      "model": "gemini-4-neon",
+      "provider": "codex",
+      "model": "gpt-6.2-sol",
       "options": {
-        "thought_level": "high"
+        "reasoningEffort": "medium"
       },
-      "headroomPercent": 12,
+      "headroomPercent": 43,
       "routing": {
         "category": "data_research",
         "mode": "single",
-        "score": 79.2,
-        "reason": "fallback"
+        "score": 96.7,
+        "reason": "primary"
       }
     },
     "reviewer": {
-      "provider": "antigravity",
-      "model": "gemini-4-neon",
+      "provider": "codex",
+      "model": "gpt-6.2-sol",
       "options": {
-        "thought_level": "high"
+        "reasoningEffort": "medium"
       },
-      "headroomPercent": 12,
+      "headroomPercent": 43,
       "routing": {
         "category": "review_audit",
         "mode": "consensus",
-        "score": 86,
-        "reason": "fallback"
+        "score": 92.2,
+        "reason": "primary"
       }
     }
   },
@@ -737,49 +737,49 @@
     },
     "recommendedByCategory": {
       "planning": {
-        "provider": "antigravity",
-        "model": "gemini-4-neon",
-        "reason": "fallback"
+        "provider": "codex",
+        "model": "gpt-6.3-astra",
+        "reason": "primary"
       },
       "feature_build": {
-        "provider": "antigravity",
-        "model": "gemini-4-neon",
-        "reason": "fallback"
+        "provider": "codex",
+        "model": "gpt-6.2-sol",
+        "reason": "primary"
       },
       "small_fix": {
-        "provider": "antigravity",
-        "model": "gemini-4-neon",
-        "reason": "fallback"
+        "provider": "codex",
+        "model": "gpt-6.2-sol",
+        "reason": "primary"
       },
       "ui_frontend": {
-        "provider": "antigravity",
-        "model": "gemini-4-neon",
-        "reason": "fallback"
+        "provider": "codex",
+        "model": "gpt-6.3-astra",
+        "reason": "primary"
       },
       "data_research": {
-        "provider": "antigravity",
-        "model": "gemini-4-neon",
-        "reason": "fallback"
+        "provider": "codex",
+        "model": "gpt-6.2-sol",
+        "reason": "primary"
       },
       "review_audit": {
-        "provider": "antigravity",
-        "model": "gemini-4-neon",
-        "reason": "fallback"
+        "provider": "codex",
+        "model": "gpt-6.2-sol",
+        "reason": "primary"
       },
       "tests": {
-        "provider": "antigravity",
-        "model": "gemini-4-carbon",
-        "reason": "fallback"
+        "provider": "codex",
+        "model": "gpt-6.2-sol",
+        "reason": "primary"
       },
       "docs": {
-        "provider": "antigravity",
-        "model": "gemini-4-neon",
-        "reason": "fallback"
+        "provider": "codex",
+        "model": "gpt-6.2-sol",
+        "reason": "primary"
       },
       "risky_change": {
-        "provider": "antigravity",
-        "model": "gemini-4-carbon",
-        "reason": "fallback"
+        "provider": "codex",
+        "model": "gpt-6.3-astra",
+        "reason": "primary"
       }
     },
     "sources": [
@@ -962,7 +962,7 @@
     }
   },
   "backlog": {
-    "updatedAt": "2026-12-18T16:01:33.095699+00:00",
+    "updatedAt": "2026-12-18T16:08:01.707520+00:00",
     "items": [
       {
         "id": "W-001",
@@ -2745,7 +2745,7 @@
         ],
         "dependsOn": [],
         "links": [],
-        "notes": "Dec 18 backlog refill. Verify gap before implementing. 2026-12-18T16:01:33.095699+00:00 W-099 Astra feat/w099-mitanni from 33b731d. Await citations, map/playback, npm test/build. node:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Aa40ca736-72e5-41ed-8ce6-ac1aeaa09232",
+        "notes": "Dec 18 backlog refill. Verify gap before implementing. 2026-12-18T16:01:33.095699+00:00 W-099 Astra feat/w099-mitanni from 33b731d. Await citations, map/playback, npm test/build. node:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Aa40ca736-72e5-41ed-8ce6-ac1aeaa09232 2026-12-18T16:08:01.707520+00:00 Astra feat/w099-mitanni 062374e on 33b731d. Red/green, 241 tests, Pages build and 3 smoke passes on dedicated port. Await independent QA. Royal chronology, successor and imagery gaps remain.",
         "doneAt": null
       },
       {
@@ -2753,10 +2753,10 @@
         "title": "Research and map Ugarit",
         "area": "data",
         "milestone": "data",
-        "status": "ready",
+        "status": "in_progress",
         "priority": 3,
         "size": "M",
-        "owner": "unassigned",
+        "owner": "codex",
         "goal": "Research and map Ugarit",
         "acceptance": [
           "Map Ras Shamra and link sourced trade and diplomatic records without inventing destruction dates.",
@@ -2764,7 +2764,7 @@
         ],
         "dependsOn": [],
         "links": [],
-        "notes": "Dec 18 backlog refill. Verify gap before implementing.",
+        "notes": "Dec 18 backlog refill. Verify gap before implementing. 2026-12-18T16:08:01.707520+00:00 Astra feat/w100-ugarit on 062374e. Await sourced profile, map and playback tests/build. node:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A9ed18076-ba02-465a-ac66-63ea6a7662ae",
         "doneAt": null
       },
       {
@@ -2943,7 +2943,7 @@
         "title": "Check shared events across Bronze Age profiles",
         "area": "milestone",
         "milestone": "M3",
-        "status": "next",
+        "status": "ready",
         "priority": 3,
         "size": "M",
         "owner": "unassigned",
@@ -2956,7 +2956,7 @@
           "W-099"
         ],
         "links": [],
-        "notes": "Dec 18 backlog refill. Verify gap before implementing.",
+        "notes": "Dec 18 backlog refill. Verify gap before implementing. 2026-12-18T16:08:01.707520+00:00 Mitanni available in tested 062374e.",
         "doneAt": null
       }
     ]
@@ -2969,34 +2969,6 @@
     },
     "threads": [
       {
-        "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A9ed18076-ba02-465a-ac66-63ea6a7662ae",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A9ed18076-ba02-465a-ac66-63ea6a7662ae",
-        "projectTitle": "World",
-        "title": "W-100 Ugarit and Ras Shamra",
-        "providerInstanceId": "codex",
-        "model": "gpt-6.3-astra",
-        "status": "running",
-        "runCount": 1,
-        "branch": "t3/ugarit-research-mapping",
-        "worktreePath": "isolated",
-        "isSubagent": true,
-        "updatedAt": "2026-12-18T16:07:09.094Z"
-      },
-      {
-        "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A014df438-8b4b-4cda-999c-0010bdb16002",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A014df438-8b4b-4cda-999c-0010bdb16002",
-        "projectTitle": "World",
-        "title": "I-011 Recover from failed portfolio saves",
-        "providerInstanceId": "codex",
-        "model": "gpt-6.3-astra",
-        "status": "running",
-        "runCount": 1,
-        "branch": "t3/bucket-storage-recovery",
-        "worktreePath": "isolated",
-        "isSubagent": true,
-        "updatedAt": "2026-12-18T16:07:06.617Z"
-      },
-      {
         "threadId": "thread:project:3d54654f-60f3-4e91-aaea-c81da87b18b6:974f50f6-b8e7-4458-b1a0-3724ab26a280",
         "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:project:3d54654f-60f3-4e91-aaea-c81da87b18b6:974f50f6-b8e7-4458-b1a0-3724ab26a280",
         "projectTitle": "World",
@@ -3008,7 +2980,35 @@
         "branch": "t3/dispatch-approved-backlog-work",
         "worktreePath": "isolated",
         "isSubagent": false,
-        "updatedAt": "2026-12-18T16:07:04.222Z"
+        "updatedAt": "2026-12-18T16:09:10.332Z"
+      },
+      {
+        "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A9ed18076-ba02-465a-ac66-63ea6a7662ae",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A9ed18076-ba02-465a-ac66-63ea6a7662ae",
+        "projectTitle": "World",
+        "title": "W-100 Ugarit and Ras Shamra",
+        "providerInstanceId": "codex",
+        "model": "gpt-6.3-astra",
+        "status": "completed",
+        "runCount": 1,
+        "branch": "feat/w100-ugarit",
+        "worktreePath": "isolated",
+        "isSubagent": true,
+        "updatedAt": "2026-12-18T16:08:51.905Z"
+      },
+      {
+        "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A014df438-8b4b-4cda-999c-0010bdb16002",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A014df438-8b4b-4cda-999c-0010bdb16002",
+        "projectTitle": "World",
+        "title": "I-011 Recover from failed portfolio saves",
+        "providerInstanceId": "codex",
+        "model": "gpt-6.3-astra",
+        "status": "completed",
+        "runCount": 1,
+        "branch": "t3/bucket-storage-recovery",
+        "worktreePath": "isolated",
+        "isSubagent": true,
+        "updatedAt": "2026-12-18T16:07:32.344Z"
       },
       {
         "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A2e860887-527d-48e9-b96c-d880e62b641c",
@@ -3623,7 +3623,7 @@
       },
       {
         "branch": "feat/w100-ugarit",
-        "head": "062374e",
+        "head": "b01ae1f",
         "path": "worktree #52"
       },
       {
@@ -3979,7 +3979,7 @@
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-18T16:05:13.589Z",
+      "fetchedAt": "2026-12-18T16:07:17.595Z",
       "commits": [
         {
           "shortSha": "00309ce",
