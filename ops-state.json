@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-18T01:09:02.327Z",
+  "generatedAt": "2026-12-18T01:11:02.353Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-18T01:07:03.323Z",
+      "lastPublishedAt": "2026-12-18T01:09:04.176Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 10.1,
+    "cpuAvgPercent": 38.1,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 5531,
+    "availableMemoryMb": 4392,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-18T01:09:00.183Z",
+    "sampledAt": "2026-12-18T01:11:00.377Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-18T01:04:58.826Z",
-    "lastTickAt": "2026-12-18T01:09:00.905Z",
-    "ticks": 9,
+    "lastTickAt": "2026-12-18T01:11:00.927Z",
+    "ticks": 13,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-18T01:09:04.178Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-18T01:07:03.324Z",
         "level": "info",
@@ -139,12 +145,6 @@
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
-      },
-      {
-        "at": "2026-12-18T00:41:00.612Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
       }
     ]
   },
@@ -156,16 +156,16 @@
       "enabled": true,
       "status": "ready",
       "health": "warning",
-      "maxUsedPercent": 90,
-      "headroomPercent": 10,
+      "maxUsedPercent": 93,
+      "headroomPercent": 7,
       "activeRunCount": 1,
       "windows": [
         {
           "id": "primary",
           "kind": "session",
           "label": "Session",
-          "usedPercent": 90,
-          "remainingPercent": 10,
+          "usedPercent": 93,
+          "remainingPercent": 7,
           "windowDurationMins": 300,
           "resetsAt": "2026-12-18T05:34:40.000Z"
         },
@@ -180,7 +180,7 @@
         }
       ],
       "nextResetAt": "2026-12-18T05:34:40.000Z",
-      "checkedAt": "2026-12-18T01:08:40.018Z",
+      "checkedAt": "2026-12-18T01:10:56.303Z",
       "allowedModels": [
         "gpt-6.3-astra",
         "gpt-6.2-sol",
@@ -260,11 +260,11 @@
           "usedPercent": 0,
           "remainingPercent": 100,
           "windowDurationMins": 300,
-          "resetsAt": "2026-12-18T06:08:04Z"
+          "resetsAt": "2026-12-18T06:10:04Z"
         }
       ],
-      "nextResetAt": "2026-12-18T06:08:04Z",
-      "checkedAt": "2026-12-18T01:08:02.553Z",
+      "nextResetAt": "2026-12-18T06:10:04Z",
+      "checkedAt": "2026-12-18T01:10:02.719Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -360,7 +360,7 @@
       "options": {
         "reasoningEffort": "medium"
       },
-      "headroomPercent": 10,
+      "headroomPercent": 7,
       "routing": {
         "category": "small_fix",
         "mode": "single",
@@ -374,7 +374,7 @@
       "options": {
         "reasoningEffort": "medium"
       },
-      "headroomPercent": 10,
+      "headroomPercent": 7,
       "routing": {
         "category": "data_research",
         "mode": "single",
@@ -2739,20 +2739,6 @@
     },
     "threads": [
       {
-        "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Adb1eaaa7-bf2f-45ca-875b-906f2f40b268",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Adb1eaaa7-bf2f-45ca-875b-906f2f40b268",
-        "projectTitle": "World",
-        "title": "Harappan profile independent source and browser review",
-        "providerInstanceId": "claudeAgent",
-        "model": "claude-opus-5-5",
-        "status": "running",
-        "runCount": 1,
-        "branch": "t3/w097-independent-review",
-        "worktreePath": "isolated",
-        "isSubagent": true,
-        "updatedAt": "2026-12-18T01:09:01.171Z"
-      },
-      {
         "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A87dd92f5-78ed-4ed7-8e47-996fb927678e",
         "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A87dd92f5-78ed-4ed7-8e47-996fb927678e",
         "projectTitle": "World",
@@ -2764,7 +2750,49 @@
         "branch": "t3/resolve-hatti-qa-findings",
         "worktreePath": "isolated",
         "isSubagent": true,
-        "updatedAt": "2026-12-18T01:08:56.940Z"
+        "updatedAt": "2026-12-18T01:10:56.304Z"
+      },
+      {
+        "threadId": "thread:subagent:66f29c212a9ef039",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:subagent:66f29c212a9ef039",
+        "projectTitle": "World",
+        "title": "Verify Rakhigarhi and Lothal sources",
+        "providerInstanceId": "claudeAgent",
+        "model": "claude-haiku-5-5",
+        "status": "idle",
+        "runCount": 0,
+        "branch": "t3/w097-independent-review",
+        "worktreePath": "isolated",
+        "isSubagent": true,
+        "updatedAt": "2026-12-18T01:10:54.859Z"
+      },
+      {
+        "threadId": "thread:subagent:cab1da02ee8a499f",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:subagent:cab1da02ee8a499f",
+        "projectTitle": "World",
+        "title": "Verify Kenoyer and Met sources",
+        "providerInstanceId": "claudeAgent",
+        "model": "claude-haiku-5-5",
+        "status": "idle",
+        "runCount": 0,
+        "branch": "t3/w097-independent-review",
+        "worktreePath": "isolated",
+        "isSubagent": true,
+        "updatedAt": "2026-12-18T01:10:54.859Z"
+      },
+      {
+        "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Adb1eaaa7-bf2f-45ca-875b-906f2f40b268",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Adb1eaaa7-bf2f-45ca-875b-906f2f40b268",
+        "projectTitle": "World",
+        "title": "Harappan profile independent source and browser review",
+        "providerInstanceId": "claudeAgent",
+        "model": "claude-opus-5-5",
+        "status": "running",
+        "runCount": 1,
+        "branch": "t3/w097-independent-review",
+        "worktreePath": "isolated",
+        "isSubagent": true,
+        "updatedAt": "2026-12-18T01:10:27.065Z"
       },
       {
         "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A06410fb5-89a1-4195-9744-d3763bafd2c9",
@@ -2793,34 +2821,6 @@
         "worktreePath": "isolated",
         "isSubagent": false,
         "updatedAt": "2026-12-18T01:08:27.659Z"
-      },
-      {
-        "threadId": "thread:subagent:cab1da02ee8a499f",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:subagent:cab1da02ee8a499f",
-        "projectTitle": "World",
-        "title": "Verify Kenoyer and Met sources",
-        "providerInstanceId": "claudeAgent",
-        "model": "claude-haiku-5-5",
-        "status": "idle",
-        "runCount": 0,
-        "branch": "t3/w097-independent-review",
-        "worktreePath": "isolated",
-        "isSubagent": true,
-        "updatedAt": "2026-12-18T01:08:16.283Z"
-      },
-      {
-        "threadId": "thread:subagent:66f29c212a9ef039",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:subagent:66f29c212a9ef039",
-        "projectTitle": "World",
-        "title": "Verify Rakhigarhi and Lothal sources",
-        "providerInstanceId": "claudeAgent",
-        "model": "claude-haiku-5-5",
-        "status": "idle",
-        "runCount": 0,
-        "branch": "t3/w097-independent-review",
-        "worktreePath": "isolated",
-        "isSubagent": true,
-        "updatedAt": "2026-12-18T01:08:10.718Z"
       },
       {
         "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Acfc31a04-302f-42b7-8f19-ebea2e27e26e",
@@ -3609,7 +3609,7 @@
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-18T01:08:04.570Z",
+      "fetchedAt": "2026-12-18T01:09:03.093Z",
       "commits": [
         {
           "shortSha": "00309ce",
