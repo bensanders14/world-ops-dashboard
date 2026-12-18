@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-18T01:13:01.604Z",
+  "generatedAt": "2026-12-18T01:15:02.401Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-18T01:11:04.031Z",
+      "lastPublishedAt": "2026-12-18T01:13:03.353Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 27.3,
+    "cpuAvgPercent": 15.2,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 4658,
+    "availableMemoryMb": 4614,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-18T01:13:00.532Z",
+    "sampledAt": "2026-12-18T01:15:00.725Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-18T01:04:58.826Z",
-    "lastTickAt": "2026-12-18T01:13:00.967Z",
-    "ticks": 17,
+    "lastTickAt": "2026-12-18T01:15:01.014Z",
+    "ticks": 21,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-18T01:13:03.354Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-18T01:11:04.032Z",
         "level": "info",
@@ -136,12 +142,6 @@
       },
       {
         "at": "2026-12-18T00:47:32.248Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
-      },
-      {
-        "at": "2026-12-18T00:45:31.522Z",
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
@@ -260,11 +260,11 @@
           "usedPercent": 0,
           "remainingPercent": 100,
           "windowDurationMins": 300,
-          "resetsAt": "2026-12-18T06:12:04Z"
+          "resetsAt": "2026-12-18T06:14:04Z"
         }
       ],
-      "nextResetAt": "2026-12-18T06:12:04Z",
-      "checkedAt": "2026-12-18T01:12:02.336Z",
+      "nextResetAt": "2026-12-18T06:14:04Z",
+      "checkedAt": "2026-12-18T01:14:02.728Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -2739,6 +2739,20 @@
     },
     "threads": [
       {
+        "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Adb1eaaa7-bf2f-45ca-875b-906f2f40b268",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Adb1eaaa7-bf2f-45ca-875b-906f2f40b268",
+        "projectTitle": "World",
+        "title": "Harappan profile independent source and browser review",
+        "providerInstanceId": "claudeAgent",
+        "model": "claude-opus-5-5",
+        "status": "running",
+        "runCount": 1,
+        "branch": "t3/w097-independent-review",
+        "worktreePath": "isolated",
+        "isSubagent": true,
+        "updatedAt": "2026-12-18T01:13:41.546Z"
+      },
+      {
         "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A87dd92f5-78ed-4ed7-8e47-996fb927678e",
         "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A87dd92f5-78ed-4ed7-8e47-996fb927678e",
         "projectTitle": "World",
@@ -2793,20 +2807,6 @@
         "worktreePath": "isolated",
         "isSubagent": true,
         "updatedAt": "2026-12-18T01:10:54.859Z"
-      },
-      {
-        "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Adb1eaaa7-bf2f-45ca-875b-906f2f40b268",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Adb1eaaa7-bf2f-45ca-875b-906f2f40b268",
-        "projectTitle": "World",
-        "title": "Harappan profile independent source and browser review",
-        "providerInstanceId": "claudeAgent",
-        "model": "claude-opus-5-5",
-        "status": "running",
-        "runCount": 1,
-        "branch": "t3/w097-independent-review",
-        "worktreePath": "isolated",
-        "isSubagent": true,
-        "updatedAt": "2026-12-18T01:10:27.065Z"
       },
       {
         "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A06410fb5-89a1-4195-9744-d3763bafd2c9",
