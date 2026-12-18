@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-18T14:21:07.090Z",
+  "generatedAt": "2026-12-18T14:23:07.268Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-18T14:19:09.028Z",
+      "lastPublishedAt": "2026-12-18T14:21:08.875Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 19.3,
+    "cpuAvgPercent": 7.5,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 4276,
+    "availableMemoryMb": 4514,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-18T14:21:04.717Z",
+    "sampledAt": "2026-12-18T14:23:04.892Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,24 @@
   },
   "watchdog": {
     "startedAt": "2026-12-18T14:01:03.642Z",
-    "lastTickAt": "2026-12-18T14:21:05.748Z",
-    "ticks": 41,
+    "lastTickAt": "2026-12-18T14:23:05.776Z",
+    "ticks": 45,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-18T14:21:35.760Z",
+        "level": "warn",
+        "event": "Rate limit detected on Codex (ChatGPT Plus)",
+        "detail": ""
+      },
+      {
+        "at": "2026-12-18T14:21:08.876Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-18T14:19:09.029Z",
         "level": "info",
@@ -133,18 +145,6 @@
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
-      },
-      {
-        "at": "2026-12-18T13:57:07.231Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
-      },
-      {
-        "at": "2026-12-18T13:37:06.219Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
       }
     ]
   },
@@ -155,17 +155,17 @@
       "planLabel": "ChatGPT Plus Monthly",
       "enabled": true,
       "status": "ready",
-      "health": "warning",
-      "maxUsedPercent": 95,
-      "headroomPercent": 5,
-      "activeRunCount": 1,
+      "health": "rate_limited",
+      "maxUsedPercent": 98,
+      "headroomPercent": 2,
+      "activeRunCount": 0,
       "windows": [
         {
           "id": "primary",
           "kind": "session",
           "label": "Session",
-          "usedPercent": 95,
-          "remainingPercent": 5,
+          "usedPercent": 98,
+          "remainingPercent": 2,
           "windowDurationMins": 300,
           "resetsAt": "2026-12-18T15:35:38.000Z"
         },
@@ -180,7 +180,7 @@
         }
       ],
       "nextResetAt": "2026-12-18T15:35:38.000Z",
-      "checkedAt": "2026-12-18T14:20:35.280Z",
+      "checkedAt": "2026-12-18T14:22:05.169Z",
       "allowedModels": [
         "gpt-6.3-astra",
         "gpt-6.2-sol",
@@ -260,11 +260,11 @@
           "usedPercent": 0,
           "remainingPercent": 100,
           "windowDurationMins": 300,
-          "resetsAt": "2026-12-18T19:20:08Z"
+          "resetsAt": "2026-12-18T19:22:08Z"
         }
       ],
-      "nextResetAt": "2026-12-18T19:20:08Z",
-      "checkedAt": "2026-12-18T14:20:07.629Z",
+      "nextResetAt": "2026-12-18T19:22:08Z",
+      "checkedAt": "2026-12-18T14:22:07.511Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -337,7 +337,7 @@
         "category": "planning",
         "mode": "consensus",
         "score": 90.6,
-        "reason": "spread: leader busy, idle model within 12 pts"
+        "reason": "fallback"
       }
     },
     "builder": {
@@ -351,35 +351,35 @@
         "category": "feature_build",
         "mode": "single",
         "score": 80.9,
-        "reason": "spread: leader busy, idle model within 12 pts"
+        "reason": "fallback"
       }
     },
     "fast_builder": {
-      "provider": "codex",
-      "model": "gpt-6.2-sol",
+      "provider": "antigravity",
+      "model": "gemini-4-neon",
       "options": {
-        "reasoningEffort": "medium"
+        "thought_level": "high"
       },
-      "headroomPercent": 5,
+      "headroomPercent": 12,
       "routing": {
         "category": "small_fix",
         "mode": "single",
-        "score": 95.6,
-        "reason": "primary"
+        "score": 72.1,
+        "reason": "fallback"
       }
     },
     "research": {
-      "provider": "codex",
-      "model": "gpt-6.2-sol",
+      "provider": "antigravity",
+      "model": "gemini-4-neon",
       "options": {
-        "reasoningEffort": "medium"
+        "thought_level": "high"
       },
-      "headroomPercent": 5,
+      "headroomPercent": 12,
       "routing": {
         "category": "data_research",
         "mode": "single",
-        "score": 96.7,
-        "reason": "primary"
+        "score": 79.2,
+        "reason": "fallback"
       }
     },
     "reviewer": {
@@ -393,7 +393,7 @@
         "category": "review_audit",
         "mode": "consensus",
         "score": 86,
-        "reason": "spread: leader busy, idle model within 12 pts"
+        "reason": "fallback"
       }
     }
   },
@@ -739,47 +739,47 @@
       "planning": {
         "provider": "antigravity",
         "model": "gemini-4-neon",
-        "reason": "spread: leader busy, idle model within 12 pts"
+        "reason": "fallback"
       },
       "feature_build": {
         "provider": "antigravity",
         "model": "gemini-4-neon",
-        "reason": "spread: leader busy, idle model within 12 pts"
+        "reason": "fallback"
       },
       "small_fix": {
-        "provider": "codex",
-        "model": "gpt-6.2-sol",
-        "reason": "primary"
+        "provider": "antigravity",
+        "model": "gemini-4-neon",
+        "reason": "fallback"
       },
       "ui_frontend": {
-        "provider": "codex",
-        "model": "gpt-6.3-astra",
-        "reason": "primary"
+        "provider": "antigravity",
+        "model": "gemini-4-neon",
+        "reason": "fallback"
       },
       "data_research": {
-        "provider": "codex",
-        "model": "gpt-6.2-sol",
-        "reason": "primary"
+        "provider": "antigravity",
+        "model": "gemini-4-neon",
+        "reason": "fallback"
       },
       "review_audit": {
         "provider": "antigravity",
         "model": "gemini-4-neon",
-        "reason": "spread: leader busy, idle model within 12 pts"
+        "reason": "fallback"
       },
       "tests": {
-        "provider": "codex",
-        "model": "gpt-6.2-sol",
-        "reason": "primary"
+        "provider": "antigravity",
+        "model": "gemini-4-carbon",
+        "reason": "fallback"
       },
       "docs": {
-        "provider": "codex",
-        "model": "gpt-6.2-sol",
-        "reason": "primary"
+        "provider": "antigravity",
+        "model": "gemini-4-neon",
+        "reason": "fallback"
       },
       "risky_change": {
         "provider": "antigravity",
         "model": "gemini-4-carbon",
-        "reason": "spread: leader busy, idle model within 12 pts"
+        "reason": "fallback"
       }
     },
     "sources": [
@@ -962,7 +962,7 @@
     }
   },
   "backlog": {
-    "updatedAt": "2026-12-18T14:18:33.959640+00:00",
+    "updatedAt": "2026-12-18T14:21:47.919002+00:00",
     "items": [
       {
         "id": "W-001",
@@ -2935,7 +2935,7 @@
         ],
         "dependsOn": [],
         "links": [],
-        "notes": "Dec 18 backlog refill. Verify gap before implementing. 2026-12-18T14:18:33.959640+00:00 Astra feat/w109-links from dfb8c21. Await citation checks, tests/build. node:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A46119518-3dcb-4c98-936c-f95e1215ddce",
+        "notes": "Dec 18 backlog refill. Verify gap before implementing. 2026-12-18T14:18:33.959640+00:00 Astra feat/w109-links from dfb8c21. Await citation checks, tests/build. node:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A46119518-3dcb-4c98-936c-f95e1215ddce 2026-12-18T14:21:47.919002+00:00 Astra feat/w109-links 33b731d on dfb8c21. Audit 400 destinations: 293 apparent OK, 77 inconclusive, 28 rate-limited, 2 dead. Two Farber references repaired. Brunei S105/1959 still returns 404, no equivalent verified. Evidence in t3-a8d87b46-90c4353f8f4a3733/tmp/w109/audit.tsv. Regression red/green, 240 tests, Pages build (chunk warning), 4 lead keyboard smoke passes. Preview f2cd9d3 pushed. Await independent QA and outstanding source follow-up.",
         "doneAt": null
       },
       {
@@ -2969,18 +2969,32 @@
     },
     "threads": [
       {
+        "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A46119518-3dcb-4c98-936c-f95e1215ddce",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A46119518-3dcb-4c98-936c-f95e1215ddce",
+        "projectTitle": "World",
+        "title": "W-109 historical citation link checks",
+        "providerInstanceId": "codex",
+        "model": "gpt-6.3-astra",
+        "status": "completed",
+        "runCount": 1,
+        "branch": "feat/w109-links",
+        "worktreePath": "isolated",
+        "isSubagent": true,
+        "updatedAt": "2026-12-18T14:22:42.785Z"
+      },
+      {
         "threadId": "thread:project:3d54654f-60f3-4e91-aaea-c81da87b18b6:974f50f6-b8e7-4458-b1a0-3724ab26a280",
         "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:project:3d54654f-60f3-4e91-aaea-c81da87b18b6:974f50f6-b8e7-4458-b1a0-3724ab26a280",
         "projectTitle": "World",
         "title": "World and Benvestment backlog dispatch",
         "providerInstanceId": "codex",
         "model": "gpt-6.3-astra",
-        "status": "running",
+        "status": "completed",
         "runCount": 128,
         "branch": "t3/dispatch-approved-backlog-work",
         "worktreePath": "isolated",
         "isSubagent": false,
-        "updatedAt": "2026-12-18T14:21:04.318Z"
+        "updatedAt": "2026-12-18T14:22:13.785Z"
       },
       {
         "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A3e27aede-0ab7-4311-8e86-80a5e181f240",
@@ -2995,20 +3009,6 @@
         "worktreePath": "isolated",
         "isSubagent": true,
         "updatedAt": "2026-12-18T14:20:42.722Z"
-      },
-      {
-        "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A46119518-3dcb-4c98-936c-f95e1215ddce",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A46119518-3dcb-4c98-936c-f95e1215ddce",
-        "projectTitle": "World",
-        "title": "W-109 historical citation link checks",
-        "providerInstanceId": "codex",
-        "model": "gpt-6.3-astra",
-        "status": "completed",
-        "runCount": 1,
-        "branch": "feat/w109-links",
-        "worktreePath": "isolated",
-        "isSubagent": true,
-        "updatedAt": "2026-12-18T14:19:20.083Z"
       },
       {
         "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Af85601e7-896f-482a-80e2-ae3134187a43",
@@ -3954,7 +3954,7 @@
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-18T14:20:09.804Z",
+      "fetchedAt": "2026-12-18T14:21:07.817Z",
       "commits": [
         {
           "shortSha": "00309ce",
