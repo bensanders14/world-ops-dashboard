@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-18T16:11:12.786Z",
+  "generatedAt": "2026-12-18T16:13:13.019Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-18T16:09:14.840Z",
+      "lastPublishedAt": "2026-12-18T16:11:14.724Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 17,
+    "cpuAvgPercent": 27.3,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 3242,
+    "availableMemoryMb": 3860,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-18T16:11:11.137Z",
+    "sampledAt": "2026-12-18T16:13:11.333Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-18T16:01:09.388Z",
-    "lastTickAt": "2026-12-18T16:11:11.451Z",
-    "ticks": 21,
+    "lastTickAt": "2026-12-18T16:13:11.498Z",
+    "ticks": 25,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-18T16:11:14.724Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-18T16:09:14.841Z",
         "level": "info",
@@ -139,12 +145,6 @@
         "level": "warn",
         "event": "Rate limit detected on Codex (ChatGPT Plus)",
         "detail": ""
-      },
-      {
-        "at": "2026-12-18T14:31:09.280Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
       }
     ]
   },
@@ -156,16 +156,16 @@
       "enabled": true,
       "status": "ready",
       "health": "ready",
-      "maxUsedPercent": 58,
-      "headroomPercent": 42,
+      "maxUsedPercent": 59,
+      "headroomPercent": 41,
       "activeRunCount": 2,
       "windows": [
         {
           "id": "primary",
           "kind": "session",
           "label": "Session",
-          "usedPercent": 32,
-          "remainingPercent": 68,
+          "usedPercent": 35,
+          "remainingPercent": 65,
           "windowDurationMins": 300,
           "resetsAt": "2026-12-18T20:59:30.000Z"
         },
@@ -173,14 +173,14 @@
           "id": "secondary",
           "kind": "weekly",
           "label": "Weekly",
-          "usedPercent": 58,
-          "remainingPercent": 42,
+          "usedPercent": 59,
+          "remainingPercent": 41,
           "windowDurationMins": 10080,
           "resetsAt": "2026-12-24T19:32:03.000Z"
         }
       ],
       "nextResetAt": "2026-12-18T20:59:30.000Z",
-      "checkedAt": "2026-12-18T16:11:10.067Z",
+      "checkedAt": "2026-12-18T16:12:50.473Z",
       "allowedModels": [
         "gpt-6.3-astra",
         "gpt-6.2-sol",
@@ -260,11 +260,11 @@
           "usedPercent": 0,
           "remainingPercent": 100,
           "windowDurationMins": 300,
-          "resetsAt": "2026-12-18T21:10:14Z"
+          "resetsAt": "2026-12-18T21:12:14Z"
         }
       ],
-      "nextResetAt": "2026-12-18T21:10:14Z",
-      "checkedAt": "2026-12-18T16:10:13.021Z",
+      "nextResetAt": "2026-12-18T21:12:14Z",
+      "checkedAt": "2026-12-18T16:12:13.279Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -2980,21 +2980,7 @@
         "branch": "t3/map-middle-assyrian-empire",
         "worktreePath": "isolated",
         "isSubagent": true,
-        "updatedAt": "2026-12-18T16:11:10.068Z"
-      },
-      {
-        "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A55681e2b-49d6-490c-9758-02f931f9f7c7",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A55681e2b-49d6-490c-9758-02f931f9f7c7",
-        "projectTitle": "World",
-        "title": "I-013 Portfolio dialog keyboard focus",
-        "providerInstanceId": "codex",
-        "model": "gpt-6.3-astra",
-        "status": "running",
-        "runCount": 1,
-        "branch": "t3/restore-dialog-focus",
-        "worktreePath": "isolated",
-        "isSubagent": true,
-        "updatedAt": "2026-12-18T16:11:09.806Z"
+        "updatedAt": "2026-12-18T16:13:10.590Z"
       },
       {
         "threadId": "thread:project:3d54654f-60f3-4e91-aaea-c81da87b18b6:974f50f6-b8e7-4458-b1a0-3724ab26a280",
@@ -3003,12 +2989,40 @@
         "title": "World and Benvestment backlog dispatch",
         "providerInstanceId": "codex",
         "model": "gpt-6.3-astra",
-        "status": "completed",
-        "runCount": 134,
+        "status": "running",
+        "runCount": 135,
         "branch": "t3/dispatch-approved-backlog-work",
         "worktreePath": "isolated",
         "isSubagent": false,
-        "updatedAt": "2026-12-18T16:11:01.082Z"
+        "updatedAt": "2026-12-18T16:13:09.590Z"
+      },
+      {
+        "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A55681e2b-49d6-490c-9758-02f931f9f7c7",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A55681e2b-49d6-490c-9758-02f931f9f7c7",
+        "projectTitle": "World",
+        "title": "I-013 Portfolio dialog keyboard focus",
+        "providerInstanceId": "codex",
+        "model": "gpt-6.3-astra",
+        "status": "completed",
+        "runCount": 1,
+        "branch": "t3/restore-dialog-focus",
+        "worktreePath": "isolated",
+        "isSubagent": true,
+        "updatedAt": "2026-12-18T16:12:08.349Z"
+      },
+      {
+        "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Aa40ca736-72e5-41ed-8ce6-ac1aeaa09232",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Aa40ca736-72e5-41ed-8ce6-ac1aeaa09232",
+        "projectTitle": "World",
+        "title": "W-099 Mitanni profile and map",
+        "providerInstanceId": "codex",
+        "model": "gpt-6.3-astra",
+        "status": "completed",
+        "runCount": 1,
+        "branch": "feat/w099-mitanni",
+        "worktreePath": "isolated",
+        "isSubagent": true,
+        "updatedAt": "2026-12-18T16:11:48.103Z"
       },
       {
         "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A9ed18076-ba02-465a-ac66-63ea6a7662ae",
@@ -3051,20 +3065,6 @@
         "worktreePath": "isolated",
         "isSubagent": true,
         "updatedAt": "2026-12-18T16:05:03.770Z"
-      },
-      {
-        "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Aa40ca736-72e5-41ed-8ce6-ac1aeaa09232",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Aa40ca736-72e5-41ed-8ce6-ac1aeaa09232",
-        "projectTitle": "World",
-        "title": "W-099 Mitanni profile and map",
-        "providerInstanceId": "codex",
-        "model": "gpt-6.3-astra",
-        "status": "completed",
-        "runCount": 1,
-        "branch": "feat/w099-mitanni",
-        "worktreePath": "isolated",
-        "isSubagent": true,
-        "updatedAt": "2026-12-18T16:04:39.244Z"
       },
       {
         "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Af3007b7c-caa0-4bce-b0e7-45dd5b8ad64b",
@@ -3989,7 +3989,7 @@
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-18T16:09:13.689Z",
+      "fetchedAt": "2026-12-18T16:11:13.528Z",
       "commits": [
         {
           "shortSha": "00309ce",
