@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-18T06:11:11.786Z",
+  "generatedAt": "2026-12-18T06:13:12.511Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-18T06:07:15.911Z",
+      "lastPublishedAt": "2026-12-18T06:11:13.456Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 10,
+    "cpuAvgPercent": 8.6,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 5258,
+    "availableMemoryMb": 5261,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-18T06:11:06.107Z",
+    "sampledAt": "2026-12-18T06:13:06.950Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-18T06:05:08.952Z",
-    "lastTickAt": "2026-12-18T06:11:11.024Z",
-    "ticks": 13,
+    "lastTickAt": "2026-12-18T06:13:11.058Z",
+    "ticks": 17,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-18T06:11:13.457Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-18T06:07:15.912Z",
         "level": "info",
@@ -139,12 +145,6 @@
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
-      },
-      {
-        "at": "2026-12-18T05:05:09.550Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
       }
     ]
   },
@@ -158,14 +158,14 @@
       "health": "ready",
       "maxUsedPercent": 35,
       "headroomPercent": 65,
-      "activeRunCount": 1,
+      "activeRunCount": 0,
       "windows": [
         {
           "id": "primary",
           "kind": "session",
           "label": "Session",
-          "usedPercent": 21,
-          "remainingPercent": 79,
+          "usedPercent": 24,
+          "remainingPercent": 76,
           "windowDurationMins": 300,
           "resetsAt": "2026-12-18T10:35:08.000Z"
         },
@@ -180,7 +180,7 @@
         }
       ],
       "nextResetAt": "2026-12-18T10:35:08.000Z",
-      "checkedAt": "2026-12-18T06:10:59.349Z",
+      "checkedAt": "2026-12-18T06:12:51.622Z",
       "allowedModels": [
         "gpt-6.3-astra",
         "gpt-6.2-sol",
@@ -260,11 +260,11 @@
           "usedPercent": 0,
           "remainingPercent": 100,
           "windowDurationMins": 300,
-          "resetsAt": "2026-12-18T11:10:12Z"
+          "resetsAt": "2026-12-18T11:12:13Z"
         }
       ],
-      "nextResetAt": "2026-12-18T11:10:12Z",
-      "checkedAt": "2026-12-18T06:10:12.681Z",
+      "nextResetAt": "2026-12-18T11:12:13Z",
+      "checkedAt": "2026-12-18T06:12:12.943Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -1641,10 +1641,10 @@
         "title": "Globe checks: layers, playback, compare borders, phone performance",
         "area": "testing",
         "milestone": "M3",
-        "status": "in_progress",
+        "status": "ready",
         "priority": 5,
         "size": "M",
-        "owner": "Opus",
+        "owner": "Ben (manual)",
         "goal": "Confirm everything still works in globe mode.",
         "acceptance": [
           "Markers, historical areas, borders, relief and biomes render at low and high zoom on the globe",
@@ -1657,7 +1657,7 @@
         "links": [
           "https://github.com/bensanders14/World/blob/milestone-1-detail-view/ROADMAP.md"
         ],
-        "notes": "Astra automated test implementation on 6a5410c. Globe layers, playback, comparison and phone emulation; tests/build pending. Physical phone remains manual. Astra test/w032-globe-coverage 5392f95 on 6a5410c adds only e2e/globeLayers.spec.ts. 229 tests/build/spec type-check pass, browser 4/4 plus mobile repeat 2/2. Pixel 7 SwiftShader median 16.7 ms, p95 100.1?116.7 ms. Independent review pending capacity. Ben to confirm physical phone performance once globe preview is available. Mobile Old Kingdom/Djoser flake on 1b2859a, 3/10 failures. Regression tests/build and independent QA pending. Device remains manual. Opus independent QA 1 of Astra coverage 5392f95 vs 6a5410c only, tests/build/browser pending. node:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Af3bcb565-1920-4d73-8851-19e2d6db6b9f Opus coverage QA 1 on 5392f95 vs 6a5410c requires fix. 229 tests/build, browser 4/4 and repeats 12/12 passed but comparison off still returns 2 hits at zero opacity. Next free Astra builder assert positive line-opacity at close zoom and prove off fails, then QA 2. SwiftShader timing informational only, real phone manual. Separate mobile fix still active. Astra node:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Ad154e518-b953-4aea-9d6a-accc61b7340f assigned comparison visibility regression on 5392f95. Red/green, tests/build and QA 2 pending. Opus mobile claim remains active. Astra fix/w032-visible-comparison 984ece8 on 5392f95 only globeLayers.spec.ts. Off with zero opacity now fails, playback checks markers. 8 browser runs, 229 tests, build passed with chunk warning. Opus QA 2 with W-031 after Elam. Mobile work remains active. Opus fix/w032-globe-mobile-djoser d21bfdf on 1b2859a test only. Red 6/6 green 30/30 and 20/20 repeats mobile 17 desktop 24 unit 222 build pass. Real taps within 300ms of resize may hit stale icons. Astra review pending. Opus QA 2 on 984ece8 vs 5392f95 with W-031 assigned. Opus coverage QA 2 PASS 984ece8 on 5392f95. Comparison off verified, playback detects start only. Physical phone manual. Astra reviewing d21bfdf vs 1b2859a independently, tests/build and repeats pending. Astra approved d21bfdf on 1b2859a test only. 222 tests/build, 2 red 9 mobile green. Production stale tap fix assigned on d21bfdf, regression and QA pending. Physical phone manual. Astra fix/w032-resized-icon-hit 4669e70 on d21bfdf. Actual tap red to green, 14 browser checks, 222 tests/build passed with chunk warning. Clean diff check and merge-tree with 0686f2b 4be0a17. Next independent Opus production review after W-097: global fadeDuration 0, trackResize false, observer sizing, redraw timing, pan/zoom and device pixel ratio changes. Physical phone performance unmeasured. Opus W-093/095 QA 2 c3935eb vs adc435f and W-032 production review 4669e70 vs d21bfdf assigned. Sources, tests/build and browser pending. Opus approved 4669e70 vs d21bfdf resize and c3935eb vs adc435f Egypt/Hatti QA 2 (227 tests/build, 90 browser pass, 2 inherited desktop failures). Astra local integration on def385b preserving live tree 0e38cc7 plus resize, smoke regression work, tests/build and full browser pending then independent review node:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A6c6b4e8f-de72-4b51-a318-521cc355191d Astra feat/combined-live-smoke 4e92fa1 on def385b plus live 0e38cc7 and resize. 240 tests, build, 119 single-worker Playwright and diff check passed. Harappa, Babylon and Khufu assertions corrected. Opus final integration review including two-worker timing pending.",
+        "notes": "Astra automated test implementation on 6a5410c. Globe layers, playback, comparison and phone emulation; tests/build pending. Physical phone remains manual. Astra test/w032-globe-coverage 5392f95 on 6a5410c adds only e2e/globeLayers.spec.ts. 229 tests/build/spec type-check pass, browser 4/4 plus mobile repeat 2/2. Pixel 7 SwiftShader median 16.7 ms, p95 100.1?116.7 ms. Independent review pending capacity. Ben to confirm physical phone performance once globe preview is available. Mobile Old Kingdom/Djoser flake on 1b2859a, 3/10 failures. Regression tests/build and independent QA pending. Device remains manual. Opus independent QA 1 of Astra coverage 5392f95 vs 6a5410c only, tests/build/browser pending. node:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Af3bcb565-1920-4d73-8851-19e2d6db6b9f Opus coverage QA 1 on 5392f95 vs 6a5410c requires fix. 229 tests/build, browser 4/4 and repeats 12/12 passed but comparison off still returns 2 hits at zero opacity. Next free Astra builder assert positive line-opacity at close zoom and prove off fails, then QA 2. SwiftShader timing informational only, real phone manual. Separate mobile fix still active. Astra node:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Ad154e518-b953-4aea-9d6a-accc61b7340f assigned comparison visibility regression on 5392f95. Red/green, tests/build and QA 2 pending. Opus mobile claim remains active. Astra fix/w032-visible-comparison 984ece8 on 5392f95 only globeLayers.spec.ts. Off with zero opacity now fails, playback checks markers. 8 browser runs, 229 tests, build passed with chunk warning. Opus QA 2 with W-031 after Elam. Mobile work remains active. Opus fix/w032-globe-mobile-djoser d21bfdf on 1b2859a test only. Red 6/6 green 30/30 and 20/20 repeats mobile 17 desktop 24 unit 222 build pass. Real taps within 300ms of resize may hit stale icons. Astra review pending. Opus QA 2 on 984ece8 vs 5392f95 with W-031 assigned. Opus coverage QA 2 PASS 984ece8 on 5392f95. Comparison off verified, playback detects start only. Physical phone manual. Astra reviewing d21bfdf vs 1b2859a independently, tests/build and repeats pending. Astra approved d21bfdf on 1b2859a test only. 222 tests/build, 2 red 9 mobile green. Production stale tap fix assigned on d21bfdf, regression and QA pending. Physical phone manual. Astra fix/w032-resized-icon-hit 4669e70 on d21bfdf. Actual tap red to green, 14 browser checks, 222 tests/build passed with chunk warning. Clean diff check and merge-tree with 0686f2b 4be0a17. Next independent Opus production review after W-097: global fadeDuration 0, trackResize false, observer sizing, redraw timing, pan/zoom and device pixel ratio changes. Physical phone performance unmeasured. Opus W-093/095 QA 2 c3935eb vs adc435f and W-032 production review 4669e70 vs d21bfdf assigned. Sources, tests/build and browser pending. Opus approved 4669e70 vs d21bfdf resize and c3935eb vs adc435f Egypt/Hatti QA 2 (227 tests/build, 90 browser pass, 2 inherited desktop failures). Astra local integration on def385b preserving live tree 0e38cc7 plus resize, smoke regression work, tests/build and full browser pending then independent review node:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A6c6b4e8f-de72-4b51-a318-521cc355191d Astra feat/combined-live-smoke 4e92fa1 on def385b plus live 0e38cc7 and resize. 240 tests, build, 119 single-worker Playwright and diff check passed. Harappa, Babylon and Khufu assertions corrected. Opus final integration review including two-worker timing pending. Opus final QA approved feat/combined-live-smoke 4e92fa1 on def385b. 240 tests and build passed. 119 desktop/mobile checks passed once serial and twice with two workers using software rendering. Pages 9fd5edc. Ben to confirm globe performance on device.",
         "doneAt": null
       },
       {
@@ -2594,10 +2594,10 @@
         "title": "New Kingdom of Egypt profile",
         "area": "data",
         "milestone": "data",
-        "status": "in_progress",
+        "status": "done",
         "priority": 3,
         "size": "L",
-        "owner": "Opus",
+        "owner": "Astra / Opus",
         "goal": "Add a sourced civilization profile for New Kingdom of Egypt (c. 1550 to 1069 BCE), ranked in the W-043 research brief. Fills the Nile Valley gap and completes the Late Bronze Age Meanwhile network; brief rank 3. Note the Buhen and Kadesh tile-edge margins.",
         "acceptance": [
           "Profile follows .agents/skills/world-civilization-profile and world-boundary-audit: overview, dated periods, capitals, settlements, rulers and milestones, each with a citation and uncertainty noted",
@@ -2609,7 +2609,7 @@
         "links": [
           "https://github.com/bensanders14/World/blob/docs/w043-review-corrections/docs/CIVILIZATION-GAPS-BRIEF.md"
         ],
-        "notes": "Added Dec 17, 2026 from the W-043 ranked shortlist. Astra New Kingdom profile on tested 2174517. Check Elam QA changes before combined export. Integrity, tests/build, browser and independent QA pending. Astra feat/w093-new-kingdom cf6b595 on 2174517. 223 tests/build and Chromium discovery, Akhetaten, parent and playback start pass. W-043 brief unavailable, direct sources. Pending independent QA. Opus QA 1 cf6b595 vs 2174517 with W-095. Sources, desktop/mobile, tests/build pending. Astra local profile combination on cf6b595 with 621a457 and 914c8f6, conflicts, tests/build and browser pending. Retain globe at export. node:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A664d3b54-e34e-4686-b67d-1a6ea8e8c975 Astra integration/w093-w095-w097-local adc435f preserves cf6b595, 621a457 and 914c8f6. 225 tests/build and five Chromium checks passed. 63 playback years before corrections. Opus QA 1 hold. Egypt 223 tests/build and 3/4 browser (reviewer wrong stop), Hatti 217/build and 5/5. Some sources inaccessible. Astra on adc435f resolving duplicate Kadesh and Babylon, treaty 1259/1258, Meanwhile links, chronology and encoding. Red/green, tests/build and QA 2 pending. Astra feat/hatti-qa1 c3935eb on adc435f. Shared Babylon, Kadesh and treaty events, reciprocal Meanwhile links, treaty 1259 BCE with 1258 alternative and estimated succession 1272. Two regressions red/green, 227 tests, build with chunk warning, desktop/mobile Playwright and diff check passed. Pending independent Opus QA 2 after W-097, alongside W-032 production review. Opus W-093/095 QA 2 c3935eb vs adc435f and W-032 production review 4669e70 vs d21bfdf assigned. Sources, tests/build and browser pending. Opus approved 4669e70 vs d21bfdf resize and c3935eb vs adc435f Egypt/Hatti QA 2 (227 tests/build, 90 browser pass, 2 inherited desktop failures). Astra local integration on def385b preserving live tree 0e38cc7 plus resize, smoke regression work, tests/build and full browser pending then independent review node:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A6c6b4e8f-de72-4b51-a318-521cc355191d Astra feat/combined-live-smoke 4e92fa1 on def385b plus live 0e38cc7 and resize. 240 tests, build, 119 single-worker Playwright and diff check passed. Harappa, Babylon and Khufu assertions corrected. Opus final integration review including two-worker timing pending.",
+        "notes": "Added Dec 17, 2026 from the W-043 ranked shortlist. Astra New Kingdom profile on tested 2174517. Check Elam QA changes before combined export. Integrity, tests/build, browser and independent QA pending. Astra feat/w093-new-kingdom cf6b595 on 2174517. 223 tests/build and Chromium discovery, Akhetaten, parent and playback start pass. W-043 brief unavailable, direct sources. Pending independent QA. Opus QA 1 cf6b595 vs 2174517 with W-095. Sources, desktop/mobile, tests/build pending. Astra local profile combination on cf6b595 with 621a457 and 914c8f6, conflicts, tests/build and browser pending. Retain globe at export. node:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A664d3b54-e34e-4686-b67d-1a6ea8e8c975 Astra integration/w093-w095-w097-local adc435f preserves cf6b595, 621a457 and 914c8f6. 225 tests/build and five Chromium checks passed. 63 playback years before corrections. Opus QA 1 hold. Egypt 223 tests/build and 3/4 browser (reviewer wrong stop), Hatti 217/build and 5/5. Some sources inaccessible. Astra on adc435f resolving duplicate Kadesh and Babylon, treaty 1259/1258, Meanwhile links, chronology and encoding. Red/green, tests/build and QA 2 pending. Astra feat/hatti-qa1 c3935eb on adc435f. Shared Babylon, Kadesh and treaty events, reciprocal Meanwhile links, treaty 1259 BCE with 1258 alternative and estimated succession 1272. Two regressions red/green, 227 tests, build with chunk warning, desktop/mobile Playwright and diff check passed. Pending independent Opus QA 2 after W-097, alongside W-032 production review. Opus W-093/095 QA 2 c3935eb vs adc435f and W-032 production review 4669e70 vs d21bfdf assigned. Sources, tests/build and browser pending. Opus approved 4669e70 vs d21bfdf resize and c3935eb vs adc435f Egypt/Hatti QA 2 (227 tests/build, 90 browser pass, 2 inherited desktop failures). Astra local integration on def385b preserving live tree 0e38cc7 plus resize, smoke regression work, tests/build and full browser pending then independent review node:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A6c6b4e8f-de72-4b51-a318-521cc355191d Astra feat/combined-live-smoke 4e92fa1 on def385b plus live 0e38cc7 and resize. 240 tests, build, 119 single-worker Playwright and diff check passed. Harappa, Babylon and Khufu assertions corrected. Opus final integration review including two-worker timing pending. Opus final QA approved feat/combined-live-smoke 4e92fa1 on def385b. 240 tests and build passed. 119 desktop/mobile checks passed once serial and twice with two workers using software rendering. Pages 9fd5edc.",
         "doneAt": null
       },
       {
@@ -2639,10 +2639,10 @@
         "title": "Hittite Kingdom and Empire profile",
         "area": "data",
         "milestone": "data",
-        "status": "in_progress",
+        "status": "done",
         "priority": 4,
         "size": "L",
-        "owner": "Opus",
+        "owner": "Astra / Opus",
         "goal": "Add a sourced civilization profile for Hittite Kingdom and Empire (c. 1650 to 1180 BCE), ranked in the W-043 research brief. Opens Anatolia and links to Egypt via Kadesh; brief rank 4.",
         "acceptance": [
           "Profile follows .agents/skills/world-civilization-profile and world-boundary-audit: overview, dated periods, capitals, settlements, rulers and milestones, each with a citation and uncertainty noted",
@@ -2656,7 +2656,7 @@
         "links": [
           "https://github.com/bensanders14/World/blob/docs/w043-review-corrections/docs/CIVILIZATION-GAPS-BRIEF.md"
         ],
-        "notes": "Added Dec 17, 2026 from the W-043 ranked shortlist. Dependency 71e0a44 tested. Ready on local Anatolia branch when research capacity returns. Astra on 49637df with Anatolia. Integrity, tests/build and QA pending. Check Kadesh overlap with Egypt. Astra feature/w095-hittites 621a457 on 49637df. 217 tests/build and Chromium pass. Opus QA 1 with W-093, check Kadesh and resolve registry, README and test conflicts before export. Astra local profile combination on cf6b595 with 621a457 and 914c8f6, conflicts, tests/build and browser pending. Retain globe at export. node:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A664d3b54-e34e-4686-b67d-1a6ea8e8c975 Astra integration/w093-w095-w097-local adc435f preserves cf6b595, 621a457 and 914c8f6. 225 tests/build and five Chromium checks passed. 63 playback years before corrections. Opus QA 1 hold. Egypt 223 tests/build and 3/4 browser (reviewer wrong stop), Hatti 217/build and 5/5. Some sources inaccessible. Astra on adc435f resolving duplicate Kadesh and Babylon, treaty 1259/1258, Meanwhile links, chronology and encoding. Red/green, tests/build and QA 2 pending. Astra feat/hatti-qa1 c3935eb on adc435f. Shared Babylon, Kadesh and treaty events, reciprocal Meanwhile links, treaty 1259 BCE with 1258 alternative and estimated succession 1272. Two regressions red/green, 227 tests, build with chunk warning, desktop/mobile Playwright and diff check passed. Pending independent Opus QA 2 after W-097, alongside W-032 production review. Opus W-093/095 QA 2 c3935eb vs adc435f and W-032 production review 4669e70 vs d21bfdf assigned. Sources, tests/build and browser pending. Opus approved 4669e70 vs d21bfdf resize and c3935eb vs adc435f Egypt/Hatti QA 2 (227 tests/build, 90 browser pass, 2 inherited desktop failures). Astra local integration on def385b preserving live tree 0e38cc7 plus resize, smoke regression work, tests/build and full browser pending then independent review node:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A6c6b4e8f-de72-4b51-a318-521cc355191d Astra feat/combined-live-smoke 4e92fa1 on def385b plus live 0e38cc7 and resize. 240 tests, build, 119 single-worker Playwright and diff check passed. Harappa, Babylon and Khufu assertions corrected. Opus final integration review including two-worker timing pending.",
+        "notes": "Added Dec 17, 2026 from the W-043 ranked shortlist. Dependency 71e0a44 tested. Ready on local Anatolia branch when research capacity returns. Astra on 49637df with Anatolia. Integrity, tests/build and QA pending. Check Kadesh overlap with Egypt. Astra feature/w095-hittites 621a457 on 49637df. 217 tests/build and Chromium pass. Opus QA 1 with W-093, check Kadesh and resolve registry, README and test conflicts before export. Astra local profile combination on cf6b595 with 621a457 and 914c8f6, conflicts, tests/build and browser pending. Retain globe at export. node:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A664d3b54-e34e-4686-b67d-1a6ea8e8c975 Astra integration/w093-w095-w097-local adc435f preserves cf6b595, 621a457 and 914c8f6. 225 tests/build and five Chromium checks passed. 63 playback years before corrections. Opus QA 1 hold. Egypt 223 tests/build and 3/4 browser (reviewer wrong stop), Hatti 217/build and 5/5. Some sources inaccessible. Astra on adc435f resolving duplicate Kadesh and Babylon, treaty 1259/1258, Meanwhile links, chronology and encoding. Red/green, tests/build and QA 2 pending. Astra feat/hatti-qa1 c3935eb on adc435f. Shared Babylon, Kadesh and treaty events, reciprocal Meanwhile links, treaty 1259 BCE with 1258 alternative and estimated succession 1272. Two regressions red/green, 227 tests, build with chunk warning, desktop/mobile Playwright and diff check passed. Pending independent Opus QA 2 after W-097, alongside W-032 production review. Opus W-093/095 QA 2 c3935eb vs adc435f and W-032 production review 4669e70 vs d21bfdf assigned. Sources, tests/build and browser pending. Opus approved 4669e70 vs d21bfdf resize and c3935eb vs adc435f Egypt/Hatti QA 2 (227 tests/build, 90 browser pass, 2 inherited desktop failures). Astra local integration on def385b preserving live tree 0e38cc7 plus resize, smoke regression work, tests/build and full browser pending then independent review node:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A6c6b4e8f-de72-4b51-a318-521cc355191d Astra feat/combined-live-smoke 4e92fa1 on def385b plus live 0e38cc7 and resize. 240 tests, build, 119 single-worker Playwright and diff check passed. Harappa, Babylon and Khufu assertions corrected. Opus final integration review including two-worker timing pending. Opus final QA approved feat/combined-live-smoke 4e92fa1 on def385b. 240 tests and build passed. 119 desktop/mobile checks passed once serial and twice with two workers using software rendering. Pages 9fd5edc.",
         "doneAt": null
       },
       {
@@ -2686,10 +2686,10 @@
         "title": "Indus Civilization (Harappan) profile",
         "area": "data",
         "milestone": "data",
-        "status": "in_progress",
+        "status": "done",
         "priority": 4,
         "size": "L",
-        "owner": "Opus",
+        "owner": "Astra / Opus",
         "goal": "Add a sourced civilization profile for Indus Civilization (Harappan) (c. 2600 to 1900 BCE), ranked in the W-043 research brief. First South Asian profile; framed as a cultural tradition, not a dynasty, with no invented rulers; brief rank 5.",
         "acceptance": [
           "Profile follows .agents/skills/world-civilization-profile and world-boundary-audit: overview, dated periods, capitals, settlements, rulers and milestones, each with a citation and uncertainty noted",
@@ -2703,7 +2703,7 @@
         "links": [
           "https://github.com/bensanders14/World/blob/docs/w043-review-corrections/docs/CIVILIZATION-GAPS-BRIEF.md"
         ],
-        "notes": "Added Dec 17, 2026 from the W-043 ranked shortlist. Dependency 49637df tested. Ready on local Indus branch when research capacity returns. Astra Indus profile on 49637df. Integrity, tests/build and independent review pending. Astra w097-indus-profile 914c8f6 on 49637df. 217 tests/build and desktop/mobile search, site navigation and playback passed. Independent source QA next after Egypt/Hittites. Check Rakhigarhi cemetery window and Lothal coordinates. Astra local profile combination on cf6b595 with 621a457 and 914c8f6, conflicts, tests/build and browser pending. Retain globe at export. node:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A664d3b54-e34e-4686-b67d-1a6ea8e8c975 Astra integration/w093-w095-w097-local adc435f preserves cf6b595, 621a457 and 914c8f6. 225 tests/build and five Chromium checks passed. 63 playback years before corrections. Opus QA 1 assigned 914c8f6 vs 49637df plus retention in adc435f. Source, browser, tests/build pending. Opus QA 1 approved 914c8f6 with minor changes. 217 tests/build and desktop/mobile passed, adc435f 225 tests/build. Met and Getty not verified. Existing playback skips opening hold. node:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Adb1eaaa7-bf2f-45ca-875b-906f2f40b268 Opus on c3935eb correcting Lothal source wording, phone expectations and framing. Lead chose regional for gradual 2600 BCE urban phase per PLAYBACK-AGES. Tests/build, browser and independent review pending. Opus feat/w097-indus-qa1 def385b on c3935eb 227 tests/build and focused desktop/phone passed, wider smoke two failures. Astra independent QA 2 node:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Af673a104-00a0-476b-a91c-21a45b1121ca Astra local integration on def385b preserving live tree 0e38cc7 plus resize, smoke regression work, tests/build and full browser pending then independent review node:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A6c6b4e8f-de72-4b51-a318-521cc355191d Astra QA 2 def385b vs c3935eb changes requested. 227 tests/build, 94/96 browser, Indus 4/4 plus 360px framing passed. Kenoyer PDF indexed only (403). Harappa desktop 2600 BCE and clustered Babylon 641px assertions passed 3/3 in scratch and present in feat/combined-live-smoke. Full rerun and independent QA 3 pending. Astra feat/combined-live-smoke 4e92fa1 on def385b plus live 0e38cc7 and resize. 240 tests, build, 119 single-worker Playwright and diff check passed. Harappa, Babylon and Khufu assertions corrected. Opus final integration review including two-worker timing pending.",
+        "notes": "Added Dec 17, 2026 from the W-043 ranked shortlist. Dependency 49637df tested. Ready on local Indus branch when research capacity returns. Astra Indus profile on 49637df. Integrity, tests/build and independent review pending. Astra w097-indus-profile 914c8f6 on 49637df. 217 tests/build and desktop/mobile search, site navigation and playback passed. Independent source QA next after Egypt/Hittites. Check Rakhigarhi cemetery window and Lothal coordinates. Astra local profile combination on cf6b595 with 621a457 and 914c8f6, conflicts, tests/build and browser pending. Retain globe at export. node:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A664d3b54-e34e-4686-b67d-1a6ea8e8c975 Astra integration/w093-w095-w097-local adc435f preserves cf6b595, 621a457 and 914c8f6. 225 tests/build and five Chromium checks passed. 63 playback years before corrections. Opus QA 1 assigned 914c8f6 vs 49637df plus retention in adc435f. Source, browser, tests/build pending. Opus QA 1 approved 914c8f6 with minor changes. 217 tests/build and desktop/mobile passed, adc435f 225 tests/build. Met and Getty not verified. Existing playback skips opening hold. node:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Adb1eaaa7-bf2f-45ca-875b-906f2f40b268 Opus on c3935eb correcting Lothal source wording, phone expectations and framing. Lead chose regional for gradual 2600 BCE urban phase per PLAYBACK-AGES. Tests/build, browser and independent review pending. Opus feat/w097-indus-qa1 def385b on c3935eb 227 tests/build and focused desktop/phone passed, wider smoke two failures. Astra independent QA 2 node:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Af673a104-00a0-476b-a91c-21a45b1121ca Astra local integration on def385b preserving live tree 0e38cc7 plus resize, smoke regression work, tests/build and full browser pending then independent review node:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A6c6b4e8f-de72-4b51-a318-521cc355191d Astra QA 2 def385b vs c3935eb changes requested. 227 tests/build, 94/96 browser, Indus 4/4 plus 360px framing passed. Kenoyer PDF indexed only (403). Harappa desktop 2600 BCE and clustered Babylon 641px assertions passed 3/3 in scratch and present in feat/combined-live-smoke. Full rerun and independent QA 3 pending. Astra feat/combined-live-smoke 4e92fa1 on def385b plus live 0e38cc7 and resize. 240 tests, build, 119 single-worker Playwright and diff check passed. Harappa, Babylon and Khufu assertions corrected. Opus final integration review including two-worker timing pending. Opus final QA approved feat/combined-live-smoke 4e92fa1 on def385b. 240 tests and build passed. 119 desktop/mobile checks passed once serial and twice with two workers using software rendering. Pages 9fd5edc.",
         "doneAt": null
       },
       {
@@ -2745,12 +2745,12 @@
         "title": "World and Benvestment backlog dispatch",
         "providerInstanceId": "codex",
         "model": "gpt-6.3-astra",
-        "status": "running",
+        "status": "completed",
         "runCount": 103,
         "branch": "t3/dispatch-approved-backlog-work",
         "worktreePath": "isolated",
         "isSubagent": false,
-        "updatedAt": "2026-12-18T06:11:11.263Z"
+        "updatedAt": "2026-12-18T06:12:58.443Z"
       },
       {
         "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Afecb8940-d0f8-4294-8804-941ed5b37708",
