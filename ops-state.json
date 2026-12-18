@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-18T01:37:32.992Z",
+  "generatedAt": "2026-12-18T01:50:03.222Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-18T01:35:34.961Z",
+      "lastPublishedAt": "2026-12-18T01:37:34.665Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 29.4,
+    "cpuAvgPercent": 28.7,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 5048,
+    "availableMemoryMb": 3230,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-18T01:37:29.815Z",
+    "sampledAt": "2026-12-18T01:50:01.131Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-18T01:04:58.826Z",
-    "lastTickAt": "2026-12-18T01:37:31.407Z",
-    "ticks": 66,
+    "lastTickAt": "2026-12-18T01:50:01.647Z",
+    "ticks": 91,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-18T01:37:34.665Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-18T01:35:34.966Z",
         "level": "info",
@@ -138,12 +144,6 @@
         "at": "2026-12-18T01:05:02.536Z",
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
-      },
-      {
-        "at": "2026-12-18T01:04:59.853Z",
-        "level": "warn",
-        "event": "Rate limit detected on Grok Build",
         "detail": ""
       }
     ]
@@ -260,11 +260,11 @@
           "usedPercent": 0,
           "remainingPercent": 100,
           "windowDurationMins": 300,
-          "resetsAt": "2026-12-18T06:37:05Z"
+          "resetsAt": "2026-12-18T06:49:05Z"
         }
       ],
-      "nextResetAt": "2026-12-18T06:37:05Z",
-      "checkedAt": "2026-12-18T01:37:03.240Z",
+      "nextResetAt": "2026-12-18T06:49:05Z",
+      "checkedAt": "2026-12-18T01:49:03.191Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -2750,7 +2750,35 @@
         "branch": "t3/review-world-qa-resize",
         "worktreePath": "isolated",
         "isSubagent": true,
-        "updatedAt": "2026-12-18T01:37:15.003Z"
+        "updatedAt": "2026-12-18T01:49:40.566Z"
+      },
+      {
+        "threadId": "mcp:launch:50d8d1c3bdb702afcbb49380fd1a4566bc3bf430b3eb7d47ecc49cd9074352e0",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:launch:50d8d1c3bdb702afcbb49380fd1a4566bc3bf430b3eb7d47ecc49cd9074352e0",
+        "projectTitle": "World",
+        "title": "World: review smoke suite + CI (codex)",
+        "providerInstanceId": "codex",
+        "model": "gpt-6.2-sol",
+        "status": "idle",
+        "runCount": 0,
+        "branch": "test/smoke-ci",
+        "worktreePath": "isolated",
+        "isSubagent": false,
+        "updatedAt": "2026-12-18T01:49:01.017Z"
+      },
+      {
+        "threadId": "mcp:launch:17eff3e2d97b1f4647a5879170f8529315413cbafc42a84b48b3a06921173c9c",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:launch:17eff3e2d97b1f4647a5879170f8529315413cbafc42a84b48b3a06921173c9c",
+        "projectTitle": "World",
+        "title": "World: Playwright smoke suite + CI (Neon builder)",
+        "providerInstanceId": "antigravity",
+        "model": "gemini-4-neon",
+        "status": "idle",
+        "runCount": 0,
+        "branch": "test/smoke-ci",
+        "worktreePath": "isolated",
+        "isSubagent": false,
+        "updatedAt": "2026-12-18T01:49:01.009Z"
       },
       {
         "threadId": "thread:project:3d54654f-60f3-4e91-aaea-c81da87b18b6:974f50f6-b8e7-4458-b1a0-3724ab26a280",
@@ -2989,34 +3017,6 @@
         "worktreePath": "isolated",
         "isSubagent": true,
         "updatedAt": "2026-12-18T01:01:33.780Z"
-      },
-      {
-        "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Afd04effa-97b1-4b71-82bd-32a1955da803",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Afd04effa-97b1-4b71-82bd-32a1955da803",
-        "projectTitle": "World",
-        "title": "W-032 mobile resize test independent review",
-        "providerInstanceId": "codex",
-        "model": "gpt-6.3-astra",
-        "status": "completed",
-        "runCount": 1,
-        "branch": "t3/review-djoser-e2e-regression",
-        "worktreePath": "isolated",
-        "isSubagent": true,
-        "updatedAt": "2026-12-18T01:00:51.633Z"
-      },
-      {
-        "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Ae453fa0e-e21a-4a77-9fca-b7d768e1b25e",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Ae453fa0e-e21a-4a77-9fca-b7d768e1b25e",
-        "projectTitle": "World",
-        "title": "W-092 Elam sources and browser QA 1",
-        "providerInstanceId": "claudeAgent",
-        "model": "claude-opus-5-5",
-        "status": "completed",
-        "runCount": 1,
-        "branch": "t3/review-w092-cycle-one",
-        "worktreePath": "isolated",
-        "isSubagent": true,
-        "updatedAt": "2026-12-18T00:57:52.361Z"
       }
     ],
     "scheduledTasks": [
@@ -3619,7 +3619,7 @@
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-18T01:35:33.690Z",
+      "fetchedAt": "2026-12-18T01:47:34.631Z",
       "commits": [
         {
           "shortSha": "00309ce",
