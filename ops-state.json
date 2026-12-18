@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-18T01:35:33.040Z",
+  "generatedAt": "2026-12-18T01:37:32.992Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-18T01:31:34.727Z",
+      "lastPublishedAt": "2026-12-18T01:35:34.961Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 46.8,
+    "cpuAvgPercent": 29.4,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 3573,
+    "availableMemoryMb": 5048,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-18T01:35:29.641Z",
+    "sampledAt": "2026-12-18T01:37:29.815Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-18T01:04:58.826Z",
-    "lastTickAt": "2026-12-18T01:35:31.373Z",
-    "ticks": 62,
+    "lastTickAt": "2026-12-18T01:37:31.407Z",
+    "ticks": 66,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-18T01:35:34.966Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-18T01:31:34.728Z",
         "level": "info",
@@ -139,12 +145,6 @@
         "level": "warn",
         "event": "Rate limit detected on Grok Build",
         "detail": ""
-      },
-      {
-        "at": "2026-12-18T01:04:59.849Z",
-        "level": "warn",
-        "event": "Rate limit detected on Claude (Pro)",
-        "detail": ""
       }
     ]
   },
@@ -200,7 +200,7 @@
       "health": "rate_limited",
       "maxUsedPercent": 99,
       "headroomPercent": 1,
-      "activeRunCount": 0,
+      "activeRunCount": 1,
       "windows": [
         {
           "id": "five_hour",
@@ -260,11 +260,11 @@
           "usedPercent": 0,
           "remainingPercent": 100,
           "windowDurationMins": 300,
-          "resetsAt": "2026-12-18T06:35:05Z"
+          "resetsAt": "2026-12-18T06:37:05Z"
         }
       ],
-      "nextResetAt": "2026-12-18T06:35:05Z",
-      "checkedAt": "2026-12-18T01:35:03.218Z",
+      "nextResetAt": "2026-12-18T06:37:05Z",
+      "checkedAt": "2026-12-18T01:37:03.240Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -2739,6 +2739,20 @@
     },
     "threads": [
       {
+        "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Af505719f-49dd-4646-a043-1512d30d7b57",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Af505719f-49dd-4646-a043-1512d30d7b57",
+        "projectTitle": "World",
+        "title": "Shared event QA 2 and phone resize production review",
+        "providerInstanceId": "claudeAgent",
+        "model": "claude-opus-5-5",
+        "status": "running",
+        "runCount": 2,
+        "branch": "t3/review-world-qa-resize",
+        "worktreePath": "isolated",
+        "isSubagent": true,
+        "updatedAt": "2026-12-18T01:37:15.003Z"
+      },
+      {
         "threadId": "thread:project:3d54654f-60f3-4e91-aaea-c81da87b18b6:974f50f6-b8e7-4458-b1a0-3724ab26a280",
         "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:project:3d54654f-60f3-4e91-aaea-c81da87b18b6:974f50f6-b8e7-4458-b1a0-3724ab26a280",
         "projectTitle": "World",
@@ -2765,20 +2779,6 @@
         "worktreePath": "isolated",
         "isSubagent": true,
         "updatedAt": "2026-12-18T01:34:51.558Z"
-      },
-      {
-        "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Af505719f-49dd-4646-a043-1512d30d7b57",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Af505719f-49dd-4646-a043-1512d30d7b57",
-        "projectTitle": "World",
-        "title": "Shared event QA 2 and phone resize production review",
-        "providerInstanceId": "claudeAgent",
-        "model": "claude-opus-5-5",
-        "status": "completed",
-        "runCount": 1,
-        "branch": "t3/review-world-qa-resize",
-        "worktreePath": "isolated",
-        "isSubagent": true,
-        "updatedAt": "2026-12-18T01:30:51.865Z"
       },
       {
         "threadId": "mcp:e0098608-56f7-413a-925c-c31c2d7a9384",
@@ -3619,7 +3619,7 @@
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-18T01:33:33.470Z",
+      "fetchedAt": "2026-12-18T01:35:33.690Z",
       "commits": [
         {
           "shortSha": "00309ce",
