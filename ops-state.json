@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-18T06:02:10.670Z",
+  "generatedAt": "2026-12-18T06:05:10.860Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,33 +31,49 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-18T05:56:11.963Z",
+      "lastPublishedAt": null,
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 84,
-    "cpuWindowSeconds": 45,
-    "availableMemoryMb": 2613,
+    "cpuAvgPercent": null,
+    "cpuWindowSeconds": 0,
+    "availableMemoryMb": 3829,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-18T06:02:06.728Z",
+    "sampledAt": "2026-12-18T06:05:09.854Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
-    "guardOk": false,
-    "guardReasons": [
-      "CPU 84% (avg over 45s) is at or above 80%"
-    ]
+    "guardOk": true,
+    "guardReasons": []
   },
   "watchdog": {
-    "startedAt": "2026-12-18T05:05:06.167Z",
-    "lastTickAt": "2026-12-18T06:02:08.821Z",
-    "ticks": 115,
+    "startedAt": "2026-12-18T06:05:08.952Z",
+    "lastTickAt": "2026-12-18T06:05:09.895Z",
+    "ticks": 1,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-18T06:05:09.904Z",
+        "level": "warn",
+        "event": "Rate limit detected on Grok Build",
+        "detail": ""
+      },
+      {
+        "at": "2026-12-18T06:05:09.896Z",
+        "level": "warn",
+        "event": "Rate limit detected on Claude (Pro)",
+        "detail": ""
+      },
+      {
+        "at": "2026-12-18T06:02:12.210Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-18T05:56:11.964Z",
         "level": "info",
@@ -129,24 +145,6 @@
         "level": "warn",
         "event": "Rate limit detected on Claude (Pro)",
         "detail": ""
-      },
-      {
-        "at": "2026-12-18T05:05:06.961Z",
-        "level": "warn",
-        "event": "Rate limit detected on Codex (ChatGPT Plus)",
-        "detail": ""
-      },
-      {
-        "at": "2026-12-18T04:35:10.408Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
-      },
-      {
-        "at": "2026-12-18T04:07:09.990Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
       }
     ]
   },
@@ -160,7 +158,7 @@
       "health": "ready",
       "maxUsedPercent": 34,
       "headroomPercent": 66,
-      "activeRunCount": 0,
+      "activeRunCount": 1,
       "windows": [
         {
           "id": "primary",
@@ -241,32 +239,13 @@
       "planLabel": "Google Account OAuth",
       "enabled": true,
       "status": "ready",
-      "health": "warning",
-      "maxUsedPercent": 88,
-      "headroomPercent": 12,
+      "health": "ready",
+      "maxUsedPercent": 0,
+      "headroomPercent": 100,
       "activeRunCount": 0,
-      "windows": [
-        {
-          "id": "weekly",
-          "kind": "weekly",
-          "label": "Weekly (7d)",
-          "usedPercent": 88,
-          "remainingPercent": 12,
-          "windowDurationMins": 10080,
-          "resetsAt": "2026-12-20T18:58:45Z"
-        },
-        {
-          "id": "five_hour",
-          "kind": "session",
-          "label": "Session (5h)",
-          "usedPercent": 0,
-          "remainingPercent": 100,
-          "windowDurationMins": 300,
-          "resetsAt": "2026-12-18T11:01:11Z"
-        }
-      ],
-      "nextResetAt": "2026-12-18T11:01:11Z",
-      "checkedAt": "2026-12-18T06:01:11.471Z",
+      "windows": [],
+      "nextResetAt": null,
+      "checkedAt": "2026-12-17T20:05:20.068Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -329,31 +308,31 @@
   ],
   "recommendedTargets": {
     "lead": {
-      "provider": "codex",
-      "model": "gpt-6.3-astra",
+      "provider": "antigravity",
+      "model": "gemini-4-neon",
       "options": {
-        "reasoningEffort": "medium"
+        "thought_level": "high"
       },
-      "headroomPercent": 66,
+      "headroomPercent": 100,
       "routing": {
         "category": "planning",
         "mode": "consensus",
-        "score": 91.4,
-        "reason": "primary"
+        "score": 90.6,
+        "reason": "spread: leader busy, idle model within 12 pts"
       }
     },
     "builder": {
-      "provider": "codex",
-      "model": "gpt-6.2-sol",
+      "provider": "antigravity",
+      "model": "gemini-4-neon",
       "options": {
-        "reasoningEffort": "medium"
+        "thought_level": "high"
       },
-      "headroomPercent": 66,
+      "headroomPercent": 100,
       "routing": {
         "category": "feature_build",
         "mode": "single",
-        "score": 91.1,
-        "reason": "primary"
+        "score": 80.9,
+        "reason": "spread: leader busy, idle model within 12 pts"
       }
     },
     "fast_builder": {
@@ -385,17 +364,17 @@
       }
     },
     "reviewer": {
-      "provider": "codex",
-      "model": "gpt-6.2-sol",
+      "provider": "antigravity",
+      "model": "gemini-4-neon",
       "options": {
-        "reasoningEffort": "medium"
+        "thought_level": "high"
       },
-      "headroomPercent": 66,
+      "headroomPercent": 100,
       "routing": {
         "category": "review_audit",
         "mode": "consensus",
-        "score": 92.2,
-        "reason": "primary"
+        "score": 86,
+        "reason": "spread: leader busy, idle model within 12 pts"
       }
     }
   },
@@ -739,14 +718,14 @@
     },
     "recommendedByCategory": {
       "planning": {
-        "provider": "codex",
-        "model": "gpt-6.3-astra",
-        "reason": "primary"
+        "provider": "antigravity",
+        "model": "gemini-4-neon",
+        "reason": "spread: leader busy, idle model within 12 pts"
       },
       "feature_build": {
-        "provider": "codex",
-        "model": "gpt-6.2-sol",
-        "reason": "primary"
+        "provider": "antigravity",
+        "model": "gemini-4-neon",
+        "reason": "spread: leader busy, idle model within 12 pts"
       },
       "small_fix": {
         "provider": "codex",
@@ -764,9 +743,9 @@
         "reason": "primary"
       },
       "review_audit": {
-        "provider": "codex",
-        "model": "gpt-6.2-sol",
-        "reason": "primary"
+        "provider": "antigravity",
+        "model": "gemini-4-neon",
+        "reason": "spread: leader busy, idle model within 12 pts"
       },
       "tests": {
         "provider": "codex",
@@ -779,9 +758,9 @@
         "reason": "primary"
       },
       "risky_change": {
-        "provider": "codex",
-        "model": "gpt-6.3-astra",
-        "reason": "primary"
+        "provider": "antigravity",
+        "model": "gemini-4-carbon",
+        "reason": "spread: leader busy, idle model within 12 pts"
       }
     },
     "sources": [
@@ -2741,6 +2720,20 @@
     },
     "threads": [
       {
+        "threadId": "thread:project:3d54654f-60f3-4e91-aaea-c81da87b18b6:974f50f6-b8e7-4458-b1a0-3724ab26a280",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:project:3d54654f-60f3-4e91-aaea-c81da87b18b6:974f50f6-b8e7-4458-b1a0-3724ab26a280",
+        "projectTitle": "World",
+        "title": "World and Benvestment backlog dispatch",
+        "providerInstanceId": "codex",
+        "model": "gpt-6.3-astra",
+        "status": "running",
+        "runCount": 102,
+        "branch": "t3/dispatch-approved-backlog-work",
+        "worktreePath": "isolated",
+        "isSubagent": false,
+        "updatedAt": "2026-12-18T06:05:08.189Z"
+      },
+      {
         "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Afecb8940-d0f8-4294-8804-941ed5b37708",
         "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Afecb8940-d0f8-4294-8804-941ed5b37708",
         "projectTitle": "World",
@@ -2767,20 +2760,6 @@
         "worktreePath": "isolated",
         "isSubagent": true,
         "updatedAt": "2026-12-18T05:54:12.939Z"
-      },
-      {
-        "threadId": "thread:project:3d54654f-60f3-4e91-aaea-c81da87b18b6:974f50f6-b8e7-4458-b1a0-3724ab26a280",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:project:3d54654f-60f3-4e91-aaea-c81da87b18b6:974f50f6-b8e7-4458-b1a0-3724ab26a280",
-        "projectTitle": "World",
-        "title": "World and Benvestment backlog dispatch",
-        "providerInstanceId": "codex",
-        "model": "gpt-6.3-astra",
-        "status": "completed",
-        "runCount": 101,
-        "branch": "t3/dispatch-approved-backlog-work",
-        "worktreePath": "isolated",
-        "isSubagent": false,
-        "updatedAt": "2026-12-18T05:54:05.451Z"
       },
       {
         "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Af673a104-00a0-476b-a91c-21a45b1121ca",
@@ -3029,7 +3008,7 @@
           "instanceId": "codex",
           "model": "gpt-6.3-astra"
         },
-        "nextRunAt": "2026-12-18T06:04:59.255Z",
+        "nextRunAt": "2026-12-18T06:35:03.254Z",
         "lastRunStatus": "succeeded"
       },
       {
@@ -3635,414 +3614,26 @@
       }
     ],
     "github": {
-      "connected": true,
-      "fetchedAt": "2026-12-18T06:00:11.127Z",
+      "connected": false,
+      "fetchedAt": null,
       "commits": [
         {
-          "shortSha": "00309ce",
-          "message": "Merge pull request #27 from bensanders14/feat/w020-world-playback-range",
+          "shortSha": "67eddd1",
+          "message": "Backup World atlas, ops dashboard, and tooling (2026-12-13)",
           "author": "bensanders14",
-          "date": "2026-12-17T03:21:27Z",
-          "url": "https://github.com/bensanders14/World/commit/00309ceab4e73d565c014a870dec0024d7d3fbfd"
+          "date": "2026-12-13T12:43:13-06:00",
+          "url": "https://github.com/bensanders14/World/commit/67eddd1e6d32d66faac06a5c5f2e9a4f2f335020"
         },
         {
-          "shortSha": "599e147",
-          "message": "Wait for the Giza milestone map update before tapping Khufu",
+          "shortSha": "53c10f7",
+          "message": "Initial commit",
           "author": "bensanders14",
-          "date": "2026-12-17T03:10:41Z",
-          "url": "https://github.com/bensanders14/World/commit/599e14724660bf417eca598eff2776d1e72ca35f"
-        },
-        {
-          "shortSha": "01aa15f",
-          "message": "Measure mobile landmark targets immediately before tapping across playback changes",
-          "author": "bensanders14",
-          "date": "2026-12-17T03:03:21Z",
-          "url": "https://github.com/bensanders14/World/commit/01aa15f4936a33f96fff379669779b817f4f511f"
-        },
-        {
-          "shortSha": "3d94db2",
-          "message": "Merge main into W-020 and keep both playback and ages tests",
-          "author": "bensanders14",
-          "date": "2026-12-17T02:16:36Z",
-          "url": "https://github.com/bensanders14/World/commit/3d94db25feda19943f2fa45076d9c3b4e6b6213f"
-        },
-        {
-          "shortSha": "432383a",
-          "message": "Merge pull request #26 from bensanders14/feat/w078-ages-data",
-          "author": "bensanders14",
-          "date": "2026-12-17T02:14:31Z",
-          "url": "https://github.com/bensanders14/World/commit/432383a797f5befd0bf59421741bfe7f92751416"
-        },
-        {
-          "shortSha": "44116ee",
-          "message": "feat: world playback range in playback.ts (W-020)",
-          "author": "bensanders14",
-          "date": "2026-12-15T19:45:36Z",
-          "url": "https://github.com/bensanders14/World/commit/44116eecec509a99b2946afa91dfd5502668ce6a"
-        },
-        {
-          "shortSha": "c807479",
-          "message": "feat: ages data src/atlas/ages.ts (W-078)",
-          "author": "bensanders14",
-          "date": "2026-12-14T18:06:37Z",
-          "url": "https://github.com/bensanders14/World/commit/c807479aa44929c78bdde643641277c26b29c32f"
-        },
-        {
-          "shortSha": "7a00c8e",
-          "message": "fix: landmark click keeps playback place and shows full info (W-065) (#24)",
-          "author": "bensanders14",
-          "date": "2026-12-14T18:01:17Z",
-          "url": "https://github.com/bensanders14/World/commit/7a00c8eedd4e8cd5e92a93d8aef9254eab55cd2b"
-        },
-        {
-          "shortSha": "ab43730",
-          "message": "Fix reduced-motion story outline opacity (#25)",
-          "author": "bensanders14",
-          "date": "2026-12-14T16:10:36Z",
-          "url": "https://github.com/bensanders14/World/commit/ab43730eaa91f5f44fc054782a65c109f7cae6ec"
-        },
-        {
-          "shortSha": "4ccc6bb",
-          "message": "ops(widget): show the real backlog count, no dashboard open on +/- double-click (#23)",
-          "author": "bensanders14",
-          "date": "2026-12-14T13:39:03Z",
-          "url": "https://github.com/bensanders14/World/commit/4ccc6bb5ac9d98a3a6271797d6fcc3a109bd35e7"
-        },
-        {
-          "shortSha": "cccad0e",
-          "message": "ops: dashboard shows the real backlog count, add backlogSummary (fixes backlog 0) (#22)",
-          "author": "bensanders14",
-          "date": "2026-12-14T13:38:51Z",
-          "url": "https://github.com/bensanders14/World/commit/cccad0e244a21701b0ac7784818f721561dffb28"
-        },
-        {
-          "shortSha": "f4ed9ac",
-          "message": "Fix landmark dates to sourced Middle Chronology values (W-078) (#21)",
-          "author": "bensanders14",
-          "date": "2026-12-14T13:33:34Z",
-          "url": "https://github.com/bensanders14/World/commit/f4ed9ac44c0a5fcd650ba81de90b4c526040d0f7"
-        },
-        {
-          "shortSha": "1937de4",
-          "message": "ops: land dashboard backlog panel, provider guard, model routing and backlog.json (W-017) (#20)",
-          "author": "bensanders14",
-          "date": "2026-12-14T13:17:29Z",
-          "url": "https://github.com/bensanders14/World/commit/1937de48e5be2a3328bd96db7a7a3af12a3201aa"
-        },
-        {
-          "shortSha": "0c215e0",
-          "message": "docs: playback speed, historical ages, step back and event tiers (W-027, W-028, W-029) (#19)",
-          "author": "bensanders14",
-          "date": "2026-12-14T13:14:26Z",
-          "url": "https://github.com/bensanders14/World/commit/0c215e0b057a9fb9e9918dd56e224c21f4ff818c"
-        },
-        {
-          "shortSha": "99e79f2",
-          "message": "ops: widget expanded view and clearer headroom label (#4)",
-          "author": "bensanders14",
-          "date": "2026-12-14T13:02:51Z",
-          "url": "https://github.com/bensanders14/World/commit/99e79f24e66b21a25ae8182feb5a68fb677645bf"
+          "date": "2026-11-22T13:21:12-06:00",
+          "url": "https://github.com/bensanders14/World/commit/53c10f71f53f0231aa0bdcf737666ec43829fffa"
         }
       ],
-      "pullRequests": [
-        {
-          "number": 27,
-          "title": "World playback range (3000 BCE to present) in playback.ts (W-020)",
-          "state": "merged",
-          "draft": false,
-          "author": "bensanders14",
-          "headRef": "feat/w020-world-playback-range",
-          "baseRef": "main",
-          "createdAt": "2026-12-16T14:02:36Z",
-          "updatedAt": "2026-12-17T03:21:28Z",
-          "mergedAt": "2026-12-17T03:21:27Z",
-          "url": "https://github.com/bensanders14/World/pull/27"
-        },
-        {
-          "number": 26,
-          "title": "Ages data: src/atlas/ages.ts (W-078)",
-          "state": "merged",
-          "draft": false,
-          "author": "bensanders14",
-          "headRef": "feat/w078-ages-data",
-          "baseRef": "main",
-          "createdAt": "2026-12-14T18:59:44Z",
-          "updatedAt": "2026-12-17T02:14:32Z",
-          "mergedAt": "2026-12-17T02:14:31Z",
-          "url": "https://github.com/bensanders14/World/pull/26"
-        },
-        {
-          "number": 24,
-          "title": "fix: landmark click keeps playback place and shows full info (W-065)",
-          "state": "merged",
-          "draft": false,
-          "author": "bensanders14",
-          "headRef": "fix/landmark-click-keeps-place",
-          "baseRef": "main",
-          "createdAt": "2026-12-14T13:33:13Z",
-          "updatedAt": "2026-12-14T18:01:18Z",
-          "mergedAt": "2026-12-14T18:01:17Z",
-          "url": "https://github.com/bensanders14/World/pull/24"
-        },
-        {
-          "number": 25,
-          "title": "Reduced motion: dim previous-chapter story outline to 0.32 (W-076); rename landmark-dates backlog item to W-088",
-          "state": "merged",
-          "draft": false,
-          "author": "bensanders14",
-          "headRef": "fix/w076-reduced-motion-outline",
-          "baseRef": "main",
-          "createdAt": "2026-12-14T14:06:35Z",
-          "updatedAt": "2026-12-14T16:10:37Z",
-          "mergedAt": "2026-12-14T16:10:36Z",
-          "url": "https://github.com/bensanders14/World/pull/25"
-        },
-        {
-          "number": 23,
-          "title": "ops(widget): show the real backlog count, no dashboard open on +/- double-click",
-          "state": "merged",
-          "draft": false,
-          "author": "bensanders14",
-          "headRef": "ops/widget-backlog",
-          "baseRef": "main",
-          "createdAt": "2026-12-14T13:27:19Z",
-          "updatedAt": "2026-12-14T13:39:04Z",
-          "mergedAt": "2026-12-14T13:39:04Z",
-          "url": "https://github.com/bensanders14/World/pull/23"
-        },
-        {
-          "number": 22,
-          "title": "ops: dashboard shows the real backlog count, add backlogSummary (fixes backlog 0)",
-          "state": "merged",
-          "draft": false,
-          "author": "bensanders14",
-          "headRef": "ops/dashboard-backlog-kpi",
-          "baseRef": "main",
-          "createdAt": "2026-12-14T13:25:45Z",
-          "updatedAt": "2026-12-14T13:38:52Z",
-          "mergedAt": "2026-12-14T13:38:52Z",
-          "url": "https://github.com/bensanders14/World/pull/22"
-        },
-        {
-          "number": 21,
-          "title": "Fix landmark dates to sourced Middle Chronology values (dadusha-stele, uruk-monuments, girsu-eninnu, royal-tombs, ishchali bricks, sin-kashid palace)",
-          "state": "merged",
-          "draft": false,
-          "author": "bensanders14",
-          "headRef": "data/landmark-dates",
-          "baseRef": "main",
-          "createdAt": "2026-12-14T13:02:39Z",
-          "updatedAt": "2026-12-14T13:33:35Z",
-          "mergedAt": "2026-12-14T13:33:34Z",
-          "url": "https://github.com/bensanders14/World/pull/21"
-        },
-        {
-          "number": 20,
-          "title": "ops: land dashboard backlog panel, provider guard, model routing and backlog.json (W-017)",
-          "state": "merged",
-          "draft": false,
-          "author": "bensanders14",
-          "headRef": "ops/land-dashboard",
-          "baseRef": "main",
-          "createdAt": "2026-12-14T12:58:11Z",
-          "updatedAt": "2026-12-14T13:17:30Z",
-          "mergedAt": "2026-12-14T13:17:30Z",
-          "url": "https://github.com/bensanders14/World/pull/20"
-        },
-        {
-          "number": 19,
-          "title": "docs: playback speed, historical ages, step back and event tiers (W-027, W-028, W-029)",
-          "state": "merged",
-          "draft": false,
-          "author": "bensanders14",
-          "headRef": "docs/playback-ages",
-          "baseRef": "main",
-          "createdAt": "2026-12-14T12:54:07Z",
-          "updatedAt": "2026-12-14T13:14:27Z",
-          "mergedAt": "2026-12-14T13:14:26Z",
-          "url": "https://github.com/bensanders14/World/pull/19"
-        },
-        {
-          "number": 4,
-          "title": "ops: widget expanded view and clearer headroom label",
-          "state": "merged",
-          "draft": false,
-          "author": "bensanders14",
-          "headRef": "ops-widget-expanded-view",
-          "baseRef": "main",
-          "createdAt": "2026-12-14T03:46:31Z",
-          "updatedAt": "2026-12-14T13:02:52Z",
-          "mergedAt": "2026-12-14T13:02:52Z",
-          "url": "https://github.com/bensanders14/World/pull/4"
-        },
-        {
-          "number": 18,
-          "title": "Add 360x740 smoke coverage for the milestone-less playback selector (W-077)",
-          "state": "merged",
-          "draft": false,
-          "author": "bensanders14",
-          "headRef": "test/w077-milestoneless-360",
-          "baseRef": "main",
-          "createdAt": "2026-12-14T10:40:59Z",
-          "updatedAt": "2026-12-14T11:01:06Z",
-          "mergedAt": "2026-12-14T11:01:06Z",
-          "url": "https://github.com/bensanders14/World/pull/18"
-        },
-        {
-          "number": 17,
-          "title": "Explain playback mode for territories with no milestones (W-067)",
-          "state": "merged",
-          "draft": false,
-          "author": "bensanders14",
-          "headRef": "feat/story-autoplay-fallback",
-          "baseRef": "main",
-          "createdAt": "2026-12-14T10:20:56Z",
-          "updatedAt": "2026-12-14T10:30:16Z",
-          "mergedAt": "2026-12-14T10:30:16Z",
-          "url": "https://github.com/bensanders14/World/pull/17"
-        },
-        {
-          "number": 16,
-          "title": "docs: PR template + AGENTS.md regression-test and backlog rules (W-006)",
-          "state": "merged",
-          "draft": false,
-          "author": "bensanders14",
-          "headRef": "docs/pr-template",
-          "baseRef": "main",
-          "createdAt": "2026-12-14T08:05:32Z",
-          "updatedAt": "2026-12-14T08:18:42Z",
-          "mergedAt": "2026-12-14T08:18:42Z",
-          "url": "https://github.com/bensanders14/World/pull/16"
-        },
-        {
-          "number": 15,
-          "title": "test: fill W-070 coverage gaps (landmark snapshot, story input, focus, opacity fade, 360x740 drag, comparison validation)",
-          "state": "merged",
-          "draft": false,
-          "author": "bensanders14",
-          "headRef": "test/gap-fill",
-          "baseRef": "main",
-          "createdAt": "2026-12-14T07:44:10Z",
-          "updatedAt": "2026-12-14T08:00:40Z",
-          "mergedAt": "2026-12-14T08:00:39Z",
-          "url": "https://github.com/bensanders14/World/pull/15"
-        },
-        {
-          "number": 14,
-          "title": "fix: close tap preview when the user toggles layers (W-075)",
-          "state": "merged",
-          "draft": false,
-          "author": "bensanders14",
-          "headRef": "fix/preview-layer-toggle",
-          "baseRef": "main",
-          "createdAt": "2026-12-14T07:32:42Z",
-          "updatedAt": "2026-12-14T07:42:38Z",
-          "mergedAt": "2026-12-14T07:42:37Z",
-          "url": "https://github.com/bensanders14/World/pull/14"
-        }
-      ],
-      "branches": [
-        {
-          "name": "backup/2026-12-13",
-          "sha": "67eddd1",
-          "protected": false
-        },
-        {
-          "name": "data/landmark-dates",
-          "sha": "567f863",
-          "protected": false
-        },
-        {
-          "name": "docs/playback-ages",
-          "sha": "7a942dd",
-          "protected": false
-        },
-        {
-          "name": "docs/pr-template",
-          "sha": "532297f",
-          "protected": false
-        },
-        {
-          "name": "docs/roadmap-refresh",
-          "sha": "bb4d8b3",
-          "protected": false
-        },
-        {
-          "name": "docs/test-plan",
-          "sha": "6edeb34",
-          "protected": false
-        },
-        {
-          "name": "feat/story-autoplay-fallback",
-          "sha": "f34f619",
-          "protected": false
-        },
-        {
-          "name": "feat/w020-world-playback-range",
-          "sha": "599e147",
-          "protected": false
-        },
-        {
-          "name": "feat/w078-ages-data",
-          "sha": "c807479",
-          "protected": false
-        },
-        {
-          "name": "fix/chronology-sources",
-          "sha": "0b93a15",
-          "protected": false
-        },
-        {
-          "name": "fix/landmark-click-keeps-place",
-          "sha": "086d29a",
-          "protected": false
-        },
-        {
-          "name": "fix/loire-geometry",
-          "sha": "9658c0a",
-          "protected": false
-        },
-        {
-          "name": "fix/preview-layer-toggle",
-          "sha": "d848941",
-          "protected": false
-        },
-        {
-          "name": "fix/touch-preview-persist",
-          "sha": "3a48a47",
-          "protected": false
-        },
-        {
-          "name": "fix/w076-reduced-motion-outline",
-          "sha": "71af551",
-          "protected": false
-        },
-        {
-          "name": "main",
-          "sha": "00309ce",
-          "protected": false
-        },
-        {
-          "name": "milestone-1-detail-view",
-          "sha": "a9da6fb",
-          "protected": false
-        },
-        {
-          "name": "ops/dashboard-backlog-kpi",
-          "sha": "4d5a703",
-          "protected": false
-        },
-        {
-          "name": "ops/land-dashboard",
-          "sha": "10b7a49",
-          "protected": false
-        },
-        {
-          "name": "ops/widget-backlog",
-          "sha": "83df581",
-          "protected": false
-        }
-      ]
+      "pullRequests": [],
+      "branches": []
     }
   }
 }
