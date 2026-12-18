@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-18T05:44:10.095Z",
+  "generatedAt": "2026-12-18T05:46:09.925Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-18T05:39:48.751Z",
+      "lastPublishedAt": "2026-12-18T05:44:11.984Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 59.5,
+    "cpuAvgPercent": 51.7,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 4316,
+    "availableMemoryMb": 4008,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-18T05:44:04.580Z",
+    "sampledAt": "2026-12-18T05:46:05.279Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-18T05:05:06.167Z",
-    "lastTickAt": "2026-12-18T05:44:08.421Z",
-    "ticks": 79,
+    "lastTickAt": "2026-12-18T05:46:08.458Z",
+    "ticks": 83,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-18T05:44:11.984Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-18T05:39:48.752Z",
         "level": "info",
@@ -139,12 +145,6 @@
         "level": "warn",
         "event": "Rate limit detected on Claude (Pro)",
         "detail": ""
-      },
-      {
-        "at": "2026-12-18T04:05:05.958Z",
-        "level": "warn",
-        "event": "Rate limit detected on Codex (ChatGPT Plus)",
-        "detail": ""
       }
     ]
   },
@@ -156,16 +156,16 @@
       "enabled": true,
       "status": "ready",
       "health": "ready",
-      "maxUsedPercent": 33,
-      "headroomPercent": 67,
+      "maxUsedPercent": 34,
+      "headroomPercent": 66,
       "activeRunCount": 1,
       "windows": [
         {
           "id": "primary",
           "kind": "session",
           "label": "Session",
-          "usedPercent": 12,
-          "remainingPercent": 88,
+          "usedPercent": 15,
+          "remainingPercent": 85,
           "windowDurationMins": 300,
           "resetsAt": "2026-12-18T10:35:08.000Z"
         },
@@ -173,14 +173,14 @@
           "id": "secondary",
           "kind": "weekly",
           "label": "Weekly",
-          "usedPercent": 33,
-          "remainingPercent": 67,
+          "usedPercent": 34,
+          "remainingPercent": 66,
           "windowDurationMins": 10080,
           "resetsAt": "2026-12-24T19:32:03.000Z"
         }
       ],
       "nextResetAt": "2026-12-18T10:35:08.000Z",
-      "checkedAt": "2026-12-18T05:43:58.218Z",
+      "checkedAt": "2026-12-18T05:45:26.016Z",
       "allowedModels": [
         "gpt-6.3-astra",
         "gpt-6.2-sol",
@@ -260,11 +260,11 @@
           "usedPercent": 0,
           "remainingPercent": 100,
           "windowDurationMins": 300,
-          "resetsAt": "2026-12-18T10:43:10Z"
+          "resetsAt": "2026-12-18T10:45:10Z"
         }
       ],
-      "nextResetAt": "2026-12-18T10:43:10Z",
-      "checkedAt": "2026-12-18T05:43:10.174Z",
+      "nextResetAt": "2026-12-18T10:45:10Z",
+      "checkedAt": "2026-12-18T05:45:11.629Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -332,7 +332,7 @@
       "options": {
         "reasoningEffort": "medium"
       },
-      "headroomPercent": 67,
+      "headroomPercent": 66,
       "routing": {
         "category": "planning",
         "mode": "consensus",
@@ -346,7 +346,7 @@
       "options": {
         "reasoningEffort": "medium"
       },
-      "headroomPercent": 67,
+      "headroomPercent": 66,
       "routing": {
         "category": "feature_build",
         "mode": "single",
@@ -360,7 +360,7 @@
       "options": {
         "reasoningEffort": "medium"
       },
-      "headroomPercent": 67,
+      "headroomPercent": 66,
       "routing": {
         "category": "small_fix",
         "mode": "single",
@@ -374,7 +374,7 @@
       "options": {
         "reasoningEffort": "medium"
       },
-      "headroomPercent": 67,
+      "headroomPercent": 66,
       "routing": {
         "category": "data_research",
         "mode": "single",
@@ -388,7 +388,7 @@
       "options": {
         "reasoningEffort": "medium"
       },
-      "headroomPercent": 67,
+      "headroomPercent": 66,
       "routing": {
         "category": "review_audit",
         "mode": "consensus",
@@ -2750,7 +2750,21 @@
         "branch": "t3/combined-preview-smoke-fixes",
         "worktreePath": "isolated",
         "isSubagent": true,
-        "updatedAt": "2026-12-18T05:43:58.219Z"
+        "updatedAt": "2026-12-18T05:45:44.834Z"
+      },
+      {
+        "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Af673a104-00a0-476b-a91c-21a45b1121ca",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Af673a104-00a0-476b-a91c-21a45b1121ca",
+        "projectTitle": "World",
+        "title": "Independent Indus QA 2 and desktop smoke diagnosis",
+        "providerInstanceId": "codex",
+        "model": "gpt-6.3-astra",
+        "status": "completed",
+        "runCount": 1,
+        "branch": "t3/indus-smoke-review",
+        "worktreePath": "isolated",
+        "isSubagent": true,
+        "updatedAt": "2026-12-18T05:44:17.765Z"
       },
       {
         "threadId": "thread:project:3d54654f-60f3-4e91-aaea-c81da87b18b6:974f50f6-b8e7-4458-b1a0-3724ab26a280",
@@ -2765,20 +2779,6 @@
         "worktreePath": "isolated",
         "isSubagent": false,
         "updatedAt": "2026-12-18T05:43:27.358Z"
-      },
-      {
-        "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Af673a104-00a0-476b-a91c-21a45b1121ca",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Af673a104-00a0-476b-a91c-21a45b1121ca",
-        "projectTitle": "World",
-        "title": "Independent Indus QA 2 and desktop smoke diagnosis",
-        "providerInstanceId": "codex",
-        "model": "gpt-6.3-astra",
-        "status": "completed",
-        "runCount": 1,
-        "branch": "t3/indus-smoke-review",
-        "worktreePath": "isolated",
-        "isSubagent": true,
-        "updatedAt": "2026-12-18T05:42:35.986Z"
       },
       {
         "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Af505719f-49dd-4646-a043-1512d30d7b57",
@@ -3629,7 +3629,7 @@
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-18T05:43:03.502Z",
+      "fetchedAt": "2026-12-18T05:44:10.886Z",
       "commits": [
         {
           "shortSha": "00309ce",
