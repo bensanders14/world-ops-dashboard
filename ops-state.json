@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-18T13:57:05.529Z",
+  "generatedAt": "2026-12-18T13:59:05.546Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-18T13:37:06.218Z",
+      "lastPublishedAt": "2026-12-18T13:57:07.229Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 7.4,
+    "cpuAvgPercent": 8,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 4398,
+    "availableMemoryMb": 4414,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-18T13:57:00.652Z",
+    "sampledAt": "2026-12-18T13:59:00.850Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-18T13:01:01.674Z",
-    "lastTickAt": "2026-12-18T13:57:04.115Z",
-    "ticks": 113,
+    "lastTickAt": "2026-12-18T13:59:04.141Z",
+    "ticks": 117,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-18T13:57:07.231Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-18T13:37:06.219Z",
         "level": "info",
@@ -139,12 +145,6 @@
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
-      },
-      {
-        "at": "2026-12-18T11:02:56.937Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
       }
     ]
   },
@@ -158,14 +158,14 @@
       "health": "ready",
       "maxUsedPercent": 41,
       "headroomPercent": 59,
-      "activeRunCount": 0,
+      "activeRunCount": 1,
       "windows": [
         {
           "id": "primary",
           "kind": "session",
           "label": "Session",
-          "usedPercent": 20,
-          "remainingPercent": 80,
+          "usedPercent": 23,
+          "remainingPercent": 77,
           "windowDurationMins": 300,
           "resetsAt": "2026-12-18T15:35:38.000Z"
         },
@@ -180,7 +180,7 @@
         }
       ],
       "nextResetAt": "2026-12-18T15:35:38.000Z",
-      "checkedAt": "2026-12-18T13:56:12.089Z",
+      "checkedAt": "2026-12-18T13:58:59.632Z",
       "allowedModels": [
         "gpt-6.3-astra",
         "gpt-6.2-sol",
@@ -260,11 +260,11 @@
           "usedPercent": 0,
           "remainingPercent": 100,
           "windowDurationMins": 300,
-          "resetsAt": "2026-12-18T18:56:06Z"
+          "resetsAt": "2026-12-18T18:58:06Z"
         }
       ],
-      "nextResetAt": "2026-12-18T18:56:06Z",
-      "checkedAt": "2026-12-18T13:56:05.594Z",
+      "nextResetAt": "2026-12-18T18:58:06Z",
+      "checkedAt": "2026-12-18T13:58:05.819Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -962,7 +962,7 @@
     }
   },
   "backlog": {
-    "updatedAt": "2026-12-17T20:03:56.872Z",
+    "updatedAt": "2026-12-18T13:58:39.589259Z",
     "items": [
       {
         "id": "W-001",
@@ -2728,6 +2728,236 @@
         ],
         "notes": "Added Dec 17, 2026. Astra base 03f6bad roadmap docs tests/build pending. node:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A44857b14-0f9e-4ca2-9449-396fef98569c Astra docs/w-098-roadmap 89163e8 on 03f6bad 216 tests/build/diff pass. Opus QA 1 pending. Opus QA 1 approved 89163e8. Confirmed W-005 done at ancestor f4ed9ac. Docs-only follow-up b16ff8e corrected test plan, local build and Globe wording. Diff check passed.",
         "doneAt": null
+      },
+      {
+        "id": "W-099",
+        "title": "Research and map Mitanni",
+        "area": "data",
+        "milestone": "data",
+        "status": "ready",
+        "priority": 2,
+        "size": "M",
+        "owner": "unassigned",
+        "goal": "Research and map Mitanni",
+        "acceptance": [
+          "Separate attested sites from disputed capital locations and reconcile Hittite encounters.",
+          "Use profile skill, cite sources, label uncertainty, check map and playback, run tests and build."
+        ],
+        "dependsOn": [],
+        "links": [],
+        "notes": "Dec 18 backlog refill. Verify gap before implementing.",
+        "doneAt": null
+      },
+      {
+        "id": "W-100",
+        "title": "Research and map Ugarit",
+        "area": "data",
+        "milestone": "data",
+        "status": "ready",
+        "priority": 3,
+        "size": "M",
+        "owner": "unassigned",
+        "goal": "Research and map Ugarit",
+        "acceptance": [
+          "Map Ras Shamra and link sourced trade and diplomatic records without inventing destruction dates.",
+          "Use profile skill, cite sources, label uncertainty, check map and playback, run tests and build."
+        ],
+        "dependsOn": [],
+        "links": [],
+        "notes": "Dec 18 backlog refill. Verify gap before implementing.",
+        "doneAt": null
+      },
+      {
+        "id": "W-101",
+        "title": "Research and map Middle Assyrian Empire",
+        "area": "data",
+        "milestone": "data",
+        "status": "ready",
+        "priority": 3,
+        "size": "M",
+        "owner": "unassigned",
+        "goal": "Research and map Middle Assyrian Empire",
+        "acceptance": [
+          "Distinguish from Old Assur and reconcile overlaps with Mitanni.",
+          "Use profile skill, cite sources, label uncertainty, check map and playback, run tests and build."
+        ],
+        "dependsOn": [],
+        "links": [],
+        "notes": "Dec 18 backlog refill. Verify gap before implementing.",
+        "doneAt": null
+      },
+      {
+        "id": "W-102",
+        "title": "Research and map Middle Elam",
+        "area": "data",
+        "milestone": "data",
+        "status": "ready",
+        "priority": 3,
+        "size": "M",
+        "owner": "unassigned",
+        "goal": "Research and map Middle Elam",
+        "acceptance": [
+          "Separate from earlier Sukkalmah sites and check links to Kassite chronology.",
+          "Use profile skill, cite sources, label uncertainty, check map and playback, run tests and build."
+        ],
+        "dependsOn": [],
+        "links": [],
+        "notes": "Dec 18 backlog refill. Verify gap before implementing.",
+        "doneAt": null
+      },
+      {
+        "id": "W-103",
+        "title": "Research and map Second Dynasty of Isin",
+        "area": "data",
+        "milestone": "data",
+        "status": "ready",
+        "priority": 3,
+        "size": "M",
+        "owner": "unassigned",
+        "goal": "Research and map Second Dynasty of Isin",
+        "acceptance": [
+          "Check succession after Kassite rule and preserve uncertainty around changes of control.",
+          "Use profile skill, cite sources, label uncertainty, check map and playback, run tests and build."
+        ],
+        "dependsOn": [],
+        "links": [],
+        "notes": "Dec 18 backlog refill. Verify gap before implementing.",
+        "doneAt": null
+      },
+      {
+        "id": "W-104",
+        "title": "Research and map Gutian rule in Mesopotamia",
+        "area": "data",
+        "milestone": "data",
+        "status": "ready",
+        "priority": 3,
+        "size": "M",
+        "owner": "unassigned",
+        "goal": "Research and map Gutian rule in Mesopotamia",
+        "acceptance": [
+          "Audit competing chronologies and show only supported sites and ranges.",
+          "Use profile skill, cite sources, label uncertainty, check map and playback, run tests and build."
+        ],
+        "dependsOn": [],
+        "links": [],
+        "notes": "Dec 18 backlog refill. Verify gap before implementing.",
+        "doneAt": null
+      },
+      {
+        "id": "W-105",
+        "title": "Keep phone controls clear of screen edges",
+        "area": "milestone",
+        "milestone": "M3",
+        "status": "ready",
+        "priority": 2,
+        "size": "M",
+        "owner": "unassigned",
+        "goal": "Keep phone controls clear of screen edges",
+        "acceptance": [
+          "Test narrow landscape, safe areas and expanded timeline. Fix clipped or overlapping controls.",
+          "Verify phone and desktop layouts, tests and build. Preserve flat and globe modes."
+        ],
+        "dependsOn": [],
+        "links": [],
+        "notes": "Dec 18 backlog refill. Verify gap before implementing.",
+        "doneAt": null
+      },
+      {
+        "id": "W-106",
+        "title": "Preserve globe selection across phone rotation",
+        "area": "milestone",
+        "milestone": "M3",
+        "status": "ready",
+        "priority": 3,
+        "size": "M",
+        "owner": "unassigned",
+        "goal": "Preserve globe selection across phone rotation",
+        "acceptance": [
+          "Rotate twice during playback and with a story open. Keep year, focus and selection stable.",
+          "Verify phone and desktop layouts, tests and build. Preserve flat and globe modes."
+        ],
+        "dependsOn": [],
+        "links": [],
+        "notes": "Dec 18 backlog refill. Verify gap before implementing.",
+        "doneAt": null
+      },
+      {
+        "id": "W-107",
+        "title": "Make timeline controls accessible by keyboard",
+        "area": "milestone",
+        "milestone": "M3",
+        "status": "ready",
+        "priority": 3,
+        "size": "M",
+        "owner": "unassigned",
+        "goal": "Make timeline controls accessible by keyboard",
+        "acceptance": [
+          "Verify labels, focus visibility and keyboard stepping. Prevent double ticks in input fields.",
+          "Verify phone and desktop layouts, tests and build. Preserve flat and globe modes."
+        ],
+        "dependsOn": [],
+        "links": [],
+        "notes": "Dec 18 backlog refill. Verify gap before implementing.",
+        "doneAt": null
+      },
+      {
+        "id": "W-108",
+        "title": "Check map label collisions at close zoom",
+        "area": "milestone",
+        "milestone": "M3",
+        "status": "ready",
+        "priority": 3,
+        "size": "M",
+        "owner": "unassigned",
+        "goal": "Check map label collisions at close zoom",
+        "acceptance": [
+          "Test Nile, Indus and Anatolia at phone widths. Fix overlap without hiding selected sites.",
+          "Verify phone and desktop layouts, tests and build. Preserve flat and globe modes."
+        ],
+        "dependsOn": [],
+        "links": [],
+        "notes": "Dec 18 backlog refill. Verify gap before implementing.",
+        "doneAt": null
+      },
+      {
+        "id": "W-109",
+        "title": "Audit historical source links",
+        "area": "milestone",
+        "milestone": "M3",
+        "status": "ready",
+        "priority": 3,
+        "size": "M",
+        "owner": "unassigned",
+        "goal": "Audit historical source links",
+        "acceptance": [
+          "Report broken public citations and replace verified dead links with equivalent authoritative sources. Preserve attribution.",
+          "Verify phone and desktop layouts, tests and build. Preserve flat and globe modes."
+        ],
+        "dependsOn": [],
+        "links": [],
+        "notes": "Dec 18 backlog refill. Verify gap before implementing.",
+        "doneAt": null
+      },
+      {
+        "id": "W-110",
+        "title": "Check shared events across Bronze Age profiles",
+        "area": "milestone",
+        "milestone": "M3",
+        "status": "next",
+        "priority": 3,
+        "size": "M",
+        "owner": "unassigned",
+        "goal": "Check shared events across Bronze Age profiles",
+        "acceptance": [
+          "Test matching dates, links and single playback stops across Mitanni, Hatti and Egypt.",
+          "Verify phone and desktop layouts, tests and build. Preserve flat and globe modes."
+        ],
+        "dependsOn": [
+          "W-099"
+        ],
+        "links": [],
+        "notes": "Dec 18 backlog refill. Verify gap before implementing.",
+        "doneAt": null
       }
     ]
   },
@@ -2745,12 +2975,12 @@
         "title": "Status of Both Apps",
         "providerInstanceId": "codex",
         "model": "gpt-6.3-astra",
-        "status": "completed",
-        "runCount": 20,
+        "status": "running",
+        "runCount": 21,
         "branch": null,
         "worktreePath": "isolated",
         "isSubagent": false,
-        "updatedAt": "2026-12-18T13:56:12.119Z"
+        "updatedAt": "2026-12-18T13:58:59.632Z"
       },
       {
         "threadId": "thread:project:3d54654f-60f3-4e91-aaea-c81da87b18b6:974f50f6-b8e7-4458-b1a0-3724ab26a280",
@@ -3634,7 +3864,7 @@
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-18T13:55:06.198Z",
+      "fetchedAt": "2026-12-18T13:57:06.145Z",
       "commits": [
         {
           "shortSha": "00309ce",
