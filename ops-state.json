@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-18T01:27:03.561Z",
+  "generatedAt": "2026-12-18T01:29:04.001Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-18T01:25:04.598Z",
+      "lastPublishedAt": "2026-12-18T01:27:05.307Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 32.4,
+    "cpuAvgPercent": 73.8,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 2894,
+    "availableMemoryMb": 3118,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-18T01:26:58.332Z",
+    "sampledAt": "2026-12-18T01:28:58.726Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-18T01:04:58.826Z",
-    "lastTickAt": "2026-12-18T01:27:01.215Z",
-    "ticks": 45,
+    "lastTickAt": "2026-12-18T01:29:01.321Z",
+    "ticks": 49,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-18T01:27:05.308Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-18T01:25:04.598Z",
         "level": "info",
@@ -136,12 +142,6 @@
       },
       {
         "at": "2026-12-18T01:00:33.376Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
-      },
-      {
-        "at": "2026-12-18T00:58:31.859Z",
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
@@ -260,11 +260,11 @@
           "usedPercent": 0,
           "remainingPercent": 100,
           "windowDurationMins": 300,
-          "resetsAt": "2026-12-18T06:26:04Z"
+          "resetsAt": "2026-12-18T06:28:04Z"
         }
       ],
-      "nextResetAt": "2026-12-18T06:26:04Z",
-      "checkedAt": "2026-12-18T01:26:03.088Z",
+      "nextResetAt": "2026-12-18T06:28:04Z",
+      "checkedAt": "2026-12-18T01:28:03.069Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -2739,20 +2739,6 @@
     },
     "threads": [
       {
-        "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A5c985e52-04a0-47c2-8c8e-00a13caf1cf1",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A5c985e52-04a0-47c2-8c8e-00a13caf1cf1",
-        "projectTitle": "World",
-        "title": "Harappan citation, framing and playback test corrections",
-        "providerInstanceId": "claudeAgent",
-        "model": "claude-opus-5-5",
-        "status": "running",
-        "runCount": 1,
-        "branch": "t3/indus-playback-qa-fixes",
-        "worktreePath": "isolated",
-        "isSubagent": true,
-        "updatedAt": "2026-12-18T01:26:46.535Z"
-      },
-      {
         "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Af505719f-49dd-4646-a043-1512d30d7b57",
         "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Af505719f-49dd-4646-a043-1512d30d7b57",
         "projectTitle": "World",
@@ -2764,7 +2750,63 @@
         "branch": "t3/review-world-qa-resize",
         "worktreePath": "isolated",
         "isSubagent": true,
-        "updatedAt": "2026-12-18T01:26:33.903Z"
+        "updatedAt": "2026-12-18T01:29:01.408Z"
+      },
+      {
+        "threadId": "mcp:e0098608-56f7-413a-925c-c31c2d7a9384",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:e0098608-56f7-413a-925c-c31c2d7a9384",
+        "projectTitle": "World",
+        "title": "Review landmark dates (read-only) – Codex",
+        "providerInstanceId": "codex",
+        "model": "gpt-6.2-sol",
+        "status": "idle",
+        "runCount": 0,
+        "branch": "data/landmark-dates",
+        "worktreePath": "isolated",
+        "isSubagent": false,
+        "updatedAt": "2026-12-18T01:28:58.626Z"
+      },
+      {
+        "threadId": "mcp:f17dd110-591e-44ca-b239-66482bbd9856",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:f17dd110-591e-44ca-b239-66482bbd9856",
+        "projectTitle": "World",
+        "title": "Fix landmark dates (6 entries) – Neon builder",
+        "providerInstanceId": "antigravity",
+        "model": "gemini-4-neon",
+        "status": "idle",
+        "runCount": 0,
+        "branch": "data/landmark-dates",
+        "worktreePath": "isolated",
+        "isSubagent": false,
+        "updatedAt": "2026-12-18T01:28:58.591Z"
+      },
+      {
+        "threadId": "mcp:launch:dd2968d629312ef3013c8b870c7d71b7ce47d2017343595d3a6ce32028cdd319",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:launch:dd2968d629312ef3013c8b870c7d71b7ce47d2017343595d3a6ce32028cdd319",
+        "projectTitle": "World",
+        "title": "Landmark dates verification (read-only)",
+        "providerInstanceId": "antigravity",
+        "model": "gemini-4-neon",
+        "status": "idle",
+        "runCount": 0,
+        "branch": "data/landmark-dates",
+        "worktreePath": "isolated",
+        "isSubagent": false,
+        "updatedAt": "2026-12-18T01:28:58.558Z"
+      },
+      {
+        "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A5c985e52-04a0-47c2-8c8e-00a13caf1cf1",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A5c985e52-04a0-47c2-8c8e-00a13caf1cf1",
+        "projectTitle": "World",
+        "title": "Harappan citation, framing and playback test corrections",
+        "providerInstanceId": "claudeAgent",
+        "model": "claude-opus-5-5",
+        "status": "running",
+        "runCount": 1,
+        "branch": "t3/indus-playback-qa-fixes",
+        "worktreePath": "isolated",
+        "isSubagent": true,
+        "updatedAt": "2026-12-18T01:28:43.837Z"
       },
       {
         "threadId": "thread:subagent:1c71762e4e4c77d5",
@@ -2975,48 +3017,6 @@
         "worktreePath": "isolated",
         "isSubagent": true,
         "updatedAt": "2026-12-18T00:57:52.361Z"
-      },
-      {
-        "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A557f6f1b-9c67-4a1a-b4bf-c2469114ab62",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A557f6f1b-9c67-4a1a-b4bf-c2469114ab62",
-        "projectTitle": "World",
-        "title": "W-093 New Kingdom of Egypt profile",
-        "providerInstanceId": "codex",
-        "model": "gpt-6.3-astra",
-        "status": "completed",
-        "runCount": 1,
-        "branch": "feat/w093-new-kingdom",
-        "worktreePath": "isolated",
-        "isSubagent": true,
-        "updatedAt": "2026-12-18T00:56:04.331Z"
-      },
-      {
-        "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A876c59dd-66ea-4fbe-b9cd-f9c1a4d8cec9",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A876c59dd-66ea-4fbe-b9cd-f9c1a4d8cec9",
-        "projectTitle": "World",
-        "title": "W-032 mobile Old Kingdom selection regression",
-        "providerInstanceId": "claudeAgent",
-        "model": "claude-opus-5-5",
-        "status": "completed",
-        "runCount": 1,
-        "branch": "fix/w032-globe-mobile-djoser",
-        "worktreePath": "isolated",
-        "isSubagent": true,
-        "updatedAt": "2026-12-18T00:53:24.259Z"
-      },
-      {
-        "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Ad154e518-b953-4aea-9d6a-accc61b7340f",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Ad154e518-b953-4aea-9d6a-accc61b7340f",
-        "projectTitle": "World",
-        "title": "W-032 verify visible close comparison lines",
-        "providerInstanceId": "codex",
-        "model": "gpt-6.3-astra",
-        "status": "completed",
-        "runCount": 1,
-        "branch": "fix/w032-visible-comparison",
-        "worktreePath": "isolated",
-        "isSubagent": true,
-        "updatedAt": "2026-12-18T00:49:51.688Z"
       }
     ],
     "scheduledTasks": [
@@ -3619,7 +3619,7 @@
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-18T01:25:03.446Z",
+      "fetchedAt": "2026-12-18T01:27:04.292Z",
       "commits": [
         {
           "shortSha": "00309ce",
