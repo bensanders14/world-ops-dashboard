@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-18T01:23:02.630Z",
+  "generatedAt": "2026-12-18T01:25:02.688Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-18T01:21:04.731Z",
+      "lastPublishedAt": "2026-12-18T01:23:14.364Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 23.5,
+    "cpuAvgPercent": 22.4,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 4518,
+    "availableMemoryMb": 4961,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-18T01:22:57.977Z",
+    "sampledAt": "2026-12-18T01:24:58.134Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-18T01:04:58.826Z",
-    "lastTickAt": "2026-12-18T01:23:01.125Z",
-    "ticks": 37,
+    "lastTickAt": "2026-12-18T01:25:01.174Z",
+    "ticks": 41,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-18T01:23:14.364Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-18T01:21:31.095Z",
         "level": "warn",
@@ -136,12 +142,6 @@
       },
       {
         "at": "2026-12-18T00:56:31.297Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
-      },
-      {
-        "at": "2026-12-18T00:54:01.895Z",
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
@@ -260,11 +260,11 @@
           "usedPercent": 0,
           "remainingPercent": 100,
           "windowDurationMins": 300,
-          "resetsAt": "2026-12-18T06:22:04Z"
+          "resetsAt": "2026-12-18T06:24:04Z"
         }
       ],
-      "nextResetAt": "2026-12-18T06:22:04Z",
-      "checkedAt": "2026-12-18T01:22:02.922Z",
+      "nextResetAt": "2026-12-18T06:24:04Z",
+      "checkedAt": "2026-12-18T01:24:02.874Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -2750,7 +2750,21 @@
         "branch": "t3/indus-playback-qa-fixes",
         "worktreePath": "isolated",
         "isSubagent": true,
-        "updatedAt": "2026-12-18T01:23:00.212Z"
+        "updatedAt": "2026-12-18T01:25:00.680Z"
+      },
+      {
+        "threadId": "thread:subagent:1c71762e4e4c77d5",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:subagent:1c71762e4e4c77d5",
+        "projectTitle": "World",
+        "title": "Read UNESCO Lothal page",
+        "providerInstanceId": "claudeAgent",
+        "model": "claude-haiku-5-5",
+        "status": "idle",
+        "runCount": 0,
+        "branch": "feat/w097-indus-qa1",
+        "worktreePath": "isolated",
+        "isSubagent": true,
+        "updatedAt": "2026-12-18T01:24:56.059Z"
       },
       {
         "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Af505719f-49dd-4646-a043-1512d30d7b57",
@@ -2764,7 +2778,7 @@
         "branch": "t3/review-world-qa-resize",
         "worktreePath": "isolated",
         "isSubagent": true,
-        "updatedAt": "2026-12-18T01:23:00.192Z"
+        "updatedAt": "2026-12-18T01:23:53.738Z"
       },
       {
         "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Adb1eaaa7-bf2f-45ca-875b-906f2f40b268",
@@ -2779,20 +2793,6 @@
         "worktreePath": "isolated",
         "isSubagent": true,
         "updatedAt": "2026-12-18T01:22:56.018Z"
-      },
-      {
-        "threadId": "thread:subagent:1c71762e4e4c77d5",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:subagent:1c71762e4e4c77d5",
-        "projectTitle": "World",
-        "title": "Read UNESCO Lothal page",
-        "providerInstanceId": "claudeAgent",
-        "model": "claude-haiku-5-5",
-        "status": "idle",
-        "runCount": 0,
-        "branch": "feat/w097-indus-qa1",
-        "worktreePath": "isolated",
-        "isSubagent": true,
-        "updatedAt": "2026-12-18T01:22:33.012Z"
       },
       {
         "threadId": "thread:project:3d54654f-60f3-4e91-aaea-c81da87b18b6:974f50f6-b8e7-4458-b1a0-3724ab26a280",
@@ -3619,7 +3619,7 @@
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-18T01:21:03.555Z",
+      "fetchedAt": "2026-12-18T01:23:14.364Z",
       "commits": [
         {
           "shortSha": "00309ce",
