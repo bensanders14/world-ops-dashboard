@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-19T21:03:57.001Z",
+  "generatedAt": "2026-12-19T21:07:57.033Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-19T20:41:58.352Z",
+      "lastPublishedAt": "2026-12-19T21:03:58.873Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 9.2,
+    "cpuAvgPercent": 9.4,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 2664,
+    "availableMemoryMb": 2637,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-19T21:03:55.433Z",
+    "sampledAt": "2026-12-19T21:07:50.809Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-19T20:09:53.031Z",
-    "lastTickAt": "2026-12-19T21:03:55.663Z",
-    "ticks": 109,
+    "lastTickAt": "2026-12-19T21:07:55.728Z",
+    "ticks": 117,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-19T21:03:58.875Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-19T20:41:58.352Z",
         "level": "info",
@@ -136,12 +142,6 @@
       },
       {
         "at": "2026-12-19T19:55:09.132Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
-      },
-      {
-        "at": "2026-12-19T19:53:08.981Z",
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
@@ -240,16 +240,16 @@
       "enabled": true,
       "status": "ready",
       "health": "warning",
-      "maxUsedPercent": 94,
-      "headroomPercent": 6,
+      "maxUsedPercent": 93,
+      "headroomPercent": 7,
       "activeRunCount": 0,
       "windows": [
         {
           "id": "weekly",
           "kind": "weekly",
           "label": "Weekly (7d)",
-          "usedPercent": 94,
-          "remainingPercent": 6,
+          "usedPercent": 93,
+          "remainingPercent": 7,
           "windowDurationMins": 10080,
           "resetsAt": "2026-12-20T18:58:45Z"
         },
@@ -257,14 +257,14 @@
           "id": "five_hour",
           "kind": "session",
           "label": "Session (5h)",
-          "usedPercent": 15,
-          "remainingPercent": 85,
+          "usedPercent": 14,
+          "remainingPercent": 86,
           "windowDurationMins": 300,
           "resetsAt": "2026-12-19T22:32:32Z"
         }
       ],
       "nextResetAt": "2026-12-19T22:32:32Z",
-      "checkedAt": "2026-12-19T21:02:57.152Z",
+      "checkedAt": "2026-12-19T21:06:57.354Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -4329,7 +4329,7 @@
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-19T21:01:57.539Z",
+      "fetchedAt": "2026-12-19T21:05:57.753Z",
       "commits": [
         {
           "shortSha": "00309ce",
