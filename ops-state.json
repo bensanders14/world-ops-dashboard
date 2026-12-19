@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-19T03:26:36.825Z",
+  "generatedAt": "2026-12-19T03:28:36.883Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-19T03:24:38.600Z",
+      "lastPublishedAt": "2026-12-19T03:26:41.001Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 7.2,
+    "cpuAvgPercent": 8.5,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 4697,
+    "availableMemoryMb": 4705,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-19T03:26:32.533Z",
+    "sampledAt": "2026-12-19T03:28:32.703Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-19T03:04:33.173Z",
-    "lastTickAt": "2026-12-19T03:26:35.269Z",
-    "ticks": 45,
+    "lastTickAt": "2026-12-19T03:28:35.324Z",
+    "ticks": 49,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-19T03:26:41.001Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-19T03:24:38.601Z",
         "level": "info",
@@ -138,12 +144,6 @@
         "at": "2026-12-19T02:03:56.815Z",
         "level": "warn",
         "event": "Rate limit detected on Claude (Pro)",
-        "detail": ""
-      },
-      {
-        "at": "2026-12-19T02:02:30.169Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
       }
     ]
@@ -242,7 +242,7 @@
       "health": "warning",
       "maxUsedPercent": 89,
       "headroomPercent": 11,
-      "activeRunCount": 1,
+      "activeRunCount": 0,
       "windows": [
         {
           "id": "weekly",
@@ -257,14 +257,14 @@
           "id": "five_hour",
           "kind": "session",
           "label": "Session (5h)",
-          "usedPercent": 1,
-          "remainingPercent": 99,
+          "usedPercent": 2,
+          "remainingPercent": 98,
           "windowDurationMins": 300,
           "resetsAt": "2026-12-19T08:23:38Z"
         }
       ],
       "nextResetAt": "2026-12-19T08:23:38Z",
-      "checkedAt": "2026-12-19T03:25:36.948Z",
+      "checkedAt": "2026-12-19T03:27:36.989Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -3165,12 +3165,12 @@
         "title": "Transfermarkt US Top Players by Position",
         "providerInstanceId": "antigravity",
         "model": "gemini-4-neon",
-        "status": "running",
+        "status": "completed",
         "runCount": 1,
         "branch": null,
         "worktreePath": "isolated",
         "isSubagent": false,
-        "updatedAt": "2026-12-19T03:26:33.742Z"
+        "updatedAt": "2026-12-19T03:28:29.373Z"
       },
       {
         "threadId": "thread:project:3d54654f-60f3-4e91-aaea-c81da87b18b6:974f50f6-b8e7-4458-b1a0-3724ab26a280",
@@ -4329,7 +4329,7 @@
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-19T03:24:37.506Z",
+      "fetchedAt": "2026-12-19T03:26:39.732Z",
       "commits": [
         {
           "shortSha": "00309ce",
