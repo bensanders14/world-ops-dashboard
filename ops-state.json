@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-19T13:35:25.535Z",
+  "generatedAt": "2026-12-19T14:03:26.057Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-19T13:33:27.409Z",
+      "lastPublishedAt": "2026-12-19T13:35:27.275Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 7,
+    "cpuAvgPercent": 8.4,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 3372,
+    "availableMemoryMb": 3963,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-19T13:35:22.017Z",
+    "sampledAt": "2026-12-19T14:03:19.465Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-19T13:04:51.736Z",
-    "lastTickAt": "2026-12-19T13:35:24.007Z",
-    "ticks": 62,
+    "lastTickAt": "2026-12-19T14:03:24.513Z",
+    "ticks": 118,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-19T13:35:27.276Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-19T13:33:27.410Z",
         "level": "info",
@@ -139,12 +145,6 @@
         "level": "warn",
         "event": "Rate limit detected on Claude (Pro)",
         "detail": ""
-      },
-      {
-        "at": "2026-12-19T12:02:53.297Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
       }
     ]
   },
@@ -164,8 +164,8 @@
           "id": "primary",
           "kind": "session",
           "label": "Session",
-          "usedPercent": 11,
-          "remainingPercent": 89,
+          "usedPercent": 13,
+          "remainingPercent": 87,
           "windowDurationMins": 300,
           "resetsAt": "2026-12-19T17:01:41.000Z"
         },
@@ -180,7 +180,7 @@
         }
       ],
       "nextResetAt": "2026-12-19T17:01:41.000Z",
-      "checkedAt": "2026-12-19T13:33:10.695Z",
+      "checkedAt": "2026-12-19T14:02:09.583Z",
       "allowedModels": [
         "gpt-6.3-astra",
         "gpt-6.2-sol",
@@ -260,11 +260,11 @@
           "usedPercent": 0,
           "remainingPercent": 100,
           "windowDurationMins": 300,
-          "resetsAt": "2026-12-19T18:34:56Z"
+          "resetsAt": "2026-12-19T19:02:57Z"
         }
       ],
-      "nextResetAt": "2026-12-19T18:34:56Z",
-      "checkedAt": "2026-12-19T13:34:55.532Z",
+      "nextResetAt": "2026-12-19T19:02:57Z",
+      "checkedAt": "2026-12-19T14:02:56.132Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -3166,11 +3166,11 @@
         "providerInstanceId": "codex",
         "model": "gpt-6.3-astra",
         "status": "completed",
-        "runCount": 199,
+        "runCount": 200,
         "branch": "t3/dispatch-approved-backlog-work",
         "worktreePath": "isolated",
         "isSubagent": false,
-        "updatedAt": "2026-12-19T13:34:11.583Z"
+        "updatedAt": "2026-12-19T14:02:38.198Z"
       },
       {
         "threadId": "thread:project:3d54654f-60f3-4e91-aaea-c81da87b18b6:77a3749b-3cf2-4278-92ee-dad52499c8e3",
@@ -3431,8 +3431,8 @@
         "title": "I-023 Offline decision filters across clock changes",
         "providerInstanceId": "codex",
         "model": "gpt-6.3-astra",
-        "status": "completed",
-        "runCount": 1,
+        "status": "idle",
+        "runCount": 0,
         "branch": "t3/decision-history-dst-filters",
         "worktreePath": "isolated",
         "isSubagent": true,
@@ -3447,7 +3447,7 @@
           "instanceId": "codex",
           "model": "gpt-6.3-astra"
         },
-        "nextRunAt": "2026-12-19T14:01:41.946Z",
+        "nextRunAt": "2026-12-19T14:31:44.666Z",
         "lastRunStatus": "succeeded"
       },
       {
@@ -4329,7 +4329,7 @@
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-19T13:33:26.247Z",
+      "fetchedAt": "2026-12-19T14:02:26.373Z",
       "commits": [
         {
           "shortSha": "00309ce",
