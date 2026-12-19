@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-19T13:33:25.540Z",
+  "generatedAt": "2026-12-19T13:35:25.535Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-19T13:06:56.511Z",
+      "lastPublishedAt": "2026-12-19T13:33:27.409Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 14.3,
+    "cpuAvgPercent": 7,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 3566,
+    "availableMemoryMb": 3372,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-19T13:33:21.886Z",
+    "sampledAt": "2026-12-19T13:35:22.017Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-19T13:04:51.736Z",
-    "lastTickAt": "2026-12-19T13:33:23.978Z",
-    "ticks": 58,
+    "lastTickAt": "2026-12-19T13:35:24.007Z",
+    "ticks": 62,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-19T13:33:27.410Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-19T13:06:56.512Z",
         "level": "info",
@@ -136,12 +142,6 @@
       },
       {
         "at": "2026-12-19T12:02:53.297Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
-      },
-      {
-        "at": "2026-12-19T11:32:52.839Z",
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
@@ -260,11 +260,11 @@
           "usedPercent": 0,
           "remainingPercent": 100,
           "windowDurationMins": 300,
-          "resetsAt": "2026-12-19T18:32:56Z"
+          "resetsAt": "2026-12-19T18:34:56Z"
         }
       ],
-      "nextResetAt": "2026-12-19T18:32:56Z",
-      "checkedAt": "2026-12-19T13:32:55.659Z",
+      "nextResetAt": "2026-12-19T18:34:56Z",
+      "checkedAt": "2026-12-19T13:34:55.532Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -3166,11 +3166,11 @@
         "providerInstanceId": "codex",
         "model": "gpt-6.3-astra",
         "status": "completed",
-        "runCount": 198,
+        "runCount": 199,
         "branch": "t3/dispatch-approved-backlog-work",
         "worktreePath": "isolated",
         "isSubagent": false,
-        "updatedAt": "2026-12-19T13:33:19.242Z"
+        "updatedAt": "2026-12-19T13:34:11.583Z"
       },
       {
         "threadId": "thread:project:3d54654f-60f3-4e91-aaea-c81da87b18b6:77a3749b-3cf2-4278-92ee-dad52499c8e3",
@@ -3417,8 +3417,8 @@
         "title": "W-111 Neo-Assyrian chronology and capital sites",
         "providerInstanceId": "codex",
         "model": "gpt-6.3-astra",
-        "status": "completed",
-        "runCount": 1,
+        "status": "idle",
+        "runCount": 0,
         "branch": "feat/w111-neo-assyrian",
         "worktreePath": "isolated",
         "isSubagent": true,
@@ -4329,7 +4329,7 @@
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-19T13:31:25.981Z",
+      "fetchedAt": "2026-12-19T13:33:26.247Z",
       "commits": [
         {
           "shortSha": "00309ce",
