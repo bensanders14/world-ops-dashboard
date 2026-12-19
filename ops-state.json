@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-19T03:24:36.789Z",
+  "generatedAt": "2026-12-19T03:26:36.825Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-19T03:06:38.394Z",
+      "lastPublishedAt": "2026-12-19T03:24:38.600Z",
       "lastError": null
     }
   },
   "resources": {
     "cpuAvgPercent": 7.2,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 4730,
+    "availableMemoryMb": 4697,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-19T03:24:32.394Z",
+    "sampledAt": "2026-12-19T03:26:32.533Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-19T03:04:33.173Z",
-    "lastTickAt": "2026-12-19T03:24:35.241Z",
-    "ticks": 41,
+    "lastTickAt": "2026-12-19T03:26:35.269Z",
+    "ticks": 45,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-19T03:24:38.601Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-19T03:06:38.395Z",
         "level": "info",
@@ -138,12 +144,6 @@
         "at": "2026-12-19T02:02:30.169Z",
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
-      },
-      {
-        "at": "2026-12-19T02:00:57.063Z",
-        "level": "success",
-        "event": "Quota window recovered for Codex (ChatGPT Plus)",
         "detail": ""
       }
     ]
@@ -240,16 +240,16 @@
       "enabled": true,
       "status": "ready",
       "health": "warning",
-      "maxUsedPercent": 88,
-      "headroomPercent": 12,
+      "maxUsedPercent": 89,
+      "headroomPercent": 11,
       "activeRunCount": 1,
       "windows": [
         {
           "id": "weekly",
           "kind": "weekly",
           "label": "Weekly (7d)",
-          "usedPercent": 88,
-          "remainingPercent": 12,
+          "usedPercent": 89,
+          "remainingPercent": 11,
           "windowDurationMins": 10080,
           "resetsAt": "2026-12-20T18:58:45Z"
         },
@@ -257,14 +257,14 @@
           "id": "five_hour",
           "kind": "session",
           "label": "Session (5h)",
-          "usedPercent": 0,
-          "remainingPercent": 100,
+          "usedPercent": 1,
+          "remainingPercent": 99,
           "windowDurationMins": 300,
-          "resetsAt": "2026-12-19T08:23:36Z"
+          "resetsAt": "2026-12-19T08:23:38Z"
         }
       ],
-      "nextResetAt": "2026-12-19T08:23:36Z",
-      "checkedAt": "2026-12-19T03:23:37.071Z",
+      "nextResetAt": "2026-12-19T08:23:38Z",
+      "checkedAt": "2026-12-19T03:25:36.948Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -3170,7 +3170,7 @@
         "branch": null,
         "worktreePath": "isolated",
         "isSubagent": false,
-        "updatedAt": "2026-12-19T03:24:35.223Z"
+        "updatedAt": "2026-12-19T03:26:33.742Z"
       },
       {
         "threadId": "thread:project:3d54654f-60f3-4e91-aaea-c81da87b18b6:974f50f6-b8e7-4458-b1a0-3724ab26a280",
@@ -4329,7 +4329,7 @@
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-19T03:22:37.342Z",
+      "fetchedAt": "2026-12-19T03:24:37.506Z",
       "commits": [
         {
           "shortSha": "00309ce",
