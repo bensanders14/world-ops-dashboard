@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-19T19:43:07.061Z",
+  "generatedAt": "2026-12-19T19:47:07.084Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-19T19:41:08.914Z",
+      "lastPublishedAt": "2026-12-19T19:43:08.803Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 13.4,
+    "cpuAvgPercent": 10.3,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 2348,
+    "availableMemoryMb": 2607,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-19T19:43:04.298Z",
+    "sampledAt": "2026-12-19T19:47:04.685Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-19T19:05:03.192Z",
-    "lastTickAt": "2026-12-19T19:43:05.476Z",
-    "ticks": 77,
+    "lastTickAt": "2026-12-19T19:47:05.544Z",
+    "ticks": 85,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-19T19:43:08.804Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-19T19:41:08.915Z",
         "level": "info",
@@ -139,12 +145,6 @@
         "level": "warn",
         "event": "Rate limit detected on Codex (ChatGPT Plus)",
         "detail": ""
-      },
-      {
-        "at": "2026-12-19T19:02:34.855Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
       }
     ]
   },
@@ -180,7 +180,7 @@
         }
       ],
       "nextResetAt": "2026-12-19T22:02:12.000Z",
-      "checkedAt": "2026-12-19T19:26:11.942Z",
+      "checkedAt": "2026-12-19T19:46:12.948Z",
       "allowedModels": [
         "gpt-6.3-astra",
         "gpt-6.2-sol",
@@ -222,7 +222,7 @@
         }
       ],
       "nextResetAt": "2026-12-19T22:00:00.000Z",
-      "checkedAt": "2026-12-19T19:26:04.009Z",
+      "checkedAt": "2026-12-19T19:46:04.516Z",
       "allowedModels": [
         "claude-opus-5-5",
         "claude-sonnet-5-5",
@@ -242,7 +242,7 @@
       "health": "warning",
       "maxUsedPercent": 91,
       "headroomPercent": 9,
-      "activeRunCount": 1,
+      "activeRunCount": 0,
       "windows": [
         {
           "id": "weekly",
@@ -257,14 +257,14 @@
           "id": "five_hour",
           "kind": "session",
           "label": "Session (5h)",
-          "usedPercent": 7,
-          "remainingPercent": 93,
+          "usedPercent": 9,
+          "remainingPercent": 91,
           "windowDurationMins": 300,
           "resetsAt": "2026-12-19T22:32:32Z"
         }
       ],
       "nextResetAt": "2026-12-19T22:32:32Z",
-      "checkedAt": "2026-12-19T19:42:07.002Z",
+      "checkedAt": "2026-12-19T19:46:07.044Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -309,7 +309,7 @@
         }
       ],
       "nextResetAt": "2026-12-20T17:29:29.764Z",
-      "checkedAt": "2026-12-19T19:26:08.755Z",
+      "checkedAt": "2026-12-19T19:46:09.899Z",
       "allowedModels": [
         "default",
         "grok-4.7",
@@ -3165,12 +3165,12 @@
         "title": "Status of Both Apps",
         "providerInstanceId": "antigravity",
         "model": "gemini-helium",
-        "status": "running",
+        "status": "completed",
         "runCount": 36,
         "branch": null,
         "worktreePath": "isolated",
         "isSubagent": false,
-        "updatedAt": "2026-12-19T19:43:05.057Z"
+        "updatedAt": "2026-12-19T19:46:21.249Z"
       },
       {
         "threadId": "thread:project:3d54654f-60f3-4e91-aaea-c81da87b18b6:974f50f6-b8e7-4458-b1a0-3724ab26a280",
@@ -4329,7 +4329,7 @@
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-19T19:41:07.760Z",
+      "fetchedAt": "2026-12-19T19:45:08.121Z",
       "commits": [
         {
           "shortSha": "00309ce",
