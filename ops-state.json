@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-19T13:00:54.024Z",
+  "generatedAt": "2026-12-19T13:02:53.337Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-19T12:32:54.549Z",
+      "lastPublishedAt": "2026-12-19T13:00:55.797Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 8.4,
+    "cpuAvgPercent": 9.2,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 3977,
+    "availableMemoryMb": 3933,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-19T13:00:49.596Z",
+    "sampledAt": "2026-12-19T13:02:49.744Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-19T12:04:49.818Z",
-    "lastTickAt": "2026-12-19T13:00:52.492Z",
-    "ticks": 113,
+    "lastTickAt": "2026-12-19T13:02:52.519Z",
+    "ticks": 117,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-19T13:00:55.801Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-19T12:32:54.549Z",
         "level": "info",
@@ -139,12 +145,6 @@
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
-      },
-      {
-        "at": "2026-12-19T10:31:25.575Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
       }
     ]
   },
@@ -158,14 +158,14 @@
       "health": "rate_limited",
       "maxUsedPercent": 96,
       "headroomPercent": 4,
-      "activeRunCount": 1,
+      "activeRunCount": 0,
       "windows": [
         {
           "id": "primary",
           "kind": "session",
           "label": "Session",
-          "usedPercent": 5,
-          "remainingPercent": 95,
+          "usedPercent": 8,
+          "remainingPercent": 92,
           "windowDurationMins": 300,
           "resetsAt": "2026-12-19T17:01:41.000Z"
         },
@@ -180,7 +180,7 @@
         }
       ],
       "nextResetAt": "2026-12-19T17:01:41.000Z",
-      "checkedAt": "2026-12-19T13:00:26.039Z",
+      "checkedAt": "2026-12-19T13:02:26.269Z",
       "allowedModels": [
         "gpt-6.3-astra",
         "gpt-6.2-sol",
@@ -260,11 +260,11 @@
           "usedPercent": 0,
           "remainingPercent": 100,
           "windowDurationMins": 300,
-          "resetsAt": "2026-12-19T17:59:55Z"
+          "resetsAt": "2026-12-19T18:01:55Z"
         }
       ],
-      "nextResetAt": "2026-12-19T17:59:55Z",
-      "checkedAt": "2026-12-19T12:59:54.250Z",
+      "nextResetAt": "2026-12-19T18:01:55Z",
+      "checkedAt": "2026-12-19T13:01:54.230Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -3159,20 +3159,6 @@
     },
     "threads": [
       {
-        "threadId": "thread:project:3d54654f-60f3-4e91-aaea-c81da87b18b6:77a3749b-3cf2-4278-92ee-dad52499c8e3",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:project:3d54654f-60f3-4e91-aaea-c81da87b18b6:77a3749b-3cf2-4278-92ee-dad52499c8e3",
-        "projectTitle": "World",
-        "title": "World — daily agent orchestration research",
-        "providerInstanceId": "codex",
-        "model": "gpt-6.3-astra",
-        "status": "running",
-        "runCount": 6,
-        "branch": "t3/daily-orchestration-research",
-        "worktreePath": "isolated",
-        "isSubagent": false,
-        "updatedAt": "2026-12-19T13:00:50.850Z"
-      },
-      {
         "threadId": "thread:project:3d54654f-60f3-4e91-aaea-c81da87b18b6:974f50f6-b8e7-4458-b1a0-3724ab26a280",
         "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:project:3d54654f-60f3-4e91-aaea-c81da87b18b6:974f50f6-b8e7-4458-b1a0-3724ab26a280",
         "projectTitle": "World",
@@ -3180,11 +3166,25 @@
         "providerInstanceId": "codex",
         "model": "gpt-6.3-astra",
         "status": "completed",
-        "runCount": 196,
+        "runCount": 197,
         "branch": "t3/dispatch-approved-backlog-work",
         "worktreePath": "isolated",
         "isSubagent": false,
-        "updatedAt": "2026-12-19T12:32:41.811Z"
+        "updatedAt": "2026-12-19T13:02:35.471Z"
+      },
+      {
+        "threadId": "thread:project:3d54654f-60f3-4e91-aaea-c81da87b18b6:77a3749b-3cf2-4278-92ee-dad52499c8e3",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:project:3d54654f-60f3-4e91-aaea-c81da87b18b6:77a3749b-3cf2-4278-92ee-dad52499c8e3",
+        "projectTitle": "World",
+        "title": "World — daily agent orchestration research",
+        "providerInstanceId": "codex",
+        "model": "gpt-6.3-astra",
+        "status": "completed",
+        "runCount": 6,
+        "branch": "t3/daily-orchestration-research",
+        "worktreePath": "isolated",
+        "isSubagent": false,
+        "updatedAt": "2026-12-19T13:01:25.442Z"
       },
       {
         "threadId": "de71316a-cc66-4fd3-8842-9abd159a3df4",
@@ -3361,8 +3361,8 @@
         "title": "I-022 Verify offline batch recovery",
         "providerInstanceId": "codex",
         "model": "gpt-6.3-astra",
-        "status": "completed",
-        "runCount": 1,
+        "status": "idle",
+        "runCount": 0,
         "branch": "t3/quote-batch-atomicity",
         "worktreePath": "isolated",
         "isSubagent": true,
@@ -3447,7 +3447,7 @@
           "instanceId": "codex",
           "model": "gpt-6.3-astra"
         },
-        "nextRunAt": "2026-12-19T13:01:35.453Z",
+        "nextRunAt": "2026-12-19T13:31:38.761Z",
         "lastRunStatus": "succeeded"
       },
       {
@@ -4329,7 +4329,7 @@
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-19T12:58:54.594Z",
+      "fetchedAt": "2026-12-19T13:02:22.435Z",
       "commits": [
         {
           "shortSha": "00309ce",
