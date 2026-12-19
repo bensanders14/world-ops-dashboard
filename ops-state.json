@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-19T18:11:02.872Z",
+  "generatedAt": "2026-12-19T18:13:02.708Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-19T18:09:04.371Z",
+      "lastPublishedAt": "2026-12-19T18:11:04.609Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 5.7,
+    "cpuAvgPercent": 8.3,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 2984,
+    "availableMemoryMb": 4493,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-19T18:11:00.505Z",
+    "sampledAt": "2026-12-19T18:13:00.696Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-19T18:04:59.104Z",
-    "lastTickAt": "2026-12-19T18:11:01.052Z",
-    "ticks": 13,
+    "lastTickAt": "2026-12-19T18:13:01.111Z",
+    "ticks": 17,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-19T18:11:04.610Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-19T18:09:04.372Z",
         "level": "info",
@@ -139,12 +145,6 @@
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
-      },
-      {
-        "at": "2026-12-19T17:35:02.779Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
       }
     ]
   },
@@ -180,7 +180,7 @@
         }
       ],
       "nextResetAt": "2026-12-19T22:02:12.000Z",
-      "checkedAt": "2026-12-19T18:02:11.792Z",
+      "checkedAt": "2026-12-19T18:11:06.656Z",
       "allowedModels": [
         "gpt-6.3-astra",
         "gpt-6.2-sol",
@@ -197,32 +197,32 @@
       "planLabel": "Claude Pro Monthly",
       "enabled": true,
       "status": "ready",
-      "health": "rate_limited",
-      "maxUsedPercent": 99,
-      "headroomPercent": 1,
+      "health": "ready",
+      "maxUsedPercent": 41,
+      "headroomPercent": 59,
       "activeRunCount": 0,
       "windows": [
         {
           "id": "five_hour",
           "kind": "session",
           "label": "Session",
-          "usedPercent": 99,
-          "remainingPercent": 1,
+          "usedPercent": 2,
+          "remainingPercent": 98,
           "windowDurationMins": 300,
-          "resetsAt": "2026-12-17T22:50:00.000Z"
+          "resetsAt": "2026-12-19T22:30:00.000Z"
         },
         {
           "id": "seven_day",
           "kind": "weekly",
           "label": "Weekly",
-          "usedPercent": 28,
-          "remainingPercent": 72,
+          "usedPercent": 41,
+          "remainingPercent": 59,
           "windowDurationMins": 10080,
           "resetsAt": "2026-12-19T22:00:00.000Z"
         }
       ],
       "nextResetAt": "2026-12-19T22:00:00.000Z",
-      "checkedAt": "2026-12-17T21:16:37.521Z",
+      "checkedAt": "2026-12-19T18:11:01.160Z",
       "allowedModels": [
         "claude-opus-5-5",
         "claude-sonnet-5-5",
@@ -264,7 +264,7 @@
         }
       ],
       "nextResetAt": "2026-12-19T22:32:32Z",
-      "checkedAt": "2026-12-19T18:10:02.755Z",
+      "checkedAt": "2026-12-19T18:12:02.785Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -309,7 +309,7 @@
         }
       ],
       "nextResetAt": "2026-12-20T17:29:29.764Z",
-      "checkedAt": "2026-12-17T19:07:45.904Z",
+      "checkedAt": "2026-12-19T18:11:03.349Z",
       "allowedModels": [
         "default",
         "grok-4.7",
@@ -327,72 +327,72 @@
   ],
   "recommendedTargets": {
     "lead": {
-      "provider": "antigravity",
-      "model": "gemini-4-neon",
+      "provider": "claudeAgent",
+      "model": "claude-opus-5-5",
       "options": {
-        "thought_level": "high"
+        "effort": "medium"
       },
-      "headroomPercent": 9,
+      "headroomPercent": 59,
       "routing": {
         "category": "planning",
         "mode": "consensus",
-        "score": 90.6,
+        "score": 84.5,
         "reason": "fallback"
       }
     },
     "builder": {
-      "provider": "antigravity",
-      "model": "gemini-4-neon",
+      "provider": "claudeAgent",
+      "model": "claude-opus-5-5",
       "options": {
-        "thought_level": "high"
+        "effort": "medium"
       },
-      "headroomPercent": 9,
+      "headroomPercent": 59,
       "routing": {
         "category": "feature_build",
         "mode": "single",
-        "score": 80.9,
+        "score": 76.3,
         "reason": "fallback"
       }
     },
     "fast_builder": {
-      "provider": "antigravity",
-      "model": "gemini-4-neon",
+      "provider": "claudeAgent",
+      "model": "claude-opus-5-5",
       "options": {
-        "thought_level": "high"
+        "effort": "medium"
       },
-      "headroomPercent": 9,
+      "headroomPercent": 59,
       "routing": {
         "category": "small_fix",
         "mode": "single",
-        "score": 72.1,
+        "score": 65.2,
         "reason": "fallback"
       }
     },
     "research": {
-      "provider": "antigravity",
-      "model": "gemini-4-neon",
+      "provider": "claudeAgent",
+      "model": "claude-opus-5-5",
       "options": {
-        "thought_level": "high"
+        "effort": "medium"
       },
-      "headroomPercent": 9,
+      "headroomPercent": 59,
       "routing": {
         "category": "data_research",
         "mode": "single",
-        "score": 79.2,
+        "score": 69.8,
         "reason": "fallback"
       }
     },
     "reviewer": {
-      "provider": "antigravity",
-      "model": "gemini-4-neon",
+      "provider": "claudeAgent",
+      "model": "claude-opus-5-5",
       "options": {
-        "thought_level": "high"
+        "effort": "medium"
       },
-      "headroomPercent": 9,
+      "headroomPercent": 59,
       "routing": {
         "category": "review_audit",
         "mode": "consensus",
-        "score": 86,
+        "score": 82.5,
         "reason": "fallback"
       }
     }
@@ -737,48 +737,48 @@
     },
     "recommendedByCategory": {
       "planning": {
-        "provider": "antigravity",
-        "model": "gemini-4-neon",
+        "provider": "claudeAgent",
+        "model": "claude-opus-5-5",
         "reason": "fallback"
       },
       "feature_build": {
-        "provider": "antigravity",
-        "model": "gemini-4-neon",
+        "provider": "claudeAgent",
+        "model": "claude-opus-5-5",
         "reason": "fallback"
       },
       "small_fix": {
-        "provider": "antigravity",
-        "model": "gemini-4-neon",
+        "provider": "claudeAgent",
+        "model": "claude-opus-5-5",
         "reason": "fallback"
       },
       "ui_frontend": {
-        "provider": "antigravity",
-        "model": "gemini-4-neon",
+        "provider": "claudeAgent",
+        "model": "claude-opus-5-5",
         "reason": "fallback"
       },
       "data_research": {
-        "provider": "antigravity",
-        "model": "gemini-4-neon",
+        "provider": "claudeAgent",
+        "model": "claude-opus-5-5",
         "reason": "fallback"
       },
       "review_audit": {
-        "provider": "antigravity",
-        "model": "gemini-4-neon",
+        "provider": "claudeAgent",
+        "model": "claude-opus-5-5",
         "reason": "fallback"
       },
       "tests": {
-        "provider": "antigravity",
-        "model": "gemini-4-carbon",
+        "provider": "claudeAgent",
+        "model": "claude-opus-5-5",
         "reason": "fallback"
       },
       "docs": {
-        "provider": "antigravity",
-        "model": "gemini-4-neon",
+        "provider": "claudeAgent",
+        "model": "claude-opus-5-5",
         "reason": "fallback"
       },
       "risky_change": {
-        "provider": "antigravity",
-        "model": "gemini-4-carbon",
+        "provider": "claudeAgent",
+        "model": "claude-opus-5-5",
         "reason": "fallback"
       }
     },
@@ -3166,11 +3166,11 @@
         "providerInstanceId": "antigravity",
         "model": "gemini-helium",
         "status": "completed",
-        "runCount": 30,
+        "runCount": 32,
         "branch": null,
         "worktreePath": "isolated",
         "isSubagent": false,
-        "updatedAt": "2026-12-19T18:10:50.521Z"
+        "updatedAt": "2026-12-19T18:12:56.892Z"
       },
       {
         "threadId": "thread:project:3d54654f-60f3-4e91-aaea-c81da87b18b6:974f50f6-b8e7-4458-b1a0-3724ab26a280",
@@ -4329,7 +4329,7 @@
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-19T18:09:03.350Z",
+      "fetchedAt": "2026-12-19T18:11:03.551Z",
       "commits": [
         {
           "shortSha": "00309ce",
