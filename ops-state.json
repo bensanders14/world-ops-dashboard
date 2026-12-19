@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-19T02:10:01.514Z",
+  "generatedAt": "2026-12-19T02:12:01.535Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-19T02:08:03.217Z",
+      "lastPublishedAt": "2026-12-19T02:10:03.322Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 9.1,
+    "cpuAvgPercent": 7.3,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 3777,
+    "availableMemoryMb": 3983,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-19T02:09:59.437Z",
+    "sampledAt": "2026-12-19T02:11:59.598Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-19T02:03:55.921Z",
-    "lastTickAt": "2026-12-19T02:09:59.952Z",
-    "ticks": 13,
+    "lastTickAt": "2026-12-19T02:11:59.977Z",
+    "ticks": 17,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-19T02:10:03.323Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-19T02:08:03.218Z",
         "level": "info",
@@ -138,12 +144,6 @@
         "at": "2026-12-19T01:03:55.248Z",
         "level": "warn",
         "event": "Rate limit detected on Codex (ChatGPT Plus)",
-        "detail": ""
-      },
-      {
-        "at": "2026-12-19T01:01:55.356Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
       }
     ]
@@ -260,11 +260,11 @@
           "usedPercent": 0,
           "remainingPercent": 100,
           "windowDurationMins": 300,
-          "resetsAt": "2026-12-19T07:09:01Z"
+          "resetsAt": "2026-12-19T07:11:01Z"
         }
       ],
-      "nextResetAt": "2026-12-19T07:09:01Z",
-      "checkedAt": "2026-12-19T02:09:01.832Z",
+      "nextResetAt": "2026-12-19T07:11:01Z",
+      "checkedAt": "2026-12-19T02:11:01.717Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -3159,6 +3159,20 @@
     },
     "threads": [
       {
+        "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Ae0032cc7-1283-47d8-8f30-70a255df6f14",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Ae0032cc7-1283-47d8-8f30-70a255df6f14",
+        "projectTitle": "World",
+        "title": "W-116 Shimashki dynasty",
+        "providerInstanceId": "codex",
+        "model": "gpt-6.3-astra",
+        "status": "completed",
+        "runCount": 1,
+        "branch": "feat/w116-shimashki",
+        "worktreePath": "isolated",
+        "isSubagent": true,
+        "updatedAt": "2026-12-19T02:10:07.186Z"
+      },
+      {
         "threadId": "thread:project:3d54654f-60f3-4e91-aaea-c81da87b18b6:974f50f6-b8e7-4458-b1a0-3724ab26a280",
         "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:project:3d54654f-60f3-4e91-aaea-c81da87b18b6:974f50f6-b8e7-4458-b1a0-3724ab26a280",
         "projectTitle": "World",
@@ -3185,20 +3199,6 @@
         "worktreePath": "isolated",
         "isSubagent": true,
         "updatedAt": "2026-12-19T02:08:15.267Z"
-      },
-      {
-        "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Ae0032cc7-1283-47d8-8f30-70a255df6f14",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Ae0032cc7-1283-47d8-8f30-70a255df6f14",
-        "projectTitle": "World",
-        "title": "W-116 Shimashki dynasty",
-        "providerInstanceId": "codex",
-        "model": "gpt-6.3-astra",
-        "status": "completed",
-        "runCount": 1,
-        "branch": "feat/w116-shimashki",
-        "worktreePath": "isolated",
-        "isSubagent": true,
-        "updatedAt": "2026-12-19T02:08:08.399Z"
       },
       {
         "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A0d4fb4e2-204d-47cb-ba85-4aa41f8f891e",
@@ -4329,7 +4329,7 @@
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-19T02:08:02.144Z",
+      "fetchedAt": "2026-12-19T02:10:02.083Z",
       "commits": [
         {
           "shortSha": "00309ce",
