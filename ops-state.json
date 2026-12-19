@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-19T17:07:00.640Z",
+  "generatedAt": "2026-12-19T17:33:01.056Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-19T17:05:00.722Z",
+      "lastPublishedAt": "2026-12-19T17:07:02.568Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 6.9,
+    "cpuAvgPercent": 9,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 3630,
+    "availableMemoryMb": 3273,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-19T17:06:58.249Z",
+    "sampledAt": "2026-12-19T17:32:57.291Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-19T17:04:57.122Z",
-    "lastTickAt": "2026-12-19T17:06:59.080Z",
-    "ticks": 5,
+    "lastTickAt": "2026-12-19T17:32:59.422Z",
+    "ticks": 57,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-19T17:07:02.569Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-19T17:05:00.722Z",
         "level": "info",
@@ -139,12 +145,6 @@
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
-      },
-      {
-        "at": "2026-12-19T15:06:59.610Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
       }
     ]
   },
@@ -156,16 +156,16 @@
       "enabled": true,
       "status": "ready",
       "health": "rate_limited",
-      "maxUsedPercent": 99,
-      "headroomPercent": 1,
+      "maxUsedPercent": 100,
+      "headroomPercent": 0,
       "activeRunCount": 0,
       "windows": [
         {
           "id": "primary",
           "kind": "session",
           "label": "Session",
-          "usedPercent": 2,
-          "remainingPercent": 98,
+          "usedPercent": 7,
+          "remainingPercent": 93,
           "windowDurationMins": 300,
           "resetsAt": "2026-12-19T22:02:12.000Z"
         },
@@ -173,14 +173,14 @@
           "id": "secondary",
           "kind": "weekly",
           "label": "Weekly",
-          "usedPercent": 99,
-          "remainingPercent": 1,
+          "usedPercent": 100,
+          "remainingPercent": 0,
           "windowDurationMins": 10080,
           "resetsAt": "2026-12-24T19:32:03.000Z"
         }
       ],
       "nextResetAt": "2026-12-19T22:02:12.000Z",
-      "checkedAt": "2026-12-19T17:02:35.856Z",
+      "checkedAt": "2026-12-19T17:32:08.156Z",
       "allowedModels": [
         "gpt-6.3-astra",
         "gpt-6.2-sol",
@@ -260,11 +260,11 @@
           "usedPercent": 0,
           "remainingPercent": 100,
           "windowDurationMins": 300,
-          "resetsAt": "2026-12-19T22:06:01Z"
+          "resetsAt": "2026-12-19T22:32:02Z"
         }
       ],
-      "nextResetAt": "2026-12-19T22:06:01Z",
-      "checkedAt": "2026-12-19T17:06:00.811Z",
+      "nextResetAt": "2026-12-19T22:32:02Z",
+      "checkedAt": "2026-12-19T17:32:00.957Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -3159,18 +3159,32 @@
     },
     "threads": [
       {
+        "threadId": "956fdb4d-9b8a-47ba-ae8e-7d67a835f85a",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/956fdb4d-9b8a-47ba-ae8e-7d67a835f85a",
+        "projectTitle": "No project",
+        "title": "Status of Both Apps",
+        "providerInstanceId": "antigravity",
+        "model": "gemini-helium",
+        "status": "completed",
+        "runCount": 27,
+        "branch": null,
+        "worktreePath": "isolated",
+        "isSubagent": false,
+        "updatedAt": "2026-12-19T17:32:53.664Z"
+      },
+      {
         "threadId": "thread:project:3d54654f-60f3-4e91-aaea-c81da87b18b6:974f50f6-b8e7-4458-b1a0-3724ab26a280",
         "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:project:3d54654f-60f3-4e91-aaea-c81da87b18b6:974f50f6-b8e7-4458-b1a0-3724ab26a280",
         "projectTitle": "World",
         "title": "World and Benvestment backlog dispatch",
         "providerInstanceId": "codex",
         "model": "gpt-6.3-astra",
-        "status": "completed",
-        "runCount": 206,
+        "status": "failed",
+        "runCount": 207,
         "branch": "t3/dispatch-approved-backlog-work",
         "worktreePath": "isolated",
         "isSubagent": false,
-        "updatedAt": "2026-12-19T17:03:02.493Z"
+        "updatedAt": "2026-12-19T17:32:08.172Z"
       },
       {
         "threadId": "thread:project:3d54654f-60f3-4e91-aaea-c81da87b18b6:77a3749b-3cf2-4278-92ee-dad52499c8e3",
@@ -3291,8 +3305,8 @@
         "title": "W-113 Early Elam and Susa evidence",
         "providerInstanceId": "codex",
         "model": "gpt-6.3-astra",
-        "status": "completed",
-        "runCount": 1,
+        "status": "idle",
+        "runCount": 0,
         "branch": "feat/w113-early-elam",
         "worktreePath": "isolated",
         "isSubagent": true,
@@ -3305,8 +3319,8 @@
         "title": "I-028 Offline keyboard focus for data dialogs",
         "providerInstanceId": "codex",
         "model": "gpt-6.3-astra",
-        "status": "completed",
-        "runCount": 1,
+        "status": "idle",
+        "runCount": 0,
         "branch": "t3/narrow-screen-focus",
         "worktreePath": "isolated",
         "isSubagent": true,
@@ -3333,8 +3347,8 @@
         "title": "I-027 Offline risk limit save recovery",
         "providerInstanceId": "codex",
         "model": "gpt-6.3-astra",
-        "status": "completed",
-        "runCount": 1,
+        "status": "idle",
+        "runCount": 0,
         "branch": "t3/deny-risk-limit-save",
         "worktreePath": "isolated",
         "isSubagent": true,
@@ -3423,20 +3437,6 @@
         "worktreePath": "isolated",
         "isSubagent": true,
         "updatedAt": "2026-12-18T21:14:42.178Z"
-      },
-      {
-        "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Ab17abd47-d978-4afd-a437-99d7fabbbc1b",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Ab17abd47-d978-4afd-a437-99d7fabbbc1b",
-        "projectTitle": "World",
-        "title": "I-023 Offline decision filters across clock changes",
-        "providerInstanceId": "codex",
-        "model": "gpt-6.3-astra",
-        "status": "idle",
-        "runCount": 0,
-        "branch": "t3/decision-history-dst-filters",
-        "worktreePath": "isolated",
-        "isSubagent": true,
-        "updatedAt": "2026-12-18T21:13:08.217Z"
       }
     ],
     "scheduledTasks": [
@@ -3447,8 +3447,8 @@
           "instanceId": "codex",
           "model": "gpt-6.3-astra"
         },
-        "nextRunAt": "2026-12-19T17:32:03.201Z",
-        "lastRunStatus": "succeeded"
+        "nextRunAt": "2026-12-19T18:02:06.057Z",
+        "lastRunStatus": "failed"
       },
       {
         "title": "World — daily agent orchestration research",
@@ -4329,7 +4329,7 @@
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-19T17:04:59.702Z",
+      "fetchedAt": "2026-12-19T17:31:01.571Z",
       "commits": [
         {
           "shortSha": "00309ce",
