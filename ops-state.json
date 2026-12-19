@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-19T12:32:52.974Z",
+  "generatedAt": "2026-12-19T13:00:54.024Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-19T12:06:55.108Z",
+      "lastPublishedAt": "2026-12-19T12:32:54.549Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 9.7,
+    "cpuAvgPercent": 8.4,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 3992,
+    "availableMemoryMb": 3977,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-19T12:32:50.245Z",
+    "sampledAt": "2026-12-19T13:00:49.596Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-19T12:04:49.818Z",
-    "lastTickAt": "2026-12-19T12:32:52.095Z",
-    "ticks": 57,
+    "lastTickAt": "2026-12-19T13:00:52.492Z",
+    "ticks": 113,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-19T12:32:54.549Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-19T12:32:22.083Z",
         "level": "warn",
@@ -139,12 +145,6 @@
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
-      },
-      {
-        "at": "2026-12-19T10:06:55.145Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
       }
     ]
   },
@@ -158,14 +158,14 @@
       "health": "rate_limited",
       "maxUsedPercent": 96,
       "headroomPercent": 4,
-      "activeRunCount": 0,
+      "activeRunCount": 1,
       "windows": [
         {
           "id": "primary",
           "kind": "session",
           "label": "Session",
-          "usedPercent": 4,
-          "remainingPercent": 96,
+          "usedPercent": 5,
+          "remainingPercent": 95,
           "windowDurationMins": 300,
           "resetsAt": "2026-12-19T17:01:41.000Z"
         },
@@ -180,7 +180,7 @@
         }
       ],
       "nextResetAt": "2026-12-19T17:01:41.000Z",
-      "checkedAt": "2026-12-19T12:32:41.756Z",
+      "checkedAt": "2026-12-19T13:00:26.039Z",
       "allowedModels": [
         "gpt-6.3-astra",
         "gpt-6.2-sol",
@@ -260,11 +260,11 @@
           "usedPercent": 0,
           "remainingPercent": 100,
           "windowDurationMins": 300,
-          "resetsAt": "2026-12-19T17:31:54Z"
+          "resetsAt": "2026-12-19T17:59:55Z"
         }
       ],
-      "nextResetAt": "2026-12-19T17:31:54Z",
-      "checkedAt": "2026-12-19T12:31:53.898Z",
+      "nextResetAt": "2026-12-19T17:59:55Z",
+      "checkedAt": "2026-12-19T12:59:54.250Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -3159,6 +3159,20 @@
     },
     "threads": [
       {
+        "threadId": "thread:project:3d54654f-60f3-4e91-aaea-c81da87b18b6:77a3749b-3cf2-4278-92ee-dad52499c8e3",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:project:3d54654f-60f3-4e91-aaea-c81da87b18b6:77a3749b-3cf2-4278-92ee-dad52499c8e3",
+        "projectTitle": "World",
+        "title": "World — daily agent orchestration research",
+        "providerInstanceId": "codex",
+        "model": "gpt-6.3-astra",
+        "status": "running",
+        "runCount": 6,
+        "branch": "t3/daily-orchestration-research",
+        "worktreePath": "isolated",
+        "isSubagent": false,
+        "updatedAt": "2026-12-19T13:00:50.850Z"
+      },
+      {
         "threadId": "thread:project:3d54654f-60f3-4e91-aaea-c81da87b18b6:974f50f6-b8e7-4458-b1a0-3724ab26a280",
         "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:project:3d54654f-60f3-4e91-aaea-c81da87b18b6:974f50f6-b8e7-4458-b1a0-3724ab26a280",
         "projectTitle": "World",
@@ -3375,8 +3389,8 @@
         "title": "W-110 Shared Bronze Age playback events",
         "providerInstanceId": "codex",
         "model": "gpt-6.3-astra",
-        "status": "completed",
-        "runCount": 1,
+        "status": "idle",
+        "runCount": 0,
         "branch": "feat/w110-shared-events",
         "worktreePath": "isolated",
         "isSubagent": true,
@@ -3423,33 +3437,9 @@
         "worktreePath": "isolated",
         "isSubagent": true,
         "updatedAt": "2026-12-18T21:13:08.217Z"
-      },
-      {
-        "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A5f5c9b64-537c-4938-bb85-f391dd4ba4eb",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A5f5c9b64-537c-4938-bb85-f391dd4ba4eb",
-        "projectTitle": "World",
-        "title": "W-042 Resume approved estimated stops",
-        "providerInstanceId": "codex",
-        "model": "gpt-6.3-astra",
-        "status": "idle",
-        "runCount": 0,
-        "branch": "feat/w042-estimates-retry",
-        "worktreePath": "isolated",
-        "isSubagent": true,
-        "updatedAt": "2026-12-18T21:10:45.697Z"
       }
     ],
     "scheduledTasks": [
-      {
-        "title": "World — daily agent orchestration research",
-        "enabled": true,
-        "modelSelection": {
-          "instanceId": "codex",
-          "model": "gpt-6.3-astra"
-        },
-        "nextRunAt": "2026-12-19T13:00:00.000Z",
-        "lastRunStatus": "succeeded"
-      },
       {
         "title": "World and Benvestment backlog dispatch",
         "enabled": true,
@@ -3458,6 +3448,16 @@
           "model": "gpt-6.3-astra"
         },
         "nextRunAt": "2026-12-19T13:01:35.453Z",
+        "lastRunStatus": "succeeded"
+      },
+      {
+        "title": "World — daily agent orchestration research",
+        "enabled": true,
+        "modelSelection": {
+          "instanceId": "codex",
+          "model": "gpt-6.3-astra"
+        },
+        "nextRunAt": "2026-12-20T13:00:00.000Z",
         "lastRunStatus": "succeeded"
       }
     ]
@@ -4329,7 +4329,7 @@
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-19T12:32:30.774Z",
+      "fetchedAt": "2026-12-19T12:58:54.594Z",
       "commits": [
         {
           "shortSha": "00309ce",
