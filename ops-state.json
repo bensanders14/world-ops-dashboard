@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-19T17:51:31.147Z",
+  "generatedAt": "2026-12-19T17:55:31.316Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-19T17:49:32.927Z",
+      "lastPublishedAt": "2026-12-19T17:51:32.747Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 7.9,
+    "cpuAvgPercent": 7.5,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 3770,
+    "availableMemoryMb": 3734,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-19T17:51:29.280Z",
+    "sampledAt": "2026-12-19T17:55:24.739Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-19T17:04:57.122Z",
-    "lastTickAt": "2026-12-19T17:51:29.693Z",
-    "ticks": 94,
+    "lastTickAt": "2026-12-19T17:55:29.749Z",
+    "ticks": 102,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-19T17:51:32.752Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-19T17:49:32.930Z",
         "level": "info",
@@ -136,12 +142,6 @@
       },
       {
         "at": "2026-12-19T16:07:00.610Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
-      },
-      {
-        "at": "2026-12-19T16:04:58.820Z",
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
@@ -240,16 +240,16 @@
       "enabled": true,
       "status": "ready",
       "health": "warning",
-      "maxUsedPercent": 90,
-      "headroomPercent": 10,
+      "maxUsedPercent": 89,
+      "headroomPercent": 11,
       "activeRunCount": 0,
       "windows": [
         {
           "id": "weekly",
           "kind": "weekly",
           "label": "Weekly (7d)",
-          "usedPercent": 90,
-          "remainingPercent": 10,
+          "usedPercent": 89,
+          "remainingPercent": 11,
           "windowDurationMins": 10080,
           "resetsAt": "2026-12-20T18:58:45Z"
         },
@@ -257,14 +257,14 @@
           "id": "five_hour",
           "kind": "session",
           "label": "Session (5h)",
-          "usedPercent": 1,
-          "remainingPercent": 99,
+          "usedPercent": 0,
+          "remainingPercent": 100,
           "windowDurationMins": 300,
           "resetsAt": "2026-12-19T22:32:32Z"
         }
       ],
       "nextResetAt": "2026-12-19T22:32:32Z",
-      "checkedAt": "2026-12-19T17:51:01.388Z",
+      "checkedAt": "2026-12-19T17:55:01.253Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -332,7 +332,7 @@
       "options": {
         "thought_level": "high"
       },
-      "headroomPercent": 10,
+      "headroomPercent": 11,
       "routing": {
         "category": "planning",
         "mode": "consensus",
@@ -346,7 +346,7 @@
       "options": {
         "thought_level": "high"
       },
-      "headroomPercent": 10,
+      "headroomPercent": 11,
       "routing": {
         "category": "feature_build",
         "mode": "single",
@@ -360,7 +360,7 @@
       "options": {
         "thought_level": "high"
       },
-      "headroomPercent": 10,
+      "headroomPercent": 11,
       "routing": {
         "category": "small_fix",
         "mode": "single",
@@ -374,7 +374,7 @@
       "options": {
         "thought_level": "high"
       },
-      "headroomPercent": 10,
+      "headroomPercent": 11,
       "routing": {
         "category": "data_research",
         "mode": "single",
@@ -388,7 +388,7 @@
       "options": {
         "thought_level": "high"
       },
-      "headroomPercent": 10,
+      "headroomPercent": 11,
       "routing": {
         "category": "review_audit",
         "mode": "consensus",
@@ -4329,7 +4329,7 @@
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-19T17:49:31.946Z",
+      "fetchedAt": "2026-12-19T17:53:31.904Z",
       "commits": [
         {
           "shortSha": "00309ce",
