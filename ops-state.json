@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-19T19:41:07.012Z",
+  "generatedAt": "2026-12-19T19:43:07.061Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-19T19:39:08.701Z",
+      "lastPublishedAt": "2026-12-19T19:41:08.914Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 11.1,
+    "cpuAvgPercent": 13.4,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 2656,
+    "availableMemoryMb": 2348,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-19T19:41:04.116Z",
+    "sampledAt": "2026-12-19T19:43:04.298Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-19T19:05:03.192Z",
-    "lastTickAt": "2026-12-19T19:41:05.420Z",
-    "ticks": 73,
+    "lastTickAt": "2026-12-19T19:43:05.476Z",
+    "ticks": 77,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-19T19:41:08.915Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-19T19:39:08.702Z",
         "level": "info",
@@ -136,12 +142,6 @@
       },
       {
         "at": "2026-12-19T19:02:34.855Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
-      },
-      {
-        "at": "2026-12-19T18:58:34.901Z",
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
@@ -240,16 +240,16 @@
       "enabled": true,
       "status": "ready",
       "health": "warning",
-      "maxUsedPercent": 90,
-      "headroomPercent": 10,
-      "activeRunCount": 0,
+      "maxUsedPercent": 91,
+      "headroomPercent": 9,
+      "activeRunCount": 1,
       "windows": [
         {
           "id": "weekly",
           "kind": "weekly",
           "label": "Weekly (7d)",
-          "usedPercent": 90,
-          "remainingPercent": 10,
+          "usedPercent": 91,
+          "remainingPercent": 9,
           "windowDurationMins": 10080,
           "resetsAt": "2026-12-20T18:58:45Z"
         },
@@ -264,7 +264,7 @@
         }
       ],
       "nextResetAt": "2026-12-19T22:32:32Z",
-      "checkedAt": "2026-12-19T19:40:07.074Z",
+      "checkedAt": "2026-12-19T19:42:07.002Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -3165,12 +3165,12 @@
         "title": "Status of Both Apps",
         "providerInstanceId": "antigravity",
         "model": "gemini-helium",
-        "status": "completed",
-        "runCount": 35,
+        "status": "running",
+        "runCount": 36,
         "branch": null,
         "worktreePath": "isolated",
         "isSubagent": false,
-        "updatedAt": "2026-12-19T19:29:17.965Z"
+        "updatedAt": "2026-12-19T19:43:05.057Z"
       },
       {
         "threadId": "thread:project:3d54654f-60f3-4e91-aaea-c81da87b18b6:974f50f6-b8e7-4458-b1a0-3724ab26a280",
@@ -4329,7 +4329,7 @@
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-19T19:39:07.711Z",
+      "fetchedAt": "2026-12-19T19:41:07.760Z",
       "commits": [
         {
           "shortSha": "00309ce",
