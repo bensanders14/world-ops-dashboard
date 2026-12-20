@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-20T01:45:06.534Z",
+  "generatedAt": "2026-12-20T01:47:06.538Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-20T01:35:07.712Z",
+      "lastPublishedAt": "2026-12-20T01:45:08.336Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 7.7,
+    "cpuAvgPercent": 8.2,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 2944,
+    "availableMemoryMb": 2769,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-20T01:45:02.008Z",
+    "sampledAt": "2026-12-20T01:47:02.173Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-20T01:21:02.604Z",
-    "lastTickAt": "2026-12-20T01:45:04.900Z",
-    "ticks": 49,
+    "lastTickAt": "2026-12-20T01:47:04.911Z",
+    "ticks": 53,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-20T01:45:08.337Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-20T01:35:34.727Z",
         "level": "warn",
@@ -139,12 +145,6 @@
         "level": "warn",
         "event": "Rate limit detected on Codex (ChatGPT Plus)",
         "detail": ""
-      },
-      {
-        "at": "2026-12-20T00:11:57.473Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
       }
     ]
   },
@@ -180,7 +180,7 @@
         }
       ],
       "nextResetAt": "2026-12-20T04:25:19.000Z",
-      "checkedAt": "2026-12-20T01:36:20.630Z",
+      "checkedAt": "2026-12-20T01:46:21.640Z",
       "allowedModels": [
         "gpt-6.3-astra",
         "gpt-6.2-sol",
@@ -222,7 +222,7 @@
         }
       ],
       "nextResetAt": "2026-12-26T22:00:00.000Z",
-      "checkedAt": "2026-12-20T01:36:08.167Z",
+      "checkedAt": "2026-12-20T01:46:08.646Z",
       "allowedModels": [
         "claude-opus-5-5",
         "claude-sonnet-5-5",
@@ -239,17 +239,17 @@
       "planLabel": "Google Account OAuth",
       "enabled": true,
       "status": "ready",
-      "health": "warning",
-      "maxUsedPercent": 95,
-      "headroomPercent": 5,
-      "activeRunCount": 1,
+      "health": "rate_limited",
+      "maxUsedPercent": 96,
+      "headroomPercent": 4,
+      "activeRunCount": 0,
       "windows": [
         {
           "id": "weekly",
           "kind": "weekly",
           "label": "Weekly (7d)",
-          "usedPercent": 95,
-          "remainingPercent": 5,
+          "usedPercent": 96,
+          "remainingPercent": 4,
           "windowDurationMins": 10080,
           "resetsAt": "2026-12-20T18:58:45Z"
         },
@@ -257,14 +257,14 @@
           "id": "five_hour",
           "kind": "session",
           "label": "Session (5h)",
-          "usedPercent": 9,
-          "remainingPercent": 91,
+          "usedPercent": 11,
+          "remainingPercent": 89,
           "windowDurationMins": 300,
           "resetsAt": "2026-12-20T06:20:41Z"
         }
       ],
       "nextResetAt": "2026-12-20T06:20:41Z",
-      "checkedAt": "2026-12-20T01:44:06.598Z",
+      "checkedAt": "2026-12-20T01:46:06.737Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -309,7 +309,7 @@
         }
       ],
       "nextResetAt": "2026-12-20T17:29:29.764Z",
-      "checkedAt": "2026-12-20T01:36:17.413Z",
+      "checkedAt": "2026-12-20T01:46:18.479Z",
       "allowedModels": [
         "default",
         "grok-4.7",
@@ -3165,12 +3165,68 @@
         "title": "Status of Both Apps",
         "providerInstanceId": "antigravity",
         "model": "gemini-helium",
-        "status": "running",
+        "status": "completed",
         "runCount": 51,
         "branch": null,
         "worktreePath": "isolated",
         "isSubagent": false,
-        "updatedAt": "2026-12-20T01:45:03.632Z"
+        "updatedAt": "2026-12-20T01:46:45.806Z"
+      },
+      {
+        "threadId": "bb87c7e8-3c42-42b7-aae0-4bc349714efb",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/bb87c7e8-3c42-42b7-aae0-4bc349714efb",
+        "projectTitle": "Frank",
+        "title": "Frank",
+        "providerInstanceId": "antigravity",
+        "model": "gemini-helium",
+        "status": "idle",
+        "runCount": 0,
+        "branch": "main",
+        "worktreePath": null,
+        "isSubagent": false,
+        "updatedAt": "2026-12-20T01:46:38.060Z"
+      },
+      {
+        "threadId": "916900e9-7df9-4115-8168-7f08bff05a6f",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/916900e9-7df9-4115-8168-7f08bff05a6f",
+        "projectTitle": "Warren",
+        "title": "Warren",
+        "providerInstanceId": "antigravity",
+        "model": "gemini-helium",
+        "status": "idle",
+        "runCount": 0,
+        "branch": "main",
+        "worktreePath": null,
+        "isSubagent": false,
+        "updatedAt": "2026-12-20T01:46:37.379Z"
+      },
+      {
+        "threadId": "0fd78631-ccef-4bd1-8f09-6147e3cefcba",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/0fd78631-ccef-4bd1-8f09-6147e3cefcba",
+        "projectTitle": "Ada",
+        "title": "Ada",
+        "providerInstanceId": "antigravity",
+        "model": "gemini-helium",
+        "status": "idle",
+        "runCount": 0,
+        "branch": "main",
+        "worktreePath": null,
+        "isSubagent": false,
+        "updatedAt": "2026-12-20T01:46:30.380Z"
+      },
+      {
+        "threadId": "77d9e336-a9b0-40b4-994e-1a89a9ea1290",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/77d9e336-a9b0-40b4-994e-1a89a9ea1290",
+        "projectTitle": "Jeff",
+        "title": "Jeff",
+        "providerInstanceId": "antigravity",
+        "model": "gemini-helium",
+        "status": "idle",
+        "runCount": 0,
+        "branch": "main",
+        "worktreePath": null,
+        "isSubagent": false,
+        "updatedAt": "2026-12-20T01:46:29.771Z"
       },
       {
         "threadId": "345987d2-c27e-417b-9e2b-40960f0b67a0",
@@ -3381,62 +3437,6 @@
         "worktreePath": "isolated",
         "isSubagent": true,
         "updatedAt": "2026-12-18T21:19:32.959Z"
-      },
-      {
-        "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A34729273-1dab-441c-b72a-cfd01c385911",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A34729273-1dab-441c-b72a-cfd01c385911",
-        "projectTitle": "World",
-        "title": "I-022 Verify offline batch recovery",
-        "providerInstanceId": "codex",
-        "model": "gpt-6.3-astra",
-        "status": "idle",
-        "runCount": 0,
-        "branch": "t3/quote-batch-atomicity",
-        "worktreePath": "isolated",
-        "isSubagent": true,
-        "updatedAt": "2026-12-18T21:18:02.972Z"
-      },
-      {
-        "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A93a21761-7f4c-4004-8e9a-27a19a1747c1",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A93a21761-7f4c-4004-8e9a-27a19a1747c1",
-        "projectTitle": "World",
-        "title": "I-025 Offline cancellation history",
-        "providerInstanceId": "codex",
-        "model": "gpt-6.3-astra",
-        "status": "idle",
-        "runCount": 0,
-        "branch": "t3/verify-cancelled-order-reload",
-        "worktreePath": "isolated",
-        "isSubagent": true,
-        "updatedAt": "2026-12-18T21:17:04.212Z"
-      },
-      {
-        "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Aed091820-918d-421b-845b-9261b4457ecc",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Aed091820-918d-421b-845b-9261b4457ecc",
-        "projectTitle": "World",
-        "title": "W-110 Shared Bronze Age playback events",
-        "providerInstanceId": "codex",
-        "model": "gpt-6.3-astra",
-        "status": "idle",
-        "runCount": 0,
-        "branch": "feat/w110-shared-events",
-        "worktreePath": "isolated",
-        "isSubagent": true,
-        "updatedAt": "2026-12-18T21:17:02.946Z"
-      },
-      {
-        "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Aff491fb9-688d-4f52-bbd3-458b976edafb",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3Aff491fb9-688d-4f52-bbd3-458b976edafb",
-        "projectTitle": "World",
-        "title": "I-024 Offline log-only outcomes",
-        "providerInstanceId": "codex",
-        "model": "gpt-6.3-astra",
-        "status": "idle",
-        "runCount": 0,
-        "branch": "t3/synthetic-outcome-reload",
-        "worktreePath": "isolated",
-        "isSubagent": true,
-        "updatedAt": "2026-12-18T21:15:18.215Z"
       }
     ],
     "scheduledTasks": [
@@ -4329,7 +4329,7 @@
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-20T01:43:07.081Z",
+      "fetchedAt": "2026-12-20T01:45:07.201Z",
       "commits": [
         {
           "shortSha": "00309ce",
