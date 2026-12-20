@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-20T19:13:05.786Z",
+  "generatedAt": "2026-12-20T19:15:05.885Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-20T19:11:07.522Z",
+      "lastPublishedAt": "2026-12-20T19:13:07.676Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 9.2,
+    "cpuAvgPercent": 8.3,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 2985,
+    "availableMemoryMb": 2987,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-20T19:13:01.756Z",
+    "sampledAt": "2026-12-20T19:15:01.976Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-20T18:52:32.251Z",
-    "lastTickAt": "2026-12-20T19:13:04.252Z",
-    "ticks": 42,
+    "lastTickAt": "2026-12-20T19:15:04.296Z",
+    "ticks": 46,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-20T19:13:07.680Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-20T19:11:07.528Z",
         "level": "info",
@@ -138,12 +144,6 @@
         "at": "2026-12-20T18:44:37.784Z",
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
-      },
-      {
-        "at": "2026-12-20T18:43:34.346Z",
-        "level": "success",
-        "event": "Quota window recovered for Grok Build",
         "detail": ""
       }
     ]
@@ -242,7 +242,7 @@
       "health": "ready",
       "maxUsedPercent": 8,
       "headroomPercent": 92,
-      "activeRunCount": 0,
+      "activeRunCount": 1,
       "windows": [
         {
           "id": "weekly",
@@ -264,7 +264,7 @@
         }
       ],
       "nextResetAt": "2026-12-21T00:03:31Z",
-      "checkedAt": "2026-12-20T19:12:35.918Z",
+      "checkedAt": "2026-12-20T19:14:36.135Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -3165,12 +3165,26 @@
         "title": "W-117 Achaemenid Empire",
         "providerInstanceId": "antigravity",
         "model": "gemini-4-neon",
-        "status": "completed",
-        "runCount": 1,
+        "status": "running",
+        "runCount": 2,
         "branch": "feat/w117-achaemenid",
         "worktreePath": "isolated",
         "isSubagent": false,
-        "updatedAt": "2026-12-20T19:11:53.613Z"
+        "updatedAt": "2026-12-20T19:15:00.542Z"
+      },
+      {
+        "threadId": "mcp:launch:8bb75dfb1900bcaec7eb94d6efa6546c97666a4e492b5679e372079eb1b3aaa5",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:launch:8bb75dfb1900bcaec7eb94d6efa6546c97666a4e492b5679e372079eb1b3aaa5",
+        "projectTitle": "World",
+        "title": "Read-only World review (gemini-4-neon)",
+        "providerInstanceId": "antigravity",
+        "model": "gemini-4-neon",
+        "status": "idle",
+        "runCount": 0,
+        "branch": "backup/2026-12-13",
+        "worktreePath": null,
+        "isSubagent": false,
+        "updatedAt": "2026-12-20T19:13:52.184Z"
       },
       {
         "threadId": "mcp:launch:8604514f403bd89b24b1d9d5948c8c37dd4749cedebf7078b6708ecbcfe8badb",
@@ -3423,20 +3437,6 @@
         "worktreePath": "isolated",
         "isSubagent": false,
         "updatedAt": "2026-12-20T03:49:27.535Z"
-      },
-      {
-        "threadId": "956fdb4d-9b8a-47ba-ae8e-7d67a835f85a",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/956fdb4d-9b8a-47ba-ae8e-7d67a835f85a",
-        "projectTitle": "No project",
-        "title": "Status of Both Apps",
-        "providerInstanceId": "claudeAgent",
-        "model": "claude-haiku-5-5",
-        "status": "idle",
-        "runCount": 0,
-        "branch": null,
-        "worktreePath": "isolated",
-        "isSubagent": false,
-        "updatedAt": "2026-12-20T03:33:49.209Z"
       }
     ],
     "scheduledTasks": [
@@ -4334,7 +4334,7 @@
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-20T19:11:06.564Z",
+      "fetchedAt": "2026-12-20T19:13:06.559Z",
       "commits": [
         {
           "shortSha": "00309ce",
