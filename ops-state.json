@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-20T04:04:50.849Z",
+  "generatedAt": "2026-12-20T04:06:50.835Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-20T03:58:52.373Z",
+      "lastPublishedAt": "2026-12-20T04:04:52.462Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 5.2,
+    "cpuAvgPercent": 5,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 2392,
+    "availableMemoryMb": 2613,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-20T04:04:48.377Z",
+    "sampledAt": "2026-12-20T04:06:48.575Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-20T03:20:16.620Z",
-    "lastTickAt": "2026-12-20T04:04:49.155Z",
-    "ticks": 90,
+    "lastTickAt": "2026-12-20T04:06:49.195Z",
+    "ticks": 94,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-20T04:04:52.462Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-20T03:58:52.374Z",
         "level": "info",
@@ -139,12 +145,6 @@
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
-      },
-      {
-        "at": "2026-12-20T03:26:22.012Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
       }
     ]
   },
@@ -200,7 +200,7 @@
       "health": "ready",
       "maxUsedPercent": 10,
       "headroomPercent": 90,
-      "activeRunCount": 1,
+      "activeRunCount": 0,
       "windows": [
         {
           "id": "five_hour",
@@ -255,7 +255,7 @@
         }
       ],
       "nextResetAt": "2026-12-20T18:58:45Z",
-      "checkedAt": "2026-12-20T04:04:20.788Z",
+      "checkedAt": "2026-12-20T04:06:20.813Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -3156,12 +3156,12 @@
         "title": "Henry",
         "providerInstanceId": "claudeAgent",
         "model": "claude-haiku-5-5",
-        "status": "running",
+        "status": "completed",
         "runCount": 11,
         "branch": "main",
         "worktreePath": null,
         "isSubagent": false,
-        "updatedAt": "2026-12-20T04:04:49.499Z"
+        "updatedAt": "2026-12-20T04:05:07.001Z"
       },
       {
         "threadId": "bb87c7e8-3c42-42b7-aae0-4bc349714efb",
@@ -4320,7 +4320,7 @@
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-20T04:02:51.448Z",
+      "fetchedAt": "2026-12-20T04:04:51.521Z",
       "commits": [
         {
           "shortSha": "00309ce",
