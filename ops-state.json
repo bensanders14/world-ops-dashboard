@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-20T14:22:23.359Z",
+  "generatedAt": "2026-12-20T14:30:23.684Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-20T14:10:24.888Z",
+      "lastPublishedAt": "2026-12-20T14:22:24.964Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 8.8,
+    "cpuAvgPercent": 10.7,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 2495,
+    "availableMemoryMb": 2262,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-20T14:22:19.839Z",
+    "sampledAt": "2026-12-20T14:30:20.668Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-20T13:52:19.928Z",
-    "lastTickAt": "2026-12-20T14:22:21.812Z",
-    "ticks": 61,
+    "lastTickAt": "2026-12-20T14:30:21.948Z",
+    "ticks": 77,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-20T14:22:24.965Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-20T14:10:24.889Z",
         "level": "info",
@@ -139,12 +145,6 @@
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
-      },
-      {
-        "at": "2026-12-20T11:52:10.191Z",
-        "level": "warn",
-        "event": "Rate limit detected on Grok Build",
-        "detail": ""
       }
     ]
   },
@@ -167,7 +167,7 @@
           "usedPercent": 0,
           "remainingPercent": 100,
           "windowDurationMins": 300,
-          "resetsAt": "2026-12-20T19:07:51.000Z"
+          "resetsAt": "2026-12-20T19:27:52.000Z"
         },
         {
           "id": "secondary",
@@ -179,8 +179,8 @@
           "resetsAt": "2026-12-26T23:25:19.000Z"
         }
       ],
-      "nextResetAt": "2026-12-20T19:07:51.000Z",
-      "checkedAt": "2026-12-20T14:07:49.510Z",
+      "nextResetAt": "2026-12-20T19:27:52.000Z",
+      "checkedAt": "2026-12-20T14:27:50.468Z",
       "allowedModels": [
         "gpt-6.3-astra",
         "gpt-6.2-sol",
@@ -260,11 +260,11 @@
           "usedPercent": 0,
           "remainingPercent": 100,
           "windowDurationMins": 300,
-          "resetsAt": "2026-12-20T19:21:24Z"
+          "resetsAt": "2026-12-20T19:29:24Z"
         }
       ],
       "nextResetAt": "2026-12-20T18:58:45Z",
-      "checkedAt": "2026-12-20T14:21:23.334Z",
+      "checkedAt": "2026-12-20T14:29:23.615Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -309,7 +309,7 @@
         }
       ],
       "nextResetAt": "2026-12-20T17:29:29.764Z",
-      "checkedAt": "2026-12-20T14:08:08.043Z",
+      "checkedAt": "2026-12-20T14:28:09.842Z",
       "allowedModels": [
         "default",
         "grok-4.7",
@@ -3159,6 +3159,20 @@
     },
     "threads": [
       {
+        "threadId": "e0536dbd-6de2-44b6-8bb1-97aaf3e14234",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/e0536dbd-6de2-44b6-8bb1-97aaf3e14234",
+        "projectTitle": "No project",
+        "title": "Configure DeepSeek Flash Permissions",
+        "providerInstanceId": "claudeAgent",
+        "model": "claude-haiku-5-5",
+        "status": "completed",
+        "runCount": 2,
+        "branch": null,
+        "worktreePath": "isolated",
+        "isSubagent": false,
+        "updatedAt": "2026-12-20T14:30:10.830Z"
+      },
+      {
         "threadId": "345987d2-c27e-417b-9e2b-40960f0b67a0",
         "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/345987d2-c27e-417b-9e2b-40960f0b67a0",
         "projectTitle": "Henry",
@@ -3423,20 +3437,6 @@
         "worktreePath": "isolated",
         "isSubagent": true,
         "updatedAt": "2026-12-19T02:08:15.267Z"
-      },
-      {
-        "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A0d4fb4e2-204d-47cb-ba85-4aa41f8f891e",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A0d4fb4e2-204d-47cb-ba85-4aa41f8f891e",
-        "projectTitle": "World",
-        "title": "W-115 Median Kingdom evidence and profile",
-        "providerInstanceId": "codex",
-        "model": "gpt-6.3-astra",
-        "status": "idle",
-        "runCount": 0,
-        "branch": "feat/w115-median",
-        "worktreePath": "isolated",
-        "isSubagent": true,
-        "updatedAt": "2026-12-19T02:07:14.877Z"
       }
     ],
     "scheduledTasks": [
@@ -4329,7 +4329,7 @@
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-20T14:20:24.039Z",
+      "fetchedAt": "2026-12-20T14:28:23.975Z",
       "commits": [
         {
           "shortSha": "00309ce",
