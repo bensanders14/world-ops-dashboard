@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-20T04:06:50.835Z",
+  "generatedAt": "2026-12-20T04:10:50.843Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-20T04:04:52.462Z",
+      "lastPublishedAt": "2026-12-20T04:06:52.766Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 5,
+    "cpuAvgPercent": 8.2,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 2613,
+    "availableMemoryMb": 3046,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-20T04:06:48.575Z",
+    "sampledAt": "2026-12-20T04:10:48.994Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-20T03:20:16.620Z",
-    "lastTickAt": "2026-12-20T04:06:49.195Z",
-    "ticks": 94,
+    "lastTickAt": "2026-12-20T04:10:49.241Z",
+    "ticks": 102,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-20T04:06:52.767Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-20T04:04:52.462Z",
         "level": "info",
@@ -136,12 +142,6 @@
       },
       {
         "at": "2026-12-20T03:30:22.182Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
-      },
-      {
-        "at": "2026-12-20T03:28:21.448Z",
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
@@ -242,7 +242,7 @@
       "health": "rate_limited",
       "maxUsedPercent": 100,
       "headroomPercent": 0,
-      "activeRunCount": 0,
+      "activeRunCount": 1,
       "windows": [
         {
           "id": "weekly",
@@ -255,7 +255,7 @@
         }
       ],
       "nextResetAt": "2026-12-20T18:58:45Z",
-      "checkedAt": "2026-12-20T04:06:20.813Z",
+      "checkedAt": "2026-12-20T04:10:20.997Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -3150,6 +3150,20 @@
     },
     "threads": [
       {
+        "threadId": "77d9e336-a9b0-40b4-994e-1a89a9ea1290",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/77d9e336-a9b0-40b4-994e-1a89a9ea1290",
+        "projectTitle": "Jeff",
+        "title": "Jeff",
+        "providerInstanceId": "antigravity",
+        "model": "gemini-helium",
+        "status": "running",
+        "runCount": 5,
+        "branch": "main",
+        "worktreePath": null,
+        "isSubagent": false,
+        "updatedAt": "2026-12-20T04:10:45.286Z"
+      },
+      {
         "threadId": "345987d2-c27e-417b-9e2b-40960f0b67a0",
         "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/345987d2-c27e-417b-9e2b-40960f0b67a0",
         "projectTitle": "Henry",
@@ -3157,11 +3171,11 @@
         "providerInstanceId": "claudeAgent",
         "model": "claude-haiku-5-5",
         "status": "completed",
-        "runCount": 11,
+        "runCount": 12,
         "branch": "main",
         "worktreePath": null,
         "isSubagent": false,
-        "updatedAt": "2026-12-20T04:05:07.001Z"
+        "updatedAt": "2026-12-20T04:10:41.762Z"
       },
       {
         "threadId": "bb87c7e8-3c42-42b7-aae0-4bc349714efb",
@@ -3176,20 +3190,6 @@
         "worktreePath": null,
         "isSubagent": false,
         "updatedAt": "2026-12-20T04:03:26.679Z"
-      },
-      {
-        "threadId": "77d9e336-a9b0-40b4-994e-1a89a9ea1290",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/77d9e336-a9b0-40b4-994e-1a89a9ea1290",
-        "projectTitle": "Jeff",
-        "title": "Jeff",
-        "providerInstanceId": "antigravity",
-        "model": "gemini-helium",
-        "status": "failed",
-        "runCount": 4,
-        "branch": "main",
-        "worktreePath": null,
-        "isSubagent": false,
-        "updatedAt": "2026-12-20T03:49:29.641Z"
       },
       {
         "threadId": "mcp:launch:433c9aa00f2c72bec99eeb3d0329eebef23306f696f7f00e1de39abf9d459ac3",
@@ -4320,7 +4320,7 @@
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-20T04:04:51.521Z",
+      "fetchedAt": "2026-12-20T04:08:51.543Z",
       "commits": [
         {
           "shortSha": "00309ce",
