@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-20T04:10:50.843Z",
+  "generatedAt": "2026-12-20T04:12:50.829Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-20T04:06:52.766Z",
+      "lastPublishedAt": "2026-12-20T04:10:52.328Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 8.2,
+    "cpuAvgPercent": 4.9,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 3046,
+    "availableMemoryMb": 2891,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-20T04:10:48.994Z",
+    "sampledAt": "2026-12-20T04:12:49.190Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-20T03:20:16.620Z",
-    "lastTickAt": "2026-12-20T04:10:49.241Z",
-    "ticks": 102,
+    "lastTickAt": "2026-12-20T04:12:49.259Z",
+    "ticks": 106,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-20T04:10:52.329Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-20T04:06:52.767Z",
         "level": "info",
@@ -136,12 +142,6 @@
       },
       {
         "at": "2026-12-20T03:32:22.816Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
-      },
-      {
-        "at": "2026-12-20T03:30:22.182Z",
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
@@ -255,7 +255,7 @@
         }
       ],
       "nextResetAt": "2026-12-20T18:58:45Z",
-      "checkedAt": "2026-12-20T04:10:20.997Z",
+      "checkedAt": "2026-12-20T04:12:20.897Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -3157,11 +3157,39 @@
         "providerInstanceId": "antigravity",
         "model": "gemini-helium",
         "status": "running",
-        "runCount": 5,
+        "runCount": 7,
         "branch": "main",
         "worktreePath": null,
         "isSubagent": false,
-        "updatedAt": "2026-12-20T04:10:45.286Z"
+        "updatedAt": "2026-12-20T04:11:47.568Z"
+      },
+      {
+        "threadId": "mcp:launch:3cc0395629255c39026e7556ff1f28bfed58eaff490200cec26e9a8fe2ad86e7",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:launch:3cc0395629255c39026e7556ff1f28bfed58eaff490200cec26e9a8fe2ad86e7",
+        "projectTitle": "No project",
+        "title": "Fix: jev-gate route.py User env fallback (Sonnet)",
+        "providerInstanceId": "claudeAgent",
+        "model": "claude-sonnet-5-5",
+        "status": "completed",
+        "runCount": 1,
+        "branch": null,
+        "worktreePath": "isolated",
+        "isSubagent": false,
+        "updatedAt": "2026-12-20T04:11:24.174Z"
+      },
+      {
+        "threadId": "mcp:launch:d9f9465c368bb74ab95f119432d4674a2fc88bcd04a5d999a1a4db0429be8530",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:launch:d9f9465c368bb74ab95f119432d4674a2fc88bcd04a5d999a1a4db0429be8530",
+        "projectTitle": "No project",
+        "title": "Fix: jev-gate route.py User env fallback",
+        "providerInstanceId": "antigravity",
+        "model": "gemini-helium",
+        "status": "failed",
+        "runCount": 1,
+        "branch": null,
+        "worktreePath": "isolated",
+        "isSubagent": false,
+        "updatedAt": "2026-12-20T04:10:54.940Z"
       },
       {
         "threadId": "345987d2-c27e-417b-9e2b-40960f0b67a0",
@@ -3400,34 +3428,6 @@
         "worktreePath": "isolated",
         "isSubagent": true,
         "updatedAt": "2026-12-18T21:25:03.130Z"
-      },
-      {
-        "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A16dce0c7-6e36-4e70-8f55-cb08ec5e6fd8",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A16dce0c7-6e36-4e70-8f55-cb08ec5e6fd8",
-        "projectTitle": "World",
-        "title": "I-026 Offline backup restore write recovery",
-        "providerInstanceId": "codex",
-        "model": "gpt-6.3-astra",
-        "status": "idle",
-        "runCount": 0,
-        "branch": "t3/deny-unconfirmed-storage-writes",
-        "worktreePath": "isolated",
-        "isSubagent": true,
-        "updatedAt": "2026-12-18T21:23:03.068Z"
-      },
-      {
-        "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A24da52b9-9d52-47f5-b55f-3edf85ec4a26",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A24da52b9-9d52-47f5-b55f-3edf85ec4a26",
-        "projectTitle": "World",
-        "title": "I-027 Offline risk limit save recovery",
-        "providerInstanceId": "codex",
-        "model": "gpt-6.3-astra",
-        "status": "idle",
-        "runCount": 0,
-        "branch": "t3/deny-risk-limit-save",
-        "worktreePath": "isolated",
-        "isSubagent": true,
-        "updatedAt": "2026-12-18T21:21:22.771Z"
       }
     ],
     "scheduledTasks": [
@@ -4320,7 +4320,7 @@
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-20T04:08:51.543Z",
+      "fetchedAt": "2026-12-20T04:10:51.370Z",
       "commits": [
         {
           "shortSha": "00309ce",
