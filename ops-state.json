@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-20T20:18:36.331Z",
+  "generatedAt": "2026-12-20T20:20:36.106Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-20T20:16:39.214Z",
+      "lastPublishedAt": "2026-12-20T20:18:38.068Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 7.6,
+    "cpuAvgPercent": 7.3,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 2644,
+    "availableMemoryMb": 2707,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-20T20:18:32.443Z",
+    "sampledAt": "2026-12-20T20:20:32.610Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-20T19:52:32.686Z",
-    "lastTickAt": "2026-12-20T20:18:34.783Z",
-    "ticks": 53,
+    "lastTickAt": "2026-12-20T20:20:34.806Z",
+    "ticks": 57,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-20T20:18:38.073Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-20T20:16:39.219Z",
         "level": "info",
@@ -136,12 +142,6 @@
       },
       {
         "at": "2026-12-20T19:03:07.862Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
-      },
-      {
-        "at": "2026-12-20T19:00:37.076Z",
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
@@ -264,7 +264,7 @@
         }
       ],
       "nextResetAt": "2026-12-21T00:03:31Z",
-      "checkedAt": "2026-12-20T20:17:36.369Z",
+      "checkedAt": "2026-12-20T20:19:36.546Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -3159,6 +3159,20 @@
     },
     "threads": [
       {
+        "threadId": "mcp:26dfb7be-afa8-4322-a5af-76cf9c511a2f",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:26dfb7be-afa8-4322-a5af-76cf9c511a2f",
+        "projectTitle": "World",
+        "title": "M1 detail view plan - Grok cross-check",
+        "providerInstanceId": "cursor",
+        "model": "grok-4.7",
+        "status": "idle",
+        "runCount": 0,
+        "branch": "backup/2026-12-13",
+        "worktreePath": null,
+        "isSubagent": false,
+        "updatedAt": "2026-12-20T20:19:53.615Z"
+      },
+      {
         "threadId": "mcp:9d362b47-2ba2-4f3e-b91b-e0ee8bed74aa",
         "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:9d362b47-2ba2-4f3e-b91b-e0ee8bed74aa",
         "projectTitle": "World",
@@ -3423,20 +3437,6 @@
         "worktreePath": "isolated",
         "isSubagent": false,
         "updatedAt": "2026-12-20T06:47:47.638Z"
-      },
-      {
-        "threadId": "mcp:launch:3cc0395629255c39026e7556ff1f28bfed58eaff490200cec26e9a8fe2ad86e7",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:launch:3cc0395629255c39026e7556ff1f28bfed58eaff490200cec26e9a8fe2ad86e7",
-        "projectTitle": "No project",
-        "title": "Fix: jev-gate route.py User env fallback (Sonnet)",
-        "providerInstanceId": "claudeAgent",
-        "model": "claude-sonnet-5-5",
-        "status": "idle",
-        "runCount": 0,
-        "branch": null,
-        "worktreePath": "isolated",
-        "isSubagent": false,
-        "updatedAt": "2026-12-20T04:11:24.174Z"
       }
     ],
     "scheduledTasks": [
@@ -4334,7 +4334,7 @@
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-20T20:16:38.090Z",
+      "fetchedAt": "2026-12-20T20:18:37.053Z",
       "commits": [
         {
           "shortSha": "00309ce",
