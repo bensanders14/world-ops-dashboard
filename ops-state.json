@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-20T15:26:29.989Z",
+  "generatedAt": "2026-12-20T15:28:29.651Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-20T15:24:31.255Z",
+      "lastPublishedAt": "2026-12-20T15:26:31.610Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 8.7,
+    "cpuAvgPercent": 11.2,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 2465,
+    "availableMemoryMb": 2289,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-20T15:26:26.629Z",
+    "sampledAt": "2026-12-20T15:28:26.834Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-20T14:52:25.604Z",
-    "lastTickAt": "2026-12-20T15:26:28.023Z",
-    "ticks": 69,
+    "lastTickAt": "2026-12-20T15:28:28.067Z",
+    "ticks": 73,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-20T15:26:31.611Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-20T15:24:31.260Z",
         "level": "info",
@@ -139,12 +145,6 @@
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
-      },
-      {
-        "at": "2026-12-20T14:44:25.477Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
       }
     ]
   },
@@ -180,7 +180,7 @@
         }
       ],
       "nextResetAt": "2026-12-20T19:28:34.000Z",
-      "checkedAt": "2026-12-20T15:07:42.310Z",
+      "checkedAt": "2026-12-20T15:27:55.216Z",
       "allowedModels": [
         "gpt-6.3-astra",
         "gpt-6.2-sol",
@@ -200,7 +200,7 @@
       "health": "ready",
       "maxUsedPercent": 10,
       "headroomPercent": 90,
-      "activeRunCount": 0,
+      "activeRunCount": 1,
       "windows": [
         {
           "id": "five_hour",
@@ -260,11 +260,11 @@
           "usedPercent": 0,
           "remainingPercent": 100,
           "windowDurationMins": 300,
-          "resetsAt": "2026-12-20T20:25:32Z"
+          "resetsAt": "2026-12-20T20:27:30Z"
         }
       ],
       "nextResetAt": "2026-12-20T18:58:45Z",
-      "checkedAt": "2026-12-20T15:25:31.795Z",
+      "checkedAt": "2026-12-20T15:27:29.747Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -3165,26 +3165,12 @@
         "title": "Henry",
         "providerInstanceId": "claudeAgent",
         "model": "claude-sonnet-5-5",
-        "status": "completed",
-        "runCount": 32,
+        "status": "running",
+        "runCount": 33,
         "branch": "main",
         "worktreePath": null,
         "isSubagent": false,
-        "updatedAt": "2026-12-20T15:26:02.939Z"
-      },
-      {
-        "threadId": "mcp:30f40b4b-7358-40a5-80f2-81bac05c05ae",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:30f40b4b-7358-40a5-80f2-81bac05c05ae",
-        "projectTitle": "No project",
-        "title": "Build Step 3: control-room t3data.py (threads, runs, usage) - run 3",
-        "providerInstanceId": "opencode",
-        "model": "opencode-go/deepseek-v4.1-flash",
-        "status": "running",
-        "runCount": 1,
-        "branch": null,
-        "worktreePath": "isolated",
-        "isSubagent": false,
-        "updatedAt": "2026-12-20T15:22:56.879Z"
+        "updatedAt": "2026-12-20T15:28:27.982Z"
       },
       {
         "threadId": "77d9e336-a9b0-40b4-994e-1a89a9ea1290",
@@ -3194,11 +3180,25 @@
         "providerInstanceId": "claudeAgent",
         "model": "claude-sonnet-5-5",
         "status": "completed",
-        "runCount": 28,
+        "runCount": 29,
         "branch": "main",
         "worktreePath": null,
         "isSubagent": false,
-        "updatedAt": "2026-12-20T15:22:08.708Z"
+        "updatedAt": "2026-12-20T15:28:15.048Z"
+      },
+      {
+        "threadId": "mcp:c64c841c-afe4-4260-84d0-c42179ce405a",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:c64c841c-afe4-4260-84d0-c42179ce405a",
+        "projectTitle": "No project",
+        "title": "Build Step 3: control-room t3data.py (threads, runs, usage) - run 4",
+        "providerInstanceId": "opencode",
+        "model": "opencode-go/deepseek-v4.1-flash",
+        "status": "running",
+        "runCount": 1,
+        "branch": null,
+        "worktreePath": "isolated",
+        "isSubagent": false,
+        "updatedAt": "2026-12-20T15:28:10.692Z"
       },
       {
         "threadId": "e0536dbd-6de2-44b6-8bb1-97aaf3e14234",
@@ -3208,11 +3208,25 @@
         "providerInstanceId": "claudeAgent",
         "model": "claude-haiku-5-5",
         "status": "completed",
-        "runCount": 4,
+        "runCount": 5,
         "branch": null,
         "worktreePath": "isolated",
         "isSubagent": false,
-        "updatedAt": "2026-12-20T15:21:51.379Z"
+        "updatedAt": "2026-12-20T15:27:50.771Z"
+      },
+      {
+        "threadId": "mcp:30f40b4b-7358-40a5-80f2-81bac05c05ae",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:30f40b4b-7358-40a5-80f2-81bac05c05ae",
+        "projectTitle": "No project",
+        "title": "Build Step 3: control-room t3data.py (threads, runs, usage) - run 3",
+        "providerInstanceId": "opencode",
+        "model": "opencode-go/deepseek-v4.1-flash",
+        "status": "interrupted",
+        "runCount": 1,
+        "branch": null,
+        "worktreePath": "isolated",
+        "isSubagent": false,
+        "updatedAt": "2026-12-20T15:27:45.826Z"
       },
       {
         "threadId": "mcp:51ed1c68-092a-41f7-bf23-e97a58b51b4b",
@@ -3423,20 +3437,6 @@
         "worktreePath": "isolated",
         "isSubagent": false,
         "updatedAt": "2026-12-19T13:01:25.442Z"
-      },
-      {
-        "threadId": "de71316a-cc66-4fd3-8842-9abd159a3df4",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/de71316a-cc66-4fd3-8842-9abd159a3df4",
-        "projectTitle": "No project",
-        "title": "Transfermarkt US Top Players by Position",
-        "providerInstanceId": "antigravity",
-        "model": "gemini-4-neon",
-        "status": "idle",
-        "runCount": 0,
-        "branch": null,
-        "worktreePath": "isolated",
-        "isSubagent": false,
-        "updatedAt": "2026-12-19T03:28:29.373Z"
       }
     ],
     "scheduledTasks": [
@@ -4329,7 +4329,7 @@
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-20T15:24:30.191Z",
+      "fetchedAt": "2026-12-20T15:26:30.655Z",
       "commits": [
         {
           "shortSha": "00309ce",
