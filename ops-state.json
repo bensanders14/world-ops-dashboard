@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-20T02:26:14.750Z",
+  "generatedAt": "2026-12-20T02:28:15.119Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-20T02:24:16.493Z",
+      "lastPublishedAt": "2026-12-20T02:26:16.425Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 7.5,
+    "cpuAvgPercent": 9.7,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 2891,
+    "availableMemoryMb": 2684,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-20T02:26:12.359Z",
+    "sampledAt": "2026-12-20T02:28:12.514Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-20T02:20:10.873Z",
-    "lastTickAt": "2026-12-20T02:26:13.085Z",
-    "ticks": 13,
+    "lastTickAt": "2026-12-20T02:28:13.104Z",
+    "ticks": 17,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-20T02:26:16.427Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-20T02:24:16.494Z",
         "level": "info",
@@ -139,12 +145,6 @@
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
-      },
-      {
-        "at": "2026-12-20T01:58:07.981Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
       }
     ]
   },
@@ -222,7 +222,7 @@
         }
       ],
       "nextResetAt": "2026-12-26T22:00:00.000Z",
-      "checkedAt": "2026-12-20T02:21:14.789Z",
+      "checkedAt": "2026-12-20T02:26:15.196Z",
       "allowedModels": [
         "claude-opus-5-5",
         "claude-sonnet-5-5",
@@ -240,16 +240,16 @@
       "enabled": true,
       "status": "ready",
       "health": "rate_limited",
-      "maxUsedPercent": 99,
-      "headroomPercent": 1,
+      "maxUsedPercent": 100,
+      "headroomPercent": 0,
       "activeRunCount": 0,
       "windows": [
         {
           "id": "weekly",
           "kind": "weekly",
           "label": "Weekly (7d)",
-          "usedPercent": 99,
-          "remainingPercent": 1,
+          "usedPercent": 100,
+          "remainingPercent": 0,
           "windowDurationMins": 10080,
           "resetsAt": "2026-12-20T18:58:45Z"
         },
@@ -257,14 +257,14 @@
           "id": "five_hour",
           "kind": "session",
           "label": "Session (5h)",
-          "usedPercent": 25,
-          "remainingPercent": 75,
+          "usedPercent": 24,
+          "remainingPercent": 76,
           "windowDurationMins": 300,
           "resetsAt": "2026-12-20T06:20:41Z"
         }
       ],
       "nextResetAt": "2026-12-20T06:20:41Z",
-      "checkedAt": "2026-12-20T02:25:14.639Z",
+      "checkedAt": "2026-12-20T02:27:14.847Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -3159,6 +3159,62 @@
     },
     "threads": [
       {
+        "threadId": "bb87c7e8-3c42-42b7-aae0-4bc349714efb",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/bb87c7e8-3c42-42b7-aae0-4bc349714efb",
+        "projectTitle": "Frank",
+        "title": "Frank",
+        "providerInstanceId": "antigravity",
+        "model": "gemini-helium",
+        "status": "idle",
+        "runCount": 0,
+        "branch": "main",
+        "worktreePath": null,
+        "isSubagent": false,
+        "updatedAt": "2026-12-20T02:26:19.366Z"
+      },
+      {
+        "threadId": "916900e9-7df9-4115-8168-7f08bff05a6f",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/916900e9-7df9-4115-8168-7f08bff05a6f",
+        "projectTitle": "Warren",
+        "title": "Warren",
+        "providerInstanceId": "antigravity",
+        "model": "gemini-helium",
+        "status": "idle",
+        "runCount": 0,
+        "branch": "main",
+        "worktreePath": null,
+        "isSubagent": false,
+        "updatedAt": "2026-12-20T02:26:19.364Z"
+      },
+      {
+        "threadId": "0fd78631-ccef-4bd1-8f09-6147e3cefcba",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/0fd78631-ccef-4bd1-8f09-6147e3cefcba",
+        "projectTitle": "Ada",
+        "title": "Ada",
+        "providerInstanceId": "antigravity",
+        "model": "gemini-helium",
+        "status": "idle",
+        "runCount": 0,
+        "branch": "main",
+        "worktreePath": null,
+        "isSubagent": false,
+        "updatedAt": "2026-12-20T02:26:19.361Z"
+      },
+      {
+        "threadId": "77d9e336-a9b0-40b4-994e-1a89a9ea1290",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/77d9e336-a9b0-40b4-994e-1a89a9ea1290",
+        "projectTitle": "Jeff",
+        "title": "Jeff",
+        "providerInstanceId": "antigravity",
+        "model": "gemini-helium",
+        "status": "idle",
+        "runCount": 0,
+        "branch": "main",
+        "worktreePath": null,
+        "isSubagent": false,
+        "updatedAt": "2026-12-20T02:26:19.353Z"
+      },
+      {
         "threadId": "956fdb4d-9b8a-47ba-ae8e-7d67a835f85a",
         "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/956fdb4d-9b8a-47ba-ae8e-7d67a835f85a",
         "projectTitle": "No project",
@@ -3185,62 +3241,6 @@
         "worktreePath": "isolated",
         "isSubagent": false,
         "updatedAt": "2026-12-20T02:07:57.617Z"
-      },
-      {
-        "threadId": "bb87c7e8-3c42-42b7-aae0-4bc349714efb",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/bb87c7e8-3c42-42b7-aae0-4bc349714efb",
-        "projectTitle": "Frank",
-        "title": "Frank",
-        "providerInstanceId": "antigravity",
-        "model": "gemini-helium",
-        "status": "idle",
-        "runCount": 0,
-        "branch": "main",
-        "worktreePath": null,
-        "isSubagent": false,
-        "updatedAt": "2026-12-20T01:46:38.060Z"
-      },
-      {
-        "threadId": "916900e9-7df9-4115-8168-7f08bff05a6f",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/916900e9-7df9-4115-8168-7f08bff05a6f",
-        "projectTitle": "Warren",
-        "title": "Warren",
-        "providerInstanceId": "antigravity",
-        "model": "gemini-helium",
-        "status": "idle",
-        "runCount": 0,
-        "branch": "main",
-        "worktreePath": null,
-        "isSubagent": false,
-        "updatedAt": "2026-12-20T01:46:37.379Z"
-      },
-      {
-        "threadId": "0fd78631-ccef-4bd1-8f09-6147e3cefcba",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/0fd78631-ccef-4bd1-8f09-6147e3cefcba",
-        "projectTitle": "Ada",
-        "title": "Ada",
-        "providerInstanceId": "antigravity",
-        "model": "gemini-helium",
-        "status": "idle",
-        "runCount": 0,
-        "branch": "main",
-        "worktreePath": null,
-        "isSubagent": false,
-        "updatedAt": "2026-12-20T01:46:30.380Z"
-      },
-      {
-        "threadId": "77d9e336-a9b0-40b4-994e-1a89a9ea1290",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/77d9e336-a9b0-40b4-994e-1a89a9ea1290",
-        "projectTitle": "Jeff",
-        "title": "Jeff",
-        "providerInstanceId": "antigravity",
-        "model": "gemini-helium",
-        "status": "idle",
-        "runCount": 0,
-        "branch": "main",
-        "worktreePath": null,
-        "isSubagent": false,
-        "updatedAt": "2026-12-20T01:46:29.771Z"
       },
       {
         "threadId": "345987d2-c27e-417b-9e2b-40960f0b67a0",
@@ -4329,7 +4329,7 @@
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-20T02:24:15.385Z",
+      "fetchedAt": "2026-12-20T02:26:15.374Z",
       "commits": [
         {
           "shortSha": "00309ce",
