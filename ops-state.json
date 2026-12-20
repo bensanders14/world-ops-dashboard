@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-20T07:17:01.395Z",
+  "generatedAt": "2026-12-20T07:19:01.452Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-20T07:05:02.892Z",
+      "lastPublishedAt": "2026-12-20T07:17:03.104Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 11.1,
+    "cpuAvgPercent": 11.4,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 2380,
+    "availableMemoryMb": 2395,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-20T07:16:56.661Z",
+    "sampledAt": "2026-12-20T07:18:56.839Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-20T06:20:57.171Z",
-    "lastTickAt": "2026-12-20T07:16:59.835Z",
-    "ticks": 113,
+    "lastTickAt": "2026-12-20T07:18:59.876Z",
+    "ticks": 117,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-20T07:17:03.105Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-20T07:05:02.895Z",
         "level": "info",
@@ -139,12 +145,6 @@
         "level": "warn",
         "event": "Rate limit detected on Antigravity (Gemini)",
         "detail": ""
-      },
-      {
-        "at": "2026-12-20T05:12:55.950Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
       }
     ]
   },
@@ -200,7 +200,7 @@
       "health": "ready",
       "maxUsedPercent": 11,
       "headroomPercent": 89,
-      "activeRunCount": 3,
+      "activeRunCount": 2,
       "windows": [
         {
           "id": "five_hour",
@@ -240,31 +240,22 @@
       "enabled": true,
       "status": "ready",
       "health": "rate_limited",
-      "maxUsedPercent": 99,
-      "headroomPercent": 1,
+      "maxUsedPercent": 100,
+      "headroomPercent": 0,
       "activeRunCount": 0,
       "windows": [
         {
           "id": "weekly",
           "kind": "weekly",
           "label": "Weekly (7d)",
-          "usedPercent": 99,
-          "remainingPercent": 1,
+          "usedPercent": 100,
+          "remainingPercent": 0,
           "windowDurationMins": 10080,
           "resetsAt": "2026-12-20T18:58:45Z"
-        },
-        {
-          "id": "five_hour",
-          "kind": "session",
-          "label": "Session (5h)",
-          "usedPercent": 1,
-          "remainingPercent": 99,
-          "windowDurationMins": 300,
-          "resetsAt": "2026-12-20T11:20:41Z"
         }
       ],
-      "nextResetAt": "2026-12-20T11:20:41Z",
-      "checkedAt": "2026-12-20T07:16:01.375Z",
+      "nextResetAt": "2026-12-20T18:58:45Z",
+      "checkedAt": "2026-12-20T07:18:01.703Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -3170,7 +3161,35 @@
         "branch": "main",
         "worktreePath": null,
         "isSubagent": false,
-        "updatedAt": "2026-12-20T07:16:44.450Z"
+        "updatedAt": "2026-12-20T07:18:59.624Z"
+      },
+      {
+        "threadId": "345987d2-c27e-417b-9e2b-40960f0b67a0",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/345987d2-c27e-417b-9e2b-40960f0b67a0",
+        "projectTitle": "Henry",
+        "title": "Henry",
+        "providerInstanceId": "claudeAgent",
+        "model": "claude-haiku-5-5",
+        "status": "completed",
+        "runCount": 20,
+        "branch": "main",
+        "worktreePath": null,
+        "isSubagent": false,
+        "updatedAt": "2026-12-20T07:18:56.285Z"
+      },
+      {
+        "threadId": "mcp:e92a978d-9631-42ad-9a00-e6eda299b68c",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:e92a978d-9631-42ad-9a00-e6eda299b68c",
+        "projectTitle": "No project",
+        "title": "Build Step 2 (run 3): control-room sources.py",
+        "providerInstanceId": "opencode",
+        "model": "opencode-go/deepseek-v4.1-flash",
+        "status": "running",
+        "runCount": 1,
+        "branch": null,
+        "worktreePath": "isolated",
+        "isSubagent": false,
+        "updatedAt": "2026-12-20T07:18:53.397Z"
       },
       {
         "threadId": "mcp:e45b8005-7b56-45d6-9bb0-3cc789a9fd1f",
@@ -3185,20 +3204,6 @@
         "worktreePath": "isolated",
         "isSubagent": false,
         "updatedAt": "2026-12-20T07:16:41.626Z"
-      },
-      {
-        "threadId": "345987d2-c27e-417b-9e2b-40960f0b67a0",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/345987d2-c27e-417b-9e2b-40960f0b67a0",
-        "projectTitle": "Henry",
-        "title": "Henry",
-        "providerInstanceId": "claudeAgent",
-        "model": "claude-haiku-5-5",
-        "status": "completed",
-        "runCount": 19,
-        "branch": "main",
-        "worktreePath": null,
-        "isSubagent": false,
-        "updatedAt": "2026-12-20T07:16:39.323Z"
       },
       {
         "threadId": "mcp:06350064-42e9-49d0-9204-3d2bfe0fb741",
@@ -3423,20 +3428,6 @@
         "worktreePath": "isolated",
         "isSubagent": true,
         "updatedAt": "2026-12-19T02:04:39.627Z"
-      },
-      {
-        "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A950879fc-c699-4387-b807-4ff471fee7c6",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A950879fc-c699-4387-b807-4ff471fee7c6",
-        "projectTitle": "World",
-        "title": "I-029 offline sales-disabled reload checks",
-        "providerInstanceId": "codex",
-        "model": "gpt-6.3-astra",
-        "status": "idle",
-        "runCount": 0,
-        "branch": "t3/verify-disabled-sales-reload",
-        "worktreePath": "isolated",
-        "isSubagent": true,
-        "updatedAt": "2026-12-19T02:04:12.707Z"
       }
     ],
     "scheduledTasks": [
@@ -4329,7 +4320,7 @@
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-20T07:15:02.010Z",
+      "fetchedAt": "2026-12-20T07:17:02.056Z",
       "commits": [
         {
           "shortSha": "00309ce",
