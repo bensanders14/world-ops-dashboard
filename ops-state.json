@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-20T14:00:23.110Z",
+  "generatedAt": "2026-12-20T14:02:22.962Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-20T13:54:24.348Z",
+      "lastPublishedAt": "2026-12-20T14:00:24.896Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 12.6,
+    "cpuAvgPercent": 9.2,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 2296,
+    "availableMemoryMb": 2502,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-20T14:00:21.346Z",
+    "sampledAt": "2026-12-20T14:02:16.566Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-20T13:52:19.928Z",
-    "lastTickAt": "2026-12-20T14:00:21.525Z",
-    "ticks": 17,
+    "lastTickAt": "2026-12-20T14:02:21.547Z",
+    "ticks": 21,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-20T14:00:24.898Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-20T13:54:24.349Z",
         "level": "info",
@@ -139,12 +145,6 @@
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
-      },
-      {
-        "at": "2026-12-20T11:30:09.764Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
       }
     ]
   },
@@ -206,10 +206,10 @@
           "id": "five_hour",
           "kind": "session",
           "label": "Session",
-          "usedPercent": 0,
-          "remainingPercent": 100,
+          "usedPercent": 2,
+          "remainingPercent": 98,
           "windowDurationMins": 300,
-          "resetsAt": null
+          "resetsAt": "2026-12-20T18:50:00.000Z"
         },
         {
           "id": "seven_day",
@@ -221,8 +221,8 @@
           "resetsAt": "2026-12-26T22:00:00.000Z"
         }
       ],
-      "nextResetAt": "2026-12-26T22:00:00.000Z",
-      "checkedAt": "2026-12-20T13:16:52.885Z",
+      "nextResetAt": "2026-12-20T18:50:00.000Z",
+      "checkedAt": "2026-12-20T14:01:53.538Z",
       "allowedModels": [
         "claude-opus-5-5",
         "claude-sonnet-5-5",
@@ -260,11 +260,11 @@
           "usedPercent": 0,
           "remainingPercent": 100,
           "windowDurationMins": 300,
-          "resetsAt": "2026-12-20T18:59:23Z"
+          "resetsAt": "2026-12-20T19:01:23Z"
         }
       ],
       "nextResetAt": "2026-12-20T18:58:45Z",
-      "checkedAt": "2026-12-20T13:59:23.055Z",
+      "checkedAt": "2026-12-20T14:01:23.017Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -3159,6 +3159,20 @@
     },
     "threads": [
       {
+        "threadId": "mcp:e92a978d-9631-42ad-9a00-e6eda299b68c",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:e92a978d-9631-42ad-9a00-e6eda299b68c",
+        "projectTitle": "No project",
+        "title": "Build Step 2 (run 3): control-room sources.py",
+        "providerInstanceId": "opencode",
+        "model": "opencode-go/deepseek-v4.1-flash",
+        "status": "completed",
+        "runCount": 1,
+        "branch": null,
+        "worktreePath": "isolated",
+        "isSubagent": false,
+        "updatedAt": "2026-12-20T14:02:20.462Z"
+      },
+      {
         "threadId": "345987d2-c27e-417b-9e2b-40960f0b67a0",
         "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/345987d2-c27e-417b-9e2b-40960f0b67a0",
         "projectTitle": "Henry",
@@ -3199,20 +3213,6 @@
         "worktreePath": "isolated",
         "isSubagent": false,
         "updatedAt": "2026-12-20T14:00:03.802Z"
-      },
-      {
-        "threadId": "mcp:e92a978d-9631-42ad-9a00-e6eda299b68c",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:e92a978d-9631-42ad-9a00-e6eda299b68c",
-        "projectTitle": "No project",
-        "title": "Build Step 2 (run 3): control-room sources.py",
-        "providerInstanceId": "opencode",
-        "model": "opencode-go/deepseek-v4.1-flash",
-        "status": "completed",
-        "runCount": 1,
-        "branch": null,
-        "worktreePath": "isolated",
-        "isSubagent": false,
-        "updatedAt": "2026-12-20T13:59:46.704Z"
       },
       {
         "threadId": "mcp:e45b8005-7b56-45d6-9bb0-3cc789a9fd1f",
@@ -4329,7 +4329,7 @@
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-20T13:58:23.275Z",
+      "fetchedAt": "2026-12-20T14:00:23.815Z",
       "commits": [
         {
           "shortSha": "00309ce",
