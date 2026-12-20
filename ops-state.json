@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-20T14:54:29.072Z",
+  "generatedAt": "2026-12-20T14:58:29.156Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-20T14:52:29.011Z",
+      "lastPublishedAt": "2026-12-20T14:54:30.778Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 8.6,
+    "cpuAvgPercent": 7.5,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 2476,
+    "availableMemoryMb": 2479,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-20T14:54:26.650Z",
+    "sampledAt": "2026-12-20T14:58:27.046Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-20T14:52:25.604Z",
-    "lastTickAt": "2026-12-20T14:54:27.517Z",
-    "ticks": 5,
+    "lastTickAt": "2026-12-20T14:58:27.561Z",
+    "ticks": 13,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-20T14:54:30.779Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-20T14:52:29.012Z",
         "level": "info",
@@ -138,12 +144,6 @@
         "at": "2026-12-20T13:52:20.622Z",
         "level": "warn",
         "event": "Rate limit detected on Antigravity (Gemini)",
-        "detail": ""
-      },
-      {
-        "at": "2026-12-20T13:00:20.209Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
       }
     ]
@@ -260,11 +260,11 @@
           "usedPercent": 0,
           "remainingPercent": 100,
           "windowDurationMins": 300,
-          "resetsAt": "2026-12-20T19:53:30Z"
+          "resetsAt": "2026-12-20T19:57:30Z"
         }
       ],
       "nextResetAt": "2026-12-20T18:58:45Z",
-      "checkedAt": "2026-12-20T14:53:29.149Z",
+      "checkedAt": "2026-12-20T14:57:29.280Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -3159,6 +3159,34 @@
     },
     "threads": [
       {
+        "threadId": "mcp:51ed1c68-092a-41f7-bf23-e97a58b51b4b",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:51ed1c68-092a-41f7-bf23-e97a58b51b4b",
+        "projectTitle": "No project",
+        "title": "Build Step 3: control-room t3data.py (threads, runs, usage) - run 2",
+        "providerInstanceId": "opencode",
+        "model": "opencode-go/deepseek-v4.1-flash",
+        "status": "running",
+        "runCount": 1,
+        "branch": null,
+        "worktreePath": "isolated",
+        "isSubagent": false,
+        "updatedAt": "2026-12-20T14:57:46.389Z"
+      },
+      {
+        "threadId": "345987d2-c27e-417b-9e2b-40960f0b67a0",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/345987d2-c27e-417b-9e2b-40960f0b67a0",
+        "projectTitle": "Henry",
+        "title": "Henry",
+        "providerInstanceId": "claudeAgent",
+        "model": "claude-haiku-5-5",
+        "status": "completed",
+        "runCount": 28,
+        "branch": "main",
+        "worktreePath": null,
+        "isSubagent": false,
+        "updatedAt": "2026-12-20T14:56:52.102Z"
+      },
+      {
         "threadId": "77d9e336-a9b0-40b4-994e-1a89a9ea1290",
         "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/77d9e336-a9b0-40b4-994e-1a89a9ea1290",
         "projectTitle": "Jeff",
@@ -3171,34 +3199,6 @@
         "worktreePath": null,
         "isSubagent": false,
         "updatedAt": "2026-12-20T14:53:49.083Z"
-      },
-      {
-        "threadId": "345987d2-c27e-417b-9e2b-40960f0b67a0",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/345987d2-c27e-417b-9e2b-40960f0b67a0",
-        "projectTitle": "Henry",
-        "title": "Henry",
-        "providerInstanceId": "claudeAgent",
-        "model": "claude-haiku-5-5",
-        "status": "completed",
-        "runCount": 27,
-        "branch": "main",
-        "worktreePath": null,
-        "isSubagent": false,
-        "updatedAt": "2026-12-20T14:52:25.717Z"
-      },
-      {
-        "threadId": "mcp:51ed1c68-092a-41f7-bf23-e97a58b51b4b",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:51ed1c68-092a-41f7-bf23-e97a58b51b4b",
-        "projectTitle": "No project",
-        "title": "Build Step 3: control-room t3data.py (threads, runs, usage) - run 2",
-        "providerInstanceId": "opencode",
-        "model": "opencode-go/deepseek-v4.1-flash",
-        "status": "running",
-        "runCount": 1,
-        "branch": null,
-        "worktreePath": "isolated",
-        "isSubagent": false,
-        "updatedAt": "2026-12-20T14:52:21.183Z"
       },
       {
         "threadId": "e0536dbd-6de2-44b6-8bb1-97aaf3e14234",
@@ -3333,8 +3333,8 @@
         "title": "Plan: Control-room dashboard for VENGEANCE",
         "providerInstanceId": "claudeAgent",
         "model": "claude-opus-5-5",
-        "status": "completed",
-        "runCount": 1,
+        "status": "idle",
+        "runCount": 0,
         "branch": null,
         "worktreePath": "isolated",
         "isSubagent": false,
@@ -4329,7 +4329,7 @@
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-20T14:52:28.096Z",
+      "fetchedAt": "2026-12-20T14:56:29.683Z",
       "commits": [
         {
           "shortSha": "00309ce",
