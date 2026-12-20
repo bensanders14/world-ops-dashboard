@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-20T06:23:00.551Z",
+  "generatedAt": "2026-12-20T06:43:00.870Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-20T06:21:00.846Z",
+      "lastPublishedAt": "2026-12-20T06:23:02.302Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 7.2,
+    "cpuAvgPercent": 9.6,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 3233,
+    "availableMemoryMb": 2817,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-20T06:22:58.188Z",
+    "sampledAt": "2026-12-20T06:42:56.900Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-20T06:20:57.171Z",
-    "lastTickAt": "2026-12-20T06:22:59.018Z",
-    "ticks": 5,
+    "lastTickAt": "2026-12-20T06:42:59.303Z",
+    "ticks": 45,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-20T06:23:02.303Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-20T06:21:00.847Z",
         "level": "info",
@@ -139,12 +145,6 @@
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
-      },
-      {
-        "at": "2026-12-20T04:20:53.397Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
       }
     ]
   },
@@ -200,7 +200,7 @@
       "health": "ready",
       "maxUsedPercent": 11,
       "headroomPercent": 89,
-      "activeRunCount": 0,
+      "activeRunCount": 1,
       "windows": [
         {
           "id": "five_hour",
@@ -240,31 +240,22 @@
       "enabled": true,
       "status": "ready",
       "health": "rate_limited",
-      "maxUsedPercent": 99,
-      "headroomPercent": 1,
-      "activeRunCount": 1,
+      "maxUsedPercent": 100,
+      "headroomPercent": 0,
+      "activeRunCount": 0,
       "windows": [
         {
           "id": "weekly",
           "kind": "weekly",
           "label": "Weekly (7d)",
-          "usedPercent": 99,
-          "remainingPercent": 1,
+          "usedPercent": 100,
+          "remainingPercent": 0,
           "windowDurationMins": 10080,
           "resetsAt": "2026-12-20T18:58:45Z"
-        },
-        {
-          "id": "five_hour",
-          "kind": "session",
-          "label": "Session (5h)",
-          "usedPercent": 0,
-          "remainingPercent": 100,
-          "windowDurationMins": 300,
-          "resetsAt": "2026-12-20T11:20:41Z"
         }
       ],
-      "nextResetAt": "2026-12-20T11:20:41Z",
-      "checkedAt": "2026-12-20T06:22:00.617Z",
+      "nextResetAt": "2026-12-20T18:58:45Z",
+      "checkedAt": "2026-12-20T06:42:01.017Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -3159,6 +3150,20 @@
     },
     "threads": [
       {
+        "threadId": "mcp:launch:a81af3737f9e62348f49212cf230219c1a4bd1d946e7ebf6692d52a6921cba69",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:launch:a81af3737f9e62348f49212cf230219c1a4bd1d946e7ebf6692d52a6921cba69",
+        "projectTitle": "No project",
+        "title": "Build Step 1: control-room server.py & guard",
+        "providerInstanceId": "claudeAgent",
+        "model": "claude-opus-5-5",
+        "status": "running",
+        "runCount": 1,
+        "branch": null,
+        "worktreePath": "isolated",
+        "isSubagent": false,
+        "updatedAt": "2026-12-20T06:42:59.353Z"
+      },
+      {
         "threadId": "345987d2-c27e-417b-9e2b-40960f0b67a0",
         "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/345987d2-c27e-417b-9e2b-40960f0b67a0",
         "projectTitle": "Henry",
@@ -3166,25 +3171,25 @@
         "providerInstanceId": "claudeAgent",
         "model": "claude-haiku-5-5",
         "status": "completed",
-        "runCount": 15,
+        "runCount": 16,
         "branch": "main",
         "worktreePath": null,
         "isSubagent": false,
-        "updatedAt": "2026-12-20T04:18:10.117Z"
+        "updatedAt": "2026-12-20T06:42:31.628Z"
       },
       {
         "threadId": "77d9e336-a9b0-40b4-994e-1a89a9ea1290",
         "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/77d9e336-a9b0-40b4-994e-1a89a9ea1290",
         "projectTitle": "Jeff",
         "title": "Jeff",
-        "providerInstanceId": "antigravity",
-        "model": "gemini-helium",
-        "status": "failed",
-        "runCount": 10,
+        "providerInstanceId": "claudeAgent",
+        "model": "claude-haiku-5-5",
+        "status": "completed",
+        "runCount": 13,
         "branch": "main",
         "worktreePath": null,
         "isSubagent": false,
-        "updatedAt": "2026-12-20T04:18:06.443Z"
+        "updatedAt": "2026-12-20T06:42:30.345Z"
       },
       {
         "threadId": "mcp:launch:3cc0395629255c39026e7556ff1f28bfed58eaff490200cec26e9a8fe2ad86e7",
@@ -3420,20 +3425,6 @@
         "status": "idle",
         "runCount": 0,
         "branch": "feat/w113-early-elam",
-        "worktreePath": "isolated",
-        "isSubagent": true,
-        "updatedAt": "2026-12-18T21:25:03.130Z"
-      },
-      {
-        "threadId": "thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A1cfd248d-0ba4-4197-97d6-e139bd7ea059",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:delegated-task:command%3Amcp%3A689cd5bd-c12b-494a-96a4-9793d0a5a1e1%3Adelegate-task%3A1cfd248d-0ba4-4197-97d6-e139bd7ea059",
-        "projectTitle": "World",
-        "title": "I-028 Offline keyboard focus for data dialogs",
-        "providerInstanceId": "codex",
-        "model": "gpt-6.3-astra",
-        "status": "idle",
-        "runCount": 0,
-        "branch": "t3/narrow-screen-focus",
         "worktreePath": "isolated",
         "isSubagent": true,
         "updatedAt": "2026-12-18T21:25:03.130Z"
@@ -4329,7 +4320,7 @@
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-20T06:20:59.621Z",
+      "fetchedAt": "2026-12-20T06:41:01.455Z",
       "commits": [
         {
           "shortSha": "00309ce",
