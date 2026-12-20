@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-20T03:56:50.552Z",
+  "generatedAt": "2026-12-20T03:58:50.626Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-20T03:52:52.421Z",
+      "lastPublishedAt": "2026-12-20T03:56:52.252Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 10.5,
+    "cpuAvgPercent": 8.3,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 1852,
+    "availableMemoryMb": 2225,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-20T03:56:47.578Z",
+    "sampledAt": "2026-12-20T03:58:47.774Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-20T03:20:16.620Z",
-    "lastTickAt": "2026-12-20T03:56:49.024Z",
-    "ticks": 74,
+    "lastTickAt": "2026-12-20T03:58:49.053Z",
+    "ticks": 78,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-20T03:56:52.255Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-20T03:52:52.425Z",
         "level": "info",
@@ -136,12 +142,6 @@
       },
       {
         "at": "2026-12-20T03:24:21.916Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
-      },
-      {
-        "at": "2026-12-20T03:22:21.724Z",
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
@@ -255,7 +255,7 @@
         }
       ],
       "nextResetAt": "2026-12-20T18:58:45Z",
-      "checkedAt": "2026-12-20T03:56:20.680Z",
+      "checkedAt": "2026-12-20T03:58:20.667Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -3161,7 +3161,7 @@
         "branch": "main",
         "worktreePath": null,
         "isSubagent": false,
-        "updatedAt": "2026-12-20T03:56:47.782Z"
+        "updatedAt": "2026-12-20T03:57:43.669Z"
       },
       {
         "threadId": "345987d2-c27e-417b-9e2b-40960f0b67a0",
@@ -3171,11 +3171,11 @@
         "providerInstanceId": "claudeAgent",
         "model": "claude-haiku-5-5",
         "status": "completed",
-        "runCount": 8,
+        "runCount": 9,
         "branch": "main",
         "worktreePath": null,
         "isSubagent": false,
-        "updatedAt": "2026-12-20T03:56:21.855Z"
+        "updatedAt": "2026-12-20T03:57:31.297Z"
       },
       {
         "threadId": "77d9e336-a9b0-40b4-994e-1a89a9ea1290",
@@ -4320,7 +4320,7 @@
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-20T03:54:51.101Z",
+      "fetchedAt": "2026-12-20T03:56:51.181Z",
       "commits": [
         {
           "shortSha": "00309ce",
