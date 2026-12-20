@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-20T18:34:35.770Z",
+  "generatedAt": "2026-12-20T18:36:35.801Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-20T18:32:37.824Z",
+      "lastPublishedAt": "2026-12-20T18:34:37.208Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 7.8,
+    "cpuAvgPercent": 12.2,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 2238,
+    "availableMemoryMb": 2049,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-20T18:34:32.727Z",
+    "sampledAt": "2026-12-20T18:36:32.930Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-20T17:52:31.777Z",
-    "lastTickAt": "2026-12-20T18:34:34.182Z",
-    "ticks": 85,
+    "lastTickAt": "2026-12-20T18:36:34.220Z",
+    "ticks": 89,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-20T18:34:37.209Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-20T18:32:37.825Z",
         "level": "info",
@@ -139,12 +145,6 @@
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
-      },
-      {
-        "at": "2026-12-20T15:32:31.422Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
       }
     ]
   },
@@ -156,16 +156,16 @@
       "enabled": true,
       "status": "ready",
       "health": "ready",
-      "maxUsedPercent": 2,
-      "headroomPercent": 98,
+      "maxUsedPercent": 4,
+      "headroomPercent": 96,
       "activeRunCount": 0,
       "windows": [
         {
           "id": "primary",
           "kind": "session",
           "label": "Session",
-          "usedPercent": 2,
-          "remainingPercent": 98,
+          "usedPercent": 4,
+          "remainingPercent": 96,
           "windowDurationMins": 300,
           "resetsAt": "2026-12-20T19:28:34.000Z"
         },
@@ -180,7 +180,7 @@
         }
       ],
       "nextResetAt": "2026-12-20T19:28:34.000Z",
-      "checkedAt": "2026-12-20T18:32:34.562Z",
+      "checkedAt": "2026-12-20T18:35:35.891Z",
       "allowedModels": [
         "gpt-6.3-astra",
         "gpt-6.2-sol",
@@ -260,11 +260,11 @@
           "usedPercent": 0,
           "remainingPercent": 100,
           "windowDurationMins": 300,
-          "resetsAt": "2026-12-20T23:33:37Z"
+          "resetsAt": "2026-12-20T23:35:37Z"
         }
       ],
       "nextResetAt": "2026-12-20T18:58:45Z",
-      "checkedAt": "2026-12-20T18:33:36.038Z",
+      "checkedAt": "2026-12-20T18:35:36.145Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -332,7 +332,7 @@
       "options": {
         "reasoningEffort": "medium"
       },
-      "headroomPercent": 98,
+      "headroomPercent": 96,
       "routing": {
         "category": "planning",
         "mode": "consensus",
@@ -346,7 +346,7 @@
       "options": {
         "reasoningEffort": "medium"
       },
-      "headroomPercent": 98,
+      "headroomPercent": 96,
       "routing": {
         "category": "feature_build",
         "mode": "single",
@@ -360,7 +360,7 @@
       "options": {
         "reasoningEffort": "medium"
       },
-      "headroomPercent": 98,
+      "headroomPercent": 96,
       "routing": {
         "category": "small_fix",
         "mode": "single",
@@ -374,7 +374,7 @@
       "options": {
         "reasoningEffort": "medium"
       },
-      "headroomPercent": 98,
+      "headroomPercent": 96,
       "routing": {
         "category": "data_research",
         "mode": "single",
@@ -388,7 +388,7 @@
       "options": {
         "reasoningEffort": "medium"
       },
-      "headroomPercent": 98,
+      "headroomPercent": 96,
       "routing": {
         "category": "review_audit",
         "mode": "consensus",
@@ -3159,6 +3159,34 @@
     },
     "threads": [
       {
+        "threadId": "77d9e336-a9b0-40b4-994e-1a89a9ea1290",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/77d9e336-a9b0-40b4-994e-1a89a9ea1290",
+        "projectTitle": "Jeff",
+        "title": "Jeff",
+        "providerInstanceId": "codex",
+        "model": "gpt-6.2-sol",
+        "status": "completed",
+        "runCount": 30,
+        "branch": "main",
+        "worktreePath": null,
+        "isSubagent": false,
+        "updatedAt": "2026-12-20T18:35:50.202Z"
+      },
+      {
+        "threadId": "bb87c7e8-3c42-42b7-aae0-4bc349714efb",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/bb87c7e8-3c42-42b7-aae0-4bc349714efb",
+        "projectTitle": "Frank",
+        "title": "Frank",
+        "providerInstanceId": "codex",
+        "model": "gpt-6.2-sol",
+        "status": "idle",
+        "runCount": 0,
+        "branch": "main",
+        "worktreePath": null,
+        "isSubagent": false,
+        "updatedAt": "2026-12-20T18:34:41.382Z"
+      },
+      {
         "threadId": "345987d2-c27e-417b-9e2b-40960f0b67a0",
         "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/345987d2-c27e-417b-9e2b-40960f0b67a0",
         "projectTitle": "Henry",
@@ -3171,20 +3199,6 @@
         "worktreePath": null,
         "isSubagent": false,
         "updatedAt": "2026-12-20T18:33:46.071Z"
-      },
-      {
-        "threadId": "77d9e336-a9b0-40b4-994e-1a89a9ea1290",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/77d9e336-a9b0-40b4-994e-1a89a9ea1290",
-        "projectTitle": "Jeff",
-        "title": "Jeff",
-        "providerInstanceId": "claudeAgent",
-        "model": "claude-sonnet-5-5",
-        "status": "completed",
-        "runCount": 29,
-        "branch": "main",
-        "worktreePath": null,
-        "isSubagent": false,
-        "updatedAt": "2026-12-20T18:32:59.693Z"
       },
       {
         "threadId": "1c95830a-81f5-432b-aac2-c8d6ab6b54ba",
@@ -3255,20 +3269,6 @@
         "worktreePath": "isolated",
         "isSubagent": false,
         "updatedAt": "2026-12-20T15:21:46.224Z"
-      },
-      {
-        "threadId": "bb87c7e8-3c42-42b7-aae0-4bc349714efb",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/bb87c7e8-3c42-42b7-aae0-4bc349714efb",
-        "projectTitle": "Frank",
-        "title": "Frank",
-        "providerInstanceId": "claudeAgent",
-        "model": "claude-sonnet-5-5",
-        "status": "idle",
-        "runCount": 0,
-        "branch": "main",
-        "worktreePath": null,
-        "isSubagent": false,
-        "updatedAt": "2026-12-20T15:09:07.608Z"
       },
       {
         "threadId": "mcp:debe1afe-6129-4319-bc51-271e7a76de5c",
@@ -3361,8 +3361,8 @@
         "title": "Fix: jev-gate route.py User env fallback",
         "providerInstanceId": "antigravity",
         "model": "gemini-helium",
-        "status": "failed",
-        "runCount": 1,
+        "status": "idle",
+        "runCount": 0,
         "branch": null,
         "worktreePath": "isolated",
         "isSubagent": false,
@@ -4329,7 +4329,7 @@
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-20T18:32:36.721Z",
+      "fetchedAt": "2026-12-20T18:34:36.298Z",
       "commits": [
         {
           "shortSha": "00309ce",
