@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-20T03:38:20.327Z",
+  "generatedAt": "2026-12-20T03:42:50.442Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-20T03:36:21.744Z",
+      "lastPublishedAt": "2026-12-20T03:38:21.994Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 5,
+    "cpuAvgPercent": 8.9,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 2677,
+    "availableMemoryMb": 2176,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-20T03:38:15.785Z",
+    "sampledAt": "2026-12-20T03:42:46.231Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-20T03:20:16.620Z",
-    "lastTickAt": "2026-12-20T03:38:18.767Z",
-    "ticks": 37,
+    "lastTickAt": "2026-12-20T03:42:48.806Z",
+    "ticks": 46,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-20T03:38:21.996Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-20T03:36:21.745Z",
         "level": "info",
@@ -136,12 +142,6 @@
       },
       {
         "at": "2026-12-20T03:14:17.066Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
-      },
-      {
-        "at": "2026-12-20T03:12:16.751Z",
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
@@ -240,16 +240,16 @@
       "enabled": true,
       "status": "ready",
       "health": "rate_limited",
-      "maxUsedPercent": 98,
-      "headroomPercent": 2,
-      "activeRunCount": 0,
+      "maxUsedPercent": 99,
+      "headroomPercent": 1,
+      "activeRunCount": 1,
       "windows": [
         {
           "id": "weekly",
           "kind": "weekly",
           "label": "Weekly (7d)",
-          "usedPercent": 98,
-          "remainingPercent": 2,
+          "usedPercent": 99,
+          "remainingPercent": 1,
           "windowDurationMins": 10080,
           "resetsAt": "2026-12-20T18:58:45Z"
         },
@@ -257,14 +257,14 @@
           "id": "five_hour",
           "kind": "session",
           "label": "Session (5h)",
-          "usedPercent": 28,
-          "remainingPercent": 72,
+          "usedPercent": 29,
+          "remainingPercent": 71,
           "windowDurationMins": 300,
           "resetsAt": "2026-12-20T06:20:41Z"
         }
       ],
       "nextResetAt": "2026-12-20T06:20:41Z",
-      "checkedAt": "2026-12-20T03:37:20.366Z",
+      "checkedAt": "2026-12-20T03:42:20.492Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -3159,6 +3159,20 @@
     },
     "threads": [
       {
+        "threadId": "77d9e336-a9b0-40b4-994e-1a89a9ea1290",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/77d9e336-a9b0-40b4-994e-1a89a9ea1290",
+        "projectTitle": "Jeff",
+        "title": "Jeff",
+        "providerInstanceId": "antigravity",
+        "model": "gemini-helium",
+        "status": "running",
+        "runCount": 1,
+        "branch": "main",
+        "worktreePath": null,
+        "isSubagent": false,
+        "updatedAt": "2026-12-20T03:42:48.927Z"
+      },
+      {
         "threadId": "345987d2-c27e-417b-9e2b-40960f0b67a0",
         "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/345987d2-c27e-417b-9e2b-40960f0b67a0",
         "projectTitle": "Henry",
@@ -3166,11 +3180,11 @@
         "providerInstanceId": "claudeAgent",
         "model": "claude-haiku-5-5",
         "status": "completed",
-        "runCount": 3,
+        "runCount": 4,
         "branch": "main",
         "worktreePath": null,
         "isSubagent": false,
-        "updatedAt": "2026-12-20T03:37:08.905Z"
+        "updatedAt": "2026-12-20T03:42:01.188Z"
       },
       {
         "threadId": "956fdb4d-9b8a-47ba-ae8e-7d67a835f85a",
@@ -3227,20 +3241,6 @@
         "worktreePath": null,
         "isSubagent": false,
         "updatedAt": "2026-12-20T02:26:19.361Z"
-      },
-      {
-        "threadId": "77d9e336-a9b0-40b4-994e-1a89a9ea1290",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/77d9e336-a9b0-40b4-994e-1a89a9ea1290",
-        "projectTitle": "Jeff",
-        "title": "Jeff",
-        "providerInstanceId": "antigravity",
-        "model": "gemini-helium",
-        "status": "idle",
-        "runCount": 0,
-        "branch": "main",
-        "worktreePath": null,
-        "isSubagent": false,
-        "updatedAt": "2026-12-20T02:26:19.353Z"
       },
       {
         "threadId": "thread:project:3d54654f-60f3-4e91-aaea-c81da87b18b6:974f50f6-b8e7-4458-b1a0-3724ab26a280",
@@ -4329,7 +4329,7 @@
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-20T03:36:20.804Z",
+      "fetchedAt": "2026-12-20T03:40:23.443Z",
       "commits": [
         {
           "shortSha": "00309ce",
