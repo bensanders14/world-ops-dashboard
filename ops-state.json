@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-20T19:05:05.876Z",
+  "generatedAt": "2026-12-20T19:07:05.797Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-20T19:03:07.862Z",
+      "lastPublishedAt": "2026-12-20T19:05:07.641Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 6.5,
+    "cpuAvgPercent": 5.4,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 3335,
+    "availableMemoryMb": 3337,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-20T19:05:00.983Z",
+    "sampledAt": "2026-12-20T19:07:01.156Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-20T18:52:32.251Z",
-    "lastTickAt": "2026-12-20T19:05:04.181Z",
-    "ticks": 26,
+    "lastTickAt": "2026-12-20T19:07:04.207Z",
+    "ticks": 30,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-20T19:05:07.642Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-20T19:03:07.862Z",
         "level": "info",
@@ -139,12 +145,6 @@
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
-      },
-      {
-        "at": "2026-12-20T17:54:36.952Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
       }
     ]
   },
@@ -222,7 +222,7 @@
         }
       ],
       "nextResetAt": "2026-12-26T22:00:00.000Z",
-      "checkedAt": "2026-12-20T19:01:59.194Z",
+      "checkedAt": "2026-12-20T19:06:59.648Z",
       "allowedModels": [
         "claude-opus-5-5",
         "claude-sonnet-5-5",
@@ -240,16 +240,16 @@
       "enabled": true,
       "status": "ready",
       "health": "ready",
-      "maxUsedPercent": 2,
-      "headroomPercent": 98,
+      "maxUsedPercent": 4,
+      "headroomPercent": 96,
       "activeRunCount": 1,
       "windows": [
         {
           "id": "weekly",
           "kind": "weekly",
           "label": "Weekly (7d)",
-          "usedPercent": 1,
-          "remainingPercent": 99,
+          "usedPercent": 2,
+          "remainingPercent": 98,
           "windowDurationMins": 10080,
           "resetsAt": "2026-12-27T18:58:45Z"
         },
@@ -257,14 +257,14 @@
           "id": "five_hour",
           "kind": "session",
           "label": "Session (5h)",
-          "usedPercent": 2,
-          "remainingPercent": 98,
+          "usedPercent": 4,
+          "remainingPercent": 96,
           "windowDurationMins": 300,
           "resetsAt": "2026-12-21T00:03:31Z"
         }
       ],
       "nextResetAt": "2026-12-21T00:03:31Z",
-      "checkedAt": "2026-12-20T19:04:35.906Z",
+      "checkedAt": "2026-12-20T19:06:35.651Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -3170,7 +3170,7 @@
         "branch": "feat/w117-achaemenid",
         "worktreePath": "isolated",
         "isSubagent": false,
-        "updatedAt": "2026-12-20T19:05:02.482Z"
+        "updatedAt": "2026-12-20T19:07:03.614Z"
       },
       {
         "threadId": "mcp:launch:8604514f403bd89b24b1d9d5948c8c37dd4749cedebf7078b6708ecbcfe8badb",
@@ -4334,7 +4334,7 @@
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-20T19:03:06.506Z",
+      "fetchedAt": "2026-12-20T19:05:06.643Z",
       "commits": [
         {
           "shortSha": "00309ce",
