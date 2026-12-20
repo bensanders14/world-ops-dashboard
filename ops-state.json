@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-20T19:07:05.797Z",
+  "generatedAt": "2026-12-20T19:09:05.837Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-20T19:05:07.641Z",
+      "lastPublishedAt": "2026-12-20T19:07:07.570Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 5.4,
+    "cpuAvgPercent": 4.5,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 3337,
+    "availableMemoryMb": 3344,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-20T19:07:01.156Z",
+    "sampledAt": "2026-12-20T19:09:01.386Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-20T18:52:32.251Z",
-    "lastTickAt": "2026-12-20T19:07:04.207Z",
-    "ticks": 30,
+    "lastTickAt": "2026-12-20T19:09:04.220Z",
+    "ticks": 34,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-20T19:07:07.573Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-20T19:05:07.642Z",
         "level": "info",
@@ -139,12 +145,6 @@
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
-      },
-      {
-        "at": "2026-12-20T18:32:37.825Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
       }
     ]
   },
@@ -180,7 +180,7 @@
         }
       ],
       "nextResetAt": "2026-12-20T19:28:34.000Z",
-      "checkedAt": "2026-12-20T19:03:02.024Z",
+      "checkedAt": "2026-12-20T19:08:03.123Z",
       "allowedModels": [
         "gpt-6.3-astra",
         "gpt-6.2-sol",
@@ -264,7 +264,7 @@
         }
       ],
       "nextResetAt": "2026-12-21T00:03:31Z",
-      "checkedAt": "2026-12-20T19:06:35.651Z",
+      "checkedAt": "2026-12-20T19:08:35.923Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -285,16 +285,16 @@
       "enabled": true,
       "status": "ready",
       "health": "ready",
-      "maxUsedPercent": 0.6,
-      "headroomPercent": 99.4,
+      "maxUsedPercent": 0.7,
+      "headroomPercent": 99.3,
       "activeRunCount": 0,
       "windows": [
         {
           "id": "autoPercentUsed",
           "kind": "monthly",
           "label": "Cursor Models",
-          "usedPercent": 0.6,
-          "remainingPercent": 99.4,
+          "usedPercent": 0.7,
+          "remainingPercent": 99.3,
           "windowDurationMins": 10080,
           "resetsAt": "2026-12-27T17:29:29.764Z"
         },
@@ -302,14 +302,14 @@
           "id": "totalPercentUsed",
           "kind": "monthly",
           "label": "Overall",
-          "usedPercent": 0.6,
-          "remainingPercent": 99.4,
+          "usedPercent": 0.7,
+          "remainingPercent": 99.3,
           "windowDurationMins": 10080,
           "resetsAt": "2026-12-27T17:29:29.764Z"
         }
       ],
       "nextResetAt": "2026-12-27T17:29:29.764Z",
-      "checkedAt": "2026-12-20T19:03:20.208Z",
+      "checkedAt": "2026-12-20T19:08:21.375Z",
       "allowedModels": [
         "default",
         "grok-4.7",
@@ -3170,7 +3170,7 @@
         "branch": "feat/w117-achaemenid",
         "worktreePath": "isolated",
         "isSubagent": false,
-        "updatedAt": "2026-12-20T19:07:03.614Z"
+        "updatedAt": "2026-12-20T19:09:01.533Z"
       },
       {
         "threadId": "mcp:launch:8604514f403bd89b24b1d9d5948c8c37dd4749cedebf7078b6708ecbcfe8badb",
@@ -4334,7 +4334,7 @@
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-20T19:05:06.643Z",
+      "fetchedAt": "2026-12-20T19:07:06.518Z",
       "commits": [
         {
           "shortSha": "00309ce",
