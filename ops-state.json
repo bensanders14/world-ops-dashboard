@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-21T12:34:50.863Z",
+  "generatedAt": "2026-12-21T12:36:51.355Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,33 +31,39 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-21T12:32:52.923Z",
+      "lastPublishedAt": "2026-12-21T12:34:52.475Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 10.4,
+    "cpuAvgPercent": 12.2,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 1008,
+    "availableMemoryMb": 870,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-21T12:34:47.052Z",
+    "sampledAt": "2026-12-21T12:36:47.211Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
     "guardOk": false,
     "guardReasons": [
-      "available RAM 1008 MB is below 1024 MB"
+      "available RAM 870 MB is below 1024 MB"
     ]
   },
   "watchdog": {
     "startedAt": "2026-12-21T12:04:46.979Z",
-    "lastTickAt": "2026-12-21T12:34:49.189Z",
-    "ticks": 61,
+    "lastTickAt": "2026-12-21T12:36:49.603Z",
+    "ticks": 65,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-21T12:34:52.476Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-21T12:32:52.924Z",
         "level": "info",
@@ -141,12 +147,6 @@
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
-      },
-      {
-        "at": "2026-12-21T07:53:06.438Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
       }
     ]
   },
@@ -158,16 +158,16 @@
       "enabled": true,
       "status": "ready",
       "health": "ready",
-      "maxUsedPercent": 13,
-      "headroomPercent": 87,
-      "activeRunCount": 0,
+      "maxUsedPercent": 16,
+      "headroomPercent": 84,
+      "activeRunCount": 1,
       "windows": [
         {
           "id": "primary",
           "kind": "session",
           "label": "Session",
-          "usedPercent": 13,
-          "remainingPercent": 87,
+          "usedPercent": 16,
+          "remainingPercent": 84,
           "windowDurationMins": 300,
           "resetsAt": "2026-12-21T17:27:00.000Z"
         },
@@ -182,7 +182,7 @@
         }
       ],
       "nextResetAt": "2026-12-21T17:27:00.000Z",
-      "checkedAt": "2026-12-21T12:31:33.444Z",
+      "checkedAt": "2026-12-21T12:36:48.585Z",
       "allowedModels": [
         "gpt-6.3-astra",
         "gpt-6.2-sol",
@@ -262,11 +262,11 @@
           "usedPercent": 0,
           "remainingPercent": 100,
           "windowDurationMins": 300,
-          "resetsAt": "2026-12-21T17:33:51Z"
+          "resetsAt": "2026-12-21T17:35:52Z"
         }
       ],
-      "nextResetAt": "2026-12-21T17:33:51Z",
-      "checkedAt": "2026-12-21T12:33:51.029Z",
+      "nextResetAt": "2026-12-21T17:35:52Z",
+      "checkedAt": "2026-12-21T12:35:51.624Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -329,31 +329,31 @@
   ],
   "recommendedTargets": {
     "lead": {
-      "provider": "codex",
-      "model": "gpt-6.3-astra",
+      "provider": "antigravity",
+      "model": "gemini-4-neon",
       "options": {
-        "reasoningEffort": "medium"
+        "thought_level": "high"
       },
-      "headroomPercent": 87,
+      "headroomPercent": 98,
       "routing": {
         "category": "planning",
         "mode": "consensus",
-        "score": 91.4,
-        "reason": "primary"
+        "score": 90.6,
+        "reason": "spread: leader busy, idle model within 12 pts"
       }
     },
     "builder": {
-      "provider": "codex",
-      "model": "gpt-6.2-sol",
+      "provider": "antigravity",
+      "model": "gemini-4-neon",
       "options": {
-        "reasoningEffort": "medium"
+        "thought_level": "high"
       },
-      "headroomPercent": 87,
+      "headroomPercent": 98,
       "routing": {
         "category": "feature_build",
         "mode": "single",
-        "score": 91.1,
-        "reason": "primary"
+        "score": 80.9,
+        "reason": "spread: leader busy, idle model within 12 pts"
       }
     },
     "fast_builder": {
@@ -362,7 +362,7 @@
       "options": {
         "reasoningEffort": "medium"
       },
-      "headroomPercent": 87,
+      "headroomPercent": 84,
       "routing": {
         "category": "small_fix",
         "mode": "single",
@@ -376,7 +376,7 @@
       "options": {
         "reasoningEffort": "medium"
       },
-      "headroomPercent": 87,
+      "headroomPercent": 84,
       "routing": {
         "category": "data_research",
         "mode": "single",
@@ -385,17 +385,17 @@
       }
     },
     "reviewer": {
-      "provider": "codex",
-      "model": "gpt-6.2-sol",
+      "provider": "antigravity",
+      "model": "gemini-4-neon",
       "options": {
-        "reasoningEffort": "medium"
+        "thought_level": "high"
       },
-      "headroomPercent": 87,
+      "headroomPercent": 98,
       "routing": {
         "category": "review_audit",
         "mode": "consensus",
-        "score": 92.2,
-        "reason": "primary"
+        "score": 86,
+        "reason": "spread: leader busy, idle model within 12 pts"
       }
     }
   },
@@ -739,14 +739,14 @@
     },
     "recommendedByCategory": {
       "planning": {
-        "provider": "codex",
-        "model": "gpt-6.3-astra",
-        "reason": "primary"
+        "provider": "antigravity",
+        "model": "gemini-4-neon",
+        "reason": "spread: leader busy, idle model within 12 pts"
       },
       "feature_build": {
-        "provider": "codex",
-        "model": "gpt-6.2-sol",
-        "reason": "primary"
+        "provider": "antigravity",
+        "model": "gemini-4-neon",
+        "reason": "spread: leader busy, idle model within 12 pts"
       },
       "small_fix": {
         "provider": "codex",
@@ -764,9 +764,9 @@
         "reason": "primary"
       },
       "review_audit": {
-        "provider": "codex",
-        "model": "gpt-6.2-sol",
-        "reason": "primary"
+        "provider": "antigravity",
+        "model": "gemini-4-neon",
+        "reason": "spread: leader busy, idle model within 12 pts"
       },
       "tests": {
         "provider": "codex",
@@ -779,9 +779,9 @@
         "reason": "primary"
       },
       "risky_change": {
-        "provider": "codex",
-        "model": "gpt-6.3-astra",
-        "reason": "primary"
+        "provider": "antigravity",
+        "model": "gemini-4-carbon",
+        "reason": "spread: leader busy, idle model within 12 pts"
       }
     },
     "sources": [
@@ -3161,32 +3161,32 @@
     },
     "threads": [
       {
-        "threadId": "mcp:launch:e7fa95943a0da831c59d4e97bc617549ad44a144dbf8faa1c21261bff62cf208",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:launch:e7fa95943a0da831c59d4e97bc617549ad44a144dbf8faa1c21261bff62cf208",
-        "projectTitle": "Control Room",
-        "title": "Build Step 3: Control Room T3 data",
-        "providerInstanceId": "opencode",
-        "model": "opencode-go/deepseek-v4.1-flash",
-        "status": "interrupted",
-        "runCount": 2,
-        "branch": null,
+        "threadId": "345987d2-c27e-417b-9e2b-40960f0b67a0",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/345987d2-c27e-417b-9e2b-40960f0b67a0",
+        "projectTitle": "Henry",
+        "title": "Henry",
+        "providerInstanceId": "codex",
+        "model": "gpt-6.2-sol",
+        "status": "running",
+        "runCount": 47,
+        "branch": "main",
         "worktreePath": null,
         "isSubagent": false,
-        "updatedAt": "2026-12-21T12:34:22.597Z"
+        "updatedAt": "2026-12-21T12:36:48.586Z"
       },
       {
-        "threadId": "ba0339a0-027f-4d66-acff-acdf0109c21e",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/ba0339a0-027f-4d66-acff-acdf0109c21e",
-        "projectTitle": "Henry",
-        "title": "Side chat",
+        "threadId": "77d9e336-a9b0-40b4-994e-1a89a9ea1290",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/77d9e336-a9b0-40b4-994e-1a89a9ea1290",
+        "projectTitle": "Jeff",
+        "title": "Jeff",
         "providerInstanceId": "codex",
         "model": "gpt-6.2-sol",
         "status": "completed",
-        "runCount": 2,
+        "runCount": 39,
         "branch": "main",
         "worktreePath": null,
-        "isSubagent": true,
-        "updatedAt": "2026-12-21T12:31:54.233Z"
+        "isSubagent": false,
+        "updatedAt": "2026-12-21T12:36:36.066Z"
       },
       {
         "threadId": "mcp:launch:cb61669f78ff0d0dbd9fdc042ffd73e89d414943bd922081ec7d7ae984bdce89",
@@ -3200,35 +3200,21 @@
         "branch": null,
         "worktreePath": null,
         "isSubagent": false,
-        "updatedAt": "2026-12-21T12:30:58.145Z"
+        "updatedAt": "2026-12-21T12:36:18.226Z"
       },
       {
-        "threadId": "77d9e336-a9b0-40b4-994e-1a89a9ea1290",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/77d9e336-a9b0-40b4-994e-1a89a9ea1290",
-        "projectTitle": "Jeff",
-        "title": "Jeff",
-        "providerInstanceId": "codex",
-        "model": "gpt-6.2-sol",
-        "status": "completed",
-        "runCount": 38,
-        "branch": "main",
+        "threadId": "mcp:launch:e7fa95943a0da831c59d4e97bc617549ad44a144dbf8faa1c21261bff62cf208",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:launch:e7fa95943a0da831c59d4e97bc617549ad44a144dbf8faa1c21261bff62cf208",
+        "projectTitle": "Control Room",
+        "title": "Build Step 3: Control Room T3 data",
+        "providerInstanceId": "opencode",
+        "model": "opencode-go/deepseek-v4.1-flash",
+        "status": "interrupted",
+        "runCount": 2,
+        "branch": null,
         "worktreePath": null,
         "isSubagent": false,
-        "updatedAt": "2026-12-21T12:29:49.798Z"
-      },
-      {
-        "threadId": "345987d2-c27e-417b-9e2b-40960f0b67a0",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/345987d2-c27e-417b-9e2b-40960f0b67a0",
-        "projectTitle": "Henry",
-        "title": "Henry",
-        "providerInstanceId": "codex",
-        "model": "gpt-6.2-sol",
-        "status": "completed",
-        "runCount": 46,
-        "branch": "main",
-        "worktreePath": null,
-        "isSubagent": false,
-        "updatedAt": "2026-12-21T12:29:29.111Z"
+        "updatedAt": "2026-12-21T12:34:22.597Z"
       },
       {
         "threadId": "mcp:launch:7df2ef734a85f0bc5fff96448f0612542de1063096d22808ef1e8e00ea785e63",
@@ -3439,6 +3425,20 @@
         "worktreePath": "isolated",
         "isSubagent": false,
         "updatedAt": "2026-12-20T14:02:20.462Z"
+      },
+      {
+        "threadId": "mcp:e45b8005-7b56-45d6-9bb0-3cc789a9fd1f",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:e45b8005-7b56-45d6-9bb0-3cc789a9fd1f",
+        "projectTitle": "No project",
+        "title": "Build Step 2 (retry): control-room sources.py",
+        "providerInstanceId": "opencode",
+        "model": "opencode-go/deepseek-v4.1-flash",
+        "status": "idle",
+        "runCount": 0,
+        "branch": null,
+        "worktreePath": "isolated",
+        "isSubagent": false,
+        "updatedAt": "2026-12-20T07:16:41.626Z"
       }
     ],
     "scheduledTasks": [
@@ -4336,7 +4336,7 @@
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-21T12:32:51.431Z",
+      "fetchedAt": "2026-12-21T12:34:51.501Z",
       "commits": [
         {
           "shortSha": "00309ce",
