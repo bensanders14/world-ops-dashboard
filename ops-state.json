@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-21T23:43:21.131Z",
+  "generatedAt": "2026-12-21T23:45:22.428Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-21T23:41:22.867Z",
+      "lastPublishedAt": "2026-12-21T23:43:22.831Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 16.9,
+    "cpuAvgPercent": 20.9,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 1064,
+    "availableMemoryMb": 1121,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-21T23:43:17.894Z",
+    "sampledAt": "2026-12-21T23:45:18.088Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-21T23:05:16.821Z",
-    "lastTickAt": "2026-12-21T23:43:19.372Z",
-    "ticks": 77,
+    "lastTickAt": "2026-12-21T23:45:20.500Z",
+    "ticks": 81,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-21T23:43:22.832Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-21T23:41:22.868Z",
         "level": "info",
@@ -139,12 +145,6 @@
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
-      },
-      {
-        "at": "2026-12-21T20:07:15.167Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
       }
     ]
   },
@@ -156,16 +156,16 @@
       "enabled": true,
       "status": "ready",
       "health": "ready",
-      "maxUsedPercent": 22,
-      "headroomPercent": 78,
-      "activeRunCount": 3,
+      "maxUsedPercent": 29,
+      "headroomPercent": 71,
+      "activeRunCount": 2,
       "windows": [
         {
           "id": "primary",
           "kind": "session",
           "label": "Session",
-          "usedPercent": 22,
-          "remainingPercent": 78,
+          "usedPercent": 29,
+          "remainingPercent": 71,
           "windowDurationMins": 300,
           "resetsAt": "2026-12-22T03:40:32.000Z"
         },
@@ -173,14 +173,14 @@
           "id": "secondary",
           "kind": "weekly",
           "label": "Weekly",
-          "usedPercent": 20,
-          "remainingPercent": 80,
+          "usedPercent": 21,
+          "remainingPercent": 79,
           "windowDurationMins": 10080,
           "resetsAt": "2026-12-26T23:25:19.000Z"
         }
       ],
       "nextResetAt": "2026-12-22T03:40:32.000Z",
-      "checkedAt": "2026-12-21T23:42:41.988Z",
+      "checkedAt": "2026-12-21T23:45:04.517Z",
       "allowedModels": [
         "gpt-6.3-astra",
         "gpt-6.2-sol",
@@ -260,11 +260,11 @@
           "usedPercent": 0,
           "remainingPercent": 100,
           "windowDurationMins": 300,
-          "resetsAt": "2026-12-22T04:42:22Z"
+          "resetsAt": "2026-12-22T04:44:23Z"
         }
       ],
-      "nextResetAt": "2026-12-22T04:42:22Z",
-      "checkedAt": "2026-12-21T23:42:21.020Z",
+      "nextResetAt": "2026-12-22T04:44:23Z",
+      "checkedAt": "2026-12-21T23:44:21.963Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -3159,6 +3159,20 @@
     },
     "threads": [
       {
+        "threadId": "77d9e336-a9b0-40b4-994e-1a89a9ea1290",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/77d9e336-a9b0-40b4-994e-1a89a9ea1290",
+        "projectTitle": "Jeff",
+        "title": "Jeff",
+        "providerInstanceId": "codex",
+        "model": "gpt-6.2-sol",
+        "status": "running",
+        "runCount": 48,
+        "branch": "main",
+        "worktreePath": null,
+        "isSubagent": false,
+        "updatedAt": "2026-12-21T23:45:20.292Z"
+      },
+      {
         "threadId": "345987d2-c27e-417b-9e2b-40960f0b67a0",
         "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/345987d2-c27e-417b-9e2b-40960f0b67a0",
         "projectTitle": "Henry",
@@ -3170,21 +3184,7 @@
         "branch": "main",
         "worktreePath": null,
         "isSubagent": false,
-        "updatedAt": "2026-12-21T23:43:13.259Z"
-      },
-      {
-        "threadId": "77d9e336-a9b0-40b4-994e-1a89a9ea1290",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/77d9e336-a9b0-40b4-994e-1a89a9ea1290",
-        "projectTitle": "Jeff",
-        "title": "Jeff",
-        "providerInstanceId": "codex",
-        "model": "gpt-6.2-sol",
-        "status": "queued",
-        "runCount": 47,
-        "branch": "main",
-        "worktreePath": null,
-        "isSubagent": false,
-        "updatedAt": "2026-12-21T23:43:12.178Z"
+        "updatedAt": "2026-12-21T23:45:19.498Z"
       },
       {
         "threadId": "mcp:launch:a9fe8fc1a6237cd3052e80fcf57ad7993f429d7d90f37715d2b1ec27c9f2b3dd",
@@ -4334,7 +4334,7 @@
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-21T23:41:21.755Z",
+      "fetchedAt": "2026-12-21T23:43:21.861Z",
       "commits": [
         {
           "shortSha": "00309ce",
