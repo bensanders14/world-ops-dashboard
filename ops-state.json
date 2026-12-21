@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-21T14:06:56.119Z",
+  "generatedAt": "2026-12-21T14:10:56.255Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-21T14:04:56.412Z",
+      "lastPublishedAt": "2026-12-21T14:06:57.868Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 10,
+    "cpuAvgPercent": 10.1,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 1452,
+    "availableMemoryMb": 1275,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-21T14:06:53.771Z",
+    "sampledAt": "2026-12-21T14:10:54.103Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-21T14:04:52.651Z",
-    "lastTickAt": "2026-12-21T14:06:54.656Z",
-    "ticks": 5,
+    "lastTickAt": "2026-12-21T14:10:54.703Z",
+    "ticks": 13,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-21T14:06:57.869Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-21T14:04:56.413Z",
         "level": "info",
@@ -139,12 +145,6 @@
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
-      },
-      {
-        "at": "2026-12-21T11:04:45.119Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
       }
     ]
   },
@@ -180,7 +180,7 @@
         }
       ],
       "nextResetAt": "2026-12-21T17:27:00.000Z",
-      "checkedAt": "2026-12-21T12:36:53.264Z",
+      "checkedAt": "2026-12-21T14:09:47.266Z",
       "allowedModels": [
         "gpt-6.3-astra",
         "gpt-6.2-sol",
@@ -260,11 +260,11 @@
           "usedPercent": 0,
           "remainingPercent": 100,
           "windowDurationMins": 300,
-          "resetsAt": "2026-12-21T19:05:57Z"
+          "resetsAt": "2026-12-21T19:09:58Z"
         }
       ],
-      "nextResetAt": "2026-12-21T19:05:57Z",
-      "checkedAt": "2026-12-21T14:05:56.353Z",
+      "nextResetAt": "2026-12-21T19:09:58Z",
+      "checkedAt": "2026-12-21T14:09:57.077Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -3159,6 +3159,20 @@
     },
     "threads": [
       {
+        "threadId": "mcp:launch:3abd699fcbcfda37cba412e6cd2e25ac1f3a534bc63cc0105313103d8c3d7ae6",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:launch:3abd699fcbcfda37cba412e6cd2e25ac1f3a534bc63cc0105313103d8c3d7ae6",
+        "projectTitle": "World",
+        "title": "W-076 review – Claude reviewer (PR #25)",
+        "providerInstanceId": "claudeAgent",
+        "model": "claude-opus-5-5",
+        "status": "idle",
+        "runCount": 0,
+        "branch": "t3/review-w076-motion-outline",
+        "worktreePath": "isolated",
+        "isSubagent": false,
+        "updatedAt": "2026-12-21T14:10:31.261Z"
+      },
+      {
         "threadId": "mcp:launch:e588a6376ec375ba940e3be0b43a5c7edb1e4b64ad97e0fe207a2b3f9ca75f9a",
         "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:launch:e588a6376ec375ba940e3be0b43a5c7edb1e4b64ad97e0fe207a2b3f9ca75f9a",
         "projectTitle": "World",
@@ -3423,20 +3437,6 @@
         "worktreePath": "isolated",
         "isSubagent": false,
         "updatedAt": "2026-12-20T15:21:46.224Z"
-      },
-      {
-        "threadId": "mcp:debe1afe-6129-4319-bc51-271e7a76de5c",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:debe1afe-6129-4319-bc51-271e7a76de5c",
-        "projectTitle": "No project",
-        "title": "Build Step 3: control-room t3data.py (threads, runs, usage)",
-        "providerInstanceId": "opencode",
-        "model": "opencode-go/deepseek-v4.1-flash",
-        "status": "idle",
-        "runCount": 0,
-        "branch": null,
-        "worktreePath": "isolated",
-        "isSubagent": false,
-        "updatedAt": "2026-12-20T14:43:58.751Z"
       }
     ],
     "scheduledTasks": [
@@ -4334,7 +4334,7 @@
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-21T14:04:55.222Z",
+      "fetchedAt": "2026-12-21T14:08:56.682Z",
       "commits": [
         {
           "shortSha": "00309ce",
