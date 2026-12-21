@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-21T17:21:08.535Z",
+  "generatedAt": "2026-12-21T17:23:08.388Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-21T17:07:09.988Z",
+      "lastPublishedAt": "2026-12-21T17:21:10.231Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 11.3,
+    "cpuAvgPercent": 11.5,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 1076,
+    "availableMemoryMb": 1054,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-21T17:21:03.556Z",
+    "sampledAt": "2026-12-21T17:23:03.735Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-21T17:05:04.553Z",
-    "lastTickAt": "2026-12-21T17:21:06.737Z",
-    "ticks": 33,
+    "lastTickAt": "2026-12-21T17:23:06.768Z",
+    "ticks": 37,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-21T17:21:10.232Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-21T17:07:09.989Z",
         "level": "info",
@@ -139,12 +145,6 @@
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
-      },
-      {
-        "at": "2026-12-21T13:03:23.043Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
       }
     ]
   },
@@ -156,16 +156,16 @@
       "enabled": true,
       "status": "ready",
       "health": "ready",
-      "maxUsedPercent": 22,
-      "headroomPercent": 78,
-      "activeRunCount": 1,
+      "maxUsedPercent": 30,
+      "headroomPercent": 70,
+      "activeRunCount": 0,
       "windows": [
         {
           "id": "primary",
           "kind": "session",
           "label": "Session",
-          "usedPercent": 22,
-          "remainingPercent": 78,
+          "usedPercent": 30,
+          "remainingPercent": 70,
           "windowDurationMins": 300,
           "resetsAt": "2026-12-21T17:27:00.000Z"
         },
@@ -173,14 +173,14 @@
           "id": "secondary",
           "kind": "weekly",
           "label": "Weekly",
-          "usedPercent": 10,
-          "remainingPercent": 90,
+          "usedPercent": 12,
+          "remainingPercent": 88,
           "windowDurationMins": 10080,
           "resetsAt": "2026-12-26T23:25:19.000Z"
         }
       ],
       "nextResetAt": "2026-12-21T17:27:00.000Z",
-      "checkedAt": "2026-12-21T16:40:44.376Z",
+      "checkedAt": "2026-12-21T17:22:33.646Z",
       "allowedModels": [
         "gpt-6.3-astra",
         "gpt-6.2-sol",
@@ -260,11 +260,11 @@
           "usedPercent": 0,
           "remainingPercent": 100,
           "windowDurationMins": 300,
-          "resetsAt": "2026-12-21T22:20:09Z"
+          "resetsAt": "2026-12-21T22:22:10Z"
         }
       ],
-      "nextResetAt": "2026-12-21T22:20:09Z",
-      "checkedAt": "2026-12-21T17:20:08.461Z",
+      "nextResetAt": "2026-12-21T22:22:10Z",
+      "checkedAt": "2026-12-21T17:22:08.950Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -327,31 +327,31 @@
   ],
   "recommendedTargets": {
     "lead": {
-      "provider": "antigravity",
-      "model": "gemini-4-neon",
+      "provider": "codex",
+      "model": "gpt-6.3-astra",
       "options": {
-        "thought_level": "high"
+        "reasoningEffort": "medium"
       },
-      "headroomPercent": 98,
+      "headroomPercent": 70,
       "routing": {
         "category": "planning",
         "mode": "consensus",
-        "score": 90.6,
-        "reason": "spread: leader busy, idle model within 12 pts"
+        "score": 91.4,
+        "reason": "primary"
       }
     },
     "builder": {
-      "provider": "antigravity",
-      "model": "gemini-4-neon",
+      "provider": "codex",
+      "model": "gpt-6.2-sol",
       "options": {
-        "thought_level": "high"
+        "reasoningEffort": "medium"
       },
-      "headroomPercent": 98,
+      "headroomPercent": 70,
       "routing": {
         "category": "feature_build",
         "mode": "single",
-        "score": 80.9,
-        "reason": "spread: leader busy, idle model within 12 pts"
+        "score": 91.1,
+        "reason": "primary"
       }
     },
     "fast_builder": {
@@ -360,7 +360,7 @@
       "options": {
         "reasoningEffort": "medium"
       },
-      "headroomPercent": 78,
+      "headroomPercent": 70,
       "routing": {
         "category": "small_fix",
         "mode": "single",
@@ -374,7 +374,7 @@
       "options": {
         "reasoningEffort": "medium"
       },
-      "headroomPercent": 78,
+      "headroomPercent": 70,
       "routing": {
         "category": "data_research",
         "mode": "single",
@@ -383,17 +383,17 @@
       }
     },
     "reviewer": {
-      "provider": "antigravity",
-      "model": "gemini-4-neon",
+      "provider": "codex",
+      "model": "gpt-6.2-sol",
       "options": {
-        "thought_level": "high"
+        "reasoningEffort": "medium"
       },
-      "headroomPercent": 98,
+      "headroomPercent": 70,
       "routing": {
         "category": "review_audit",
         "mode": "consensus",
-        "score": 86,
-        "reason": "spread: leader busy, idle model within 12 pts"
+        "score": 92.2,
+        "reason": "primary"
       }
     }
   },
@@ -737,14 +737,14 @@
     },
     "recommendedByCategory": {
       "planning": {
-        "provider": "antigravity",
-        "model": "gemini-4-neon",
-        "reason": "spread: leader busy, idle model within 12 pts"
+        "provider": "codex",
+        "model": "gpt-6.3-astra",
+        "reason": "primary"
       },
       "feature_build": {
-        "provider": "antigravity",
-        "model": "gemini-4-neon",
-        "reason": "spread: leader busy, idle model within 12 pts"
+        "provider": "codex",
+        "model": "gpt-6.2-sol",
+        "reason": "primary"
       },
       "small_fix": {
         "provider": "codex",
@@ -762,9 +762,9 @@
         "reason": "primary"
       },
       "review_audit": {
-        "provider": "antigravity",
-        "model": "gemini-4-neon",
-        "reason": "spread: leader busy, idle model within 12 pts"
+        "provider": "codex",
+        "model": "gpt-6.2-sol",
+        "reason": "primary"
       },
       "tests": {
         "provider": "codex",
@@ -777,9 +777,9 @@
         "reason": "primary"
       },
       "risky_change": {
-        "provider": "antigravity",
-        "model": "gemini-4-carbon",
-        "reason": "spread: leader busy, idle model within 12 pts"
+        "provider": "codex",
+        "model": "gpt-6.3-astra",
+        "reason": "primary"
       }
     },
     "sources": [
@@ -3165,12 +3165,12 @@
         "title": "Henry",
         "providerInstanceId": "codex",
         "model": "gpt-6.2-sol",
-        "status": "running",
+        "status": "completed",
         "runCount": 49,
         "branch": "main",
         "worktreePath": null,
         "isSubagent": false,
-        "updatedAt": "2026-12-21T17:20:59.738Z"
+        "updatedAt": "2026-12-21T17:22:48.584Z"
       },
       {
         "threadId": "mcp:launch:cb61669f78ff0d0dbd9fdc042ffd73e89d414943bd922081ec7d7ae984bdce89",
@@ -3184,7 +3184,21 @@
         "branch": null,
         "worktreePath": null,
         "isSubagent": false,
-        "updatedAt": "2026-12-21T17:20:36.824Z"
+        "updatedAt": "2026-12-21T17:22:39.702Z"
+      },
+      {
+        "threadId": "77d9e336-a9b0-40b4-994e-1a89a9ea1290",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/77d9e336-a9b0-40b4-994e-1a89a9ea1290",
+        "projectTitle": "Jeff",
+        "title": "Jeff",
+        "providerInstanceId": "codex",
+        "model": "gpt-6.2-sol",
+        "status": "completed",
+        "runCount": 40,
+        "branch": "main",
+        "worktreePath": null,
+        "isSubagent": false,
+        "updatedAt": "2026-12-21T17:22:21.277Z"
       },
       {
         "threadId": "mcp:launch:0df1d551b1d31a0d35398530510dd3b5d1158ed9bf620b5ba26fbffabdda5b76",
@@ -3241,20 +3255,6 @@
         "worktreePath": "isolated",
         "isSubagent": false,
         "updatedAt": "2026-12-21T13:00:28.874Z"
-      },
-      {
-        "threadId": "77d9e336-a9b0-40b4-994e-1a89a9ea1290",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/77d9e336-a9b0-40b4-994e-1a89a9ea1290",
-        "projectTitle": "Jeff",
-        "title": "Jeff",
-        "providerInstanceId": "codex",
-        "model": "gpt-6.2-sol",
-        "status": "completed",
-        "runCount": 39,
-        "branch": "main",
-        "worktreePath": null,
-        "isSubagent": false,
-        "updatedAt": "2026-12-21T12:36:36.066Z"
       },
       {
         "threadId": "mcp:launch:e7fa95943a0da831c59d4e97bc617549ad44a144dbf8faa1c21261bff62cf208",
@@ -4334,7 +4334,7 @@
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-21T17:19:08.920Z",
+      "fetchedAt": "2026-12-21T17:21:09.321Z",
       "commits": [
         {
           "shortSha": "00309ce",
