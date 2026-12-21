@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-21T12:39:21.125Z",
+  "generatedAt": "2026-12-21T13:01:21.170Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-21T12:36:52.858Z",
+      "lastPublishedAt": "2026-12-21T12:39:22.856Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 11.2,
+    "cpuAvgPercent": 10.3,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 1048,
+    "availableMemoryMb": 1284,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-21T12:39:17.423Z",
+    "sampledAt": "2026-12-21T13:01:19.407Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-21T12:04:46.979Z",
-    "lastTickAt": "2026-12-21T12:39:19.273Z",
-    "ticks": 70,
+    "lastTickAt": "2026-12-21T13:01:19.637Z",
+    "ticks": 114,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-21T12:39:22.857Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-21T12:36:52.859Z",
         "level": "info",
@@ -136,12 +142,6 @@
       },
       {
         "at": "2026-12-21T08:55:08.328Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
-      },
-      {
-        "at": "2026-12-21T08:53:06.797Z",
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
@@ -260,11 +260,11 @@
           "usedPercent": 0,
           "remainingPercent": 100,
           "windowDurationMins": 300,
-          "resetsAt": "2026-12-21T17:38:51Z"
+          "resetsAt": "2026-12-21T18:00:52Z"
         }
       ],
-      "nextResetAt": "2026-12-21T17:38:51Z",
-      "checkedAt": "2026-12-21T12:38:50.988Z",
+      "nextResetAt": "2026-12-21T18:00:52Z",
+      "checkedAt": "2026-12-21T13:00:51.233Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -3159,6 +3159,20 @@
     },
     "threads": [
       {
+        "threadId": "mcp:launch:4f7dd7f7acc66f8d6ddd2adb729fac95f0f611f395b7e2077c80f558878f6bbb",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:launch:4f7dd7f7acc66f8d6ddd2adb729fac95f0f611f395b7e2077c80f558878f6bbb",
+        "projectTitle": "World",
+        "title": "W-011 Astra hand test: widget PR #4 right-click Expand/Collapse",
+        "providerInstanceId": "codex",
+        "model": "gpt-6.3-astra",
+        "status": "idle",
+        "runCount": 0,
+        "branch": null,
+        "worktreePath": "isolated",
+        "isSubagent": false,
+        "updatedAt": "2026-12-21T13:00:28.874Z"
+      },
+      {
         "threadId": "mcp:launch:cb61669f78ff0d0dbd9fdc042ffd73e89d414943bd922081ec7d7ae984bdce89",
         "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:launch:cb61669f78ff0d0dbd9fdc042ffd73e89d414943bd922081ec7d7ae984bdce89",
         "projectTitle": "Control Room",
@@ -3170,7 +3184,7 @@
         "branch": null,
         "worktreePath": null,
         "isSubagent": false,
-        "updatedAt": "2026-12-21T12:39:14.570Z"
+        "updatedAt": "2026-12-21T12:43:25.141Z"
       },
       {
         "threadId": "345987d2-c27e-417b-9e2b-40960f0b67a0",
@@ -3423,20 +3437,6 @@
         "worktreePath": "isolated",
         "isSubagent": false,
         "updatedAt": "2026-12-20T14:02:20.462Z"
-      },
-      {
-        "threadId": "mcp:e45b8005-7b56-45d6-9bb0-3cc789a9fd1f",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:e45b8005-7b56-45d6-9bb0-3cc789a9fd1f",
-        "projectTitle": "No project",
-        "title": "Build Step 2 (retry): control-room sources.py",
-        "providerInstanceId": "opencode",
-        "model": "opencode-go/deepseek-v4.1-flash",
-        "status": "idle",
-        "runCount": 0,
-        "branch": null,
-        "worktreePath": "isolated",
-        "isSubagent": false,
-        "updatedAt": "2026-12-20T07:16:41.626Z"
       }
     ],
     "scheduledTasks": [
@@ -4334,7 +4334,7 @@
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-21T12:36:51.809Z",
+      "fetchedAt": "2026-12-21T12:59:21.805Z",
       "commits": [
         {
           "shortSha": "00309ce",
