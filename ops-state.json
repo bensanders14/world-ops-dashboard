@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-21T14:10:56.255Z",
+  "generatedAt": "2026-12-21T14:16:56.145Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-21T14:06:57.868Z",
+      "lastPublishedAt": "2026-12-21T14:10:57.989Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 10.1,
+    "cpuAvgPercent": 9.8,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 1275,
+    "availableMemoryMb": 1389,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-21T14:10:54.103Z",
+    "sampledAt": "2026-12-21T14:16:54.636Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-21T14:04:52.651Z",
-    "lastTickAt": "2026-12-21T14:10:54.703Z",
-    "ticks": 13,
+    "lastTickAt": "2026-12-21T14:16:54.799Z",
+    "ticks": 25,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-21T14:10:57.990Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-21T14:06:57.869Z",
         "level": "info",
@@ -136,12 +142,6 @@
       },
       {
         "at": "2026-12-21T12:04:50.336Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
-      },
-      {
-        "at": "2026-12-21T11:06:46.919Z",
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
@@ -260,11 +260,11 @@
           "usedPercent": 0,
           "remainingPercent": 100,
           "windowDurationMins": 300,
-          "resetsAt": "2026-12-21T19:09:58Z"
+          "resetsAt": "2026-12-21T19:15:57Z"
         }
       ],
-      "nextResetAt": "2026-12-21T19:09:58Z",
-      "checkedAt": "2026-12-21T14:09:57.077Z",
+      "nextResetAt": "2026-12-21T19:15:57Z",
+      "checkedAt": "2026-12-21T14:15:56.362Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -3159,6 +3159,20 @@
     },
     "threads": [
       {
+        "threadId": "mcp:launch:0df1d551b1d31a0d35398530510dd3b5d1158ed9bf620b5ba26fbffabdda5b76",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:launch:0df1d551b1d31a0d35398530510dd3b5d1158ed9bf620b5ba26fbffabdda5b76",
+        "projectTitle": "World",
+        "title": "W-076 review – Neon reviewer (PR #25)",
+        "providerInstanceId": "antigravity",
+        "model": "gemini-4-neon",
+        "status": "idle",
+        "runCount": 0,
+        "branch": "t3/review-reduced-motion-outline",
+        "worktreePath": "isolated",
+        "isSubagent": false,
+        "updatedAt": "2026-12-21T14:15:31.350Z"
+      },
+      {
         "threadId": "mcp:launch:3abd699fcbcfda37cba412e6cd2e25ac1f3a534bc63cc0105313103d8c3d7ae6",
         "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:launch:3abd699fcbcfda37cba412e6cd2e25ac1f3a534bc63cc0105313103d8c3d7ae6",
         "projectTitle": "World",
@@ -3423,20 +3437,6 @@
         "worktreePath": "isolated",
         "isSubagent": false,
         "updatedAt": "2026-12-20T15:27:45.826Z"
-      },
-      {
-        "threadId": "mcp:51ed1c68-092a-41f7-bf23-e97a58b51b4b",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:51ed1c68-092a-41f7-bf23-e97a58b51b4b",
-        "projectTitle": "No project",
-        "title": "Build Step 3: control-room t3data.py (threads, runs, usage) - run 2",
-        "providerInstanceId": "opencode",
-        "model": "opencode-go/deepseek-v4.1-flash",
-        "status": "interrupted",
-        "runCount": 1,
-        "branch": null,
-        "worktreePath": "isolated",
-        "isSubagent": false,
-        "updatedAt": "2026-12-20T15:21:46.224Z"
       }
     ],
     "scheduledTasks": [
@@ -4334,7 +4334,7 @@
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-21T14:08:56.682Z",
+      "fetchedAt": "2026-12-21T14:14:56.718Z",
       "commits": [
         {
           "shortSha": "00309ce",
