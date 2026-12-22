@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-22T01:07:26.673Z",
+  "generatedAt": "2026-12-22T02:04:27.852Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-22T01:05:26.935Z",
+      "lastPublishedAt": "2026-12-22T01:07:28.425Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 9.9,
+    "cpuAvgPercent": 9.1,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 1990,
+    "availableMemoryMb": 2949,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-22T01:07:24.529Z",
+    "sampledAt": "2026-12-22T02:04:25.692Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-22T01:05:23.592Z",
-    "lastTickAt": "2026-12-22T01:07:25.282Z",
-    "ticks": 5,
+    "lastTickAt": "2026-12-22T02:04:26.198Z",
+    "ticks": 119,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-22T01:07:28.426Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-22T01:05:26.936Z",
         "level": "info",
@@ -139,12 +145,6 @@
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
-      },
-      {
-        "at": "2026-12-21T23:55:52.953Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
       }
     ]
   },
@@ -156,16 +156,16 @@
       "enabled": true,
       "status": "ready",
       "health": "ready",
-      "maxUsedPercent": 81,
-      "headroomPercent": 19,
+      "maxUsedPercent": 82,
+      "headroomPercent": 18,
       "activeRunCount": 0,
       "windows": [
         {
           "id": "primary",
           "kind": "session",
           "label": "Session",
-          "usedPercent": 81,
-          "remainingPercent": 19,
+          "usedPercent": 82,
+          "remainingPercent": 18,
           "windowDurationMins": 300,
           "resetsAt": "2026-12-22T03:40:32.000Z"
         },
@@ -180,7 +180,7 @@
         }
       ],
       "nextResetAt": "2026-12-22T03:40:32.000Z",
-      "checkedAt": "2026-12-22T01:00:20.770Z",
+      "checkedAt": "2026-12-22T02:03:48.760Z",
       "allowedModels": [
         "gpt-6.3-astra",
         "gpt-6.2-sol",
@@ -260,11 +260,11 @@
           "usedPercent": 0,
           "remainingPercent": 100,
           "windowDurationMins": 300,
-          "resetsAt": "2026-12-22T06:06:28Z"
+          "resetsAt": "2026-12-22T07:03:29Z"
         }
       ],
-      "nextResetAt": "2026-12-22T06:06:28Z",
-      "checkedAt": "2026-12-22T01:06:26.941Z",
+      "nextResetAt": "2026-12-22T07:03:29Z",
+      "checkedAt": "2026-12-22T02:03:27.852Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -285,16 +285,16 @@
       "enabled": true,
       "status": "ready",
       "health": "ready",
-      "maxUsedPercent": 0.7,
-      "headroomPercent": 99.3,
+      "maxUsedPercent": 6,
+      "headroomPercent": 94,
       "activeRunCount": 0,
       "windows": [
         {
           "id": "autoPercentUsed",
           "kind": "monthly",
           "label": "Cursor Models",
-          "usedPercent": 0.7,
-          "remainingPercent": 99.3,
+          "usedPercent": 6,
+          "remainingPercent": 94,
           "windowDurationMins": 10080,
           "resetsAt": "2026-12-27T17:29:29.764Z"
         },
@@ -302,14 +302,14 @@
           "id": "totalPercentUsed",
           "kind": "monthly",
           "label": "Overall",
-          "usedPercent": 0.7,
-          "remainingPercent": 99.3,
+          "usedPercent": 6,
+          "remainingPercent": 94,
           "windowDurationMins": 10080,
           "resetsAt": "2026-12-27T17:29:29.764Z"
         }
       ],
       "nextResetAt": "2026-12-27T17:29:29.764Z",
-      "checkedAt": "2026-12-20T21:03:24.824Z",
+      "checkedAt": "2026-12-22T02:03:31.040Z",
       "allowedModels": [
         "default",
         "grok-4.7",
@@ -332,7 +332,7 @@
       "options": {
         "reasoningEffort": "medium"
       },
-      "headroomPercent": 19,
+      "headroomPercent": 18,
       "routing": {
         "category": "planning",
         "mode": "consensus",
@@ -346,7 +346,7 @@
       "options": {
         "reasoningEffort": "medium"
       },
-      "headroomPercent": 19,
+      "headroomPercent": 18,
       "routing": {
         "category": "feature_build",
         "mode": "single",
@@ -360,7 +360,7 @@
       "options": {
         "reasoningEffort": "medium"
       },
-      "headroomPercent": 19,
+      "headroomPercent": 18,
       "routing": {
         "category": "small_fix",
         "mode": "single",
@@ -374,7 +374,7 @@
       "options": {
         "reasoningEffort": "medium"
       },
-      "headroomPercent": 19,
+      "headroomPercent": 18,
       "routing": {
         "category": "data_research",
         "mode": "single",
@@ -388,7 +388,7 @@
       "options": {
         "reasoningEffort": "medium"
       },
-      "headroomPercent": 19,
+      "headroomPercent": 18,
       "routing": {
         "category": "review_audit",
         "mode": "consensus",
@@ -3159,6 +3159,20 @@
     },
     "threads": [
       {
+        "threadId": "1ab9286b-b75b-43e1-8d22-3d8837957ea6",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/1ab9286b-b75b-43e1-8d22-3d8837957ea6",
+        "projectTitle": "Henry",
+        "title": "Create Bots in Orca",
+        "providerInstanceId": "codex",
+        "model": "gpt-6.2-sol",
+        "status": "completed",
+        "runCount": 1,
+        "branch": "main",
+        "worktreePath": null,
+        "isSubagent": false,
+        "updatedAt": "2026-12-22T02:04:08.127Z"
+      },
+      {
         "threadId": "345987d2-c27e-417b-9e2b-40960f0b67a0",
         "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/345987d2-c27e-417b-9e2b-40960f0b67a0",
         "projectTitle": "Henry",
@@ -3423,20 +3437,6 @@
         "worktreePath": null,
         "isSubagent": false,
         "updatedAt": "2026-12-20T19:01:51.911Z"
-      },
-      {
-        "threadId": "e0536dbd-6de2-44b6-8bb1-97aaf3e14234",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/e0536dbd-6de2-44b6-8bb1-97aaf3e14234",
-        "projectTitle": "No project",
-        "title": "Configure DeepSeek Flash Permissions",
-        "providerInstanceId": "codex",
-        "model": "gpt-6.2-sol",
-        "status": "completed",
-        "runCount": 9,
-        "branch": null,
-        "worktreePath": "isolated",
-        "isSubagent": false,
-        "updatedAt": "2026-12-20T18:57:48.354Z"
       }
     ],
     "scheduledTasks": [
@@ -4334,7 +4334,7 @@
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-22T01:05:25.870Z",
+      "fetchedAt": "2026-12-22T02:02:28.416Z",
       "commits": [
         {
           "shortSha": "00309ce",
