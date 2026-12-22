@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-22T00:07:25.935Z",
+  "generatedAt": "2026-12-22T00:15:26.143Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-22T00:05:25.901Z",
+      "lastPublishedAt": "2026-12-22T00:07:27.394Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 9.6,
+    "cpuAvgPercent": 9.9,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 2305,
+    "availableMemoryMb": 2242,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-22T00:07:23.445Z",
+    "sampledAt": "2026-12-22T00:15:24.206Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-22T00:05:22.450Z",
-    "lastTickAt": "2026-12-22T00:07:24.335Z",
-    "ticks": 5,
+    "lastTickAt": "2026-12-22T00:15:24.482Z",
+    "ticks": 21,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-22T00:07:27.395Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-22T00:05:25.901Z",
         "level": "info",
@@ -136,12 +142,6 @@
       },
       {
         "at": "2026-12-21T23:07:22.258Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
-      },
-      {
-        "at": "2026-12-21T23:05:20.133Z",
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
@@ -260,11 +260,11 @@
           "usedPercent": 0,
           "remainingPercent": 100,
           "windowDurationMins": 300,
-          "resetsAt": "2026-12-22T05:06:27Z"
+          "resetsAt": "2026-12-22T05:14:27Z"
         }
       ],
-      "nextResetAt": "2026-12-22T05:06:27Z",
-      "checkedAt": "2026-12-22T00:06:25.931Z",
+      "nextResetAt": "2026-12-22T05:14:27Z",
+      "checkedAt": "2026-12-22T00:14:26.126Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -3159,6 +3159,20 @@
     },
     "threads": [
       {
+        "threadId": "mcp:0058a3ec-d0be-4ddd-a09c-4eeea2e1f351",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:0058a3ec-d0be-4ddd-a09c-4eeea2e1f351",
+        "projectTitle": "World",
+        "title": "Next backlog item – Neon builder",
+        "providerInstanceId": "antigravity",
+        "model": "gemini-4-neon",
+        "status": "idle",
+        "runCount": 0,
+        "branch": "feat/w-089-local-heavy-jobs-panel",
+        "worktreePath": "isolated",
+        "isSubagent": false,
+        "updatedAt": "2026-12-22T00:14:47.097Z"
+      },
+      {
         "threadId": "345987d2-c27e-417b-9e2b-40960f0b67a0",
         "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/345987d2-c27e-417b-9e2b-40960f0b67a0",
         "projectTitle": "Henry",
@@ -3423,20 +3437,6 @@
         "worktreePath": null,
         "isSubagent": false,
         "updatedAt": "2026-12-20T18:57:26.798Z"
-      },
-      {
-        "threadId": "bb87c7e8-3c42-42b7-aae0-4bc349714efb",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/bb87c7e8-3c42-42b7-aae0-4bc349714efb",
-        "projectTitle": "Frank",
-        "title": "Frank",
-        "providerInstanceId": "codex",
-        "model": "gpt-6.2-sol",
-        "status": "idle",
-        "runCount": 0,
-        "branch": "main",
-        "worktreePath": null,
-        "isSubagent": false,
-        "updatedAt": "2026-12-20T18:34:41.382Z"
       }
     ],
     "scheduledTasks": [
@@ -4334,7 +4334,7 @@
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-22T00:05:24.714Z",
+      "fetchedAt": "2026-12-22T00:13:26.647Z",
       "commits": [
         {
           "shortSha": "00309ce",
