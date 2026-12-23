@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-23T19:09:13.150Z",
+  "generatedAt": "2026-12-23T19:49:13.863Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-23T19:07:14.838Z",
+      "lastPublishedAt": "2026-12-23T19:09:14.684Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 9,
+    "cpuAvgPercent": 8.9,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 2333,
+    "availableMemoryMb": 2350,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-23T19:09:09.920Z",
+    "sampledAt": "2026-12-23T19:49:10.182Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-23T01:53:50.845Z",
-    "lastTickAt": "2026-12-23T19:09:11.583Z",
-    "ticks": 2071,
+    "lastTickAt": "2026-12-23T19:49:12.258Z",
+    "ticks": 2151,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-23T19:09:14.685Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-23T19:07:14.839Z",
         "level": "info",
@@ -139,12 +145,6 @@
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
-      },
-      {
-        "at": "2026-12-22T23:53:42.981Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
       }
     ]
   },
@@ -156,31 +156,31 @@
       "enabled": true,
       "status": "ready",
       "health": "ready",
-      "maxUsedPercent": 56,
-      "headroomPercent": 44,
+      "maxUsedPercent": 57,
+      "headroomPercent": 43,
       "activeRunCount": 0,
       "windows": [
         {
           "id": "primary",
           "kind": "session",
           "label": "Session",
-          "usedPercent": 24,
-          "remainingPercent": 76,
+          "usedPercent": 0,
+          "remainingPercent": 100,
           "windowDurationMins": 300,
-          "resetsAt": "2026-12-23T19:00:23.000Z"
+          "resetsAt": "2026-12-24T00:48:03.000Z"
         },
         {
           "id": "secondary",
           "kind": "weekly",
           "label": "Weekly",
-          "usedPercent": 56,
-          "remainingPercent": 44,
+          "usedPercent": 57,
+          "remainingPercent": 43,
           "windowDurationMins": 10080,
           "resetsAt": "2026-12-26T23:25:19.000Z"
         }
       ],
-      "nextResetAt": "2026-12-26T23:25:19.000Z",
-      "checkedAt": "2026-12-23T18:48:00.684Z",
+      "nextResetAt": "2026-12-24T00:48:03.000Z",
+      "checkedAt": "2026-12-23T19:48:00.735Z",
       "allowedModels": [
         "gpt-6.3-astra",
         "gpt-6.2-sol",
@@ -260,11 +260,11 @@
           "usedPercent": 0,
           "remainingPercent": 100,
           "windowDurationMins": 300,
-          "resetsAt": "2026-12-24T00:08:14Z"
+          "resetsAt": "2026-12-24T00:48:15Z"
         }
       ],
-      "nextResetAt": "2026-12-24T00:08:14Z",
-      "checkedAt": "2026-12-23T19:08:13.130Z",
+      "nextResetAt": "2026-12-24T00:48:15Z",
+      "checkedAt": "2026-12-23T19:48:13.928Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -332,7 +332,7 @@
       "options": {
         "reasoningEffort": "medium"
       },
-      "headroomPercent": 44,
+      "headroomPercent": 43,
       "routing": {
         "category": "planning",
         "mode": "consensus",
@@ -346,7 +346,7 @@
       "options": {
         "reasoningEffort": "medium"
       },
-      "headroomPercent": 44,
+      "headroomPercent": 43,
       "routing": {
         "category": "feature_build",
         "mode": "single",
@@ -360,7 +360,7 @@
       "options": {
         "reasoningEffort": "medium"
       },
-      "headroomPercent": 44,
+      "headroomPercent": 43,
       "routing": {
         "category": "small_fix",
         "mode": "single",
@@ -374,7 +374,7 @@
       "options": {
         "reasoningEffort": "medium"
       },
-      "headroomPercent": 44,
+      "headroomPercent": 43,
       "routing": {
         "category": "data_research",
         "mode": "single",
@@ -388,7 +388,7 @@
       "options": {
         "reasoningEffort": "medium"
       },
-      "headroomPercent": 44,
+      "headroomPercent": 43,
       "routing": {
         "category": "review_audit",
         "mode": "consensus",
@@ -4334,7 +4334,7 @@
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-23T19:07:13.711Z",
+      "fetchedAt": "2026-12-23T19:47:14.355Z",
       "commits": [
         {
           "shortSha": "00309ce",
