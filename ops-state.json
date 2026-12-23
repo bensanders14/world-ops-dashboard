@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-23T14:06:08.312Z",
+  "generatedAt": "2026-12-23T14:10:08.386Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-23T14:04:09.846Z",
+      "lastPublishedAt": "2026-12-23T14:06:10.010Z",
       "lastError": null
     }
   },
   "resources": {
     "cpuAvgPercent": 9.2,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 2619,
+    "availableMemoryMb": 2608,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-23T14:06:04.562Z",
+    "sampledAt": "2026-12-23T14:10:04.968Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-23T01:53:50.845Z",
-    "lastTickAt": "2026-12-23T14:06:06.739Z",
-    "ticks": 1465,
+    "lastTickAt": "2026-12-23T14:10:06.831Z",
+    "ticks": 1473,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-23T14:06:10.012Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-23T14:04:09.847Z",
         "level": "info",
@@ -136,12 +142,6 @@
       },
       {
         "at": "2026-12-22T21:53:31.689Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
-      },
-      {
-        "at": "2026-12-22T20:55:26.696Z",
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
@@ -260,11 +260,11 @@
           "usedPercent": 0,
           "remainingPercent": 100,
           "windowDurationMins": 300,
-          "resetsAt": "2026-12-23T19:05:09Z"
+          "resetsAt": "2026-12-23T19:09:09Z"
         }
       ],
-      "nextResetAt": "2026-12-23T19:05:09Z",
-      "checkedAt": "2026-12-23T14:05:08.378Z",
+      "nextResetAt": "2026-12-23T19:09:09Z",
+      "checkedAt": "2026-12-23T14:09:08.332Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -3159,6 +3159,20 @@
     },
     "threads": [
       {
+        "threadId": "mcp:launch:9961976a2b2d96f55e265f3e53d5aa8a14a91f9c8407199868aa9dc2b55951aa",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:launch:9961976a2b2d96f55e265f3e53d5aa8a14a91f9c8407199868aa9dc2b55951aa",
+        "projectTitle": "World",
+        "title": "W-020 review – Astra reviewer (PR #27)",
+        "providerInstanceId": "codex",
+        "model": "gpt-6.3-astra",
+        "status": "idle",
+        "runCount": 0,
+        "branch": "t3/c1870012",
+        "worktreePath": "isolated",
+        "isSubagent": false,
+        "updatedAt": "2026-12-23T14:09:33.114Z"
+      },
+      {
         "threadId": "mcp:launch:3ab27d4792c75a485710c969c4729161ab37dcc13abaee2c7bb63504a3478802",
         "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:launch:3ab27d4792c75a485710c969c4729161ab37dcc13abaee2c7bb63504a3478802",
         "projectTitle": "World",
@@ -3423,20 +3437,6 @@
         "worktreePath": null,
         "isSubagent": false,
         "updatedAt": "2026-12-20T20:22:53.676Z"
-      },
-      {
-        "threadId": "mcp:26dfb7be-afa8-4322-a5af-76cf9c511a2f",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:26dfb7be-afa8-4322-a5af-76cf9c511a2f",
-        "projectTitle": "World",
-        "title": "M1 detail view plan - Grok cross-check",
-        "providerInstanceId": "cursor",
-        "model": "grok-4.7",
-        "status": "idle",
-        "runCount": 0,
-        "branch": "backup/2026-12-13",
-        "worktreePath": null,
-        "isSubagent": false,
-        "updatedAt": "2026-12-20T20:19:53.615Z"
       }
     ],
     "scheduledTasks": [
@@ -4334,7 +4334,7 @@
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-23T14:04:08.766Z",
+      "fetchedAt": "2026-12-23T14:08:08.803Z",
       "commits": [
         {
           "shortSha": "00309ce",
