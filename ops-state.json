@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-23T19:07:13.186Z",
+  "generatedAt": "2026-12-23T19:09:13.150Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-23T16:39:12.777Z",
+      "lastPublishedAt": "2026-12-23T19:07:14.838Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 9.4,
+    "cpuAvgPercent": 9,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 2361,
+    "availableMemoryMb": 2333,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-23T19:07:09.762Z",
+    "sampledAt": "2026-12-23T19:09:09.920Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-23T01:53:50.845Z",
-    "lastTickAt": "2026-12-23T19:07:11.555Z",
-    "ticks": 2067,
+    "lastTickAt": "2026-12-23T19:09:11.583Z",
+    "ticks": 2071,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-23T19:07:14.839Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-23T16:39:12.779Z",
         "level": "info",
@@ -136,12 +142,6 @@
       },
       {
         "at": "2026-12-22T23:53:42.981Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
-      },
-      {
-        "at": "2026-12-22T22:55:39.051Z",
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
@@ -260,11 +260,11 @@
           "usedPercent": 0,
           "remainingPercent": 100,
           "windowDurationMins": 300,
-          "resetsAt": "2026-12-24T00:06:14Z"
+          "resetsAt": "2026-12-24T00:08:14Z"
         }
       ],
-      "nextResetAt": "2026-12-24T00:06:14Z",
-      "checkedAt": "2026-12-23T19:06:13.313Z",
+      "nextResetAt": "2026-12-24T00:08:14Z",
+      "checkedAt": "2026-12-23T19:08:13.130Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -3159,6 +3159,20 @@
     },
     "threads": [
       {
+        "threadId": "mcp:launch:bf3b353b09451e746b76052dd2baf2d48b438149cebde4f214bb4cf1ebd52eda",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:launch:bf3b353b09451e746b76052dd2baf2d48b438149cebde4f214bb4cf1ebd52eda",
+        "projectTitle": "World",
+        "title": "W-078 merge – Astra merger (PR #26)",
+        "providerInstanceId": "codex",
+        "model": "gpt-6.3-astra",
+        "status": "idle",
+        "runCount": 0,
+        "branch": "t3/merge-w078-ages-pr26",
+        "worktreePath": "isolated",
+        "isSubagent": false,
+        "updatedAt": "2026-12-23T19:07:40.355Z"
+      },
+      {
         "threadId": "mcp:launch:5e60ed115176beecd2d7e1fa7c500fc8e9f92acf43f7862ccde1f6a5c67d68b4",
         "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:launch:5e60ed115176beecd2d7e1fa7c500fc8e9f92acf43f7862ccde1f6a5c67d68b4",
         "projectTitle": "World",
@@ -3423,20 +3437,6 @@
         "worktreePath": "isolated",
         "isSubagent": false,
         "updatedAt": "2026-12-21T13:00:28.874Z"
-      },
-      {
-        "threadId": "mcp:launch:e7fa95943a0da831c59d4e97bc617549ad44a144dbf8faa1c21261bff62cf208",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:launch:e7fa95943a0da831c59d4e97bc617549ad44a144dbf8faa1c21261bff62cf208",
-        "projectTitle": "Control Room",
-        "title": "Build Step 3: Control Room T3 data",
-        "providerInstanceId": "opencode",
-        "model": "opencode-go/deepseek-v4.1-flash",
-        "status": "interrupted",
-        "runCount": 2,
-        "branch": null,
-        "worktreePath": null,
-        "isSubagent": false,
-        "updatedAt": "2026-12-21T12:34:22.597Z"
       }
     ],
     "scheduledTasks": [
@@ -4334,7 +4334,7 @@
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-23T19:05:13.703Z",
+      "fetchedAt": "2026-12-23T19:07:13.711Z",
       "commits": [
         {
           "shortSha": "00309ce",
