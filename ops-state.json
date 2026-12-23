@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-23T06:26:30.791Z",
+  "generatedAt": "2026-12-23T14:04:08.280Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-23T01:55:56.242Z",
+      "lastPublishedAt": "2026-12-23T06:26:32.315Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 8.8,
+    "cpuAvgPercent": 8.4,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 2936,
+    "availableMemoryMb": 2588,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-23T06:26:28.972Z",
+    "sampledAt": "2026-12-23T14:04:04.384Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-23T01:53:50.845Z",
-    "lastTickAt": "2026-12-23T06:26:29.195Z",
-    "ticks": 546,
+    "lastTickAt": "2026-12-23T14:04:06.693Z",
+    "ticks": 1461,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-23T06:26:32.316Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-23T01:55:56.243Z",
         "level": "info",
@@ -139,12 +145,6 @@
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
-      },
-      {
-        "at": "2026-12-22T19:55:26.752Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
       }
     ]
   },
@@ -164,10 +164,10 @@
           "id": "primary",
           "kind": "session",
           "label": "Session",
-          "usedPercent": 1,
-          "remainingPercent": 99,
+          "usedPercent": 0,
+          "remainingPercent": 100,
           "windowDurationMins": 300,
-          "resetsAt": "2026-12-23T11:00:26.000Z"
+          "resetsAt": "2026-12-23T18:19:52.000Z"
         },
         {
           "id": "secondary",
@@ -179,8 +179,8 @@
           "resetsAt": "2026-12-26T23:25:19.000Z"
         }
       ],
-      "nextResetAt": "2026-12-23T11:00:26.000Z",
-      "checkedAt": "2026-12-23T06:25:13.003Z",
+      "nextResetAt": "2026-12-23T18:19:52.000Z",
+      "checkedAt": "2026-12-23T13:19:50.705Z",
       "allowedModels": [
         "gpt-6.3-astra",
         "gpt-6.2-sol",
@@ -260,11 +260,11 @@
           "usedPercent": 0,
           "remainingPercent": 100,
           "windowDurationMins": 300,
-          "resetsAt": "2026-12-23T11:26:00Z"
+          "resetsAt": "2026-12-23T19:03:09Z"
         }
       ],
-      "nextResetAt": "2026-12-23T11:26:00Z",
-      "checkedAt": "2026-12-23T06:26:00.657Z",
+      "nextResetAt": "2026-12-23T19:03:09Z",
+      "checkedAt": "2026-12-23T14:03:08.227Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -3159,6 +3159,34 @@
     },
     "threads": [
       {
+        "threadId": "mcp:357ef2fa-4258-4e27-a912-aba74618d6a5",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:357ef2fa-4258-4e27-a912-aba74618d6a5",
+        "projectTitle": "World",
+        "title": "W-078 review – Claude reviewer (PR #26)",
+        "providerInstanceId": "claudeAgent",
+        "model": "claude-opus-5-5",
+        "status": "idle",
+        "runCount": 0,
+        "branch": "backup/2026-12-13",
+        "worktreePath": null,
+        "isSubagent": false,
+        "updatedAt": "2026-12-23T14:03:32.929Z"
+      },
+      {
+        "threadId": "mcp:f0991c9d-cab0-4e17-9593-2ca6eef8aaf5",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:f0991c9d-cab0-4e17-9593-2ca6eef8aaf5",
+        "projectTitle": "World",
+        "title": "W-078 review – Astra reviewer (PR #26)",
+        "providerInstanceId": "codex",
+        "model": "gpt-6.3-astra",
+        "status": "idle",
+        "runCount": 0,
+        "branch": "backup/2026-12-13",
+        "worktreePath": null,
+        "isSubagent": false,
+        "updatedAt": "2026-12-23T14:03:32.927Z"
+      },
+      {
         "threadId": "mcp:launch:ac3aaca539c067764385da5573ec591144bfc6c9c4d9707ada1e7c6cb4b4d463",
         "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:launch:ac3aaca539c067764385da5573ec591144bfc6c9c4d9707ada1e7c6cb4b4d463",
         "projectTitle": "World",
@@ -3409,34 +3437,6 @@
         "worktreePath": null,
         "isSubagent": false,
         "updatedAt": "2026-12-20T20:16:53.536Z"
-      },
-      {
-        "threadId": "mcp:fc6af8b0-9beb-46fa-a4f7-5fd11d4b8d22",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:fc6af8b0-9beb-46fa-a4f7-5fd11d4b8d22",
-        "projectTitle": "World",
-        "title": "M1 detail view plan - Neon cross-check",
-        "providerInstanceId": "cursor",
-        "model": "gemini-4-neon",
-        "status": "idle",
-        "runCount": 0,
-        "branch": "backup/2026-12-13",
-        "worktreePath": null,
-        "isSubagent": false,
-        "updatedAt": "2026-12-20T20:16:53.536Z"
-      },
-      {
-        "threadId": "mcp:launch:8bb75dfb1900bcaec7eb94d6efa6546c97666a4e492b5679e372079eb1b3aaa5",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:launch:8bb75dfb1900bcaec7eb94d6efa6546c97666a4e492b5679e372079eb1b3aaa5",
-        "projectTitle": "World",
-        "title": "Read-only World review (gemini-4-neon)",
-        "providerInstanceId": "antigravity",
-        "model": "gemini-4-neon",
-        "status": "idle",
-        "runCount": 0,
-        "branch": "backup/2026-12-13",
-        "worktreePath": null,
-        "isSubagent": false,
-        "updatedAt": "2026-12-20T19:13:52.184Z"
       }
     ],
     "scheduledTasks": [
@@ -4334,7 +4334,7 @@
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-23T06:24:31.118Z",
+      "fetchedAt": "2026-12-23T14:02:08.917Z",
       "commits": [
         {
           "shortSha": "00309ce",
