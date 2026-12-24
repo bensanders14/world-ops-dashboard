@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-24T12:51:01.918Z",
+  "generatedAt": "2026-12-24T19:18:07.973Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-24T12:29:03.396Z",
+      "lastPublishedAt": "2026-12-24T12:51:03.445Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 9.2,
+    "cpuAvgPercent": 10,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 2105,
+    "availableMemoryMb": 1846,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-24T12:51:00.054Z",
+    "sampledAt": "2026-12-24T19:18:05.140Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-23T01:53:50.845Z",
-    "lastTickAt": "2026-12-24T12:51:00.358Z",
-    "ticks": 4194,
+    "lastTickAt": "2026-12-24T19:18:06.401Z",
+    "ticks": 4968,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-24T12:51:03.448Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-24T12:29:03.399Z",
         "level": "info",
@@ -139,12 +145,6 @@
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
-      },
-      {
-        "at": "2026-12-23T00:55:49.792Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
       }
     ]
   },
@@ -167,7 +167,7 @@
           "usedPercent": 0,
           "remainingPercent": 100,
           "windowDurationMins": 300,
-          "resetsAt": "2026-12-24T16:06:04.000Z"
+          "resetsAt": "2026-12-25T00:14:35.000Z"
         },
         {
           "id": "secondary",
@@ -179,8 +179,8 @@
           "resetsAt": "2026-12-26T23:25:19.000Z"
         }
       ],
-      "nextResetAt": "2026-12-24T16:06:04.000Z",
-      "checkedAt": "2026-12-24T12:18:03.377Z",
+      "nextResetAt": "2026-12-25T00:14:35.000Z",
+      "checkedAt": "2026-12-24T19:18:03.535Z",
       "allowedModels": [
         "gpt-6.3-astra",
         "gpt-6.2-sol",
@@ -260,11 +260,11 @@
           "usedPercent": 0,
           "remainingPercent": 100,
           "windowDurationMins": 300,
-          "resetsAt": "2026-12-24T17:50:32Z"
+          "resetsAt": "2026-12-25T00:17:39Z"
         }
       ],
-      "nextResetAt": "2026-12-24T17:50:32Z",
-      "checkedAt": "2026-12-24T12:50:31.852Z",
+      "nextResetAt": "2026-12-25T00:17:39Z",
+      "checkedAt": "2026-12-24T19:17:37.939Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -3159,6 +3159,20 @@
     },
     "threads": [
       {
+        "threadId": "mcp:launch:cb26fb064c157d2d0c3a447fef95ba0afaba2900d68d89e948715f99d7618ec9",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:launch:cb26fb064c157d2d0c3a447fef95ba0afaba2900d68d89e948715f99d7618ec9",
+        "projectTitle": "World",
+        "title": "W-014 cleanup stale worktrees – Neon builder",
+        "providerInstanceId": "antigravity",
+        "model": "gemini-4-neon",
+        "status": "idle",
+        "runCount": 0,
+        "branch": "chore/w014-worktree-cleanup",
+        "worktreePath": "isolated",
+        "isSubagent": false,
+        "updatedAt": "2026-12-24T19:16:14.792Z"
+      },
+      {
         "threadId": "mcp:launch:98507e11a73f54c814da33a0c54741739af9e969862c14bb170f47793c8e338b",
         "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:launch:98507e11a73f54c814da33a0c54741739af9e969862c14bb170f47793c8e338b",
         "projectTitle": "World",
@@ -3423,20 +3437,6 @@
         "worktreePath": null,
         "isSubagent": false,
         "updatedAt": "2026-12-21T17:24:46.614Z"
-      },
-      {
-        "threadId": "mcp:launch:0df1d551b1d31a0d35398530510dd3b5d1158ed9bf620b5ba26fbffabdda5b76",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:launch:0df1d551b1d31a0d35398530510dd3b5d1158ed9bf620b5ba26fbffabdda5b76",
-        "projectTitle": "World",
-        "title": "W-076 review – Neon reviewer (PR #25)",
-        "providerInstanceId": "antigravity",
-        "model": "gemini-4-neon",
-        "status": "idle",
-        "runCount": 0,
-        "branch": "t3/review-reduced-motion-outline",
-        "worktreePath": "isolated",
-        "isSubagent": false,
-        "updatedAt": "2026-12-21T14:15:31.350Z"
       }
     ],
     "scheduledTasks": [
@@ -4334,7 +4334,7 @@
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-24T12:49:02.429Z",
+      "fetchedAt": "2026-12-24T19:16:08.520Z",
       "commits": [
         {
           "shortSha": "00309ce",
