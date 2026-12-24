@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-24T04:01:53.656Z",
+  "generatedAt": "2026-12-24T12:29:01.689Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-23T19:49:15.309Z",
+      "lastPublishedAt": "2026-12-24T04:01:55.438Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 8.8,
+    "cpuAvgPercent": 9.1,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 2332,
+    "availableMemoryMb": 2164,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-24T04:01:50.976Z",
+    "sampledAt": "2026-12-24T12:28:58.076Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-23T01:53:50.845Z",
-    "lastTickAt": "2026-12-24T04:01:52.088Z",
-    "ticks": 3136,
+    "lastTickAt": "2026-12-24T12:28:59.984Z",
+    "ticks": 4150,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-24T04:01:55.439Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-23T19:49:15.311Z",
         "level": "info",
@@ -139,12 +145,6 @@
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
-      },
-      {
-        "at": "2026-12-23T00:33:44.973Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
       }
     ]
   },
@@ -164,10 +164,10 @@
           "id": "primary",
           "kind": "session",
           "label": "Session",
-          "usedPercent": 1,
-          "remainingPercent": 99,
+          "usedPercent": 0,
+          "remainingPercent": 100,
           "windowDurationMins": 300,
-          "resetsAt": "2026-12-24T03:53:32.000Z"
+          "resetsAt": "2026-12-24T16:06:04.000Z"
         },
         {
           "id": "secondary",
@@ -179,8 +179,8 @@
           "resetsAt": "2026-12-26T23:25:19.000Z"
         }
       ],
-      "nextResetAt": "2026-12-26T23:25:19.000Z",
-      "checkedAt": "2026-12-24T03:48:03.126Z",
+      "nextResetAt": "2026-12-24T16:06:04.000Z",
+      "checkedAt": "2026-12-24T12:18:03.377Z",
       "allowedModels": [
         "gpt-6.3-astra",
         "gpt-6.2-sol",
@@ -260,11 +260,11 @@
           "usedPercent": 0,
           "remainingPercent": 100,
           "windowDurationMins": 300,
-          "resetsAt": "2026-12-24T09:01:23Z"
+          "resetsAt": "2026-12-24T17:28:32Z"
         }
       ],
-      "nextResetAt": "2026-12-24T09:01:23Z",
-      "checkedAt": "2026-12-24T04:01:23.796Z",
+      "nextResetAt": "2026-12-24T17:28:32Z",
+      "checkedAt": "2026-12-24T12:28:31.551Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -3159,6 +3159,20 @@
     },
     "threads": [
       {
+        "threadId": "2154c407-b2b4-441f-8d0b-ca6d75713115",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/2154c407-b2b4-441f-8d0b-ca6d75713115",
+        "projectTitle": "No project",
+        "title": "Latest World App Test Link",
+        "providerInstanceId": "codex",
+        "model": "gpt-6.3-astra",
+        "status": "idle",
+        "runCount": 0,
+        "branch": null,
+        "worktreePath": "isolated",
+        "isSubagent": false,
+        "updatedAt": "2026-12-24T12:27:06.065Z"
+      },
+      {
         "threadId": "mcp:launch:99cbfebd9fb829e70674758f1b39afbf13642c99f97b91afbd172500fc496326",
         "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:launch:99cbfebd9fb829e70674758f1b39afbf13642c99f97b91afbd172500fc496326",
         "projectTitle": "No project",
@@ -3423,20 +3437,6 @@
         "worktreePath": "isolated",
         "isSubagent": false,
         "updatedAt": "2026-12-21T14:10:31.261Z"
-      },
-      {
-        "threadId": "mcp:launch:e588a6376ec375ba940e3be0b43a5c7edb1e4b64ad97e0fe207a2b3f9ca75f9a",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:launch:e588a6376ec375ba940e3be0b43a5c7edb1e4b64ad97e0fe207a2b3f9ca75f9a",
-        "projectTitle": "World",
-        "title": "PR #4 Opus reviewer (read-only): widget expanded view",
-        "providerInstanceId": "claudeAgent",
-        "model": "claude-opus-5-5",
-        "status": "idle",
-        "runCount": 0,
-        "branch": null,
-        "worktreePath": "isolated",
-        "isSubagent": false,
-        "updatedAt": "2026-12-21T13:02:28.926Z"
       }
     ],
     "scheduledTasks": [
@@ -4334,7 +4334,7 @@
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-24T03:59:54.029Z",
+      "fetchedAt": "2026-12-24T12:27:02.043Z",
       "commits": [
         {
           "shortSha": "00309ce",
