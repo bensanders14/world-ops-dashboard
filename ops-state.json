@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-23T19:49:13.863Z",
+  "generatedAt": "2026-12-24T04:01:53.656Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-23T19:09:14.684Z",
+      "lastPublishedAt": "2026-12-23T19:49:15.309Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 8.9,
+    "cpuAvgPercent": 8.8,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 2350,
+    "availableMemoryMb": 2332,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-23T19:49:10.182Z",
+    "sampledAt": "2026-12-24T04:01:50.976Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-23T01:53:50.845Z",
-    "lastTickAt": "2026-12-23T19:49:12.258Z",
-    "ticks": 2151,
+    "lastTickAt": "2026-12-24T04:01:52.088Z",
+    "ticks": 3136,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-23T19:49:15.311Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-23T19:09:14.685Z",
         "level": "info",
@@ -139,12 +145,6 @@
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
-      },
-      {
-        "at": "2026-12-22T23:55:44.598Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
       }
     ]
   },
@@ -164,10 +164,10 @@
           "id": "primary",
           "kind": "session",
           "label": "Session",
-          "usedPercent": 0,
-          "remainingPercent": 100,
+          "usedPercent": 1,
+          "remainingPercent": 99,
           "windowDurationMins": 300,
-          "resetsAt": "2026-12-24T00:48:03.000Z"
+          "resetsAt": "2026-12-24T03:53:32.000Z"
         },
         {
           "id": "secondary",
@@ -179,8 +179,8 @@
           "resetsAt": "2026-12-26T23:25:19.000Z"
         }
       ],
-      "nextResetAt": "2026-12-24T00:48:03.000Z",
-      "checkedAt": "2026-12-23T19:48:00.735Z",
+      "nextResetAt": "2026-12-26T23:25:19.000Z",
+      "checkedAt": "2026-12-24T03:48:03.126Z",
       "allowedModels": [
         "gpt-6.3-astra",
         "gpt-6.2-sol",
@@ -260,11 +260,11 @@
           "usedPercent": 0,
           "remainingPercent": 100,
           "windowDurationMins": 300,
-          "resetsAt": "2026-12-24T00:48:15Z"
+          "resetsAt": "2026-12-24T09:01:23Z"
         }
       ],
-      "nextResetAt": "2026-12-24T00:48:15Z",
-      "checkedAt": "2026-12-23T19:48:13.928Z",
+      "nextResetAt": "2026-12-24T09:01:23Z",
+      "checkedAt": "2026-12-24T04:01:23.796Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -3159,6 +3159,20 @@
     },
     "threads": [
       {
+        "threadId": "mcp:launch:99cbfebd9fb829e70674758f1b39afbf13642c99f97b91afbd172500fc496326",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:launch:99cbfebd9fb829e70674758f1b39afbf13642c99f97b91afbd172500fc496326",
+        "projectTitle": "No project",
+        "title": "Invest v1: scaffold + buckets and order cards",
+        "providerInstanceId": "codex",
+        "model": "gpt-6.3-astra",
+        "status": "idle",
+        "runCount": 0,
+        "branch": null,
+        "worktreePath": "isolated",
+        "isSubagent": false,
+        "updatedAt": "2026-12-24T04:00:55.612Z"
+      },
+      {
         "threadId": "mcp:launch:bf3b353b09451e746b76052dd2baf2d48b438149cebde4f214bb4cf1ebd52eda",
         "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:launch:bf3b353b09451e746b76052dd2baf2d48b438149cebde4f214bb4cf1ebd52eda",
         "projectTitle": "World",
@@ -3423,20 +3437,6 @@
         "worktreePath": "isolated",
         "isSubagent": false,
         "updatedAt": "2026-12-21T13:02:28.926Z"
-      },
-      {
-        "threadId": "mcp:launch:4f7dd7f7acc66f8d6ddd2adb729fac95f0f611f395b7e2077c80f558878f6bbb",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:launch:4f7dd7f7acc66f8d6ddd2adb729fac95f0f611f395b7e2077c80f558878f6bbb",
-        "projectTitle": "World",
-        "title": "W-011 Astra hand test: widget PR #4 right-click Expand/Collapse",
-        "providerInstanceId": "codex",
-        "model": "gpt-6.3-astra",
-        "status": "idle",
-        "runCount": 0,
-        "branch": null,
-        "worktreePath": "isolated",
-        "isSubagent": false,
-        "updatedAt": "2026-12-21T13:00:28.874Z"
       }
     ],
     "scheduledTasks": [
@@ -4334,7 +4334,7 @@
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-23T19:47:14.355Z",
+      "fetchedAt": "2026-12-24T03:59:54.029Z",
       "commits": [
         {
           "shortSha": "00309ce",
