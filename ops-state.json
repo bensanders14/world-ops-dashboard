@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-26T13:19:51.837Z",
+  "generatedAt": "2026-12-26T18:02:26.463Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-26T13:03:53.196Z",
+      "lastPublishedAt": "2026-12-26T13:19:53.199Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 9,
+    "cpuAvgPercent": 8.8,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 1993,
+    "availableMemoryMb": 1734,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-26T13:19:48.177Z",
+    "sampledAt": "2026-12-26T18:02:23.904Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-23T01:53:50.845Z",
-    "lastTickAt": "2026-12-26T13:19:50.263Z",
-    "ticks": 10010,
+    "lastTickAt": "2026-12-26T18:02:24.857Z",
+    "ticks": 10575,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-26T13:19:53.199Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-26T13:03:53.197Z",
         "level": "info",
@@ -139,12 +145,6 @@
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
-      },
-      {
-        "at": "2026-12-23T14:44:40.534Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
       }
     ]
   },
@@ -167,7 +167,7 @@
           "usedPercent": 0,
           "remainingPercent": 100,
           "windowDurationMins": 300,
-          "resetsAt": "2026-12-26T18:18:11.000Z"
+          "resetsAt": "2026-12-26T22:18:11.000Z"
         },
         {
           "id": "secondary",
@@ -176,11 +176,11 @@
           "usedPercent": 0,
           "remainingPercent": 100,
           "windowDurationMins": 10080,
-          "resetsAt": "2027-01-01T23:47:35.000Z"
+          "resetsAt": "2027-01-01T23:47:36.000Z"
         }
       ],
-      "nextResetAt": "2026-12-26T18:18:11.000Z",
-      "checkedAt": "2026-12-26T13:18:09.153Z",
+      "nextResetAt": "2026-12-26T22:18:11.000Z",
+      "checkedAt": "2026-12-26T17:18:09.265Z",
       "allowedModels": [
         "gpt-6.3-astra",
         "gpt-6.2-sol",
@@ -260,11 +260,11 @@
           "usedPercent": 0,
           "remainingPercent": 100,
           "windowDurationMins": 300,
-          "resetsAt": "2026-12-26T18:19:22Z"
+          "resetsAt": "2026-12-26T23:01:27Z"
         }
       ],
-      "nextResetAt": "2026-12-26T18:19:22Z",
-      "checkedAt": "2026-12-26T13:19:21.937Z",
+      "nextResetAt": "2026-12-26T23:01:27Z",
+      "checkedAt": "2026-12-26T18:01:26.452Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -3159,6 +3159,20 @@
     },
     "threads": [
       {
+        "threadId": "thread:project:3d54654f-60f3-4e91-aaea-c81da87b18b6:974f50f6-b8e7-4458-b1a0-3724ab26a280",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:project:3d54654f-60f3-4e91-aaea-c81da87b18b6:974f50f6-b8e7-4458-b1a0-3724ab26a280",
+        "projectTitle": "World",
+        "title": "World and Benvestment backlog dispatch",
+        "providerInstanceId": "claudeAgent",
+        "model": "claude-haiku-5-5",
+        "status": "idle",
+        "runCount": 0,
+        "branch": "t3/dispatch-approved-backlog-work",
+        "worktreePath": "isolated",
+        "isSubagent": false,
+        "updatedAt": "2026-12-26T18:02:16.215Z"
+      },
+      {
         "threadId": "thread:project:3d54654f-60f3-4e91-aaea-c81da87b18b6:77a3749b-3cf2-4278-92ee-dad52499c8e3",
         "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:project:3d54654f-60f3-4e91-aaea-c81da87b18b6:77a3749b-3cf2-4278-92ee-dad52499c8e3",
         "projectTitle": "World",
@@ -3423,20 +3437,6 @@
         "worktreePath": "isolated",
         "isSubagent": false,
         "updatedAt": "2026-12-22T00:14:47.097Z"
-      },
-      {
-        "threadId": "mcp:launch:a9fe8fc1a6237cd3052e80fcf57ad7993f429d7d90f37715d2b1ec27c9f2b3dd",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:launch:a9fe8fc1a6237cd3052e80fcf57ad7993f429d7d90f37715d2b1ec27c9f2b3dd",
-        "projectTitle": "Control Room",
-        "title": "Build Step 6: Control Room dashboard UI",
-        "providerInstanceId": "opencode",
-        "model": "opencode-go/deepseek-v4.1-flash",
-        "status": "interrupted",
-        "runCount": 1,
-        "branch": null,
-        "worktreePath": null,
-        "isSubagent": false,
-        "updatedAt": "2026-12-21T23:42:50.731Z"
       }
     ],
     "scheduledTasks": [
@@ -4334,7 +4334,7 @@
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-26T13:17:52.268Z",
+      "fetchedAt": "2026-12-26T18:00:26.589Z",
       "commits": [
         {
           "shortSha": "00309ce",
