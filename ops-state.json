@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-26T12:19:20.928Z",
+  "generatedAt": "2026-12-26T13:03:51.559Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-26T03:30:44.290Z",
+      "lastPublishedAt": "2026-12-26T12:19:22.315Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 8.8,
+    "cpuAvgPercent": 8.5,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 2015,
+    "availableMemoryMb": 1957,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-26T12:19:14.492Z",
+    "sampledAt": "2026-12-26T13:03:46.692Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-23T01:53:50.845Z",
-    "lastTickAt": "2026-12-26T12:19:19.352Z",
-    "ticks": 9889,
+    "lastTickAt": "2026-12-26T13:03:49.969Z",
+    "ticks": 9978,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-26T12:19:22.318Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-26T03:30:44.291Z",
         "level": "info",
@@ -139,12 +145,6 @@
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
-      },
-      {
-        "at": "2026-12-23T14:06:10.012Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
       }
     ]
   },
@@ -179,7 +179,7 @@
           "resetsAt": "2027-01-01T23:47:35.000Z"
         }
       ],
-      "nextResetAt": "2026-12-26T12:57:07.000Z",
+      "nextResetAt": "2027-01-01T23:47:35.000Z",
       "checkedAt": "2026-12-26T12:18:09.122Z",
       "allowedModels": [
         "gpt-6.3-astra",
@@ -260,11 +260,11 @@
           "usedPercent": 0,
           "remainingPercent": 100,
           "windowDurationMins": 300,
-          "resetsAt": "2026-12-26T17:18:21Z"
+          "resetsAt": "2026-12-26T18:03:22Z"
         }
       ],
-      "nextResetAt": "2026-12-26T17:18:21Z",
-      "checkedAt": "2026-12-26T12:18:20.936Z",
+      "nextResetAt": "2026-12-26T18:03:22Z",
+      "checkedAt": "2026-12-26T13:03:21.528Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -3159,6 +3159,20 @@
     },
     "threads": [
       {
+        "threadId": "thread:project:3d54654f-60f3-4e91-aaea-c81da87b18b6:77a3749b-3cf2-4278-92ee-dad52499c8e3",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/thread:project:3d54654f-60f3-4e91-aaea-c81da87b18b6:77a3749b-3cf2-4278-92ee-dad52499c8e3",
+        "projectTitle": "World",
+        "title": "World — daily agent orchestration research",
+        "providerInstanceId": "codex",
+        "model": "gpt-6.3-astra",
+        "status": "idle",
+        "runCount": 0,
+        "branch": "t3/daily-orchestration-research",
+        "worktreePath": "isolated",
+        "isSubagent": false,
+        "updatedAt": "2026-12-26T13:02:11.046Z"
+      },
+      {
         "threadId": "de71316a-cc66-4fd3-8842-9abd159a3df4",
         "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/de71316a-cc66-4fd3-8842-9abd159a3df4",
         "projectTitle": "No project",
@@ -3423,20 +3437,6 @@
         "worktreePath": null,
         "isSubagent": false,
         "updatedAt": "2026-12-21T23:42:50.731Z"
-      },
-      {
-        "threadId": "mcp:launch:0a51ffb5ceace11f02ae9d6077ad488dd09d5624f9a7d0ee1cccf8b9c7aca465",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:launch:0a51ffb5ceace11f02ae9d6077ad488dd09d5624f9a7d0ee1cccf8b9c7aca465",
-        "projectTitle": "Control Room",
-        "title": "Build Step 5: Control Room state API",
-        "providerInstanceId": "opencode",
-        "model": "opencode-go/deepseek-v4.1-flash",
-        "status": "completed",
-        "runCount": 1,
-        "branch": null,
-        "worktreePath": null,
-        "isSubagent": false,
-        "updatedAt": "2026-12-21T20:39:43.417Z"
       }
     ],
     "scheduledTasks": [
@@ -4334,7 +4334,7 @@
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-26T12:17:21.393Z",
+      "fetchedAt": "2026-12-26T13:01:52.093Z",
       "commits": [
         {
           "shortSha": "00309ce",
