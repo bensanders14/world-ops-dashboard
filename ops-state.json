@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-27T03:49:37.577Z",
+  "generatedAt": "2026-12-27T04:11:38.193Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-26T18:02:28.277Z",
+      "lastPublishedAt": "2026-12-27T03:49:39.737Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 8.3,
+    "cpuAvgPercent": 8.6,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 1543,
+    "availableMemoryMb": 1552,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-27T03:49:34.868Z",
+    "sampledAt": "2026-12-27T04:11:33.570Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-23T01:53:50.845Z",
-    "lastTickAt": "2026-12-27T03:49:36.278Z",
-    "ticks": 11749,
+    "lastTickAt": "2026-12-27T04:11:36.647Z",
+    "ticks": 11793,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-27T03:49:39.738Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-26T18:02:28.279Z",
         "level": "info",
@@ -136,12 +142,6 @@
       },
       {
         "at": "2026-12-23T19:07:14.839Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
-      },
-      {
-        "at": "2026-12-23T16:39:12.779Z",
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
@@ -260,11 +260,11 @@
           "usedPercent": 0,
           "remainingPercent": 100,
           "windowDurationMins": 300,
-          "resetsAt": "2026-12-27T08:48:37Z"
+          "resetsAt": "2026-12-27T09:10:38Z"
         }
       ],
-      "nextResetAt": "2026-12-27T08:48:37Z",
-      "checkedAt": "2026-12-27T03:48:37.531Z",
+      "nextResetAt": "2026-12-27T09:10:38Z",
+      "checkedAt": "2026-12-27T04:10:38.285Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -3159,6 +3159,34 @@
     },
     "threads": [
       {
+        "threadId": "mcp:launch:3cc0395629255c39026e7556ff1f28bfed58eaff490200cec26e9a8fe2ad86e7",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:launch:3cc0395629255c39026e7556ff1f28bfed58eaff490200cec26e9a8fe2ad86e7",
+        "projectTitle": "No project",
+        "title": "Fix: jev-gate route.py User env fallback (Sonnet)",
+        "providerInstanceId": "claudeAgent",
+        "model": "claude-sonnet-5-5",
+        "status": "idle",
+        "runCount": 0,
+        "branch": null,
+        "worktreePath": "isolated",
+        "isSubagent": false,
+        "updatedAt": "2026-12-27T04:11:28.335Z"
+      },
+      {
+        "threadId": "mcp:launch:d9f9465c368bb74ab95f119432d4674a2fc88bcd04a5d999a1a4db0429be8530",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:launch:d9f9465c368bb74ab95f119432d4674a2fc88bcd04a5d999a1a4db0429be8530",
+        "projectTitle": "No project",
+        "title": "Fix: jev-gate route.py User env fallback",
+        "providerInstanceId": "antigravity",
+        "model": "gemini-helium",
+        "status": "idle",
+        "runCount": 0,
+        "branch": null,
+        "worktreePath": "isolated",
+        "isSubagent": false,
+        "updatedAt": "2026-12-27T04:11:28.334Z"
+      },
+      {
         "threadId": "mcp:launch:433c9aa00f2c72bec99eeb3d0329eebef23306f696f7f00e1de39abf9d459ac3",
         "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:launch:433c9aa00f2c72bec99eeb3d0329eebef23306f696f7f00e1de39abf9d459ac3",
         "projectTitle": "No project",
@@ -3409,34 +3437,6 @@
         "worktreePath": null,
         "isSubagent": false,
         "updatedAt": "2026-12-22T00:38:16.875Z"
-      },
-      {
-        "threadId": "bb87c7e8-3c42-42b7-aae0-4bc349714efb",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/bb87c7e8-3c42-42b7-aae0-4bc349714efb",
-        "projectTitle": "Frank",
-        "title": "Frank",
-        "providerInstanceId": "codex",
-        "model": "gpt-6.2-sol",
-        "status": "completed",
-        "runCount": 2,
-        "branch": "main",
-        "worktreePath": null,
-        "isSubagent": false,
-        "updatedAt": "2026-12-22T00:37:58.377Z"
-      },
-      {
-        "threadId": "77d9e336-a9b0-40b4-994e-1a89a9ea1290",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/77d9e336-a9b0-40b4-994e-1a89a9ea1290",
-        "projectTitle": "Jeff",
-        "title": "Jeff",
-        "providerInstanceId": "codex",
-        "model": "gpt-6.2-sol",
-        "status": "completed",
-        "runCount": 50,
-        "branch": "main",
-        "worktreePath": null,
-        "isSubagent": false,
-        "updatedAt": "2026-12-22T00:19:28.555Z"
       }
     ],
     "scheduledTasks": [
@@ -4334,7 +4334,7 @@
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-27T03:47:38.268Z",
+      "fetchedAt": "2026-12-27T04:09:38.815Z",
       "commits": [
         {
           "shortSha": "00309ce",
