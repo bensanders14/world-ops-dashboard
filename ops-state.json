@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-27T15:28:48.919Z",
+  "generatedAt": "2026-12-27T18:54:52.077Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-27T15:22:50.415Z",
+      "lastPublishedAt": "2026-12-27T15:28:50.500Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 8.7,
+    "cpuAvgPercent": 9.1,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 1462,
+    "availableMemoryMb": 1517,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-27T15:28:44.385Z",
+    "sampledAt": "2026-12-27T18:54:45.540Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-23T01:53:50.845Z",
-    "lastTickAt": "2026-12-27T15:28:47.294Z",
-    "ticks": 13147,
+    "lastTickAt": "2026-12-27T18:54:50.510Z",
+    "ticks": 13559,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-27T15:28:50.501Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-27T15:22:50.416Z",
         "level": "info",
@@ -139,12 +145,6 @@
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
-      },
-      {
-        "at": "2026-12-24T19:18:09.837Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
       }
     ]
   },
@@ -167,7 +167,7 @@
           "usedPercent": 0,
           "remainingPercent": 100,
           "windowDurationMins": 300,
-          "resetsAt": "2026-12-27T20:18:14.000Z"
+          "resetsAt": "2026-12-27T23:18:14.000Z"
         },
         {
           "id": "secondary",
@@ -176,11 +176,11 @@
           "usedPercent": 0,
           "remainingPercent": 100,
           "windowDurationMins": 10080,
-          "resetsAt": "2027-01-03T15:18:14.000Z"
+          "resetsAt": "2027-01-03T18:18:14.000Z"
         }
       ],
-      "nextResetAt": "2026-12-27T20:18:14.000Z",
-      "checkedAt": "2026-12-27T15:18:12.142Z",
+      "nextResetAt": "2026-12-27T23:18:14.000Z",
+      "checkedAt": "2026-12-27T18:18:12.218Z",
       "allowedModels": [
         "gpt-6.3-astra",
         "gpt-6.2-sol",
@@ -260,11 +260,11 @@
           "usedPercent": 0,
           "remainingPercent": 100,
           "windowDurationMins": 300,
-          "resetsAt": "2026-12-27T20:27:50Z"
+          "resetsAt": "2026-12-27T23:53:53Z"
         }
       ],
       "nextResetAt": "2026-12-27T18:58:45Z",
-      "checkedAt": "2026-12-27T15:27:49.173Z",
+      "checkedAt": "2026-12-27T18:53:51.983Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -308,7 +308,7 @@
           "resetsAt": "2026-12-27T17:29:29.764Z"
         }
       ],
-      "nextResetAt": "2026-12-27T17:29:29.764Z",
+      "nextResetAt": null,
       "checkedAt": "2026-12-22T05:07:22.391Z",
       "allowedModels": [
         "default",
@@ -3159,6 +3159,20 @@
     },
     "threads": [
       {
+        "threadId": "mcp:c64c841c-afe4-4260-84d0-c42179ce405a",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:c64c841c-afe4-4260-84d0-c42179ce405a",
+        "projectTitle": "Control Room",
+        "title": "Build Step 3: control-room t3data.py (threads, runs, usage) - run 4",
+        "providerInstanceId": "opencode",
+        "model": "opencode-go/deepseek-v4.1-flash",
+        "status": "idle",
+        "runCount": 0,
+        "branch": null,
+        "worktreePath": null,
+        "isSubagent": false,
+        "updatedAt": "2026-12-27T18:54:42.264Z"
+      },
+      {
         "threadId": "mcp:30f40b4b-7358-40a5-80f2-81bac05c05ae",
         "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:30f40b4b-7358-40a5-80f2-81bac05c05ae",
         "projectTitle": "No project",
@@ -3423,20 +3437,6 @@
         "worktreePath": "isolated",
         "isSubagent": false,
         "updatedAt": "2026-12-23T14:44:35.298Z"
-      },
-      {
-        "threadId": "mcp:launch:9961976a2b2d96f55e265f3e53d5aa8a14a91f9c8407199868aa9dc2b55951aa",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:launch:9961976a2b2d96f55e265f3e53d5aa8a14a91f9c8407199868aa9dc2b55951aa",
-        "projectTitle": "World",
-        "title": "W-020 review – Astra reviewer (PR #27)",
-        "providerInstanceId": "codex",
-        "model": "gpt-6.3-astra",
-        "status": "idle",
-        "runCount": 0,
-        "branch": "t3/c1870012",
-        "worktreePath": "isolated",
-        "isSubagent": false,
-        "updatedAt": "2026-12-23T14:09:33.114Z"
       }
     ],
     "scheduledTasks": [
@@ -4334,7 +4334,7 @@
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-27T15:26:49.285Z",
+      "fetchedAt": "2026-12-27T18:52:52.515Z",
       "commits": [
         {
           "shortSha": "00309ce",
