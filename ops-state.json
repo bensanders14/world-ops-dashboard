@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-27T14:44:48.218Z",
+  "generatedAt": "2026-12-27T15:22:48.799Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-27T07:18:42.557Z",
+      "lastPublishedAt": "2026-12-27T14:44:50.040Z",
       "lastError": null
     }
   },
   "resources": {
     "cpuAvgPercent": 8.8,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 1459,
+    "availableMemoryMb": 1378,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-27T14:44:43.580Z",
+    "sampledAt": "2026-12-27T15:22:42.245Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-23T01:53:50.845Z",
-    "lastTickAt": "2026-12-27T14:44:46.637Z",
-    "ticks": 13059,
+    "lastTickAt": "2026-12-27T15:22:47.191Z",
+    "ticks": 13135,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-27T14:44:50.042Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-27T07:18:42.559Z",
         "level": "info",
@@ -139,12 +145,6 @@
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
-      },
-      {
-        "at": "2026-12-24T12:29:03.399Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
       }
     ]
   },
@@ -167,7 +167,7 @@
           "usedPercent": 0,
           "remainingPercent": 100,
           "windowDurationMins": 300,
-          "resetsAt": "2026-12-27T19:18:14.000Z"
+          "resetsAt": "2026-12-27T20:18:14.000Z"
         },
         {
           "id": "secondary",
@@ -176,11 +176,11 @@
           "usedPercent": 0,
           "remainingPercent": 100,
           "windowDurationMins": 10080,
-          "resetsAt": "2027-01-03T14:18:14.000Z"
+          "resetsAt": "2027-01-03T15:18:14.000Z"
         }
       ],
-      "nextResetAt": "2026-12-27T19:18:14.000Z",
-      "checkedAt": "2026-12-27T14:18:12.089Z",
+      "nextResetAt": "2026-12-27T20:18:14.000Z",
+      "checkedAt": "2026-12-27T15:18:12.142Z",
       "allowedModels": [
         "gpt-6.3-astra",
         "gpt-6.2-sol",
@@ -260,11 +260,11 @@
           "usedPercent": 0,
           "remainingPercent": 100,
           "windowDurationMins": 300,
-          "resetsAt": "2026-12-27T19:43:49Z"
+          "resetsAt": "2026-12-27T20:21:49Z"
         }
       ],
       "nextResetAt": "2026-12-27T18:58:45Z",
-      "checkedAt": "2026-12-27T14:43:48.235Z",
+      "checkedAt": "2026-12-27T15:21:48.999Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -3159,6 +3159,20 @@
     },
     "threads": [
       {
+        "threadId": "mcp:51ed1c68-092a-41f7-bf23-e97a58b51b4b",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:51ed1c68-092a-41f7-bf23-e97a58b51b4b",
+        "projectTitle": "No project",
+        "title": "Build Step 3: control-room t3data.py (threads, runs, usage) - run 2",
+        "providerInstanceId": "opencode",
+        "model": "opencode-go/deepseek-v4.1-flash",
+        "status": "idle",
+        "runCount": 0,
+        "branch": null,
+        "worktreePath": "isolated",
+        "isSubagent": false,
+        "updatedAt": "2026-12-27T15:22:39.232Z"
+      },
+      {
         "threadId": "mcp:debe1afe-6129-4319-bc51-271e7a76de5c",
         "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:debe1afe-6129-4319-bc51-271e7a76de5c",
         "projectTitle": "No project",
@@ -3423,20 +3437,6 @@
         "worktreePath": "isolated",
         "isSubagent": false,
         "updatedAt": "2026-12-23T14:04:32.990Z"
-      },
-      {
-        "threadId": "mcp:357ef2fa-4258-4e27-a912-aba74618d6a5",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:357ef2fa-4258-4e27-a912-aba74618d6a5",
-        "projectTitle": "World",
-        "title": "W-078 review – Claude reviewer (PR #26)",
-        "providerInstanceId": "claudeAgent",
-        "model": "claude-opus-5-5",
-        "status": "idle",
-        "runCount": 0,
-        "branch": "backup/2026-12-13",
-        "worktreePath": null,
-        "isSubagent": false,
-        "updatedAt": "2026-12-23T14:03:32.929Z"
       }
     ],
     "scheduledTasks": [
@@ -4334,7 +4334,7 @@
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-27T14:42:48.816Z",
+      "fetchedAt": "2026-12-27T15:20:49.274Z",
       "commits": [
         {
           "shortSha": "00309ce",
