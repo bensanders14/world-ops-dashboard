@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-27T23:59:00.691Z",
+  "generatedAt": "2026-12-27T23:59:04.535Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -38,10 +38,10 @@
   "resources": {
     "cpuAvgPercent": null,
     "cpuWindowSeconds": 0,
-    "availableMemoryMb": 2642,
+    "availableMemoryMb": 2554,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-27T23:58:59.344Z",
+    "sampledAt": "2026-12-27T23:59:03.648Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -49,13 +49,19 @@
     "guardReasons": []
   },
   "watchdog": {
-    "startedAt": "2026-12-27T23:58:58.483Z",
-    "lastTickAt": "2026-12-27T23:58:59.432Z",
+    "startedAt": "2026-12-27T23:59:02.806Z",
+    "lastTickAt": "2026-12-27T23:59:03.692Z",
     "ticks": 1,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-27T23:59:02.154Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-27T21:05:26.630Z",
         "level": "info",
@@ -136,12 +142,6 @@
       },
       {
         "at": "2026-12-26T13:03:53.197Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
-      },
-      {
-        "at": "2026-12-26T12:19:22.318Z",
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
