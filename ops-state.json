@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-27T06:48:40.656Z",
+  "generatedAt": "2026-12-27T07:16:40.810Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-27T04:11:42.888Z",
+      "lastPublishedAt": "2026-12-27T06:48:42.413Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 8.5,
+    "cpuAvgPercent": 8.4,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 1504,
+    "availableMemoryMb": 1619,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-27T06:48:35.846Z",
+    "sampledAt": "2026-12-27T07:16:38.600Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-23T01:53:50.845Z",
-    "lastTickAt": "2026-12-27T06:48:39.094Z",
-    "ticks": 12107,
+    "lastTickAt": "2026-12-27T07:16:39.506Z",
+    "ticks": 12163,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-27T06:48:42.414Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-27T04:11:42.889Z",
         "level": "info",
@@ -136,12 +142,6 @@
       },
       {
         "at": "2026-12-23T19:49:15.311Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
-      },
-      {
-        "at": "2026-12-23T19:09:14.685Z",
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
@@ -260,11 +260,11 @@
           "usedPercent": 0,
           "remainingPercent": 100,
           "windowDurationMins": 300,
-          "resetsAt": "2026-12-27T11:47:41Z"
+          "resetsAt": "2026-12-27T12:15:41Z"
         }
       ],
-      "nextResetAt": "2026-12-27T11:47:41Z",
-      "checkedAt": "2026-12-27T06:47:40.782Z",
+      "nextResetAt": "2026-12-27T12:15:41Z",
+      "checkedAt": "2026-12-27T07:15:41.189Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -3159,6 +3159,20 @@
     },
     "threads": [
       {
+        "threadId": "mcp:06350064-42e9-49d0-9204-3d2bfe0fb741",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:06350064-42e9-49d0-9204-3d2bfe0fb741",
+        "projectTitle": "No project",
+        "title": "Build Step 2: control-room sources.py",
+        "providerInstanceId": "opencode",
+        "model": "opencode-go/deepseek-v4.1-flash",
+        "status": "idle",
+        "runCount": 0,
+        "branch": null,
+        "worktreePath": "isolated",
+        "isSubagent": false,
+        "updatedAt": "2026-12-27T07:16:31.597Z"
+      },
+      {
         "threadId": "mcp:launch:a81af3737f9e62348f49212cf230219c1a4bd1d946e7ebf6692d52a6921cba69",
         "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:launch:a81af3737f9e62348f49212cf230219c1a4bd1d946e7ebf6692d52a6921cba69",
         "projectTitle": "No project",
@@ -3423,20 +3437,6 @@
         "worktreePath": null,
         "isSubagent": false,
         "updatedAt": "2026-12-22T05:07:22.014Z"
-      },
-      {
-        "threadId": "1ab9286b-b75b-43e1-8d22-3d8837957ea6",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/1ab9286b-b75b-43e1-8d22-3d8837957ea6",
-        "projectTitle": "Henry",
-        "title": "Create Bots in Orca",
-        "providerInstanceId": "codex",
-        "model": "gpt-6.2-sol",
-        "status": "completed",
-        "runCount": 3,
-        "branch": "main",
-        "worktreePath": null,
-        "isSubagent": false,
-        "updatedAt": "2026-12-22T04:14:40.717Z"
       }
     ],
     "scheduledTasks": [
@@ -4334,7 +4334,7 @@
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-27T06:46:41.249Z",
+      "fetchedAt": "2026-12-27T07:14:41.317Z",
       "commits": [
         {
           "shortSha": "00309ce",
