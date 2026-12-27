@@ -1,6 +1,6 @@
 {
   "mode": "pages_snapshot",
-  "generatedAt": "2026-12-27T18:58:52.218Z",
+  "generatedAt": "2026-12-27T21:05:24.084Z",
   "machine": {
     "hostname": "Home Workstation",
     "platform": "win32"
@@ -31,17 +31,17 @@
     "pagesSync": {
       "enabled": true,
       "pagesUrl": "https://bensanders14.github.io/world-ops-dashboard/",
-      "lastPublishedAt": "2026-12-27T18:54:53.779Z",
+      "lastPublishedAt": "2026-12-27T18:58:53.929Z",
       "lastError": null
     }
   },
   "resources": {
-    "cpuAvgPercent": 8.5,
+    "cpuAvgPercent": 8.7,
     "cpuWindowSeconds": 45,
-    "availableMemoryMb": 1509,
+    "availableMemoryMb": 1339,
     "totalMemoryMb": 16005,
     "logicalCpus": 20,
-    "sampledAt": "2026-12-27T18:58:47.393Z",
+    "sampledAt": "2026-12-27T21:05:19.346Z",
     "guardEnabled": true,
     "maxCpuPercent": 80,
     "minAvailableMemoryMb": 1024,
@@ -50,12 +50,18 @@
   },
   "watchdog": {
     "startedAt": "2026-12-23T01:53:50.845Z",
-    "lastTickAt": "2026-12-27T18:58:50.564Z",
-    "ticks": 13567,
+    "lastTickAt": "2026-12-27T21:05:22.483Z",
+    "ticks": 13820,
     "actionsTaken": 0,
     "autoResumeEnabled": false,
     "autoFailoverEnabled": true,
     "logs": [
+      {
+        "at": "2026-12-27T18:58:53.934Z",
+        "level": "info",
+        "event": "Synced sanitized snapshot to GitHub Pages",
+        "detail": ""
+      },
       {
         "at": "2026-12-27T18:54:53.780Z",
         "level": "info",
@@ -139,12 +145,6 @@
         "level": "info",
         "event": "Synced sanitized snapshot to GitHub Pages",
         "detail": ""
-      },
-      {
-        "at": "2026-12-25T23:50:08.663Z",
-        "level": "info",
-        "event": "Synced sanitized snapshot to GitHub Pages",
-        "detail": ""
       }
     ]
   },
@@ -167,7 +167,7 @@
           "usedPercent": 0,
           "remainingPercent": 100,
           "windowDurationMins": 300,
-          "resetsAt": "2026-12-27T23:18:14.000Z"
+          "resetsAt": "2026-12-28T01:18:15.000Z"
         },
         {
           "id": "secondary",
@@ -176,11 +176,11 @@
           "usedPercent": 0,
           "remainingPercent": 100,
           "windowDurationMins": 10080,
-          "resetsAt": "2027-01-03T18:18:14.000Z"
+          "resetsAt": "2027-01-03T20:18:15.000Z"
         }
       ],
-      "nextResetAt": "2026-12-27T23:18:14.000Z",
-      "checkedAt": "2026-12-27T18:18:12.218Z",
+      "nextResetAt": "2026-12-28T01:18:15.000Z",
+      "checkedAt": "2026-12-27T20:18:12.292Z",
       "allowedModels": [
         "gpt-6.3-astra",
         "gpt-6.2-sol",
@@ -251,7 +251,7 @@
           "usedPercent": 0,
           "remainingPercent": 100,
           "windowDurationMins": 10080,
-          "resetsAt": "2026-12-27T18:58:45Z"
+          "resetsAt": "2027-01-03T18:58:45Z"
         },
         {
           "id": "five_hour",
@@ -260,11 +260,11 @@
           "usedPercent": 0,
           "remainingPercent": 100,
           "windowDurationMins": 300,
-          "resetsAt": "2026-12-27T23:57:53Z"
+          "resetsAt": "2026-12-28T02:04:55Z"
         }
       ],
-      "nextResetAt": "2026-12-27T23:57:53Z",
-      "checkedAt": "2026-12-27T18:57:52.037Z",
+      "nextResetAt": "2026-12-28T02:04:55Z",
+      "checkedAt": "2026-12-27T21:04:54.063Z",
       "allowedModels": [
         "gemini-4-neon",
         "gemini-4-carbon",
@@ -3159,6 +3159,20 @@
     },
     "threads": [
       {
+        "threadId": "mcp:launch:7df2ef734a85f0bc5fff96448f0612542de1063096d22808ef1e8e00ea785e63",
+        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:launch:7df2ef734a85f0bc5fff96448f0612542de1063096d22808ef1e8e00ea785e63",
+        "projectTitle": "World",
+        "title": "W-117 Achaemenid Empire",
+        "providerInstanceId": "antigravity",
+        "model": "gemini-4-neon",
+        "status": "interrupted",
+        "runCount": 2,
+        "branch": "feat/w117-achaemenid",
+        "worktreePath": "isolated",
+        "isSubagent": false,
+        "updatedAt": "2026-12-27T21:04:44.632Z"
+      },
+      {
         "threadId": "e0536dbd-6de2-44b6-8bb1-97aaf3e14234",
         "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/e0536dbd-6de2-44b6-8bb1-97aaf3e14234",
         "projectTitle": "No project",
@@ -3423,20 +3437,6 @@
         "worktreePath": "isolated",
         "isSubagent": false,
         "updatedAt": "2026-12-23T19:07:40.355Z"
-      },
-      {
-        "threadId": "mcp:launch:5e60ed115176beecd2d7e1fa7c500fc8e9f92acf43f7862ccde1f6a5c67d68b4",
-        "t3WebUrl": "https://app.t3.codes/threads/b1467ab5-ad6d-41ef-b10d-f19fdfb0747d/mcp:launch:5e60ed115176beecd2d7e1fa7c500fc8e9f92acf43f7862ccde1f6a5c67d68b4",
-        "projectTitle": "World",
-        "title": "W-020 merge – Claude merger (PR #27)",
-        "providerInstanceId": "claudeAgent",
-        "model": "claude-opus-5-5",
-        "status": "idle",
-        "runCount": 0,
-        "branch": "t3/merge-world-playback-range",
-        "worktreePath": "isolated",
-        "isSubagent": false,
-        "updatedAt": "2026-12-23T19:06:40.318Z"
       }
     ],
     "scheduledTasks": [
@@ -4334,7 +4334,7 @@
     ],
     "github": {
       "connected": true,
-      "fetchedAt": "2026-12-27T18:56:52.684Z",
+      "fetchedAt": "2026-12-27T21:03:24.593Z",
       "commits": [
         {
           "shortSha": "00309ce",
